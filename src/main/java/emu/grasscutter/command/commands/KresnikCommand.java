@@ -5,6 +5,7 @@ import emu.grasscutter.command.CommandHandler;
 import emu.grasscutter.command.CommandOutput;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.player.SnezhnayaFrigid;
+import java.util.concurrent.Callable;
 
 import picocli.CommandLine;
 import picocli.CommandLine.Parameters;
@@ -42,7 +43,7 @@ public final class KresnikCommand implements CommandHandler {
     @CommandLine.Command(
             name = "kresnik",
             description = "Query Kresnik energy or set its current value (0-500).")
-    private static final class Args implements Runnable {
+    private static final class Args implements Callable<Integer> {
         private final Player sender;
         private final Player targetPlayer;
 
@@ -55,13 +56,14 @@ public final class KresnikCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             if (energy != null) SnezhnayaFrigid.setEnergy(targetPlayer, energy);
             CommandOutput.sendMessage(
                     sender,
                     "Kresnik energy = "
                             + SnezhnayaFrigid.stateOf(targetPlayer).getEnergy()
                             + " / 500");
+            return 0;
         }
     }
 }

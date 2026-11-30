@@ -8,6 +8,7 @@ import emu.grasscutter.command.Command.TargetRequirement;
 import emu.grasscutter.game.player.Player;
 import java.util.Arrays;
 import java.util.List;
+import java.util.concurrent.Callable;
 import picocli.CommandLine;
 import picocli.CommandLine.Parameters;
 
@@ -41,7 +42,7 @@ public final class SayCommand implements CommandHandler {
             name = "say",
             customSynopsis = "say <message...>",
             description = "Broadcast a server message to every online player.")
-    private static final class Args implements Runnable {
+    private static final class Args implements Callable<Integer> {
         private final Player sender;
 
         @Parameters(index = "0..*", arity = "1..*", paramLabel = "<message...>")
@@ -52,19 +53,20 @@ public final class SayCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             final String message;
             try {
                 message = joinMessage(Arrays.asList(words));
             } catch (IllegalArgumentException invalid) {
                 CommandOutput.sendMessage(sender, invalid.getMessage());
-                return;
+                return 1;
             }
 
             for (Player player : Grasscutter.getGameServer().getPlayers().values()) {
                 CommandOutput.sendMessage(player, message);
             }
             CommandOutput.sendTranslatedMessage(sender, "commands.say.success");
+            return 0;
         }
     }
 }

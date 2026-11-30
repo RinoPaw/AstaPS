@@ -7,6 +7,7 @@ import emu.grasscutter.command.CommandMap;
 import emu.grasscutter.command.CommandOutput;
 import emu.grasscutter.game.player.Player;
 import java.util.List;
+import java.util.concurrent.Callable;
 import picocli.CommandLine;
 import picocli.CommandLine.Parameters;
 
@@ -46,7 +47,7 @@ public final class CoopCommand implements CommandHandler {
             description = "guestSelector and hostSelector: @UID, username@, or username@UID. "
                     + "Omitting guestSelector uses the current command target.",
             customSynopsis = "coop [guestSelector] <hostSelector>")
-    private static final class Args implements Runnable {
+    private static final class Args implements Callable<Integer> {
         private final Player sender;
         private final Player defaultGuest;
 
@@ -59,7 +60,7 @@ public final class CoopCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             var selected = splitSelectors(selectors);
             final Player guest;
             final Player host;
@@ -70,25 +71,25 @@ public final class CoopCommand implements CommandHandler {
                 host = onlinePlayer(CommandMap.findPlayer(selected.host()));
             } catch (IllegalArgumentException mismatch) {
                 CommandOutput.sendMessage(sender, mismatch.getMessage());
-                return;
+                return 1;
             }
 
             if (guest == null) {
                 CommandOutput.sendMessage(sender, "Select an online guest player before using coop.");
-                return;
+                return 1;
             }
             if (host == null) {
                 CommandOutput.sendTranslatedMessage(sender, "commands.execution.player_offline_error");
-                return;
+                return 1;
             }
             // The dispatcher checks the base permission. Check the actual guest, not the
             // remembered default target, before moving another player's session.
             if (!Grasscutter.getPermissionHandler()
-                    .checkPermission(sender, guest, "server.coop", "server.coop.others")) return;
+                    .checkPermission(sender, guest, "server.coop", "server.coop.others")) return 1;
 
             if (host == guest) {
                 CommandOutput.sendMessage(sender, "A player cannot join their own world.");
-                return;
+                return 1;
             }
             if (guest.isInMultiplayer()) {
                 guest.getServer().getMultiplayerSystem().leaveCoop(guest);
@@ -97,6 +98,7 @@ public final class CoopCommand implements CommandHandler {
             guest.getServer().getMultiplayerSystem().applyEnterMpReply(host, guest.getUid(), true);
             CommandOutput.sendTranslatedMessage(
                     sender, "commands.coop.success", guest.getNickname(), host.getNickname());
+            return 0;
         }
 
         private static Player onlinePlayer(Player player) {

@@ -7,6 +7,7 @@ import emu.grasscutter.command.CommandHandler;
 import emu.grasscutter.command.CommandOutput;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.tools.Tools;
+import java.util.concurrent.Callable;
 import picocli.CommandLine;
 
 @Command(
@@ -21,7 +22,7 @@ public final class InfoCommand implements CommandHandler {
     }
 
     @CommandLine.Command(name = "info")
-    private static final class Args implements Runnable {
+    private static final class Args implements Callable<Integer> {
         private final Player sender;
 
         private Args(Player sender) {
@@ -29,14 +30,14 @@ public final class InfoCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             var build = "%s (%s)".formatted(BuildConfig.VERSION, BuildConfig.GIT_HASH);
             var gameServer = Grasscutter.getGameServer();
             if (gameServer == null) {
                 CommandOutput.sendMessage(sender,
                         "Server Information\nRevision: %s\nMode: %s\nOperating System: %s"
                                 .formatted(build, Grasscutter.getRunMode(), System.getProperty("os.name")));
-                return;
+                return 0;
             }
 
             var playerCount = gameServer.getPlayers().size();
@@ -75,6 +76,7 @@ public final class InfoCommand implements CommandHandler {
                         sender,
                         "Server revision: " + build + "\nOnline players: " + playerCount);
             }
+            return 0;
         }
     }
 }

@@ -9,6 +9,7 @@ import emu.grasscutter.database.*;
 import emu.grasscutter.game.Account;
 import emu.grasscutter.game.AccountUsernamePolicy;
 import emu.grasscutter.game.player.Player;
+import java.util.concurrent.Callable;
 import picocli.CommandLine;
 import picocli.CommandLine.Parameters;
 import picocli.CommandLine.Unmatched;
@@ -91,7 +92,7 @@ public final class AccountCommand implements CommandHandler {
     }
 
     @picocli.CommandLine.Command(name = "account")
-    private static final class ConsoleOnly implements Runnable {
+    private static final class ConsoleOnly implements Callable<Integer> {
         private final Player sender;
 
         @Unmatched private String[] ignored;
@@ -101,13 +102,14 @@ public final class AccountCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             CommandOutput.sendTranslatedMessage(sender, "commands.generic.console_execute_error");
+            return 1;
         }
     }
 
     @picocli.CommandLine.Command(name = "account")
-    private final class AccountRoot implements Runnable {
+    private final class AccountRoot implements Callable<Integer> {
         private final Player sender;
 
         private AccountRoot(Player sender) {
@@ -115,8 +117,9 @@ public final class AccountCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             AccountCommand.this.sendUsageMessage(sender);
+            return 0;
         }
     }
 
@@ -136,7 +139,7 @@ public final class AccountCommand implements CommandHandler {
     @picocli.CommandLine.Command(
             name = "create",
             customSynopsis = "account create <username> [password] [@UID]")
-    private final class Create implements Runnable {
+    private final class Create implements Callable<Integer> {
         private final Player sender;
 
         @Parameters(index = "0", paramLabel = "<username>")
@@ -153,14 +156,15 @@ public final class AccountCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             try {
                 var arguments =
                         parseCreateArguments(
                                 passwordOrUid, trailingUid == null ? null : trailingUid.value());
-                createAccount(sender, username, arguments.password(), arguments.uid());
+                return createAccount(sender, username, arguments.password(), arguments.uid());
             } catch (IllegalArgumentException invalid) {
                 CommandOutput.sendMessage(sender, invalid.getMessage());
+                return 1;
             }
         }
     }
@@ -168,7 +172,7 @@ public final class AccountCommand implements CommandHandler {
     @picocli.CommandLine.Command(
             name = "clone",
             customSynopsis = "account clone <sourceSelector> <newUsername> [@UID]")
-    private static final class Clone implements Runnable {
+    private static final class Clone implements Callable<Integer> {
         private final Player sender;
 
         @Parameters(index = "0", paramLabel = "<sourceSelector>")
@@ -185,12 +189,12 @@ public final class AccountCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             try {
                 Account source = CommandMap.findAccount(sourceSelector);
                 if (source == null) {
                     CommandOutput.sendTranslatedMessage(sender, "commands.account.no_account");
-                    return;
+                    return 1;
                 }
                 var result =
                         PlayerCloneService.cloneOffline(
@@ -207,14 +211,16 @@ public final class AccountCommand implements CommandHandler {
                 CommandOutput.sendMessage(
                         sender,
                         "Friendships and public music-game beatmaps were intentionally not cloned.");
+                return 0;
             } catch (IllegalArgumentException | IllegalStateException failure) {
                 CommandOutput.sendMessage(sender, "Clone failed: " + failure.getMessage());
+                return 1;
             }
         }
     }
 
     @picocli.CommandLine.Command(name = "delete")
-    private final class Delete implements Runnable {
+    private final class Delete implements Callable<Integer> {
         private final Player sender;
 
         @Parameters(index = "0", paramLabel = "<accountSelector>")
@@ -225,17 +231,18 @@ public final class AccountCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             Account toDelete = findExistingAccount(sender, selector);
-            if (toDelete == null) return;
+            if (toDelete == null) return 1;
 
             AccountDeletionService.delete(toDelete);
             CommandOutput.sendMessage(sender, translate(sender, "commands.account.delete"));
+            return 0;
         }
     }
 
     @picocli.CommandLine.Command(name = "resetpassword")
-    private final class ResetPass implements Runnable {
+    private final class ResetPass implements Callable<Integer> {
         private final Player sender;
 
         @Parameters(index = "0", paramLabel = "<accountSelector>")
@@ -249,29 +256,30 @@ public final class AccountCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             Account toUpdate = findExistingAccount(sender, selector);
-            if (toUpdate == null) return;
+            if (toUpdate == null) return 1;
 
             String passwordHash = hashPassword(sender, password);
-            if (passwordHash == null) return;
+            if (passwordHash == null) return 1;
 
             // Persist both password and token revocation before reporting success.
             AccountPasswordResetService.resetPassword(toUpdate, passwordHash);
             kickAccount(toUpdate);
             CommandOutput.sendMessage(sender, "Password Updated. Existing login tokens revoked.");
+            return 0;
         }
     }
 
-    private void createAccount(Player sender, String username, String password, int uid) {
+    private int createAccount(Player sender, String username, String password, int uid) {
         AccountUsernamePolicy.requireValid(username);
         String passwordHash = password == null ? null : hashPassword(sender, password);
-        if (password != null && passwordHash == null) return;
+        if (password != null && passwordHash == null) return 1;
 
         Account account = DatabaseHelper.createAccountWithUid(username, uid);
         if (account == null) {
             CommandOutput.sendMessage(sender, translate(sender, "commands.account.exists"));
-            return;
+            return 1;
         }
 
         if (passwordHash != null) account.setPassword(passwordHash);
@@ -279,6 +287,7 @@ public final class AccountCommand implements CommandHandler {
         account.save();
         CommandOutput.sendMessage(
                 sender, translate(sender, "commands.account.create", account.getReservedPlayerUid()));
+        return 0;
     }
 
     private String hashPassword(Player sender, String password) {

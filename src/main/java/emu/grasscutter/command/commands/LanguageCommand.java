@@ -10,6 +10,7 @@ import emu.grasscutter.database.DatabaseHelper;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.utils.Utils;
 import java.util.Locale;
+import java.util.concurrent.Callable;
 import picocli.CommandLine;
 import picocli.CommandLine.Parameters;
 
@@ -24,7 +25,7 @@ public final class LanguageCommand implements CommandHandler {
     }
 
     @CommandLine.Command(name = "language")
-    private static final class Args implements Runnable {
+    private static final class Args implements Callable<Integer> {
         private final Player sender;
 
         @Parameters(index = "0", arity = "0..1", paramLabel = "[language-code]")
@@ -35,7 +36,7 @@ public final class LanguageCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             if (languageCode == null) {
                 String current =
                         sender != null
@@ -43,7 +44,7 @@ public final class LanguageCommand implements CommandHandler {
                                 : Grasscutter.getLanguage().getLanguageCode();
                 CommandOutput.sendMessage(
                         sender, translate(sender, "commands.language.current_language", current));
-                return;
+                return 0;
             }
 
             var language = Grasscutter.getLanguage(languageCode);
@@ -68,6 +69,7 @@ public final class LanguageCommand implements CommandHandler {
             }
             CommandOutput.sendMessage(
                     sender, translate(sender, "commands.language.language_changed", actualCode));
+            return 0;
         }
     }
 }

@@ -5,9 +5,12 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import emu.grasscutter.Grasscutter;
 import emu.grasscutter.Grasscutter.ServerRunMode;
+import emu.grasscutter.command.commands.AccountCommand;
 import emu.grasscutter.command.commands.AnnounceCommand;
 import emu.grasscutter.command.commands.BarrierCommand;
 import emu.grasscutter.command.commands.ProtoCommand;
+import emu.grasscutter.command.commands.SayCommand;
+import emu.grasscutter.command.commands.UnbanCommand;
 import emu.grasscutter.game.player.Player;
 import java.io.ByteArrayInputStream;
 import java.io.ByteArrayOutputStream;
@@ -65,6 +68,7 @@ final class CommandFailureStatusTest {
             commands.registerCommand("proto", new ProtoCommand());
             commands.registerCommand("barrier", new BarrierCommand());
             commands.registerCommand("announce", new AnnounceCommand());
+            commands.registerCommand("unban", new UnbanCommand());
             commands.registerCommand("probe", new ProbeCommand(executions));
             var out = new ByteArrayOutputStream();
 
@@ -80,6 +84,8 @@ final class CommandFailureStatusTest {
                         "Announcement ID must be positive.", 0, 1);
                 assertChain(shell, out, executions, "proto",
                         "Changes apply immediately and are not saved to config.json.", 1, 0);
+                assertChain(shell, out, executions, "unban bogus",
+                        "Invalid ban target: bogus", 0, 1);
                 shell.dispatcher().cleanUp();
             }
         } finally {
@@ -97,6 +103,9 @@ final class CommandFailureStatusTest {
         assertEquals(0, new ProtoCommand().createCommandLine(null, null).execute());
         assertEquals(1, new BarrierCommand().createCommandLine(null, null).execute("on"));
         assertEquals(1, new AnnounceCommand().createCommandLine(null, null).execute("template", "0"));
+        assertEquals(1, new AccountCommand().createCommandLine(null, null).execute("create", "sample", "@123", "@456"));
+        assertEquals(1, new SayCommand().createCommandLine(null, null).execute(" "));
+        assertEquals(1, new UnbanCommand().createCommandLine(null, null).execute("bogus"));
     }
 
     private static Object commandObject(CommandHandler handler, String subcommand) {

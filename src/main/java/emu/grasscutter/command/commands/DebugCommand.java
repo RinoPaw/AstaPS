@@ -17,6 +17,7 @@ import emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalar
 import emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString;
 import emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType;
 import emu.grasscutter.server.packet.send.PacketAbilityInvocationsNotify;
+import java.util.concurrent.Callable;
 import picocli.CommandLine;
 import picocli.CommandLine.Option;
 import picocli.CommandLine.Parameters;
@@ -39,7 +40,7 @@ public final class DebugCommand implements CommandHandler {
     }
 
     @CommandLine.Command(name = "debug")
-    private final class Root implements Runnable {
+    private final class Root implements Callable<Integer> {
         private final Player sender;
 
         private Root(Player sender) {
@@ -47,13 +48,14 @@ public final class DebugCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             if (sender != null) DebugCommand.this.sendUsageMessage(sender);
+            return 0;
         }
     }
 
     @CommandLine.Command(name = "abilities")
-    private static final class Abilities implements Runnable {
+    private static final class Abilities implements Callable<Integer> {
         private final Player sender;
         private final Player targetPlayer;
 
@@ -69,15 +71,15 @@ public final class DebugCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             if (targetPlayer == null || !targetPlayer.isOnline()) {
                 CommandOutput.sendMessage(sender, "This debug operation requires an online target player.");
-                return;
+                return 1;
             }
             var scene = targetPlayer.getScene();
             if (scene == null) {
                 CommandOutput.sendMessage(sender, "The target player has no active scene.");
-                return;
+                return 1;
             }
             var entity =
                     configId
@@ -85,7 +87,7 @@ public final class DebugCommand implements CommandHandler {
                             : scene.getEntityById(entityId);
             if (entity == null) {
                 CommandOutput.sendMessage(sender, "Entity not found.");
-                return;
+                return 1;
             }
 
             try {
@@ -108,13 +110,15 @@ public final class DebugCommand implements CommandHandler {
                 }
             } catch (Exception exception) {
                 Grasscutter.getLogger().warn("Failed to get abilities.", exception);
+                return 1;
             }
             CommandOutput.sendMessage(sender, "Check console for abilities.");
+            return 0;
         }
     }
 
     @CommandLine.Command(name = "entity")
-    private static final class CurrentEntity implements Runnable {
+    private static final class CurrentEntity implements Callable<Integer> {
         private final Player sender;
         private final Player targetPlayer;
 
@@ -124,15 +128,15 @@ public final class DebugCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             if (targetPlayer == null || !targetPlayer.isOnline()) {
                 CommandOutput.sendMessage(sender, "This debug operation requires an online target player.");
-                return;
+                return 1;
             }
             var avatarEntity = targetPlayer.getTeamManager().getCurrentAvatarEntity();
             if (avatarEntity == null) {
                 CommandOutput.sendMessage(sender, "No current avatar entity.");
-                return;
+                return 1;
             }
             CommandOutput.sendMessage(sender, 
                     "Current avatar entityId="
@@ -141,11 +145,12 @@ public final class DebugCommand implements CommandHandler {
                             + avatarEntity.getAvatar().getAvatarId()
                             + " configId="
                             + avatarEntity.getConfigId());
+            return 0;
         }
     }
 
     @CommandLine.Command(name = "setvar")
-    private static final class SetVar implements Runnable {
+    private static final class SetVar implements Callable<Integer> {
         private final Player sender;
         private final Player targetPlayer;
 
@@ -167,10 +172,10 @@ public final class DebugCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             if (targetPlayer == null || !targetPlayer.isOnline()) {
                 CommandOutput.sendMessage(sender, "This debug operation requires an online target player.");
-                return;
+                return 1;
             }
             var entry =
                     AbilityScalarValueEntry.newBuilder()
@@ -214,11 +219,12 @@ public final class DebugCommand implements CommandHandler {
                             + varName
                             + "="
                             + value);
+            return 0;
         }
     }
 
     @CommandLine.Command(name = "dynamicmap")
-    private static final class DynamicMap implements Runnable {
+    private static final class DynamicMap implements Callable<Integer> {
         private final Player sender;
         private final Player targetPlayer;
 
@@ -228,15 +234,15 @@ public final class DebugCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             if (targetPlayer == null || !targetPlayer.isOnline()) {
                 CommandOutput.sendMessage(sender, "This debug operation requires an online target player.");
-                return;
+                return 1;
             }
             var entity = targetPlayer.getTeamManager().getCurrentAvatarEntity();
             if (entity == null) {
                 CommandOutput.sendMessage(sender, "No current avatar entity.");
-                return;
+                return 1;
             }
             var avatar = entity.getAvatar();
             var skillLevelMap = avatar.getSkillLevelMap();
@@ -263,6 +269,7 @@ public final class DebugCommand implements CommandHandler {
             }
             Grasscutter.getLogger().info("=== total entries: {} ===", total);
             CommandOutput.sendMessage(sender, "Check console for dynamicValueMap (" + total + " entries).");
+            return 0;
         }
     }
 

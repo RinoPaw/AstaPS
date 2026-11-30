@@ -11,6 +11,7 @@ import emu.grasscutter.game.player.Player;
 import emu.grasscutter.server.packet.send.PacketCutsceneBeginNotify;
 import java.util.Comparator;
 import java.util.Locale;
+import java.util.concurrent.Callable;
 import picocli.CommandLine;
 import picocli.CommandLine.Option;
 import picocli.CommandLine.Parameters;
@@ -36,7 +37,7 @@ public final class CutsceneCommand implements CommandHandler {
     }
 
     @CommandLine.Command(name = "cutscene")
-    private static final class Play implements Runnable {
+    private static final class Play implements Callable<Integer> {
         private final Player sender;
         private final Player targetPlayer;
 
@@ -52,19 +53,19 @@ public final class CutsceneCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             if (cutsceneId == null) {
                 new CutsceneCommand().sendUsageMessage(sender);
-                return;
+                return 1;
             }
             if (targetPlayer == null || !targetPlayer.isOnline() || targetPlayer.getSession() == null
                     || !targetPlayer.getSession().isActive()) {
                 CommandOutput.sendMessage(sender, "Playing a cutscene requires an online player.");
-                return;
+                return 1;
             }
             if (Grasscutter.getConfig().server.game.gameOptions.disableCutscenes) {
                 CommandOutput.sendMessage(sender, "Cutscenes are disabled by game.disableCutscenes.");
-                return;
+                return 1;
             }
 
             var data = GameData.getCutsceneDataMap().get(cutsceneId);
@@ -72,7 +73,7 @@ public final class CutsceneCommand implements CommandHandler {
                 CommandOutput.sendMessage(sender,
                         "Unknown cutscene ID " + cutsceneId
                                 + ". Use --force to send an unlisted positive ID.");
-                return;
+                return 1;
             }
 
             var scene = targetPlayer.getScene();
@@ -81,14 +82,14 @@ public final class CutsceneCommand implements CommandHandler {
                 CommandOutput.sendMessage(sender,
                         "Cutscene " + cutsceneId
                                 + " is awaited by gameplay; manual playback was not started.");
-                return;
+                return 1;
             }
 
             var session = targetPlayer.getSession();
             if (!session.registerManualCutscene(cutsceneId)) {
                 CommandOutput.sendMessage(sender,
                         "Cutscene " + cutsceneId + " is already pending as a manual playback.");
-                return;
+                return 0;
             }
             try {
                 targetPlayer.sendPacket(new PacketCutsceneBeginNotify(cutsceneId));
@@ -99,11 +100,12 @@ public final class CutsceneCommand implements CommandHandler {
             CommandOutput.sendMessage(sender,
                     "Manual cutscene %d: %s".formatted(cutsceneId,
                             data == null ? "(unlisted ID)" : data.getPath()));
+            return 0;
         }
     }
 
     @CommandLine.Command(name = "list")
-    private static final class ListCutscenes implements Runnable {
+    private static final class ListCutscenes implements Callable<Integer> {
         private final Player sender;
 
         @Parameters(index = "0..*", arity = "0..*", paramLabel = "[search]")
@@ -114,7 +116,7 @@ public final class CutsceneCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             String search = String.join(" ", searchWords);
             String needle = search.toLowerCase(Locale.ROOT);
             var matches =
@@ -132,7 +134,7 @@ public final class CutsceneCommand implements CommandHandler {
             if (matches.isEmpty()) {
                 CommandOutput.sendMessage(
                         sender, "No cutscene path contains '%s'.".formatted(search));
-                return;
+                return 0;
             }
 
             CommandOutput.sendMessage(
@@ -156,6 +158,7 @@ public final class CutsceneCommand implements CommandHandler {
                         "  ...and %d more; narrow the search."
                                 .formatted(matches.size() - MAX_RESULTS));
             }
+            return 0;
         }
     }
 }

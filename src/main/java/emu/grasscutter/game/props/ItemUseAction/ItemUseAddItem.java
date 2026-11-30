@@ -1,5 +1,8 @@
 package emu.grasscutter.game.props.ItemUseAction;
 
+import emu.grasscutter.Grasscutter;
+
+
 import emu.grasscutter.game.props.*;
 
 public class ItemUseAddItem extends ItemUseInt {
@@ -20,9 +23,15 @@ public class ItemUseAddItem extends ItemUseInt {
 
     @Override
     public boolean useItem(UseItemParams params) {
+        // Resin items must remain usable later when the server currently suppresses resin gains.
+        if (this.i == 106 && !Grasscutter.getConfig().server.game.gameOptions.resinOptions.resinUsage) {
+            return false;
+        }
+        long quantity = (long) this.count * params.count;
+        if (this.count <= 0 || quantity <= 0 || quantity > Integer.MAX_VALUE) return false;
         return params
                 .player
                 .getInventory()
-                .addItem(this.i, this.count * params.count, ActionReason.PlayerUseItem);
+                .addItem(this.i, (int) quantity, ActionReason.PlayerUseItem);
     }
 }

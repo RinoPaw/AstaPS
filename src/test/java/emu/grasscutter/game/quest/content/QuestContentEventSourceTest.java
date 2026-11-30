@@ -6,9 +6,14 @@ import static org.junit.jupiter.api.Assertions.*;
 
 import com.google.gson.Gson;
 
+import emu.grasscutter.data.excels.ItemData;
 import emu.grasscutter.data.excels.quest.QuestData;
+import emu.grasscutter.game.inventory.GameItem;
+import emu.grasscutter.game.inventory.Inventory;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.quest.*;
+import emu.grasscutter.game.quest.enums.QuestContent;
+import emu.grasscutter.game.world.Position;
 
 import it.unimi.dsi.fastutil.ints.Int2ObjectOpenHashMap;
 
@@ -18,6 +23,16 @@ import java.util.*;
 
 /** Quest completion/failure events must match their own scene or monster group. */
 final class QuestContentEventSourceTest {
+    @Test
+    void internalHandlerKeysDoNotOverwriteAnotherResourceCondition() {
+        var keys = new java.util.HashSet<Integer>();
+        for (var content : QuestContent.values()) {
+            if (content.getValue() < 0) {
+                assertTrue(keys.add(content.getValue()), "Duplicate handler key: " + content);
+            }
+        }
+    }
+
     @Test
     void enteringUnrelatedSceneCannotSatisfySceneThreeQuest() {
         assertTrue(ContentEnterMyWorld.matchesScene(3, 3, 3));
@@ -79,15 +94,124 @@ final class QuestContentEventSourceTest {
     }
 
     @Test
+    void variousItemObjectiveRequiresDistinctAuthoredItemsAndSupportsRecheck() {
+        var owned = new HashMap<Integer, Integer>();
+        var player = new Player() {
+            private final Inventory inventory = new Inventory(this) {
+                @Override
+                public int getItemCountById(int itemId) {
+                    return owned.getOrDefault(itemId, 0);
+                }
+            };
+
+            @Override
+            public Inventory getInventory() {
+                return inventory;
+            }
+        };
+        var data = new Gson().fromJson(
+                "{subId:1916115,mainId:19161,finishCond:[],failCond:[]}", QuestData.class);
+        var quest = new GameQuest(null, data) {
+            @Override
+            public Player getOwner() {
+                return player;
+            }
+        };
+        var condition = new QuestData.QuestContentCondition();
+        condition.setType(QUEST_CONTENT_OBTAIN_VARIOUS_ITEM);
+        condition.setParamStr("120223,120224,120225");
+        condition.setCount(3);
+        var handler = new ContentCurrentState();
+        owned.put(120223, 3);
+        owned.put(120224, 1);
+        assertFalse(handler.execute(quest, condition, "", 120223));
+        owned.put(120225, 1);
+        assertTrue(handler.execute(quest, condition, "", 120225));
+        assertFalse(handler.execute(quest, condition, "", 120226));
+        assertTrue(ContentCurrentState.checkOnStart(condition.getType()));
+        assertTrue(handler.execute(quest, condition, ""));
+    }
+
+    @Test
     void nativeEnumAliasesHaveRealRegisteredHandlers() {
         var handlers = new Int2ObjectOpenHashMap<BaseContent>();
         var system = new QuestSystem(null);
         system.registerHandler(handlers, ContentUnlockTransPoint.class);
         system.registerHandler(handlers, ContentQuestVarEqual.class);
         system.registerHandler(handlers, ContentEnterVehicle.class);
+        system.registerHandler(handlers, ContentCurrentState.class);
         assertInstanceOf(ContentUnlockTransPoint.class, handlers.get(167));
         assertInstanceOf(ContentQuestVarEqual.class, handlers.get(171));
         assertInstanceOf(ContentEnterVehicle.class, handlers.get(182));
+        assertInstanceOf(ContentCurrentState.class,
+                handlers.get(QUEST_CONTENT_LEAVE_SCENE_RANGE_AND_ROOM.getValue()));
+    }
+
+    @Test
+    void sumeruFestivalAllowsAuthoredRoomsAndFailsAfterLeavingTheQuestArea() {
+        int[] nativeRange = {3, 230};
+        var center = new Position(-416.954f, 245.931f, 2757.707f);
+        // Same scene/coordinates as the Q3007CityCenterPos dummy point.
+        String area = "[3_Q3007CityCenterPos:-416.954,245.931,2757.707];1072,1073,1074,1075";
+        assertFalse(ContentCurrentState.leftRangeAndRooms(nativeRange, area, 3, center));
+        assertTrue(ContentCurrentState.leftRangeAndRooms(
+                nativeRange, area, 3, center.clone().addX(231)));
+        assertFalse(ContentCurrentState.leftRangeAndRooms(nativeRange, area, 1072, null));
+        assertFalse(ContentCurrentState.leftRangeAndRooms(nativeRange, area, 1075, null));
+        assertTrue(ContentCurrentState.leftRangeAndRooms(nativeRange, area, 1076, null));
+        assertFalse(ContentCurrentState.leftRangeAndRooms(nativeRange, "Q3007CityCenterPos;", 1076, null));
+    }
+
+    @Test
+    void specificWidgetConditionChecksTheOwnedSlotOnAttachAndResume() {
+        var gson = new Gson();
+        var data =
+                gson.fromJson(
+                        """
+                        {"subId":701129,"mainId":7011,"failCond":[],
+                         "finishCond":[{"type":"QUEST_CONTENT_SPECIFIC_WIDGET_ATTACHED","param":[220133,0]}]}
+                        """,
+                        QuestData.class);
+        var widgetData = gson.fromJson(
+                """
+                {"id":220133,"itemType":"ITEM_MATERIAL","materialType":"MATERIAL_WIDGET","stackLimit":1}
+                """,
+                ItemData.class);
+        var item = new GameItem(widgetData, 1);
+        var player =
+                new Player() {
+                    private final Inventory testInventory = new Inventory(this) {
+                        @Override
+                        public GameItem getItemById(int itemId) {
+                            return item.getItemId() == itemId ? item : null;
+                        }
+                    };
+
+                    @Override
+                    public Inventory getInventory() {
+                        return testInventory;
+                    }
+                };
+        var quest = new GameQuest(null, data) {
+            @Override
+            public Player getOwner() {
+                return player;
+            }
+        };
+        var condition = data.getFinishCond().getFirst();
+        var system = new QuestSystem(null);
+        assertEquals(QUEST_CONTENT_SPECIFIC_WIDGET_ATTACHED, condition.getType());
+        assertEquals(QUEST_CONTENT_NONE, QuestContent.getContentTriggerByValue(
+                QUEST_CONTENT_SPECIFIC_WIDGET_ATTACHED.getValue()));
+        assertTrue(ContentCurrentState.checkOnStart(condition.getType()));
+
+        assertFalse(system.triggerContent(quest, condition, "", 220133));
+        player.setWidgetId(220133);
+        assertTrue(system.triggerContent(quest, condition, "", 220133));
+        assertTrue(system.triggerContent(quest, condition, ""));
+        assertFalse(system.triggerContent(quest, condition, "", 220132));
+        item.setCount(0);
+        assertFalse(system.triggerContent(quest, condition, ""));
     }
 
     @Test

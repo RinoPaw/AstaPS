@@ -65,6 +65,7 @@ public class ItemData extends GameResource {
     private int maxLevel;
 
     // Weapon
+    private WeaponType weaponType;
     private int weaponPromoteId;
     private int weaponBaseExp;
     private int storyId;

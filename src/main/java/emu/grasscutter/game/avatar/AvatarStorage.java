@@ -90,19 +90,20 @@ public class AvatarStorage extends BasePlayerManager implements Iterable<Avatar>
         }
     }
 
-    public boolean wearFlycloak(long avatarGuid, int flycloakId) {
-        Avatar avatar = this.getAvatarByGuid(avatarGuid);
+    public boolean wearFlycloak(List<Long> avatarGuids, int flycloakId) {
+        if (avatarGuids.isEmpty() || !getPlayer().getFlyCloakList().contains(flycloakId)) return false;
 
-        if (avatar == null || !getPlayer().getFlyCloakList().contains(flycloakId)) {
-            return false;
+        var targets = new java.util.LinkedHashSet<Avatar>();
+        for (long guid : avatarGuids) {
+            var avatar = this.getAvatarByGuid(guid);
+            if (avatar == null) return false;
+            targets.add(avatar);
         }
-
-        avatar.setFlyCloak(flycloakId);
-        avatar.save();
-
-        // Update
-        getPlayer().sendPacket(new PacketAvatarFlycloakChangeNotify(avatar));
-
+        for (var avatar : targets) {
+            avatar.setFlyCloak(flycloakId);
+            avatar.save();
+            getPlayer().sendPacket(new PacketAvatarFlycloakChangeNotify(avatar));
+        }
         return true;
     }
 
@@ -113,11 +114,11 @@ public class AvatarStorage extends BasePlayerManager implements Iterable<Avatar>
             return false;
         }
 
-        if (costumeId != 0 && !getPlayer().getCostumeList().contains(costumeId)) {
-            return false;
+        if (costumeId != 0) {
+            var costume = GameData.getAvatarCostumeDataMap().get(costumeId);
+            if (costume == null || costume.getCharacterId() != avatar.getAvatarId()
+                    || !getPlayer().getCostumeList().contains(costumeId)) return false;
         }
-
-        // TODO make sure avatar can wear costume
 
         avatar.setCostume(costumeId);
         avatar.save();
@@ -139,19 +140,19 @@ public class AvatarStorage extends BasePlayerManager implements Iterable<Avatar>
         // Done
         return true;
     }
+    public boolean canChangeWeaponSkin(List<Long> avatarGuids, int weaponSkinId) {
+        return avatarGuids != null && !avatarGuids.isEmpty()
+                && weaponSkinId >= 0 && this.getPlayer().hasWeaponSkin(weaponSkinId)
+                && avatarGuids.stream().allMatch(guid -> guid != null && this.getAvatarByGuid(guid) != null);
+    }
+
     public boolean changeWeaponSkin(List<Long> avatarGuids, int weaponSkinId) {
-        if (avatarGuids == null || avatarGuids.isEmpty()) return false;
-
+        if (!this.canChangeWeaponSkin(avatarGuids, weaponSkinId)) return false;
         Player player = this.getPlayer();
-        if (!player.hasWeaponSkin(weaponSkinId)) return false;
 
-        boolean found = false;
         List<Long> changed = new ArrayList<>();
         for (long guid : avatarGuids) {
             Avatar avatar = this.getAvatarByGuid(guid);
-            if (avatar == null) continue;
-            found = true;
-
             if (avatar.getWeaponSkinId() == weaponSkinId) continue;
 
             avatar.setWeaponSkinId(weaponSkinId);
@@ -159,8 +160,8 @@ public class AvatarStorage extends BasePlayerManager implements Iterable<Avatar>
             changed.add(guid);
         }
 
-        if (found) {
-            player.sendPacket(new PacketAvatarWeaponSkinDataNotify(player));
+        player.sendPacket(new PacketAvatarWeaponSkinDataNotify(player));
+        if (!changed.isEmpty()) {
             // Team update alone does not rebuild the weapon model. Send a REPLACE
             // disappear/appear pair per affected on-field avatar - the exact sequence
             // used when switching characters - so the client re-creates the entity
@@ -215,25 +216,23 @@ public class AvatarStorage extends BasePlayerManager implements Iterable<Avatar>
                 player.sendPacket(new PacketAvatarEquipChangeNotify(avatar, weapon));
             }
         }
-        return found;
+        return true;
     }
 
     public boolean changeTraceEffect(long avatarGuid, int traceEffectId) {
         Avatar avatar = this.getAvatarByGuid(avatarGuid);
-        if (avatar == null || !this.getPlayer().getTraceEffectList().contains(traceEffectId) && traceEffectId != 0) {
+        if (avatar == null || (traceEffectId != 0 && !getPlayer().getTraceEffectList().contains(traceEffectId))) {
             return false;
         }
+        if (avatar.getTraceEffect() == traceEffectId) return true;
+
         avatar.setTraceEffect(traceEffectId);
         avatar.save();
+        var scene = getPlayer().getScene();
         EntityAvatar entity = avatar.getAsEntity();
-        if (entity == null) {
-            entity =
-                    EntityCreationEvent.call(
-                            EntityAvatar.class, new Class<?>[] {Avatar.class}, new Object[] {avatar});
-            getPlayer().getWorld().broadcastPacket(new PacketAvatarTraceEffectChangeNotify(entity));
-        } else {
-            getPlayer().getWorld().broadcastPacket(new PacketAvatarTraceEffectChangeNotify(entity));
-        } 
+        if (scene != null && entity != null && scene.getEntities().get(entity.getId()) == entity) {
+            scene.broadcastPacket(new PacketAvatarTraceEffectChangeNotify(entity));
+        }
         return true;
     }
 
@@ -245,7 +244,7 @@ public class AvatarStorage extends BasePlayerManager implements Iterable<Avatar>
 
         for (Avatar avatar : avatars) {
             // Should never happen
-            if (avatar.getObjectId() == null) {
+            if (avatar.getObjectId() == null || avatar.isTrialAvatar()) {
                 continue;
             }
 

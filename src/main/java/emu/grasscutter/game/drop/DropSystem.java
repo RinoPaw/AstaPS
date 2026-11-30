@@ -2,7 +2,6 @@ package emu.grasscutter.game.drop;
 
 import emu.grasscutter.Grasscutter;
 import emu.grasscutter.data.*;
-import emu.grasscutter.data.common.DropItemData;
 import emu.grasscutter.data.excels.*;
 import emu.grasscutter.game.entity.*;
 import emu.grasscutter.game.inventory.*;
@@ -105,6 +104,28 @@ public final class DropSystem extends BaseGameSystem {
         var dropData = dropTable.get(dropId);
         List<GameItem> items = new ArrayList<>();
         processDrop(dropData, doubleReward ? 2 : 1, items);
+        return items;
+    }
+
+    public List<GameItem> rollNativeExpeditionReward(int dropId) {
+        var table = GameData.getDropTableExcelConfigDataMap().get(dropId);
+        // The original expedition schedules reference source 31 independent terminal drops.
+        if (table == null || table.getSourceType() != 31 || table.getNodeType() != 1
+                || table.getRandomType() != 1 || table.getDropVec() == null) {
+            return List.of();
+        }
+        var items = new ArrayList<GameItem>();
+        for (var entry : table.getDropVec()) {
+            if (entry == null || entry.getItemId() <= 0 || entry.getWeight() < 0
+                    || entry.getWeight() > 10_000 || entry.getCountRange() == null
+                    || !GameData.getItemDataMap().containsKey(entry.getItemId())) {
+                return List.of();
+            }
+            if (rand.nextInt(10_000) < entry.getWeight()) {
+                int amount = calculateDropAmount(entry.getCountRange());
+                if (amount > 0) appendNativeDrop(entry.getItemId(), amount, items);
+            }
+        }
         return items;
     }
 
@@ -448,7 +469,7 @@ public final class DropSystem extends BaseGameSystem {
                 sum += i.getWeight();
                 if (weight < sum) {
                     // win the item
-                    int amount = calculateDropAmount(i) * count;
+                    int amount = calculateDropAmount(i.getCountRange()) * count;
                     if (amount <= 0) break;
                     if (dropTable.containsKey(id)) {
                         processDrop(dropTable.get(id), amount, items);
@@ -463,7 +484,7 @@ public final class DropSystem extends BaseGameSystem {
                 int id = i.getId();
                 if (id == 0) continue;
                 if (rand.nextInt(10000) < i.getWeight()) {
-                    int amount = calculateDropAmount(i) * count;
+                    int amount = calculateDropAmount(i.getCountRange()) * count;
                     if (amount <= 0) continue;
                     if (dropTable.containsKey(id)) {
                         processDrop(dropTable.get(id), amount, items);
@@ -475,17 +496,17 @@ public final class DropSystem extends BaseGameSystem {
         }
     }
 
-    private int calculateDropAmount(DropItemData i) {
+    private int calculateDropAmount(String countRange) {
         int amount;
-        if (i.getCountRange().contains(";")) {
-            String[] ranges = i.getCountRange().split(";");
+        if (countRange.contains(";")) {
+            String[] ranges = countRange.split(";");
             amount = rand.nextInt(Integer.parseInt(ranges[0]), Integer.parseInt(ranges[1]) + 1);
-        } else if (i.getCountRange().contains(".")) {
-            double expectAmount = Double.parseDouble(i.getCountRange());
+        } else if (countRange.contains(".")) {
+            double expectAmount = Double.parseDouble(countRange);
             amount = (int) expectAmount;
             if (rand.nextDouble() < expectAmount - amount) amount++;
         } else {
-            amount = Integer.parseInt(i.getCountRange());
+            amount = Integer.parseInt(countRange);
         }
         return amount;
     }

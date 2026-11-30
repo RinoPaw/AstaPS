@@ -39,7 +39,8 @@ public class ResinManager extends BasePlayerManager {
 
         // Deduct the resin from the player.
         int newResin = currentResin - amount;
-        this.player.setProperty(PlayerProperty.PROP_PLAYER_RESIN, newResin);
+        if (!this.player.setProperty(PlayerProperty.PROP_PLAYER_RESIN, newResin)) return false;
+        newResin = this.player.getProperty(PlayerProperty.PROP_PLAYER_RESIN);
 
         // Check if this has taken the player under the recharge cap,
         // starting the recharging process.
@@ -55,8 +56,9 @@ public class ResinManager extends BasePlayerManager {
         // An optional battle-pass failure must not make an already-paid claim retryable.
         try {
             var battlePass = this.player.getBattlePassManager();
-            if (battlePass != null) {
-                battlePass.triggerMission(WatcherTriggerType.TRIGGER_COST_MATERIAL, 106, amount);
+            int spent = currentResin - newResin;
+            if (battlePass != null && spent > 0) {
+                battlePass.triggerMission(WatcherTriggerType.TRIGGER_COST_MATERIAL, 106, spent);
             }
         } catch (RuntimeException e) {
             emu.grasscutter.Grasscutter.getLogger().warn(
@@ -111,6 +113,13 @@ public class ResinManager extends BasePlayerManager {
             return;
         }
 
+        // A saved timer can outlive a cap change or a direct adjustment to the balance.
+        if (currentResin >= Grasscutter.getConfig().server.game.gameOptions.resinOptions.cap) {
+            this.player.setNextResinRefresh(0);
+            this.player.sendPacket(new PacketResinChangeNotify(this.player));
+            return;
+        }
+
         // Determine if we actually need to recharge yet.
         if (currentTime < this.player.getNextResinRefresh()) {
             return;
@@ -160,6 +169,8 @@ public class ResinManager extends BasePlayerManager {
 
         if (currentResin < Grasscutter.getConfig().server.game.gameOptions.resinOptions.cap && this.player.getNextResinRefresh() == 0) {
             this.player.setNextResinRefresh(currentTime + Grasscutter.getConfig().server.game.gameOptions.resinOptions.rechargeTime);
+        } else if (currentResin >= Grasscutter.getConfig().server.game.gameOptions.resinOptions.cap) {
+            this.player.setNextResinRefresh(0);
         }
 
         // Keep map/HUD resin visible (stacks with abyss floor banner).
@@ -177,7 +188,11 @@ public class ResinManager extends BasePlayerManager {
                 new PacketPlayerPropNotify(this.player, PlayerProperty.PROP_PLAYER_RESIN));
     }
 
-    public int buy() {
+    public synchronized int buy() {
+        if (!Grasscutter.getConfig().server.game.gameOptions.resinOptions.resinUsage) {
+            return RetcodeOuterClass.Retcode.RET_RESIN_OPENSTATE_OFF_VALUE;
+        }
+
         if (this.player.getResinBuyCount() >= MAX_RESIN_BUYING_COUNT) {
             return RetcodeOuterClass.Retcode.RET_RESIN_BOUGHT_COUNT_EXCEEDED_VALUE;
         }

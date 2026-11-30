@@ -10,6 +10,7 @@ import emu.grasscutter.ServerResourceFixture;
 import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.common.ItemParamData;
 import emu.grasscutter.data.excels.ItemData;
+import emu.grasscutter.data.excels.reliquary.ReliquaryLevelData;
 import emu.grasscutter.data.excels.weapon.WeaponLevelData;
 import emu.grasscutter.data.excels.weapon.WeaponPromoteData;
 import emu.grasscutter.game.inventory.GameItem;
@@ -23,7 +24,11 @@ import emu.grasscutter.net.packet.PacketOpcodes;
 import emu.grasscutter.net.proto.CalcWeaponUpgradeReturnItemsReqOuterClass.CalcWeaponUpgradeReturnItemsReq;
 import emu.grasscutter.net.proto.CalcWeaponUpgradeReturnItemsRspOuterClass.CalcWeaponUpgradeReturnItemsRsp;
 import emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam;
+import emu.grasscutter.net.proto.ReliquaryUpgradeRspOuterClass.ReliquaryUpgradeRsp;
+import emu.grasscutter.net.proto.RetcodeOuterClass.Retcode;
 import emu.grasscutter.net.proto.StoreItemChangeNotifyOuterClass.StoreItemChangeNotify;
+import emu.grasscutter.net.proto.WeaponAwakenRspOuterClass.WeaponAwakenRsp;
+import emu.grasscutter.net.proto.WeaponPromoteRspOuterClass.WeaponPromoteRsp;
 import emu.grasscutter.net.proto.WeaponUpgradeReqOuterClass.WeaponUpgradeReq;
 import emu.grasscutter.net.proto.WeaponUpgradeRspOuterClass.WeaponUpgradeRsp;
 import emu.grasscutter.server.game.GameServer;
@@ -60,6 +65,8 @@ final class WeaponUpgradeRequestTest {
     private static final int UPGRADE_OPCODE = 5955;
     private static final int PREVIEW_OPCODE = 20346;
     private static final int WEAPON_ID = 11501;
+    private static final int RELIC_ID = 991501;
+    private static final int RANK_FIVE_LEVEL_ONE = (5 << 8) + 1;
     private static final int SMALL_ORE = 104011;
     private static final int LARGE_ORE = 104013;
     private static final int MORA = 202;
@@ -71,12 +78,14 @@ final class WeaponUpgradeRequestTest {
     private Int2ObjectMap<ItemData> previousItems;
     private Int2ObjectMap<WeaponLevelData> previousLevels;
     private Int2ObjectMap<WeaponPromoteData> previousPromotes;
+    private ReliquaryLevelData previousRelicLevel;
     private Int2IntMap refundMaterials;
     private Int2IntMap previousRefunds;
     private RecordingPlayer player;
     private RecordingSession session;
     private RecordingInventory inventory;
     private RecordingGameItem weapon;
+    private InventorySystem system;
     private GameServerPacketHandler dispatcher;
 
     @BeforeEach
@@ -84,6 +93,7 @@ final class WeaponUpgradeRequestTest {
         previousItems = new Int2ObjectOpenHashMap<>(GameData.getItemDataMap());
         previousLevels = new Int2ObjectOpenHashMap<>(GameData.getWeaponLevelDataMap());
         previousPromotes = new Int2ObjectOpenHashMap<>(GameData.getWeaponPromoteDataMap());
+        previousRelicLevel = GameData.getRelicLevelData(5, 1);
         refundMaterials =
                 (Int2IntMap) field(InventorySystem.class, "weaponRefundMaterials").get(null);
         previousRefunds = new Int2IntArrayMap(refundMaterials);
@@ -95,7 +105,8 @@ final class WeaponUpgradeRequestTest {
         var weaponData =
                 GSON.fromJson(
                         "{\"id\":11501,\"itemType\":\"ITEM_WEAPON\",\"rankLevel\":5,"
-                                + "\"weaponPromoteId\":11501,\"weaponBaseExp\":200}",
+                                + "\"weaponPromoteId\":11501,\"weaponBaseExp\":200,"
+                                + "\"skillAffix\":[1001],\"awakenCosts\":[100]}",
                         ItemData.class);
         GameData.getItemDataMap().put(WEAPON_ID, weaponData);
         addOre(SMALL_ORE, 100);
@@ -122,7 +133,7 @@ final class WeaponUpgradeRequestTest {
         weapon = item(TARGET, 1, 0, 0);
 
         var server = allocate(GameServer.class);
-        var system = new InventorySystem(server);
+        system = new InventorySystem(server);
         field(GameServer.class, "inventorySystem").set(server, system);
         session = allocate(RecordingSession.class);
         session.player = player;
@@ -143,6 +154,8 @@ final class WeaponUpgradeRequestTest {
         GameData.getWeaponLevelDataMap().putAll(previousLevels);
         GameData.getWeaponPromoteDataMap().clear();
         GameData.getWeaponPromoteDataMap().putAll(previousPromotes);
+        if (previousRelicLevel == null) relicLevels().remove(RANK_FIVE_LEVEL_ONE);
+        else relicLevels().put(RANK_FIVE_LEVEL_ONE, previousRelicLevel);
         refundMaterials.clear();
         refundMaterials.putAll(previousRefunds);
     }
@@ -166,6 +179,133 @@ final class WeaponUpgradeRequestTest {
             assertEquals(List.of(param(SMALL_ORE, 3)), req.getItemParamListList());
             assertTrue(req.getUnknownFields().asMap().isEmpty());
         }
+    }
+
+    @Test
+    void cappedWeaponDoesNotConsumeMaterialsOrMora() throws Exception {
+        weapon.setLevel(20);
+        var counts = Map.copyOf(inventory.counts);
+        route(false, List.of(), LARGE_ORE, 1);
+        var result = WeaponUpgradeRsp.parseFrom(player.packets.getLast().getData());
+        assertEquals(Retcode.RET_WEAPON_LEVEL_INVALID_VALUE, result.getRetcode());
+        assertEquals(counts, inventory.counts);
+        assertEquals(0, weapon.saves);
+    }
+
+    @Test
+    void previewAndUpgradeRejectTheSameStaleOrProtectedFodder() throws Exception {
+        var food = item(FOOD, 2, 0, 500);
+        food.setLocked(true);
+        var counts = Map.copyOf(inventory.counts);
+        for (var guids : List.of(List.of(FOOD), List.of(SECOND_FOOD), List.of(TARGET))) {
+            route(true, guids, SMALL_ORE, 1);
+            var preview = CalcWeaponUpgradeReturnItemsRsp.parseFrom(player.packets.getLast().getData());
+            assertNotEquals(0, preview.getRetcode());
+            route(false, guids, SMALL_ORE, 1);
+            var upgrade = WeaponUpgradeRsp.parseFrom(player.packets.getLast().getData());
+            assertEquals(Retcode.RET_ITEM_NOT_USABLE_VALUE, upgrade.getRetcode());
+        }
+        assertEquals(0, weapon.saves);
+        assertEquals(counts, inventory.counts);
+        assertSame(food, inventory.items.get(FOOD));
+    }
+
+    @Test
+    void cappedRelicKeepsTheEntireEnhancementOrder() throws Exception {
+        var relic = relic(TARGET, 21);
+        var food = relic(FOOD, 1);
+        var counts = Map.copyOf(inventory.counts);
+        system.upgradeRelic(player, TARGET, List.of(FOOD), List.of());
+        var result = ReliquaryUpgradeRsp.parseFrom(player.packets.getLast().getData());
+        assertEquals(Retcode.RET_ITEM_NOT_USABLE_VALUE, result.getRetcode());
+        assertEquals(21, relic.getLevel());
+        assertEquals(0, relic.saves);
+        assertSame(food, inventory.items.get(FOOD));
+        assertEquals(counts, inventory.counts);
+    }
+
+    @Test
+    void relicRejectsRepeatedFodderAndItemsWithoutARelicExpAction() throws Exception {
+        var relic = relic(TARGET, 1);
+        var food = relic(FOOD, 1);
+        var counts = Map.copyOf(inventory.counts);
+        system.upgradeRelic(player, TARGET, List.of(FOOD, FOOD), List.of());
+        var result = ReliquaryUpgradeRsp.parseFrom(player.packets.getLast().getData());
+        assertEquals(Retcode.RET_ITEM_INVALID_TARGET_VALUE, result.getRetcode());
+        system.upgradeRelic(player, TARGET, List.of(FOOD), List.of(param(SMALL_ORE, 1)));
+        result = ReliquaryUpgradeRsp.parseFrom(player.packets.getLast().getData());
+        assertEquals(Retcode.RET_ITEM_NOT_USABLE_VALUE, result.getRetcode());
+        assertEquals(0, relic.saves);
+        assertSame(food, inventory.items.get(FOOD));
+        assertEquals(counts, inventory.counts);
+
+        system.upgradeRelic(player, TARGET, List.of(FOOD), List.of());
+        assertNull(inventory.items.get(FOOD));
+        assertTrue(relic.getTotalExp() >= 100);
+        assertEquals(1, relic.saves);
+        assertEquals(9900, player.getMora());
+    }
+
+    @Test
+    void refinementCannotConsumeItsTargetOrChargeWhenTheFeedDisappears() throws Exception {
+        var food = item(FOOD, 1, 0, 0);
+        system.refineWeapon(player, TARGET, TARGET);
+        var result = WeaponAwakenRsp.parseFrom(player.packets.getLast().getData());
+        assertEquals(Retcode.RET_ITEM_INVALID_TARGET_VALUE, result.getRetcode());
+        assertSame(weapon, inventory.items.get(TARGET));
+        inventory.refuseRemoval = true;
+        system.refineWeapon(player, TARGET, FOOD);
+        assertEquals(10000, player.getMora());
+        assertEquals(0, weapon.getRefinement());
+        assertSame(food, inventory.items.get(FOOD));
+
+        inventory.refuseRemoval = false;
+        system.refineWeapon(player, TARGET, FOOD);
+        assertEquals(9900, player.getMora());
+        assertEquals(1, weapon.getRefinement());
+        assertNull(inventory.items.get(FOOD));
+    }
+
+    @Test
+    void weaponAscensionUsesTheNextStageAdventureRank() throws Exception {
+        weapon.setLevel(20);
+        var next = GSON.fromJson(
+                """
+                {"weaponPromoteId":11501,"promoteLevel":1,"unlockMaxLevel":40,
+                 "requiredPlayerLevel":15,"coinCost":100,"costItems":[]}
+                """, WeaponPromoteData.class);
+        GameData.getWeaponPromoteDataMap().put(next.getId(), next);
+        player.rank = 14;
+        system.promoteWeapon(player, TARGET);
+        var result = WeaponPromoteRsp.parseFrom(player.packets.getLast().getData());
+        assertEquals(Retcode.RET_ITEM_NEED_PLAYER_LEVEL_VALUE, result.getRetcode());
+        assertEquals(0, weapon.getPromoteLevel());
+        assertEquals(10000, player.getMora());
+
+        player.rank = 15;
+        system.promoteWeapon(player, TARGET);
+        assertEquals(1, weapon.getPromoteLevel());
+        assertEquals(9900, player.getMora());
+    }
+
+    @SuppressWarnings("unchecked")
+    private static Int2ObjectMap<ReliquaryLevelData> relicLevels() {
+        return (Int2ObjectMap<ReliquaryLevelData>) GameData.getMapByResourceDef(ReliquaryLevelData.class);
+    }
+
+    private RecordingGameItem relic(long guid, int level) throws Exception {
+        var definition = GSON.fromJson(
+                """
+                {"id":991501,"itemType":"ITEM_RELIQUARY","maxLevel":21,"rankLevel":5,"baseConvExp":100}
+                """, ItemData.class);
+        GameData.getItemDataMap().put(RELIC_ID, definition);
+        relicLevels().put(RANK_FIVE_LEVEL_ONE, GSON.fromJson(
+                "{\"rank\":5,\"level\":1,\"exp\":1000}", ReliquaryLevelData.class));
+        var relic = new RecordingGameItem(definition);
+        field(GameItem.class, "guid").set(relic, guid);
+        relic.setLevel(level);
+        inventory.items.put(guid, relic);
+        return relic;
     }
 
     @Test
@@ -394,6 +534,7 @@ final class WeaponUpgradeRequestTest {
     private static final class RecordingInventory extends Inventory {
         private Map<Long, GameItem> items;
         private Map<Integer, Integer> counts;
+        private boolean refuseRemoval;
 
         private RecordingInventory() {
             super(null);
@@ -402,6 +543,11 @@ final class WeaponUpgradeRequestTest {
         @Override
         public GameItem getItemByGuid(long guid) {
             return items.get(guid);
+        }
+
+        @Override
+        public boolean payItems(ItemParamData[] costs) {
+            return payItems(List.of(costs));
         }
 
         @Override
@@ -426,6 +572,13 @@ final class WeaponUpgradeRequestTest {
         }
 
         @Override
+        public synchronized boolean removeItem(GameItem food, int count) {
+            if (refuseRemoval || items.remove(food.getGuid()) == null) return false;
+            food.setCount(0);
+            return true;
+        }
+
+        @Override
         public void addItemParams(Collection<ItemParam> refunds) {
             refunds.forEach(
                     refund -> counts.merge(refund.getItemId(), refund.getCount(), Integer::sum));
@@ -435,6 +588,23 @@ final class WeaponUpgradeRequestTest {
     private static final class RecordingPlayer extends Player {
         private RecordingInventory inventory;
         private List<BasePacket> packets;
+        private int rank;
+
+        @Override
+        public int getLevel() {
+            return rank;
+        }
+
+        @Override
+        public int getMora() {
+            return inventory.counts.get(MORA);
+        }
+
+        @Override
+        public boolean setMora(int amount) {
+            inventory.counts.put(MORA, amount);
+            return true;
+        }
 
         @Override
         public Inventory getInventory() {

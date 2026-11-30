@@ -6,9 +6,6 @@ import emu.grasscutter.net.packet.PacketOpcodes;
 import emu.grasscutter.net.proto.DelMailReqOuterClass.DelMailReq;
 import emu.grasscutter.server.game.GameSession;
 
-import java.util.ArrayList;
-import java.util.List;
-
 @Opcodes(PacketOpcodes.DelMailReq)
 public class HandlerDelMailReq extends PacketHandler {
 
@@ -28,53 +25,11 @@ public class HandlerDelMailReq extends PacketHandler {
         var mailHandler =
                 player.getMailHandler();
 
-        /*
-         * The client sends positive IDs:
-         *
-         * client ID 1 -> internal list index 0
-         * client ID 2 -> internal list index 1
-         *
-         * MailHandler.deleteMail(List) expects internal indexes.
-         */
-        List<Integer> internalIndexes =
-                new ArrayList<>();
-
-        for (int clientMailId :
-                req.getMailIdListList()) {
-
-            int internalIndex =
-                    mailHandler.toInternalMailIndex(
-                            clientMailId);
-
-            /*
-             * Ignore invalid IDs instead of allowing an invalid
-             * List.get(index) operation.
-             */
-            if (internalIndex < 0) {
-                continue;
-            }
-
-            /*
-             * Avoid processing the same mail twice if the client
-             * unexpectedly sends a duplicate ID.
-             */
-            if (!internalIndexes.contains(
-                    internalIndex)) {
-
-                internalIndexes.add(
-                        internalIndex);
-            }
+        synchronized (player) {
+            var indexes = req.getMailIdListList().stream()
+                    .distinct().map(mailHandler::toInternalMailIndex)
+                    .filter(index -> index >= 0).toList();
+            mailHandler.deleteMail(indexes);
         }
-
-        /*
-         * MailHandler performs the deletion and sends:
-         *
-         * - PacketDelMailRsp
-         * - PacketMailChangeNotify
-         *
-         * Do not send those packets again from this handler.
-         */
-        mailHandler.deleteMail(
-                internalIndexes);
     }
 }

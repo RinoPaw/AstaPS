@@ -21,9 +21,10 @@ public class BattlePassSystem extends BaseGameSystem {
         this.cachedTriggers = new HashMap<>();
 
         for (BattlePassMissionData missionData : GameData.getBattlePassMissionDataMap().values()) {
-            if (missionData.isValidRefreshType()) {
+            var trigger = missionData.getTriggerType();
+            if (missionData.isValidRefreshType() && trigger != WatcherTriggerType.TRIGGER_NONE) {
                 List<BattlePassMissionData> triggerList =
-                        getTriggers().computeIfAbsent(missionData.getTriggerType(), e -> new ArrayList<>());
+                        getTriggers().computeIfAbsent(trigger, e -> new ArrayList<>());
                 triggerList.add(missionData);
             }
         }
@@ -49,10 +50,8 @@ public class BattlePassSystem extends BaseGameSystem {
 
         for (BattlePassMissionData data : triggerList) {
             // Skip params check if param == 0
-            if (param != 0) {
-                if (!data.getMainParams().contains(param)) {
-                    continue;
-                }
+            if (param != 0 && (data.getMainParams() == null || !data.getMainParams().contains(param))) {
+                continue;
             }
 
             // Get mission from player, if it doesnt exist, then we make one

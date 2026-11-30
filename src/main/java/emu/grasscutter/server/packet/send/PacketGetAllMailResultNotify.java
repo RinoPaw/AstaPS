@@ -22,18 +22,19 @@ public final class PacketGetAllMailResultNotify extends BasePacket {
 						.setPageIndex(1)
 						.setTotalPageCount(1);
 
-        var inbox = player.getAllMail();
-        if (!gifts && inbox.size() > 0) {
-            packet.addAllMailList(
-                    inbox.stream()
-                            .filter(mail -> mail.stateValue == 1)
-                            .filter(mail -> mail.expireTime > Instant.now().getEpochSecond())
-                            .map(mail -> mail.toProto(player))
-                            .toList());
-        } else {
-            // Empty mailbox.
-            // TODO: Implement the gift mailbox.
-            packet.addAllMailList(List.of());
+        synchronized (player) {
+            var inbox = player.getAllMail();
+            if (!gifts && !inbox.isEmpty()) {
+                packet.addAllMailList(
+                        inbox.stream()
+                                .filter(mail -> mail.stateValue == 1)
+                                .filter(mail -> mail.expireTime > Instant.now().getEpochSecond())
+                                .map(mail -> mail.toProto(player))
+                                .toList());
+            } else {
+                // TODO: Implement the gift mailbox.
+                packet.addAllMailList(List.of());
+            }
         }
 
         this.setData(packet.build());

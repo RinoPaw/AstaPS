@@ -28,7 +28,7 @@ public class WorldChallenge {
     private final List<ChallengeTrigger> challengeTriggers;
     private final int goal;
     private final AtomicInteger score;
-    private boolean progress;
+    private volatile boolean progress;
     private boolean success;
     private int startedAt;
     private int finishedTime;
@@ -104,8 +104,7 @@ public class WorldChallenge {
     }
 
     public void done() {
-        if (!this.inProgress()) return;
-        this.finish(true);
+        if (!this.finish(true)) return;
 
         var scene = this.getScene();
         var scriptManager = scene.getScriptManager();
@@ -172,8 +171,7 @@ public class WorldChallenge {
     }
 
     public void fail() {
-        if (!this.inProgress()) return;
-        this.finish(false);
+        if (!this.finish(false)) return;
 
         // TODO: Set 'eventSource' in script arguments.
         var scriptManager = this.getScene().getScriptManager();
@@ -207,10 +205,14 @@ public class WorldChallenge {
         getScene().broadcastPacket(new PacketDungeonChallengeFinishNotify(this));
     }
 
-    private void finish(boolean success) {
-        this.progress = false;
-        this.success = success;
-        this.finishedTime = (int) ((this.scene.getSceneTimeSeconds() - this.startedAt));
+    private boolean finish(boolean success) {
+        int stoppedAt = this.scene.getSceneTimeSeconds();
+        synchronized (this) {
+            if (!this.progress) return false;
+            this.success = success;
+            this.finishedTime = stoppedAt - this.startedAt;
+            this.progress = false;
+        }
 
         // Despawn all leftover mobs in this challenge's SceneGroup
         getScene().getScriptManager().removeMonstersInGroup(group);
@@ -219,6 +221,7 @@ public class WorldChallenge {
         if (success) {
             DomainRewardStatueHelper.onChallengeSuccess(getScene());
         }
+        return true;
     }
 
     public int increaseScore() {
@@ -240,7 +243,9 @@ public class WorldChallenge {
             // reporting 0% and instantly failing the challenge.
             return 100;
         }
-        return (int) (curHp * 100 / maxHp);
+        if (curHp <= 0f) return 0;
+        // The guard trigger treats 0% as destroyed. Keep any living target above zero.
+        return Math.max(1, Math.min(100, (int) (curHp / maxHp * 100)));
     }
 
     public void onMonsterDeath(EntityMonster monster) {

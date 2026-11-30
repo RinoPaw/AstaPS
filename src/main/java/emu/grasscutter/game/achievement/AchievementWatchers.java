@@ -9,8 +9,10 @@ import emu.grasscutter.game.props.WatcherTriggerType;
 import emu.grasscutter.server.packet.send.PacketWatcherAllDataNotify;
 import emu.grasscutter.server.packet.send.PacketWatcherChangeNotify;
 import java.util.ArrayList;
+import java.util.LinkedHashMap;
 import java.util.LinkedHashSet;
 import java.util.List;
+import java.util.Set;
 
 /**
  * Client-side achievement watchers.
@@ -61,34 +63,48 @@ public final class AchievementWatchers {
             return;
         }
         var achievements = player.getAchievements();
-        int matched = 0;
+        var matched = new LinkedHashMap<Integer, Integer>();
         for (AchievementData data : GameData.getAchievementDataMap().values()) {
             if (data == null || !data.isUsed() || data.getTriggerConfig() == null) continue;
             if (data.getTriggerConfig().getTriggerType() != type) continue;
             if (!paramsMatch(data.getTriggerConfig().getParamList(), params)) continue;
             if (achievements.isFinished(data.getId())) continue;
-            addProgress(player, achievements, data.getId(), addProgress);
-            matched++;
+            int group = data.getGroupAchievementIdList().stream()
+                    .mapToInt(Integer::intValue).min().orElse(data.getId());
+            // Progress fans out to linked stages, so a report should use only one stage per group.
+            matched.putIfAbsent(group, data.getId());
         }
+        matched.values().forEach(id -> addProgress(player, achievements, id, addProgress));
         // 推送提示（教学）的观察器也会按类型上报，例如靠近风神瞳时的 TRIGGER_WIND_CRYSTAL。
         // 以前只交给成就，提示一直不解锁、观察器不撤，客户端会每秒重复触发「看神瞳」教学并锁住镜头。
         PushTipsManager.of(player).onTypeEvent(type, params, addProgress);
         Grasscutter.getLogger()
                 .debug(
-                        "[Watcher] uid={} type={}({}) params={} add={} matched {} achievement(s)",
+                        "[Watcher] uid={} type={}({}) params={} add={} matched {} achievement group(s)",
                         player.getUid(),
                         type,
                         triggerType,
                         params,
                         addProgress,
-                        matched);
+                        matched.size());
     }
 
     private static void addProgress(Player player, Achievements achievements, int id, int addProgress) {
         var achievement = achievements.getAchievement(id);
         if (achievement == null || achievements.isFinished(id)) return;
+        var data = GameData.getAchievementDataMap().get(id);
+        Set<Integer> linked = data != null ? data.getExcludedGroupAchievementIdList() : Set.of();
+        int current = achievement.getCurProgress();
+        int total = achievement.getTotalProgress();
+        for (int linkedId : linked) {
+            var stage = achievements.getAchievement(linkedId);
+            if (stage == null) continue;
+            // A save created before stage-linking was repaired can carry different counters.
+            current = Math.max(current, stage.getCurProgress());
+            total = Math.max(total, stage.getTotalProgress());
+        }
         int add = Math.max(1, addProgress);
-        int next = (int) Math.min((long) achievement.getTotalProgress(), (long) achievement.getCurProgress() + add);
+        int next = (int) Math.min((long) total, (long) current + add);
         achievements.progress(id, next);
         Grasscutter.getLogger()
                 .debug(
@@ -96,16 +112,13 @@ public final class AchievementWatchers {
                         player.getUid(),
                         id,
                         next,
-                        achievement.getTotalProgress());
+                        total);
 
         // The finished achievement and any linked stage it completed stop being watched.
         var removed = new ArrayList<Integer>();
         if (achievements.isFinished(id)) removed.add(id);
-        var data = GameData.getAchievementDataMap().get(id);
-        if (data != null && data.getExcludedGroupAchievementIdList() != null) {
-            for (int linked : data.getExcludedGroupAchievementIdList()) {
-                if (achievements.isFinished(linked)) removed.add(linked);
-            }
+        for (int linkedId : linked) {
+            if (achievements.isFinished(linkedId)) removed.add(linkedId);
         }
         if (!removed.isEmpty()) player.sendPacket(new PacketWatcherChangeNotify(List.of(), removed));
     }

@@ -171,8 +171,7 @@ public final class SpecialtyMaterialTrackHelper {
                             MapMarkFromType.MapMarkFromType_NOE,
                             0,
                             0);
-            marks.put(mgr.getMapMarkKey(pos), mark);
-            added++;
+            if (mgr.addMapMark(mark)) added++;
         }
 
         try {

@@ -35,7 +35,7 @@ public enum QuestExec implements QuestTrigger {
     QUEST_EXEC_REMOVE_PATTERN_GROUP(26), // missing, used for random quests
     QUEST_EXEC_REFRESH_GROUP_SUITE_RANDOM(27), // missing
     QUEST_EXEC_ACTIVE_ITEM_GIVING(28),
-    QUEST_EXEC_DEL_ALL_SPECIFIC_PACK_ITEM(29), // missing
+    QUEST_EXEC_DEL_ALL_SPECIFIC_PACK_ITEM(29),
     QUEST_EXEC_ROLLBACK_PARENT_QUEST(30),
     QUEST_EXEC_LOCK_AVATAR_TEAM(31), // missing
     QUEST_EXEC_UNLOCK_AVATAR_TEAM(32), // missing
@@ -64,7 +64,7 @@ public enum QuestExec implements QuestTrigger {
     QUEST_EXEC_RANDOM_CLOSED_QUEST_VAR(-2),
     QUEST_EXEC_ACTIVATE_SCANNING_PIC(52), // missing, currently unused
     QUEST_EXEC_RELOAD_SCENE_TAG(53), // missing
-    QUEST_EXEC_REGISTER_DYNAMIC_GROUP_ONLY(54), // missing
+    QUEST_EXEC_REGISTER_DYNAMIC_GROUP_ONLY(54),
     QUEST_EXEC_CHANGE_SKILL_DEPOT(55), // missing
     QUEST_EXEC_ADD_SCENE_TAG(56), // missing
     QUEST_EXEC_DEL_SCENE_TAG(57), // missing
@@ -87,8 +87,10 @@ public enum QuestExec implements QuestTrigger {
     QUEST_EXEC_BATCH_SET_QUEST_VAR(112),
     QUEST_EXEC_SET_OPEN_STATE_V2(118),
     QUEST_EXEC_BATCH_SET_OPEN_STATE(123),
-    // Loaded by name from quest resources. The negative key is internal to the handler registry.
+    // Loaded by name from quest resources. Negative keys are internal to the handler registry.
     QUEST_EXEC_MODIFY_DUNGEON_EXIT_POINT(-1),
+    QUEST_EXEC_EXIT_VEHICLE(-3),
+    QUEST_EXEC_SET_MAP_LAYER_UNLOCK_STATE(-4),
     QUEST_EXEC_UNKNOWN(9999);
 
     private final int value;

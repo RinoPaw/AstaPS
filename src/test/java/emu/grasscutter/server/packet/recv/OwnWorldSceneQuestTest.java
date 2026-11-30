@@ -1,6 +1,6 @@
 package emu.grasscutter.server.packet.recv;
 
-import static emu.grasscutter.game.quest.enums.QuestContent.QUEST_CONTENT_ENTER_MY_WORLD_SCENE;
+import static emu.grasscutter.game.quest.enums.QuestContent.*;
 import static org.junit.jupiter.api.Assertions.*;
 
 import emu.grasscutter.ServerResourceFixture;
@@ -62,6 +62,31 @@ final class OwnWorldSceneQuestTest {
             HandlerAddQuestContentProgressReq.queueReportedProgress(
                     owner, QUEST_CONTENT_ENTER_MY_WORLD_SCENE, dungeon.getId());
             assertEquals(List.of(3, 1075, 20253, 20253), owner.events.firstParams());
+        } finally {
+            GameData.setConfigGlobalCombat(previousCombat);
+        }
+    }
+
+    @Test
+    void loadedGuestInTeyvatDoesNotTriggerReturnToOwnOverworld() {
+        var previousCombat = GameData.getConfigGlobalCombat();
+        try {
+            var owner = new RecordingPlayer(711);
+            var guest = new RecordingPlayer(712);
+            var world = TestWorld.create(owner);
+            guest.setWorld(world);
+            var scene = new TestWorld.TestScene(world, 3, SceneType.SCENE_WORLD);
+            guest.setSceneLoadState(SceneLoadState.LOADED);
+            owner.setSceneLoadState(SceneLoadState.LOADING);
+
+            HandlerPostEnterSceneReq.queueOwnOverworldEntryQuestEvent(guest, scene);
+            HandlerPostEnterSceneReq.queueOwnOverworldEntryQuestEvent(owner, scene);
+            assertTrue(owner.events.types().isEmpty());
+            assertTrue(guest.events.types().isEmpty());
+            owner.setSceneLoadState(SceneLoadState.LOADED);
+            HandlerPostEnterSceneReq.queueOwnOverworldEntryQuestEvent(owner, scene);
+            assertEquals(List.of(QUEST_CONTENT_ENTER_MY_WORLD), owner.events.types());
+            assertEquals(List.of(3), owner.events.firstParams());
         } finally {
             GameData.setConfigGlobalCombat(previousCombat);
         }

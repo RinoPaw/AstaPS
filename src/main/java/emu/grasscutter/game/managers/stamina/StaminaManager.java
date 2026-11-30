@@ -149,11 +149,21 @@ public class StaminaManager extends BasePlayerManager {
     private int lastSkillId = 0;
     private int lastSkillCasterId = 0;
     private boolean lastSkillFirstTick = true;
-    private int vehicleId = -1;
+    private volatile int vehicleId = -1;
     private int vehicleStamina = GlobalVehicleMaxStamina;
 
     public StaminaManager(Player player) {
         super(player);
+    }
+
+    /** Restore legacy zero-cap saves before the login property snapshot reaches the client. */
+    public void onPlayerLogin() {
+        int max = player.getProperty(PlayerProperty.PROP_DIVE_MAX_STAMINA);
+        if (max <= 0) {
+            max = PlayerProperty.PROP_DIVE_MAX_STAMINA.getMax();
+            player.setProperty(PlayerProperty.PROP_DIVE_MAX_STAMINA, max, false);
+        }
+        player.setProperty(PlayerProperty.PROP_DIVE_CUR_STAMINA, max, false);
     }
 
     public static void initialize() {
@@ -441,14 +451,20 @@ public class StaminaManager extends BasePlayerManager {
 
     public void handleVehicleInteractReq(GameSession session, int vehicleId, VehicleInteractType vehicleInteractType) {
         if (vehicleInteractType == VehicleInteractType.VehicleInteractType_VEHICLE_INTERACT_IN) {
+            if (this.vehicleId == vehicleId) return;
             this.vehicleId = vehicleId;
             // Reset character stamina here to prevent falling into water immediately on ejection if char stamina is
             //      close to empty when boarding.
             updateStaminaAbsolute(session, "board vehicle", getMaxCharacterStamina(), true);
             updateStaminaAbsolute(session, "board vehicle", getMaxVehicleStamina(), false);
-        } else {
+        } else if (this.vehicleId == vehicleId
+                && vehicleInteractType == VehicleInteractType.VehicleInteractType_VEHICLE_INTERACT_OUT) {
             this.vehicleId = -1;
         }
+    }
+
+    public int getVehicleId() {
+        return vehicleId;
     }
 
     // Internal handler

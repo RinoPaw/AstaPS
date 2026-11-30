@@ -2,9 +2,15 @@ package emu.grasscutter.server.packet.send;
 
 import emu.grasscutter.net.packet.*;
 import emu.grasscutter.net.proto.DestroyMaterialRspOuterClass.DestroyMaterialRsp;
+import emu.grasscutter.net.proto.RetcodeOuterClass.Retcode;
 import it.unimi.dsi.fastutil.ints.Int2IntMap;
 
 public class PacketDestroyMaterialRsp extends BasePacket {
+    public PacketDestroyMaterialRsp(Retcode error) {
+        super(PacketOpcodes.DestroyMaterialRsp);
+        this.setData(DestroyMaterialRsp.newBuilder().setRetcode(error.getNumber()));
+    }
+
 
     public PacketDestroyMaterialRsp(Int2IntMap returnMaterialMap) {
         super(PacketOpcodes.DestroyMaterialRsp);

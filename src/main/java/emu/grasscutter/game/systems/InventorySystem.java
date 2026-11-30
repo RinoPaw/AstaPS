@@ -11,8 +11,10 @@ import emu.grasscutter.game.inventory.*;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.props.*;
 import emu.grasscutter.game.props.ItemUseAction.*;
+import emu.grasscutter.game.quest.enums.QuestContent;
 import emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam;
 import emu.grasscutter.net.proto.MaterilaInfoOuterClass.MaterilaInfo;
+import emu.grasscutter.net.proto.RetcodeOuterClass.Retcode;
 import emu.grasscutter.server.event.player.*;
 import emu.grasscutter.server.game.*;
 import emu.grasscutter.server.packet.send.*;
@@ -23,7 +25,6 @@ import it.unimi.dsi.fastutil.ints.*;
 import lombok.val;
 
 import java.util.*;
-import java.util.stream.Stream;
 
 public class InventorySystem extends BaseGameSystem {
     private static final Int2IntMap weaponRefundMaterials = new Int2IntArrayMap();
@@ -120,9 +121,48 @@ public class InventorySystem extends BaseGameSystem {
     }
 
 
+    private static List<GameItem> collectEnhancementFood(
+            Inventory inventory, long targetGuid, List<Long> guids, ItemType type) {
+        var foodItems = new ArrayList<GameItem>();
+        var seen = new HashSet<Long>();
+        for (long guid : guids) {
+            var item = inventory.getItemByGuid(guid);
+            if (guid == targetGuid || !seen.add(guid) || item == null
+                    || item.getItemType() != type || item.getCount() != 1 || !item.isDestroyable()) {
+                return null;
+            }
+            foodItems.add(item);
+        }
+        return foodItems;
+    }
+
+    private static int enhancementMaterialExp(int itemId, ItemUseOp operation) {
+        var definition = GameData.getItemDataMap().get(itemId);
+        if (definition == null || definition.getItemUseActions() == null) return 0;
+        return definition.getItemUseActions().stream()
+                .filter(action -> action.getItemUseOp() == operation)
+                .mapToInt(action -> switch (action) {
+                    case ItemUseAddWeaponExp ore -> ore.getExp();
+                    case ItemUseAddReliquaryExp essence -> essence.getExp();
+                    default -> 0;
+                })
+                .sum();
+    }
+
     public void upgradeRelic(
             Player player, long targetGuid, List<Long> foodRelicList, List<ItemParam> list) {
-        GameItem relic = player.getInventory().getItemByGuid(targetGuid);
+        var inventory = player.getInventory();
+        synchronized (player) {
+            synchronized (inventory) {
+                upgradeRelic(player, inventory, targetGuid, foodRelicList, list);
+            }
+        }
+    }
+
+    private void upgradeRelic(
+            Player player, Inventory inventory, long targetGuid,
+            List<Long> foodRelicList, List<ItemParam> list) {
+        GameItem relic = inventory.getItemByGuid(targetGuid);
 
         if (relic == null
                 || relic.getItemType() != ItemType.ITEM_RELIQUARY
@@ -130,49 +170,46 @@ public class InventorySystem extends BaseGameSystem {
             return;
         }
 
-        int moraCost = 0;
-        int expGain = 0;
+        int level = relic.getLevel();
+        int reqExp = GameData.getRelicExpRequired(relic.getItemData().getRankLevel(), level);
+        if (level >= relic.getItemData().getMaxLevel() || reqExp <= 0) {
+            player.sendPacket(new PacketReliquaryUpgradeRsp(targetGuid, Retcode.RET_ITEM_NOT_USABLE));
+            return;
+        }
 
-        List<GameItem> foodRelics = new ArrayList<GameItem>();
-        for (long guid : foodRelicList) {
-            // Add to delete queue
-            GameItem food = player.getInventory().getItemByGuid(guid);
-            if (food != null && ReliquarySystem.pending(player, food)) return;
-            if (food == null || !food.isDestroyable()) {
-                continue;
-            }
-            // Calculate mora cost
+        var foodRelics = collectEnhancementFood(inventory, targetGuid, foodRelicList, ItemType.ITEM_RELIQUARY);
+        if (foodRelics == null || foodRelics.stream().anyMatch(food -> ReliquarySystem.pending(player, food))) {
+            player.sendPacket(new PacketReliquaryUpgradeRsp(targetGuid, Retcode.RET_ITEM_INVALID_TARGET));
+            return;
+        }
+
+        long moraCost = 0;
+        long expGain = 0;
+        for (var food : foodRelics) {
             int exp = food.getItemData().getBaseConvExp();
             moraCost += exp;
             expGain += exp;
             // Feeding artifact with exp already
             if (food.getTotalExp() > 0) {
-                expGain += (food.getTotalExp() * 4) / 5;
+                expGain += (food.getTotalExp() * 4L) / 5;
             }
-            foodRelics.add(food);
         }
         List<ItemParamData> payList = new ArrayList<ItemParamData>();
         for (ItemParam itemParam : list) {
-            int amount =
-                    itemParam
-                            .getCount(); // Previously this capped to inventory amount, but rejecting the payment
-            // makes more sense for an invalid order
-            int gain = 0;
-            var data = GameData.getItemDataMap().get(itemParam.getItemId());
-            if (data != null) {
-                var actions = data.getItemUseActions();
-                if (actions != null) {
-                    for (var action : actions) {
-                        if (action.getItemUseOp() == ItemUseOp.ITEM_USE_ADD_RELIQUARY_EXP) {
-                            gain += ((ItemUseAddReliquaryExp) action).getExp();
-                        }
-                    }
-                }
+            int amount = itemParam.getCount();
+            int perItem = enhancementMaterialExp(itemParam.getItemId(), ItemUseOp.ITEM_USE_ADD_RELIQUARY_EXP);
+            if (amount <= 0 || perItem <= 0) {
+                player.sendPacket(new PacketReliquaryUpgradeRsp(targetGuid, Retcode.RET_ITEM_NOT_USABLE));
+                return;
             }
-            gain *= amount;
+            long gain = (long) perItem * amount;
             expGain += gain;
             moraCost += gain;
-            payList.add(new ItemParamData(itemParam.getItemId(), itemParam.getCount()));
+            if (moraCost > Integer.MAX_VALUE) {
+                player.sendPacket(new PacketReliquaryUpgradeRsp(targetGuid, Retcode.RET_ITEM_EXCEED_LIMIT));
+                return;
+            }
+            payList.add(new ItemParamData(itemParam.getItemId(), amount));
         }
 
         // Make sure exp gain is valid
@@ -181,13 +218,13 @@ public class InventorySystem extends BaseGameSystem {
         }
 
         // Confirm payment of materials and mora (assume food relics are payable afterwards)
-        payList.add(new ItemParamData(202, moraCost));
-        if (!player.getInventory().payItems(payList)) {
+        payList.add(new ItemParamData(202, (int) moraCost));
+        if (!inventory.payItems(payList)) {
             return;
         }
 
         // Consume food relics
-        player.getInventory().removeItems(foodRelics);
+        inventory.removeItems(foodRelics);
 
         // Implement random rate boost
         int rate = 1;
@@ -200,17 +237,15 @@ public class InventorySystem extends BaseGameSystem {
         expGain *= rate;
 
         // Now we upgrade
-        int level = relic.getLevel();
         int oldLevel = level;
         int exp = relic.getExp();
         int totalExp = relic.getTotalExp();
-        int reqExp = GameData.getRelicExpRequired(relic.getItemData().getRankLevel(), level);
         int upgrades = 0;
         List<Integer> oldAppendPropIdList = new ArrayList<>(relic.getAppendPropIdList());
 
         while (expGain > 0 && reqExp > 0 && level < relic.getItemData().getMaxLevel()) {
             // Do calculations
-            int toGain = Math.min(expGain, reqExp - exp);
+            int toGain = (int) Math.min(expGain, reqExp - exp);
             exp += toGain;
             totalExp += toGain;
             expGain -= toGain;
@@ -259,206 +294,118 @@ public class InventorySystem extends BaseGameSystem {
     }
 
     public List<ItemParam> calcWeaponUpgradeReturnItems(
-            Player player,
-            long targetGuid,
-            List<Long> foodWeaponGuidList,
-            List<ItemParam> itemParamList) {
-        GameItem weapon = player.getInventory().getItemByGuid(targetGuid);
+            Player player, long targetGuid, List<Long> foodWeaponGuidList, List<ItemParam> itemParamList) {
+        var inventory = player.getInventory();
+        var weapon = inventory.getItemByGuid(targetGuid);
+        var promotion = weaponPromotion(weapon);
+        if (promotion == null) return null;
 
-        // Sanity checks
-        if (weapon == null || weapon.getItemType() != ItemType.ITEM_WEAPON) {
-            return null;
+        var quote = quoteWeaponEnhancement(inventory, targetGuid, foodWeaponGuidList, itemParamList);
+        if (quote == null) return null;
+        var growth = calculateWeaponGrowth(weapon, promotion.getUnlockMaxLevel(), quote.experience());
+        return growth.appliedExperience() > 0 ? growth.refund() : List.of();
+    }
+
+    private static WeaponPromoteData weaponPromotion(GameItem weapon) {
+        if (weapon == null || weapon.getItemType() != ItemType.ITEM_WEAPON) return null;
+        return GameData.getWeaponPromoteData(
+                weapon.getItemData().getWeaponPromoteId(), weapon.getPromoteLevel());
+    }
+
+    private record WeaponEnhancement(List<GameItem> food, List<ItemParamData> costs, int experience) {}
+
+    private static WeaponEnhancement quoteWeaponEnhancement(
+            Inventory inventory, long targetGuid, List<Long> foodGuids, List<ItemParam> materials) {
+        var food = collectEnhancementFood(inventory, targetGuid, foodGuids, ItemType.ITEM_WEAPON);
+        if (food == null) return null;
+        long baseExp = 0;
+        long inheritedExp = 0;
+        for (var weapon : food) {
+            baseExp += weapon.getItemData().getWeaponBaseExp();
+            inheritedExp += Math.max(0, weapon.getTotalExp()) * 4L / 5;
         }
 
-        WeaponPromoteData promoteData =
-                GameData.getWeaponPromoteData(
-                        weapon.getItemData().getWeaponPromoteId(), weapon.getPromoteLevel());
-        if (promoteData == null) {
-            return null;
+        var costs = new ArrayList<ItemParamData>();
+        for (var material : materials) {
+            int amount = material.getCount();
+            int perItem = enhancementMaterialExp(material.getItemId(), ItemUseOp.ITEM_USE_ADD_WEAPON_EXP);
+            if (amount <= 0 || perItem <= 0) return null;
+            baseExp += (long) perItem * amount;
+            if (baseExp + inheritedExp > Integer.MAX_VALUE) return null;
+            costs.add(new ItemParamData(material.getItemId(), amount));
         }
 
-        // Get exp gain
-        int expGain =
-                foodWeaponGuidList.stream()
-                        .map(player.getInventory()::getItemByGuid)
-                        .filter(Objects::nonNull)
-                        .mapToInt(
-                                food -> food.getItemData().getWeaponBaseExp() + ((food.getTotalExp() * 4) / 5))
-                        .sum();
-        // Stream::ofNullable version
-        expGain +=
-                itemParamList.stream()
-                        .mapToInt(
-                                param -> {
-                                    int exp =
-                                            Stream.ofNullable(GameData.getItemDataMap().get(param.getItemId()))
-                                                    .map(ItemData::getItemUseActions)
-                                                    .filter(Objects::nonNull)
-                                                    .flatMap(Collection::stream)
-                                                    .filter(
-                                                            action -> action.getItemUseOp() == ItemUseOp.ITEM_USE_ADD_WEAPON_EXP)
-                                                    .mapToInt(action -> ((ItemUseAddWeaponExp) action).getExp())
-                                                    .sum();
-                                    return exp * param.getCount();
-                                })
-                        .sum();
-        // Optional::ofNullable version
-        // expGain += itemParamList.stream()
-        //     .mapToInt(param -> {
-        //         int exp = Optional.ofNullable(GameData.getItemDataMap().get(param.getItemId()))
-        //             .map(ItemData::getItemUseActions)
-        //             .map(actions -> {
-        //                 return actions.stream()
-        //                     .filter(action -> action.getItemUseOp() ==
-        // ItemUseOp.ITEM_USE_ADD_WEAPON_EXP)
-        //                     .mapToInt(action -> ((ItemUseAddWeaponExp) action).getExp())
-        //                     .sum();
-        //             })
-        //             .orElse(0);
-        //         return exp * param.getCount();
-        //     })
-        //     .sum();
+        long experience = baseExp + inheritedExp;
+        if (baseExp < 0 || experience > Integer.MAX_VALUE) return null;
+        costs.add(new ItemParamData(202, (int) (baseExp / 10)));
+        return new WeaponEnhancement(food, costs, (int) experience);
+    }
 
-        // Try
-        int maxLevel = promoteData.getUnlockMaxLevel();
+    private record WeaponGrowth(int level, int exp, int appliedExperience, List<ItemParam> refund) {}
+
+    private WeaponGrowth calculateWeaponGrowth(GameItem weapon, int maxLevel, int expGain) {
+        int rank = weapon.getItemData().getRankLevel();
         int level = weapon.getLevel();
         int exp = weapon.getExp();
-        int reqExp = GameData.getWeaponExpRequired(weapon.getItemData().getRankLevel(), level);
-
-        while (expGain > 0 && reqExp > 0 && level < maxLevel) {
-            // Do calculations
-            int toGain = Math.min(expGain, reqExp - exp);
-            exp += toGain;
-            expGain -= toGain;
-            // Level up
-            if (exp >= reqExp) {
-                // Exp
+        int leftover = expGain;
+        while (leftover > 0 && level < maxLevel) {
+            int required = GameData.getWeaponExpRequired(rank, level);
+            if (required <= 0) break;
+            int gain = Math.min(leftover, Math.max(0, required - exp));
+            exp += gain;
+            leftover -= gain;
+            if (exp >= required) {
                 exp = 0;
-                level += 1;
-                // Set req exp
-                reqExp = GameData.getWeaponExpRequired(weapon.getItemData().getRankLevel(), level);
+                level++;
             }
         }
-
-        return getLeftoverOres(expGain);
+        return new WeaponGrowth(level, exp, expGain - leftover, getLeftoverOres(leftover));
     }
 
     public void upgradeWeapon(
-            Player player,
-            long targetGuid,
-            List<Long> foodWeaponGuidList,
-            List<ItemParam> itemParamList) {
-        GameItem weapon = player.getInventory().getItemByGuid(targetGuid);
+            Player player, long targetGuid, List<Long> foodWeaponGuidList, List<ItemParam> itemParamList) {
+        var inventory = player.getInventory();
+        synchronized (inventory) {
+            upgradeWeapon(player, inventory, targetGuid, foodWeaponGuidList, itemParamList);
+        }
+    }
 
-        // Sanity checks
-        if (weapon == null || weapon.getItemType() != ItemType.ITEM_WEAPON) {
+    private void upgradeWeapon(
+            Player player, Inventory inventory, long targetGuid,
+            List<Long> foodWeaponGuidList, List<ItemParam> itemParamList) {
+        var weapon = inventory.getItemByGuid(targetGuid);
+        var promotion = weaponPromotion(weapon);
+        if (promotion == null) return;
+
+        var quote = quoteWeaponEnhancement(inventory, targetGuid, foodWeaponGuidList, itemParamList);
+        if (quote == null) {
+            player.sendPacket(new PacketWeaponUpgradeRsp(targetGuid, Retcode.RET_ITEM_NOT_USABLE));
             return;
         }
-
-        WeaponPromoteData promoteData =
-                GameData.getWeaponPromoteData(
-                        weapon.getItemData().getWeaponPromoteId(), weapon.getPromoteLevel());
-        if (promoteData == null) {
+        if (quote.experience() <= 0) return;
+        var growth = calculateWeaponGrowth(weapon, promotion.getUnlockMaxLevel(), quote.experience());
+        if (growth.appliedExperience() <= 0) {
+            player.sendPacket(new PacketWeaponUpgradeRsp(targetGuid, Retcode.RET_WEAPON_LEVEL_INVALID));
             return;
         }
+        if (!inventory.payItems(quote.costs())) return;
 
-        // Get exp gain
-        int expGain = 0, expGainFree = 0;
-        List<GameItem> foodWeapons = new ArrayList<GameItem>();
-        for (long guid : foodWeaponGuidList) {
-            GameItem food = player.getInventory().getItemByGuid(guid);
-            if (food == null || !food.isDestroyable()) {
-                continue;
-            }
-            expGain += food.getItemData().getWeaponBaseExp();
-            if (food.getTotalExp() > 0) {
-                expGainFree += (food.getTotalExp() * 4) / 5; // No tax :D
-            }
-            foodWeapons.add(food);
-        }
-        List<ItemParamData> payList = new ArrayList<ItemParamData>();
-        for (ItemParam param : itemParamList) {
-            int amount =
-                    param.getCount(); // Previously this capped to inventory amount, but rejecting the payment
-            // makes more sense for an invalid order
+        inventory.removeItems(quote.food());
+        inventory.addItemParams(growth.refund());
 
-            var data = GameData.getItemDataMap().get(param.getItemId());
-            if (data != null) {
-                var actions = data.getItemUseActions();
-                if (actions != null) {
-                    for (var action : actions) {
-                        if (action.getItemUseOp() == ItemUseOp.ITEM_USE_ADD_WEAPON_EXP) {
-                            expGain += ((ItemUseAddWeaponExp) action).getExp() * amount;
-                        }
-                    }
-                }
-            }
-
-            payList.add(new ItemParamData(param.getItemId(), amount));
-        }
-
-        // Make sure exp gain is valid
-        int moraCost = expGain / 10;
-        expGain += expGainFree;
-        if (expGain <= 0) {
-            return;
-        }
-
-        // Confirm payment of materials and mora (assume food weapons are payable afterwards)
-        payList.add(new ItemParamData(202, moraCost));
-        if (!player.getInventory().payItems(payList)) {
-            return;
-        }
-        player.getInventory().removeItems(foodWeapons);
-
-        // Level up
-        int maxLevel = promoteData.getUnlockMaxLevel();
-        int level = weapon.getLevel();
-        int oldLevel = level;
-        int exp = weapon.getExp();
-        int totalExp = weapon.getTotalExp();
-        int reqExp = GameData.getWeaponExpRequired(weapon.getItemData().getRankLevel(), level);
-
-        while (expGain > 0 && reqExp > 0 && level < maxLevel) {
-            // Do calculations
-            int toGain = Math.min(expGain, reqExp - exp);
-            exp += toGain;
-            totalExp += toGain;
-            expGain -= toGain;
-            // Level up
-            if (exp >= reqExp) {
-                // Exp
-                exp = 0;
-                level += 1;
-                // Set req exp
-                reqExp = GameData.getWeaponExpRequired(weapon.getItemData().getRankLevel(), level);
-            }
-        }
-
-        List<ItemParam> leftovers = getLeftoverOres(expGain);
-        player.getInventory().addItemParams(leftovers);
-
-        weapon.setLevel(level);
-        weapon.setExp(exp);
-        weapon.setTotalExp(totalExp);
+        int oldLevel = weapon.getLevel();
+        weapon.setLevel(growth.level());
+        weapon.setExp(growth.exp());
+        weapon.setTotalExp(weapon.getTotalExp() + growth.appliedExperience());
         weapon.save();
 
-        // Avatar
-        if (oldLevel != level) {
-            Avatar avatar =
-                    weapon.getEquipCharacter() > 0
-                            ? player.getAvatars().getAvatarById(weapon.getEquipCharacter())
-                            : null;
-            if (avatar != null) {
-                avatar.recalcStats();
-            }
+        if (oldLevel != growth.level() && weapon.isEquipped()) {
+            var avatar = player.getAvatars().getAvatarById(weapon.getEquipCharacter());
+            if (avatar != null) avatar.recalcStats();
         }
 
-        // Packets
         player.sendPacket(new PacketStoreItemChangeNotify(weapon));
-        player.sendPacket(new PacketWeaponUpgradeRsp(weapon, oldLevel, leftovers));
-
-        // Call PlayerLevelItemEvent.
+        player.sendPacket(new PacketWeaponUpgradeRsp(weapon, oldLevel, growth.refund()));
         new PlayerLevelItemEvent(player, oldLevel, weapon);
 
         try {
@@ -483,11 +430,20 @@ public class InventorySystem extends BaseGameSystem {
     }
 
     public void refineWeapon(Player player, long targetGuid, long feedGuid) {
-        GameItem weapon = player.getInventory().getItemByGuid(targetGuid);
-        GameItem feed = player.getInventory().getItemByGuid(feedGuid);
+        var inventory = player.getInventory();
+        synchronized (inventory) {
+            refineWeapon(player, inventory, targetGuid, feedGuid);
+        }
+    }
+
+    private void refineWeapon(Player player, Inventory inventory, long targetGuid, long feedGuid) {
+        GameItem weapon = inventory.getItemByGuid(targetGuid);
+        GameItem feed = inventory.getItemByGuid(feedGuid);
 
         // Sanity checks
-        if (weapon == null || feed == null || !feed.isDestroyable()) {
+        if (weapon == null || feed == null || targetGuid == feedGuid
+                || feed.getCount() <= 0 || !feed.isDestroyable()) {
+            player.sendPacket(new PacketWeaponAwakenRsp(targetGuid, Retcode.RET_ITEM_INVALID_TARGET));
             return;
         }
 
@@ -520,14 +476,15 @@ public class InventorySystem extends BaseGameSystem {
         }
 
         // Mora check
-        if (player.getMora() >= moraCost) {
-            player.setMora(player.getMora() - moraCost);
-        } else {
+        if (player.getMora() < moraCost) {
             return;
         }
 
-        // Consume weapon
-        player.getInventory().removeItem(feed, 1);
+        if (!inventory.removeItem(feed, 1)) {
+            player.sendPacket(new PacketWeaponAwakenRsp(targetGuid, Retcode.RET_ITEM_INVALID_TARGET));
+            return;
+        }
+        player.setMora(player.getMora() - moraCost);
 
         // Get
         weapon.setRefinement(targetRefineLevel);
@@ -566,6 +523,11 @@ public class InventorySystem extends BaseGameSystem {
 
         // Level check
         if (weapon.getLevel() != currentPromoteData.getUnlockMaxLevel()) {
+            return;
+        }
+
+        if (player.getLevel() < nextPromoteData.getRequiredPlayerLevel()) {
+            player.sendPacket(new PacketWeaponPromoteRsp(targetGuid, Retcode.RET_ITEM_NEED_PLAYER_LEVEL));
             return;
         }
 
@@ -613,6 +575,11 @@ public class InventorySystem extends BaseGameSystem {
                 GameData.getAvatarPromoteData(
                         avatar.getAvatarData().getAvatarPromoteId(), nextPromoteLevel);
         if (currentPromoteData == null || nextPromoteData == null) {
+            return;
+        }
+
+        if (player.getLevel() < nextPromoteData.getRequiredPlayerLevel()) {
+            player.sendPacket(new PacketAvatarPromoteRsp(guid, Retcode.RET_PLAYER_LEVEL_LESS_THAN));
             return;
         }
 
@@ -682,6 +649,10 @@ public class InventorySystem extends BaseGameSystem {
         if (promoteData == null) {
             return;
         }
+        if (avatar.getLevel() >= promoteData.getUnlockMaxLevel()) {
+            player.sendPacket(new PacketAvatarUpgradeRsp(guid, Retcode.RET_AVATAR_LIMIT_LEVEL_ERROR));
+            return;
+        }
 
         // Calc exp
         int expGain = 0;
@@ -728,6 +699,10 @@ public class InventorySystem extends BaseGameSystem {
                 GameData.getAvatarPromoteData(
                         avatar.getAvatarData().getAvatarPromoteId(), avatar.getPromoteLevel());
         if (promoteData == null) {
+            return;
+        }
+        if (avatar.getLevel() >= promoteData.getUnlockMaxLevel()) {
+            player.sendPacket(new PacketAvatarUpgradeRsp(guid, Retcode.RET_AVATAR_LIMIT_LEVEL_ERROR));
             return;
         }
 
@@ -868,41 +843,66 @@ public class InventorySystem extends BaseGameSystem {
     }
 
     public void destroyMaterial(Player player, List<MaterilaInfo> list) {
-        // Return materials
-        val returnMaterialMap = new Int2IntOpenHashMap();
-        val inventory = player.getInventory();
-
-        for (MaterilaInfo info : list) {
-            // Sanity check
-            if (info.getCount() <= 0) {
-                continue;
+        var inventory = player.getInventory();
+        synchronized (player) {
+            synchronized (inventory) {
+                destroyMaterial(player, inventory, list);
             }
+        }
+    }
 
+    private void destroyMaterial(Player player, Inventory inventory, List<MaterilaInfo> list) {
+        var selections = new LinkedHashMap<GameItem, Integer>();
+        for (MaterilaInfo info : list) {
+            if (info.getCount() <= 0) continue;
             GameItem item = inventory.getItemByGuid(info.getGuid());
             if (item == null || !item.isDestroyable() || ReliquarySystem.pending(player, item)) {
                 continue;
             }
+            int selected = selections.getOrDefault(item, 0);
+            int additional = Math.min(info.getCount(), item.getCount() - selected);
+            if (additional > 0) selections.put(item, selected + additional);
+        }
 
-            // Remove
-            int removeAmount = Math.min(info.getCount(), item.getCount());
-            inventory.removeItem(item, removeAmount);
-
-            // Delete material return items
-            val data = item.getItemData();
-            if (data.getDestroyReturnMaterial().length > 0) {
-                for (int i = 0; i < data.getDestroyReturnMaterial().length; i++) {
-                    returnMaterialMap.addTo(
-                            data.getDestroyReturnMaterial()[i], data.getDestroyReturnMaterialCount()[i]);
+        var returnMaterialMap = new Int2IntLinkedOpenHashMap();
+        var refunds = new ArrayList<GameItem>();
+        try {
+            for (var selection : selections.entrySet()) {
+                var data = selection.getKey().getItemData();
+                int[] ids = data.getDestroyReturnMaterial();
+                if (ids == null || ids.length == 0) continue;
+                int[] counts = data.getDestroyReturnMaterialCount();
+                if (counts == null || counts.length != ids.length) {
+                    player.sendPacket(new PacketDestroyMaterialRsp(Retcode.RET_FAIL));
+                    return;
+                }
+                for (int i = 0; i < ids.length; i++) {
+                    if (ids[i] <= 0 || counts[i] <= 0) continue;
+                    int amount = Math.multiplyExact(counts[i], selection.getValue());
+                    returnMaterialMap.put(ids[i], Math.addExact(returnMaterialMap.get(ids[i]), amount));
                 }
             }
+            for (var entry : returnMaterialMap.int2IntEntrySet()) {
+                refunds.addAll(InventoryGrantBuilder.create(
+                        GameData.getItemDataMap().get(entry.getIntKey()), entry.getIntValue(), 1));
+            }
+        } catch (IllegalArgumentException | ArithmeticException invalidRefund) {
+            player.sendPacket(new PacketDestroyMaterialRsp(Retcode.RET_FAIL));
+            return;
         }
 
-        // Give back items
-        if (returnMaterialMap.size() > 0) {
-            returnMaterialMap.forEach((id, count) -> inventory.addItem(new GameItem(id, count)));
+        // The refund admission and inventory removal share the same monitor.
+        Runnable discard = () -> selections.forEach(inventory::removeItem);
+        if (refunds.isEmpty()) {
+            discard.run();
+        } else {
+            var delivery = inventory.addItems(
+                    refunds, ActionReason.DestroyMaterial, InventoryAddPolicy.ALL_OR_NOTHING, () -> true, discard);
+            if (!delivery.allAccepted()) {
+                player.sendPacket(new PacketDestroyMaterialRsp(Retcode.RET_ITEM_EXCEED_LIMIT));
+                return;
+            }
         }
-
-        // Packets
         player.sendPacket(new PacketDestroyMaterialRsp(returnMaterialMap));
     }
 
@@ -914,6 +914,7 @@ public class InventorySystem extends BaseGameSystem {
             int count,
             int optionId,
             boolean isEnterMpDungeonTeam) {
+        if (count <= 0) return null;
         Grasscutter.getLogger().debug("Attempting to use item from inventory");
         Avatar target = player.getAvatars().getAvatarByGuid(targetGuid);
         GameItem item = player.getInventory().getItemByGuid(itemGuid);
@@ -927,9 +928,12 @@ public class InventorySystem extends BaseGameSystem {
                         player, itemData.getUseTarget(), target, count, optionId, isEnterMpDungeonTeam);
         params.usedItemId = item.getItemId();
         if (useItemDirect(itemData, params)) {
-            player.getInventory().removeItem(item, count);
+            if (!player.getInventory().removeItem(item, count)) return null;
             var actions = itemData.getItemUseActions();
             if (actions != null) actions.forEach(use -> use.postUseItem(params));
+            player
+                    .getQuestManager()
+                    .queueEvent(QuestContent.QUEST_CONTENT_USE_ITEM, item.getItemId(), count);
             Grasscutter.getLogger().debug("Item use succeeded!");
             return item;
         } else {

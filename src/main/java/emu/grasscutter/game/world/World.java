@@ -38,6 +38,8 @@ import java.util.Collections;
 import java.util.Iterator;
 import java.util.List;
 import java.util.concurrent.ExecutorService;
+import java.util.concurrent.Future;
+import java.util.concurrent.FutureTask;
 import java.util.concurrent.LinkedBlockingDeque;
 import java.util.concurrent.ThreadPoolExecutor;
 import java.util.concurrent.TimeUnit;
@@ -344,19 +346,44 @@ public class World implements Iterable<Player> {
                 this.scenes, this.scenes::values, Scene::saveGroups);
     }
 
-    public void queueTransferPlayerToScene(Player player, int sceneId, Position pos, int delayMs) {
-        player.setQueuedTeleport(
-                eventExecutor.submit(
-                        () -> {
-                            try {
-                                Thread.sleep(delayMs);
-                                transferPlayerToScene(player, sceneId, pos);
-                            } catch (InterruptedException e) {
-                                Grasscutter.getLogger()
-                                        .trace(
-                                                "queueTransferPlayerToScene: teleport to scene {} is interrupted", sceneId);
-                            }
-                        }));
+    public Future<?> queueTransferPlayerToScene(Player player, int sceneId, Position pos, int delayMs) {
+        var destination = pos == null ? null : pos.clone();
+        var transfer = new FutureTask<Void>(() -> {
+            transferPlayerToScene(player, sceneId, destination);
+            return null;
+        }) {
+            @Override
+            public void run() {
+                if (isCancelled()) return;
+                try {
+                    Thread.sleep(delayMs);
+                } catch (InterruptedException interrupted) {
+                    cancel(false);
+                    Thread.currentThread().interrupt();
+                    return;
+                }
+                synchronized (player) {
+                    if (player.getQueuedTeleport() != this) {
+                        cancel(false);
+                        return;
+                    }
+                    // The transfer must not cancel its own Future via the direct transfer path.
+                    player.setQueuedTeleport(null);
+                    if (player.getWorld() != World.this) {
+                        cancel(false);
+                        return;
+                    }
+                    super.run();
+                }
+            }
+        };
+        synchronized (player) {
+            var previous = player.getQueuedTeleport();
+            if (previous != null) previous.cancel(true);
+            player.setQueuedTeleport(transfer);
+            eventExecutor.execute(transfer);
+        }
+        return transfer;
     }
 
     public boolean transferPlayerToScene(Player player, int sceneId, Position pos) {
@@ -536,7 +563,14 @@ public class World implements Iterable<Player> {
         }
 
         if (oldScene != null && newScene != null && newScene != oldScene) {
-            newScene.setPrevScenePoint(oldScene.getPrevScenePoint());
+            synchronized (newScene) {
+                var currentDungeon = newScene.getDungeonManager();
+                boolean joinsExistingDungeon = teleportProperties.getTeleportType() == TeleportType.DUNGEON
+                        && currentDungeon != null
+                        && currentDungeon.getDungeonData().getId() == teleportProperties.getDungeonId()
+                        && newScene.getPlayerCount() > 1;
+                if (!joinsExistingDungeon) newScene.setPrevScenePoint(oldScene.getPrevScenePoint());
+            }
         }
 
         // Teleport packet — remap client scene art for domains without client assets

@@ -9,7 +9,7 @@ import emu.grasscutter.net.proto.SceneEntityDrownReqOuterClass.SceneEntityDrownR
 import java.util.HexFormat;
 import org.junit.jupiter.api.Test;
 
-/** Messages mapped from kitkat-multiverse/genshin-protocol 7.1.0 with their 7.1 field numbers. */
+/** Previously mapped messages, with current 7.2 bindings and the remaining unbound routes. */
 final class KitkatMappedProtocolTest {
     @Test
     void opcodesAreMapped() {
@@ -17,7 +17,9 @@ final class KitkatMappedProtocolTest {
         assertEquals(0, PacketOpcodes.SceneEntityDrownRsp);
         assertEquals(27218, PacketOpcodes.DungeonWayPointActivateReq);
         assertEquals(25477, PacketOpcodes.HomeSceneJumpReq);
-        assertEquals(0, PacketOpcodes.SetPlayerHeadImageReq);
+        // Verified 7.2 portrait/frame Use-button requests; keep these enabled on migration.
+        assertEquals(22526, PacketOpcodes.SetPlayerHeadImageReq);
+        assertEquals(29096, PacketOpcodes.SetPlayerProfileFrameReq);
     }
 
     @Test

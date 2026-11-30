@@ -29,7 +29,7 @@ import emu.grasscutter.utils.Utils;
 /**
  * 7.0 gather + 6.6 GatherInteractHelper gating. Interact uses inventory; ore break uses onMined ground drop.
  */
-public final class GadgetGatherObject extends GadgetContent {
+public final class GadgetGatherObject extends GadgetContent implements CreditsOwnInteraction {
     private int itemId;
     private boolean isForbidGuest;
     private boolean minedRewardGiven;
@@ -62,7 +62,12 @@ public final class GadgetGatherObject extends GadgetContent {
     }
 
     @Override
-    public boolean onInteract(Player player, GadgetInteractReqOuterClass.GadgetInteractReq req) {
+    public synchronized boolean onInteract(Player player, GadgetInteractReqOuterClass.GadgetInteractReq req) {
+        if (minedRewardGiven) return false;
+        if (this.isForbidGuest() && this.getGadget().getScene().getHost() != player) {
+            player.sendPacket(new PacketGadgetInteractRsp());
+            return false;
+        }
         if (!GatherInteractHelper.isGatherInteractAllowed(this.getGadget())) {
             GatherInteractHelper.logBlockedInteract(this.getGadget());
             return false;
@@ -71,14 +76,18 @@ public final class GadgetGatherObject extends GadgetContent {
         if (itemData == null) {
             return false;
         }
-        this.minedRewardGiven = true;
         int yield = resolveGatherYield(this.getItemId());
-        player.getInventory().addItem(new GameItem(itemData, yield), ActionReason.Gather);
+        if (!player.getInventory().addItem(new GameItem(itemData, yield), ActionReason.Gather)) {
+            player.sendPacket(new PacketGadgetInteractRsp());
+            return false;
+        }
+        this.minedRewardGiven = true;
         ScriptArgs scriptArgs = new ScriptArgs(this.getGadget().getGroupId(), 20, this.getGadget().getConfigId());
         if (this.getGadget().getMetaGadget() != null) {
             scriptArgs.setEventSource(this.getGadget().getMetaGadget().config_id);
         }
         this.getGadget().getScene().getScriptManager().callEvent(scriptArgs);
+        player.onGadgetInteracted(this.getGadget().getGadgetId());
         this.getGadget()
                 .getScene()
                 .broadcastPacket(
@@ -108,7 +117,7 @@ public final class GadgetGatherObject extends GadgetContent {
                         .build());
     }
 
-    public void onMined(int killerId) {
+    public synchronized void onMined(int killerId) {
         if (this.minedRewardGiven) {
             return;
         }

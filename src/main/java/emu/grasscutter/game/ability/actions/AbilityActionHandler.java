@@ -1,6 +1,7 @@
 package emu.grasscutter.game.ability.actions;
 
-import java.util.stream.Collectors;
+import java.util.ArrayList;
+import java.util.HashSet;
 
 import com.google.protobuf.ByteString;
 import emu.grasscutter.Grasscutter;
@@ -8,7 +9,9 @@ import emu.grasscutter.data.binout.AbilityModifier.AbilityModifierAction;
 import emu.grasscutter.game.ability.Ability;
 import emu.grasscutter.game.ability.AbilityManager;
 import emu.grasscutter.game.entity.*;
+import emu.grasscutter.game.player.TeamManager;
 import emu.grasscutter.game.props.FightProperty;
+import emu.grasscutter.server.packet.send.PacketServerGlobalValueChangeNotify;
 import it.unimi.dsi.fastutil.objects.Object2FloatMap;
 import it.unimi.dsi.fastutil.objects.Object2FloatOpenHashMap;
 import emu.grasscutter.game.entity.GameEntity;
@@ -83,11 +86,52 @@ public abstract class AbilityActionHandler {
             case "OriginOwner", "CurLocalAvatar" -> teamManager != null
                     ? teamManager.getCurrentAvatarEntity()
                     : null;
-            case "CasterOriginOwner" -> null; // TODO: Figure out.
+            case "CasterOriginOwner" -> resolveCasterOriginOwner(ability, teamManager);
             default -> {
                 Grasscutter.getLogger().debug("Unknown ability target type: {}", target);
                 yield entity;
             }
         };
+    }
+
+    private static GameEntity resolveCasterOriginOwner(Ability ability, TeamManager team) {
+        var caster = team != null ? ability.getCasterEntity() : null;
+        if (caster != null) return caster;
+
+        var owner = ability.getOwner();
+        var seen = new HashSet<GameEntity>();
+        while (owner instanceof EntityClientGadget || owner instanceof EntityGadget) {
+            if (!seen.add(owner)) return null;
+            if (owner instanceof EntityClientGadget gadget) {
+                owner = findGadgetOwner(gadget, gadget.getOriginalOwnerEntityId(), team);
+                if (owner == null) owner = findGadgetOwner(gadget, gadget.getOwnerEntityId(), team);
+            } else {
+                owner = ((EntityGadget) owner).getOwner();
+            }
+        }
+        return owner;
+    }
+
+    private static GameEntity findGadgetOwner(EntityClientGadget gadget, int ownerId, TeamManager team) {
+        if (ownerId == 0) return null;
+        if (team != null) {
+            // Switching characters can remove the summoner from the scene index.
+            for (var member : new ArrayList<>(team.getActiveTeam())) {
+                if (member != null && member.getId() == ownerId) return member;
+            }
+        }
+        var scene = gadget.getScene();
+        return scene != null ? scene.getEntityById(ownerId) : null;
+    }
+
+    protected static void notifyGlobalValue(Ability ability, GameEntity target, String key, float value) {
+        var packet = new PacketServerGlobalValueChangeNotify(target, key, value);
+        var scene = target.getScene();
+        if (scene != null) {
+            scene.broadcastPacket(packet);
+        } else {
+            var player = target instanceof EntityAvatar avatar ? avatar.getPlayer() : ability.getPlayerOwner();
+            if (player != null) player.sendPacket(packet);
+        }
     }
 }

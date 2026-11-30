@@ -26,9 +26,8 @@ public class ContentQuestVarEqual extends BaseContent {
         if (params.length > 0 && params[0] != expected[0]) return false;
         var parent = quest.getMainQuest();
         if (params.length > 2 && params[2] != parent.getParentQuestId()) return false;
-        int[] vars = parent.getQuestVars();
-        if (vars == null || expected[0] >= vars.length) return false;
-        int actual = vars[expected[0]];
+        if (!parent.hasQuestVarSlot(expected[0])) return false;
+        int actual = parent.getQuestVar(expected[0]);
         return switch (condition.getType()) {
             case QUEST_CONTENT_QUEST_VAR_EQUAL -> actual == expected[1];
             case QUEST_CONTENT_QUEST_VAR_NOT_EQUAL -> actual != expected[1];

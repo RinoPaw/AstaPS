@@ -19,6 +19,7 @@ import emu.grasscutter.game.battlepass.BattlePassManager;
 import emu.grasscutter.game.city.CityInfoData;
 import emu.grasscutter.game.dailytask.DailyTaskManager;
 import emu.grasscutter.game.entity.GameEntity;
+import emu.grasscutter.game.expedition.ExpeditionHelper;
 import emu.grasscutter.game.expedition.ExpeditionInfo;
 import emu.grasscutter.game.friends.*;
 import emu.grasscutter.game.gacha.PlayerGachaInfo;
@@ -85,6 +86,17 @@ public class Player implements PlayerHook, FieldFetch {
     @Getter private String nickname;
     @Getter private String signature;
     @Getter private int headImage;
+    /** Beyond's built-in portrait selection is independent of the Teyvat selection. */
+    @Getter private int beyondProfilePictureId;
+    @Getter @Setter private long beyondAvatarGuid;
+    private emu.grasscutter.game.beyond.BeyondInventoryState beyondInventory;
+
+    public synchronized emu.grasscutter.game.beyond.BeyondInventoryState getBeyondInventory() {
+        if (beyondInventory == null) beyondInventory = new emu.grasscutter.game.beyond.BeyondInventoryState();
+        return beyondInventory;
+    }
+    @Transient @Getter @Setter private boolean beyondPartyActive;
+    @Transient @Getter @Setter private int beyondPartyPreviousIndex;
     @Getter private int profileFrameId = 100011;
     @Getter private Map<Integer, Set<Integer>> sceneTags;
     @Getter private int nameCardId = 210001;
@@ -95,6 +107,9 @@ public class Player implements PlayerHook, FieldFetch {
     // Written and read only as a pair, unlike prevScene, which entering a home also overwrites.
     @Getter @Setter private Position prevPosForDungeon;
     @Getter @Setter private int prevSceneForDungeon;
+    @Getter @Setter private int prevSceneForBeyond;
+    @Getter @Setter private Position prevPosForBeyond;
+    @Getter @Setter private Position prevRotForBeyond;
     @Getter private Position rotation;
     @Getter private PlayerBirthday birthday;
     @Getter private PlayerCodex codex;
@@ -114,6 +129,7 @@ public class Player implements PlayerHook, FieldFetch {
     @Getter @Setter private int currentRealmId;
     @Getter @Setter private transient boolean isInEditMode;
     @Getter @Setter private int widgetId;
+    private Map<Integer, Integer> lunchBoxSlots = new HashMap<>();
     @Getter @Setter private int sceneId;
     @Getter @Setter private int regionId;
     @Getter private int mainCharacterId;
@@ -162,6 +178,8 @@ public class Player implements PlayerHook, FieldFetch {
     private List<emu.grasscutter.game.icecreature.IceCreatureRecord> iceCreatures;
     /** The look the Ice Creature build wheel uses per creature type, as the client last chose. */
     private Map<Integer, Integer> iceCreatureTypeGadgets;
+    /** The build wheel's auto-replace preference per creature type. */
+    private Map<Integer, Integer> iceCreatureAutoReplace;
     @Getter @Setter private Map<Integer, Set<Integer>> unlockedSceneAreas;
     /** Map area states a quest changed with QUEST_EXEC_CHANGE_MAP_AREA_STATE, by map area id. */
     private Map<Integer, Boolean> mapAreaStates;
@@ -254,7 +272,7 @@ public class Player implements PlayerHook, FieldFetch {
 
     @Getter private transient GameHome home;
 
-    @Setter private boolean moonCard;
+    @Setter private volatile boolean moonCard;
     @Getter @Setter private Date moonCardStartTime;
     @Getter @Setter private int moonCardDuration;
     @Getter @Setter private Set<Date> moonCardGetTimes;
@@ -579,6 +597,11 @@ public class Player implements PlayerHook, FieldFetch {
         this.updateProfile();
     }
 
+    public void setBeyondProfilePictureId(int picture) {
+        this.beyondProfilePictureId = picture;
+        this.save();
+    }
+
     public void setHeadImage(int picture) {
         this.headImage = picture;
         this.updateProfile();
@@ -794,7 +817,7 @@ public class Player implements PlayerHook, FieldFetch {
         this.setOrFetch(PlayerProperty.PROP_MAX_TPS_STAMINA,
             emu.grasscutter.game.tps.TpsAvatarSystem.BASE_STAMINA);
         this.setOrFetch(PlayerProperty.PROP_DIVE_MAX_STAMINA,
-                withQuesting ? 10000 : 0);
+                PlayerProperty.PROP_DIVE_MAX_STAMINA.getMax());
         this.setOrFetch(PlayerProperty.PROP_PLAYER_RESIN, 200);
         this.setOrFetch(PlayerProperty.PROP_PHLOGISTON_MAX_VALUE, 10000);
         // The active scene enables phlogiston when the player actually enters Natlan.
@@ -1022,6 +1045,14 @@ public class Player implements PlayerHook, FieldFetch {
         return this.getWorld() != null && this.getWorld().isMultiplayer();
     }
 
+    public synchronized Map<Integer, Integer> getLunchBoxSlots() {
+        return lunchBoxSlots == null ? Map.of() : Map.copyOf(lunchBoxSlots);
+    }
+
+    public synchronized void setLunchBoxSlots(Map<Integer, Integer> slots) {
+        this.lunchBoxSlots = new HashMap<>(slots);
+    }
+
     public boolean inMoonCard() {
         return moonCard;
     }
@@ -1031,54 +1062,65 @@ public class Player implements PlayerHook, FieldFetch {
     }
 
     public int getMoonCardRemainDays() {
-        Calendar remainCalendar = Calendar.getInstance();
-        remainCalendar.setTime(moonCardStartTime);
-        remainCalendar.add(Calendar.DATE, moonCardDuration);
-        Date theLastDay = remainCalendar.getTime();
-        Date now = DateHelper.onlyYearMonthDay(new Date());
-        return (int) ((theLastDay.getTime() - now.getTime()) / (24 * 60 * 60 * 1000));
+        return moonCardDaysRemaining(new Date());
+    }
+
+    private int moonCardDaysRemaining(Date now) {
+        if (!moonCard || moonCardStartTime == null || moonCardDuration <= 0) return 0;
+        var zone = ZoneId.systemDefault();
+        var start = moonCardStartTime.toInstant().atZone(zone).toLocalDate();
+        var today = now.toInstant().atZone(zone).toLocalDate();
+        return (int) Math.max(0, java.time.temporal.ChronoUnit.DAYS.between(today, start.plusDays(moonCardDuration)));
     }
 
     public boolean rechargeMoonCard() {
-        if (this.moonCardDuration > 150) return false;
-        inventory.addItem(new GameItem(203, 300));
-        if (!moonCard) {
-            moonCard = true;
+        var bag = this.getInventory();
+        synchronized (bag) {
             Date now = new Date();
-            moonCardStartTime = DateHelper.onlyYearMonthDay(now);
-            moonCardDuration = 30;
-        } else {
-            moonCardDuration += 30;
+            int remaining = moonCardDaysRemaining(now);
+            if (remaining > 150 || !bag.addItem(203, 300, ActionReason.BlessingRedeemReward)) {
+                return false;
+            }
+            if (remaining == 0) {
+                moonCard = true;
+                moonCardStartTime = DateHelper.onlyYearMonthDay(now);
+                moonCardDuration = 30;
+            } else {
+                addMoonCardDays(30);
+            }
+            this.save();
+            this.getTodayMoonCard(now);
+            return true;
         }
-        moonCardGetTimes.add(moonCardStartTime);
-        return true;
     }
 
     public void getTodayMoonCard() {
-        if (!moonCard) {
-            return;
-        }
-        Date now = DateHelper.onlyYearMonthDay(new Date());
-        if (moonCardGetTimes.contains(now)) {
-            return;
-        }
-        Date stopTime = new Date();
-        Calendar stopCalendar = Calendar.getInstance();
-        stopCalendar.setTime(stopTime);
-        stopCalendar.add(Calendar.DATE, moonCardDuration);
-        stopTime = stopCalendar.getTime();
-        if (now.after(stopTime)) {
-            moonCard = false;
-            return;
-        }
-        moonCardGetTimes.add(now);
-        addMoonCardDays(1);
-        GameItem item = new GameItem(201, 90);
-        getInventory().addItem(item, ActionReason.BlessingRedeemReward);
-        session.send(new PacketCardProductRewardNotify(getMoonCardRemainDays()));
+        getTodayMoonCard(new Date());
     }
 
-    public void addExpeditionInfo(long avatarGuid, int expId, int hourTime, int startTime) {
+    void getTodayMoonCard(Date now) {
+        var bag = this.getInventory();
+        synchronized (bag) {
+            if (!moonCard) return;
+            int remaining = moonCardDaysRemaining(now);
+            if (remaining == 0) {
+                moonCard = false;
+                this.save();
+                return;
+            }
+            Date today = DateHelper.onlyYearMonthDay(now);
+            if (moonCardGetTimes == null) moonCardGetTimes = new HashSet<>();
+            if (moonCardGetTimes.contains(today)
+                    || !bag.addItem(201, 90, ActionReason.BlessingRedeemReward)) {
+                return;
+            }
+            moonCardGetTimes.add(today);
+            this.save();
+            this.sendPacket(new PacketCardProductRewardNotify(remaining));
+        }
+    }
+
+    public synchronized void addExpeditionInfo(long avatarGuid, int expId, int hourTime, int startTime) {
         ExpeditionInfo exp = new ExpeditionInfo();
         exp.setExpId(expId);
         exp.setHourTime(hourTime);
@@ -1087,7 +1129,7 @@ public class Player implements PlayerHook, FieldFetch {
         expeditionInfo.put(avatarGuid, exp);
     }
 
-    public void removeExpeditionInfo(long avatarGuid) {
+    public synchronized void removeExpeditionInfo(long avatarGuid) {
         expeditionInfo.remove(avatarGuid);
     }
 
@@ -1294,6 +1336,7 @@ public class Player implements PlayerHook, FieldFetch {
             .setMpSettingType(this.getMpSetting())
             .setNameCardId(this.getNameCardId() == 0 || this.getNameCardId() == 210001 ? 210003 : this.getNameCardId())
             .setSignature(this.getSignature())
+            .setBeyondProfilePicture(emu.grasscutter.game.beyond.BeyondPlayerProfiles.picture(this))
             .setProfilePicture(ProfilePictureHelper.toProto(this.getHeadImage()).toBuilder().setProfileFrameId(this.getProfileFrameId()).build());
 
         if (this.getWorld() != null) {
@@ -1320,10 +1363,10 @@ public class Player implements PlayerHook, FieldFetch {
         if (this.isOnline()) {
             if (this.getShowAvatarList() != null) {
                 for (int avatarId : this.getShowAvatarList()) {
-                    socialShowAvatarInfoList.add(
-                        socialShowAvatarInfoList.size(),
-                        this.toSocialShowAvatarInfo(
-                            avatarId, getAvatars().getAvatarById(avatarId), showConstellation));
+                    var avatar = getAvatars().getAvatarById(avatarId);
+                    if (avatar != null) {
+                        socialShowAvatarInfoList.add(toSocialShowAvatarInfo(avatarId, avatar, showConstellation));
+                    }
                 }
             }
         } else {
@@ -1334,10 +1377,10 @@ public class Player implements PlayerHook, FieldFetch {
             avatars.loadFromDatabase();
             if (showAvatarList != null) {
                 for (int avatarId : showAvatarList) {
-                    socialShowAvatarInfoList.add(
-                        socialShowAvatarInfoList.size(),
-                        this.toSocialShowAvatarInfo(
-                            avatarId, avatars.getAvatarById(avatarId), showConstellation));
+                    var avatar = avatars.getAvatarById(avatarId);
+                    if (avatar != null) {
+                        socialShowAvatarInfoList.add(toSocialShowAvatarInfo(avatarId, avatar, showConstellation));
+                    }
                 }
             }
         }
@@ -1396,6 +1439,7 @@ public class Player implements PlayerHook, FieldFetch {
         if (showAvatarList != null) {
             for (int avatarId : showAvatarList) {
                 Avatar avatar = avatars.getAvatarById(avatarId);
+                if (avatar == null) continue;
                 if (shouldRecalc) {
                     avatar.recalcStats();
                 }
@@ -1523,19 +1567,11 @@ public class Player implements PlayerHook, FieldFetch {
 
         this.doDailyReset();
 
-        var timeNow = Utils.getCurrentSeconds();
-        var needNotify = false;
-        for (ExpeditionInfo e : expeditionInfo.values()) {
-            if (e.getState() == 1) {
-                if (timeNow - e.getStartTime() >= e.getHourTime() * 60 * 60) {
-                    e.setState(2);
-                    needNotify = true;
-                }
+        synchronized (this) {
+            if (ExpeditionHelper.refreshFinishedStates(this)) {
+                this.save();
+                this.sendPacket(new PacketAvatarExpeditionDataNotify(this.getExpeditionInfo()));
             }
-        }
-        if (needNotify) {
-            this.save();
-            this.sendPacket(new PacketAvatarExpeditionDataNotify(this.getExpeditionInfo()));
         }
 
         this.getForgingManager().sendPlayerForgingUpdate();
@@ -1616,6 +1652,13 @@ public class Player implements PlayerHook, FieldFetch {
             this.iceCreatureTypeGadgets = new HashMap<>();
         }
         return this.iceCreatureTypeGadgets;
+    }
+
+    public Map<Integer, Integer> getIceCreatureAutoReplace() {
+        if (this.iceCreatureAutoReplace == null) {
+            this.iceCreatureAutoReplace = new HashMap<>();
+        }
+        return this.iceCreatureAutoReplace;
     }
 
     public Map<Integer, Integer> getTpsAmmunition() {
@@ -1837,6 +1880,7 @@ public class Player implements PlayerHook, FieldFetch {
 
         getQuestManager().onLogin();
 
+        getStaminaManager().onPlayerLogin();
         session.send(new PacketPlayerDataNotify(this));
         session.send(new PacketStoreWeightLimitNotify());
         session.send(new PacketPlayerStoreNotify(this));
@@ -1844,10 +1888,15 @@ public class Player implements PlayerHook, FieldFetch {
         session.send(new PacketAvatarDataNotify(this));
         session.send(new PacketCraftingAvatarDataNotify());
         session.send(new PacketAvatarWeaponSkinDataNotify(this));
+        session.send(new PacketBeyondAvatarCostumeDataNotify(this));
+        session.send(new PacketBeyondInventoryDataNotify(this));
+        session.send(new PacketBeyondGachaBriefInfoNotify());
         // 登录时下发头像/头像框数据：否则重登后个人主页的头像框会显示成"?"，要重新应用一次才恢复。
         // (HandlerMiao21517 修复头像框时发的也是这一组：25989+6326+4162。)
         session.send(new PacketBeyondProfilePictureDataNotify(this));
-        session.send(new PacketBeyondPlayerDetailRsp(this));
+        session.send(new PacketBeyondHallTemplatesNotify());
+        session.send(new PacketBeyondHallUnlockNotify());
+        session.send(new PacketBeyondHandbookDataNotify());
         session.send(new PacketGetPlayerSocialDetailRsp(this.getSocialDetail(), 0));
 
         this.getProgressManager().onPlayerLogin();
@@ -2029,6 +2078,7 @@ public class Player implements PlayerHook, FieldFetch {
                 case PROP_CUR_SPRING_VOLUME -> getProperty(PlayerProperty.PROP_MAX_SPRING_VOLUME);
                 case PROP_CUR_PERSIST_STAMINA -> getProperty(PlayerProperty.PROP_MAX_STAMINA);
                 case PROP_CUR_PERSIST_TPS_STAMINA -> getProperty(PlayerProperty.PROP_MAX_TPS_STAMINA);
+                case PROP_DIVE_CUR_STAMINA -> getProperty(PlayerProperty.PROP_DIVE_MAX_STAMINA);
                 default -> 0;
             };
         } else {

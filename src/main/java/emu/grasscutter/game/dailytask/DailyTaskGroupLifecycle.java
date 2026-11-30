@@ -500,7 +500,7 @@ public final class DailyTaskGroupLifecycle {
         var state = scene.getDailyTaskGroups();
         if (state == null || state.manager != manager || !state.managed.contains(group))
             return true;
-        if (!owner(manager, scene)) return false;
+        if (!owner(manager, scene) || !manager.hasCurrentBoard()) return false;
         var plan = state.owned.get(group);
         var task = plan == null ? null : manager.getDailyTask(plan.task);
         if (plan == null
@@ -589,7 +589,7 @@ public final class DailyTaskGroupLifecycle {
     }
 
     public static boolean isActive(DailyTaskManager manager, Scene scene, int task) {
-        if (!owner(manager, scene)) return false;
+        if (!owner(manager, scene) || !manager.hasCurrentBoard()) return false;
         var state = scene.getDailyTaskGroups();
         if (state == null || state.manager != manager) return false;
         var current = manager.getDailyTask(task);

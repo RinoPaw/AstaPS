@@ -328,6 +328,11 @@ public class EntityGadget extends EntityBaseGadget {
         }
         if (!interactOk) return;
 
+        var data = this.getGadgetData();
+        if (data != null && "UI_Icon_Intee_Cooking".equals(data.getInteeIconName())) {
+            player.getCookingManager().recordStationInteraction(this.getId());
+        }
+
         try {
             if (emu.grasscutter.game.world.AndriusTrialStartHelper.tryStart(player, this, 0)) {
                 player.onGadgetInteracted(getGadgetId());

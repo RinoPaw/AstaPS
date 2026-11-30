@@ -1362,13 +1362,30 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
         player.getQuestManager().queueEvent(QuestCond.QUEST_COND_HISTORY_GOT_ANY_ITEM, id, newCount);
     }
 
+    public boolean setMapLayerUnlockState(Set<Integer> layerIds, boolean unlocked) {
+        if (layerIds == null || layerIds.isEmpty()
+                || layerIds.stream().anyMatch(
+                        id -> id == null || id <= 0 || !GameData.getMapLayerDataMap().containsKey(id))) {
+            return false;
+        }
+        synchronized (this.player) {
+            if (this.player.getPlayerProgress().setMapLayersUnlocked(layerIds, unlocked)) {
+                this.player.save();
+                this.player.sendPacket(new PacketPlayerWorldSceneInfoListNotify(this.player));
+            }
+        }
+        return true;
+    }
+
     /******************************************************************************************************************
      ******************************************************************************************************************
      * SCENETAGS
      ******************************************************************************************************************
      *****************************************************************************************************************/
     public void addSceneTag(int sceneId, int sceneTagId) {
-        player.getSceneTags().computeIfAbsent(sceneId, k -> new HashSet<>()).add(sceneTagId);
+        if (player.getSceneTags().computeIfAbsent(sceneId, k -> new HashSet<>()).add(sceneTagId)) {
+            player.save();
+        }
         player.sendPacket(new PacketPlayerWorldSceneInfoListNotify(player));
     }
 
@@ -1378,11 +1395,15 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
             // Can't delete something that doesn't exist
             return;
         }
-        player.getSceneTags().get(sceneId).remove(sceneTagId);
+        if (player.getSceneTags().get(sceneId).remove(sceneTagId)) {
+            player.save();
+        }
         player.sendPacket(new PacketPlayerWorldSceneInfoListNotify(player));
     }
 
     public boolean checkSceneTag(int sceneId, int sceneTagId) {
-        return player.getSceneTags().get(sceneId).contains(sceneTagId);
+        var scenes = player.getSceneTags();
+        var tags = scenes == null ? null : scenes.get(sceneId);
+        return tags != null && tags.contains(sceneTagId);
     }
 }

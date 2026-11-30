@@ -13,10 +13,11 @@ extends PacketHandler {
     @Override
     public void handle(GameSession session, byte[] header, byte[] payload) throws Exception {
         AvatarChangeTraceEffectReq._AvatarChangeTraceEffectReq req = AvatarChangeTraceEffectReq._AvatarChangeTraceEffectReq.parseFrom(payload);
-        boolean success = session.getPlayer().getAvatars().changeTraceEffect(req.getAvatarGuid(), req.getTraceEffectId());
-        if (success) {
-            session.getPlayer().sendPacket(new PacketAvatarChangeTraceEffectRsp(req.getAvatarGuid(), req.getTraceEffectId()));
-        }
+        boolean success = session.getPlayer().getAvatars()
+                .changeTraceEffect(req.getAvatarGuid(), req.getTraceEffectId());
+        session.getPlayer().sendPacket(success
+                ? new PacketAvatarChangeTraceEffectRsp(req.getAvatarGuid(), req.getTraceEffectId())
+                : new PacketAvatarChangeTraceEffectRsp());
     }
 }
 

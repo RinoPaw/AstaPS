@@ -86,6 +86,7 @@ final class TowerRewardClaimsTest {
         player = allocate(TestPlayer.class);
         player.inventory = allocate(RecordingInventory.class);
         player.inventory.grants = new ArrayList<>();
+        player.inventory.allowGrant = true;
         player.server = allocate(GameServer.class);
         player.tower = allocate(TestSystem.class);
         var towerField = GameServer.class.getDeclaredField("towerSystem");
@@ -132,6 +133,22 @@ final class TowerRewardClaimsTest {
         assertFalse(manager.claimFloorStarReward(1044));
         assertEquals(250, player.inventory.total());
         assertEquals(1, player.saves);
+    }
+
+    @Test
+    void inventoryRefusalLeavesEarnedTiersClaimable() {
+        record.setLevelStars(130, 3).setLevelStars(131, 3).setLevelStars(132, 3);
+        player.inventory.allowGrant = false;
+        assertFalse(manager.claimFloorStarReward(1044));
+        assertEquals(0, player.inventory.total());
+        assertEquals(0, record.getFloorStarRewardProgress());
+        assertEquals(0, player.saves);
+
+        player.inventory.allowGrant = true;
+        assertTrue(manager.claimFloorStarReward(1044));
+        assertEquals(250, player.inventory.total());
+        assertEquals(9, record.getFloorStarRewardProgress());
+        assertFalse(manager.claimFloorStarReward(1044));
     }
 
     @Test
@@ -253,6 +270,7 @@ final class TowerRewardClaimsTest {
     private static final class RecordingInventory extends Inventory {
         List<GameItem> grants;
         ActionReason reason;
+        boolean allowGrant;
 
         RecordingInventory() {
             super(null);
@@ -261,8 +279,14 @@ final class TowerRewardClaimsTest {
         @Override
         public InventoryAddResult addItems(Collection<GameItem> items, ActionReason reason) {
             this.reason = reason;
+            if (!allowGrant) {
+                return InventoryAddResult.rejected(items, InventoryAddResult.Status.CAPACITY_FULL);
+            }
             grants.addAll(items);
-            return null;
+            return new InventoryAddResult(items.stream()
+                    .map(item -> new InventoryAddResult.Entry(
+                            item.getItemId(), item.getCount(), item.getCount(), InventoryAddResult.Status.ADDED))
+                    .toList());
         }
 
         int total() {

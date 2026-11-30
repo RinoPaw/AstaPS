@@ -789,7 +789,7 @@ public final class DatabaseHelper {
     }
 
     public static void saveAvatar(Avatar avatar) {
-        DatabaseHelper.saveGameAsync(avatar);
+        if (!avatar.isTrialAvatar()) DatabaseHelper.saveGameAsync(avatar);
     }
 
     /**

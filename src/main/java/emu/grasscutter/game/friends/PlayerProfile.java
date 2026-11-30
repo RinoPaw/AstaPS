@@ -38,7 +38,10 @@ public class PlayerProfile {
     }
 
     @Nullable public Player getPlayer() {
-        var player = Grasscutter.getGameServer().getPlayerByUid(this.getUid(), true);
+        var server = Grasscutter.getGameServer();
+        if (server == null) return null;
+        var player = server.getPlayerByUid(this.getUid());
+        if (player == null || !player.isOnline()) return null;
         this.syncWithCharacter(player);
         return player;
     }

@@ -188,6 +188,11 @@ public class GachaBanner {
         return epitomizedPath || bannerType.equals(BannerType.WEAPON) || bannerType.equals(BannerType.CHRONICLE);
     }
 
+    public boolean isActiveAt(long time) {
+        return this.bannerType == BannerType.STANDARD
+                || this.beginTime <= time && time <= this.endTime;
+    }
+
     public boolean isWeaponFocusedPool() {
         return scheduleId == 5098
                 || "CHRONICLE_WEAPON".equalsIgnoreCase(pityGroup)
@@ -228,7 +233,7 @@ public class GachaBanner {
         for (int candidate : resolveEpitomizedPathItems()) {
             if (candidate == itemId) return true;
         }
-        return !hasEpitomized() || rateUpItems5.length == 0 || rateUpItems5[0] == itemId;
+        return !hasEpitomized();
     }
 
     private int[] resolveEpitomizedPathItems() {
@@ -278,6 +283,22 @@ public class GachaBanner {
 
     public int sanitizeWishItemId(int itemId) {
         return isValidEpitomizedWish(itemId) ? itemId : 0;
+    }
+
+    int reconcileEpitomizedPath(PlayerGachaBannerInfo info) {
+        if (!this.hasEpitomized()) return 0;
+        int selected = info.getWishItemId();
+        int available = this.sanitizeWishItemId(selected);
+        if (available == 0) {
+            // Linked Chronicle character/weapon pools can read a sibling's saved selection.
+            boolean otherCategory = this.isCharacterEpitomizedPool() && selected >= 10000
+                    || this.isWeaponEpitomizedPool() && selected > 0 && selected < 10000;
+            if (!otherCategory) {
+                info.setWishItemId(0);
+                info.setFailedChosenItemPulls(0);
+            }
+        }
+        return available;
     }
 
     public void ensureFallback4Pools() {
@@ -363,7 +384,6 @@ public class GachaBanner {
 
         // Grasscutter.getLogger().info("record = " + record);
         PlayerGachaBannerInfo gachaInfo = player.getGachaInfo().getBannerInfo(this);
-        int rawWishItemId = gachaInfo.getWishItemId();
         int linkedCharacterWish = GachaEpitomizedPrefabHelper.resolveChronicleCharacterWish(player);
         int linkedWeaponWish = GachaEpitomizedPrefabHelper.resolveChronicleWeaponWish(player);
         int wishItemId;
@@ -374,15 +394,7 @@ public class GachaBanner {
             wishItemId = linkedCharacterWish > 0 ? linkedCharacterWish : 0;
             if (wishItemId > 0) gachaInfo.setWishItemId(wishItemId);
         } else {
-            wishItemId = this.sanitizeWishItemId(rawWishItemId);
-            if (wishItemId != rawWishItemId) {
-                boolean typeMismatchOnly =
-                        this.isCharacterEpitomizedPool() && rawWishItemId > 10000
-                                || this.isWeaponEpitomizedPool()
-                                        && rawWishItemId > 0
-                                        && rawWishItemId < 10000;
-                if (!typeMismatchOnly) gachaInfo.setWishItemId(wishItemId);
-            }
+            wishItemId = this.reconcileEpitomizedPath(gachaInfo);
         }
         int leftGachaTimes =
                 switch (gachaTimesLimit) {
@@ -420,7 +432,7 @@ public class GachaBanner {
 
         if (hasEpitomized()) {
             info.setWishItemId(wishItemId)
-                    .setWishProgress(gachaInfo.getFailedChosenItemPulls())
+                    .setWishProgress(wishItemId > 0 ? gachaInfo.getFailedChosenItemPulls() : 0)
                     .setWishMaxProgress(this.getWishMaxProgress());
         }
 

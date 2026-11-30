@@ -2,7 +2,10 @@ package emu.grasscutter.game.managers.blossom;
 
 import static org.junit.jupiter.api.Assertions.*;
 import com.google.gson.Gson;
+import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.excels.BlossomCampData;
+import emu.grasscutter.data.excels.BlossomRefreshExcelConfigData;
+import emu.grasscutter.data.excels.CityData;
 import emu.grasscutter.game.managers.blossom.BlossomGraph.CityGraph;
 import java.util.List;
 import java.util.Set;
@@ -43,5 +46,25 @@ class BlossomGraphTest {
                 camp(100, 1, 10)), Set.of(1, 3));
         assertEquals(Set.of(100, 200), graph.initialCamps.stream()
                 .map(n -> n.campId).collect(java.util.stream.Collectors.toSet()));
+    }
+
+    @Test
+    void regionBlossomsFollowBothAuthoredRankAndAreaRequirements() {
+        var refresh = JSON.fromJson("""
+                {"cityId":83,"refreshCondVec":[
+                  {"type":"BLOSSOM_REFRESH_COND_PLAYER_LEVEL_EQUAL_GREATER","param":[18]},
+                  {"type":"BLOSSOM_REFRESH_COND_UNLOCK_ANY_AREA_IN_CITY","param":[83]}, {}, {}]}
+                """, BlossomRefreshExcelConfigData.class);
+        var city = new CityData();
+        city.setAreaIdVec(List.of(801, 802));
+        var previous = GameData.getCityDataMap().put(83, city);
+        try {
+            assertFalse(BlossomManager.refreshEligible(refresh, 17, Set.of(801)));
+            assertFalse(BlossomManager.refreshEligible(refresh, 18, Set.of(803)));
+            assertTrue(BlossomManager.refreshEligible(refresh, 18, Set.of(802)));
+        } finally {
+            if (previous == null) GameData.getCityDataMap().remove(83);
+            else GameData.getCityDataMap().put(83, previous);
+        }
     }
 }

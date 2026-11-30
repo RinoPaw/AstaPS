@@ -32,17 +32,10 @@ package emu.grasscutter.game.battlepass;
 
 import emu.grasscutter.Grasscutter;
 import emu.grasscutter.data.GameData;
-import emu.grasscutter.data.common.ItemParamData;
-import emu.grasscutter.data.common.ItemUseData;
 import emu.grasscutter.data.excels.BattlePassRewardData;
-import emu.grasscutter.data.excels.ItemData;
-import emu.grasscutter.data.excels.RewardData;
 import emu.grasscutter.game.battlepass.BattlePassManager;
 import emu.grasscutter.game.battlepass.BattlePassReward;
-import emu.grasscutter.game.inventory.GameItem;
-import emu.grasscutter.game.inventory.MaterialType;
 import emu.grasscutter.game.player.Player;
-import emu.grasscutter.game.props.ItemUseOp;
 import emu.grasscutter.net.packet.BasePacket;
 import emu.grasscutter.net.proto.BattlePassCycleOuterClass;
 import emu.grasscutter.net.proto.BattlePassProductOuterClass;
@@ -52,15 +45,12 @@ import emu.grasscutter.net.proto.BattlePassRewardTakeOptionOuterClass;
 import emu.grasscutter.net.proto.BattlePassScheduleOuterClass;
 import emu.grasscutter.net.proto.BattlePassUnlockStatusOuterClass;
 import emu.grasscutter.server.packet.send.PacketBattlePassCurScheduleUpdateNotify;
-import emu.grasscutter.server.packet.send.PacketBeyondBattlePassCurScheduleUpdateNotify;
-import emu.grasscutter.server.packet.send.PacketTakeBattlePassRewardRsp;
 import java.time.DayOfWeek;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
 import java.time.ZoneId;
 import java.time.temporal.TemporalAdjusters;
 import java.util.ArrayList;
-import java.util.Collection;
 import java.util.List;
 import java.util.concurrent.ConcurrentHashMap;
 
@@ -100,118 +90,34 @@ public final class BattlePassCompatHelper {
         return 100 + n;
     }
 
-    private static int scaledCount(int n, int n2) {
+    static int scaledCount(int n, int n2) {
         if (n2 <= 0) {
             return n2;
         }
         for (int n3 : BP_STACK_TRIPLE_ITEMS) {
             if (n3 != n) continue;
-            return n2 * 3;
+            return Math.multiplyExact(n2, 3);
         }
         return n2;
     }
 
-    public static boolean isRewardAllowed(BattlePassManager battlePassManager, int n, int n2) {
-        if (n2 > 0 && n > 0) {
-            for (int i = 1; i <= 4; ++i) {
-                BattlePassRewardData battlePassRewardData = (BattlePassRewardData)GameData.getBattlePassRewardDataMap().get(i * 100 + n);
-                if (battlePassRewardData == null) continue;
-                if (battlePassRewardData.getFreeRewardIdList() != null && battlePassRewardData.getFreeRewardIdList().contains(n2)) {
-                    return true;
+    static BattlePassUnlockStatusOuterClass.BattlePassUnlockStatus rewardStatus(
+            BattlePassManager manager, int level, int rewardId) {
+        if (level > 0 && level <= manager.getLevel() && rewardId > 0) {
+            // The compatibility packets accept the reward plans present in the 7.2 tables.
+            for (int plan = 1; plan <= 4; plan++) {
+                var data = GameData.getBattlePassRewardDataMap().get(plan * 100 + level);
+                if (data == null) continue;
+                if (data.getFreeRewardIdList() != null && data.getFreeRewardIdList().contains(rewardId)) {
+                    return BattlePassUnlockStatusOuterClass.BattlePassUnlockStatus.BattlePassUnlockStatus_BATTLE_PASS_UNLOCK_FREE;
                 }
-                if (!battlePassManager.isPaid() || battlePassRewardData.getPaidRewardIdList() == null || !battlePassRewardData.getPaidRewardIdList().contains(n2)) continue;
-                return true;
-            }
-            return GameData.getRewardDataMap().containsKey(n2);
-        }
-        return false;
-    }
-
-    public static void takeReward(BattlePassManager battlePassManager, List<BattlePassRewardTakeOptionOuterClass.BattlePassRewardTakeOption> list) {
-        if (battlePassManager != null && battlePassManager.getPlayer() != null && list != null) {
-            ArrayList<BattlePassRewardTakeOptionOuterClass.BattlePassRewardTakeOption> arrayList = new ArrayList<BattlePassRewardTakeOptionOuterClass.BattlePassRewardTakeOption>();
-            for (BattlePassRewardTakeOptionOuterClass.BattlePassRewardTakeOption object : list) {
-                if (object == null || object.getTag() == null) continue;
-                int battlePassRewardTakeOption = object.getTag().getRewardId();
-                int battlePassRewardTag = object.getTag().getLevel();
-                if (battlePassRewardTakeOption != 0 && battlePassRewardTag <= battlePassManager.getLevel()) {
-                    if (battlePassManager.getTakenRewards().containsKey(battlePassRewardTakeOption)) {
-                        Grasscutter.getLogger().info("BattlePass already taken uid={} rewardId={}", (Object)battlePassManager.getPlayer().getUid(), (Object)battlePassRewardTakeOption);
-                        continue;
-                    }
-                    if (!BattlePassCompatHelper.isRewardAllowed(battlePassManager, battlePassRewardTag, battlePassRewardTakeOption)) {
-                        Grasscutter.getLogger().info("Not in rewards list: {}", (Object)battlePassRewardTakeOption);
-                        continue;
-                    }
-                    arrayList.add(object);
-                    continue;
+                if (manager.isPaid() && data.getPaidRewardIdList() != null
+                        && data.getPaidRewardIdList().contains(rewardId)) {
+                    return BattlePassUnlockStatusOuterClass.BattlePassUnlockStatus.BattlePassUnlockStatus_BATTLE_PASS_UNLOCK_PAID;
                 }
-                Grasscutter.getLogger().info("BattlePass claim skip uid={} rewardId={} level={} playerLv={}", new Object[]{battlePassManager.getPlayer().getUid(), battlePassRewardTakeOption, battlePassRewardTag, battlePassManager.getLevel()});
-            }
-            if (arrayList.isEmpty()) {
-                Grasscutter.getLogger().info("BattlePass claim empty uid={} requested={}", (Object)battlePassManager.getPlayer().getUid(), (Object)list.size());
-            }
-            Object object = null;
-            if (!arrayList.isEmpty()) {
-                object = new ArrayList();
-                for (BattlePassRewardTakeOptionOuterClass.BattlePassRewardTakeOption battlePassRewardTakeOption : arrayList) {
-                    BattlePassRewardTagOuterClass.BattlePassRewardTag battlePassRewardTag = battlePassRewardTakeOption.getTag();
-                    int n = battlePassRewardTakeOption.getOptionIdx();
-                    RewardData rewardData = (RewardData)GameData.getRewardDataMap().get(battlePassRewardTag.getRewardId());
-                    if (rewardData == null) continue;
-                    for (ItemParamData itemParamData : rewardData.getRewardItemList()) {
-                        ItemData itemData;
-                        if (itemParamData == null || itemParamData.getItemId() <= 0 || (itemData = (ItemData)GameData.getItemDataMap().get(itemParamData.getItemId())) == null) continue;
-                        if (itemData.getMaterialType() == MaterialType.MATERIAL_SELECTABLE_CHEST) {
-                            BattlePassCompatHelper.takeRewardsFromSelectChest(itemData, n, itemParamData, (List<GameItem>)object);
-                            continue;
-                        }
-                        int n2 = BattlePassCompatHelper.scaledCount(itemParamData.getItemId(), itemParamData.getItemCount());
-                        ((ArrayList)object).add(new GameItem(itemData, n2));
-                    }
-                    BattlePassReward battlePassReward = new BattlePassReward(battlePassRewardTag.getLevel(), battlePassRewardTag.getRewardId(), battlePassRewardTag.getUnlockStatus() == BattlePassUnlockStatusOuterClass.BattlePassUnlockStatus.BattlePassUnlockStatus_BATTLE_PASS_UNLOCK_PAID);
-                    battlePassManager.getTakenRewards().put(battlePassReward.getRewardId(), battlePassReward);
-                }
-                battlePassManager.save();
-                battlePassManager.getPlayer().getInventory().addItems((Collection)object);
-                battlePassManager.getPlayer().sendPacket((BasePacket)new PacketBattlePassCurScheduleUpdateNotify(battlePassManager.getPlayer()));
-                Grasscutter.getLogger().info("BattlePass claim ok uid={} granted={} items={}", new Object[]{battlePassManager.getPlayer().getUid(), arrayList.size(), ((ArrayList)object).size()});
-            }
-            battlePassManager.getPlayer().sendPacket((BasePacket)new PacketTakeBattlePassRewardRsp(list, (List)object));
-        }
-        Object var14_16 = null;
-        try {
-            if (battlePassManager != null && battlePassManager.getPlayer() != null) {
-                battlePassManager.getPlayer().sendPacket((BasePacket)new PacketBeyondBattlePassCurScheduleUpdateNotify(battlePassManager.getPlayer()));
             }
         }
-        catch (Throwable throwable) {}
-    }
-
-    private static void takeRewardsFromSelectChest(ItemData itemData, int n, ItemParamData itemParamData, List<GameItem> list) {
-        String[] stringArray;
-        ItemUseData itemUseData;
-        if (itemData.getItemUse() != null && itemData.getItemUse().size() >= 1 && (itemUseData = (ItemUseData)itemData.getItemUse().get(0)).getUseParam() != null && itemUseData.getUseParam().length >= 1 && (stringArray = itemUseData.getUseParam()[0].split(",")).length >= n && n >= 1) {
-            int n2 = Integer.parseInt(stringArray[n - 1].trim());
-            if (itemUseData.getUseOp() == ItemUseOp.ITEM_USE_ADD_SELECT_ITEM) {
-                ItemData itemData2 = (ItemData)GameData.getItemDataMap().get(n2);
-                if (itemData2 != null) {
-                    list.add(new GameItem(itemData2, BattlePassCompatHelper.scaledCount(n2, itemParamData.getItemCount())));
-                }
-            } else if (itemUseData.getUseOp() == ItemUseOp.ITEM_USE_GRANT_SELECT_REWARD) {
-                RewardData rewardData = (RewardData)GameData.getRewardDataMap().get(n2);
-                if (rewardData == null) {
-                    return;
-                }
-                for (ItemParamData itemParamData2 : rewardData.getRewardItemList()) {
-                    ItemData itemData3;
-                    if (itemParamData2 == null || itemParamData2.getItemId() <= 0 || (itemData3 = (ItemData)GameData.getItemDataMap().get(itemParamData2.getItemId())) == null) continue;
-                    list.add(new GameItem(itemData3, BattlePassCompatHelper.scaledCount(itemParamData2.getItemId(), itemParamData2.getItemCount())));
-                }
-            } else {
-                Grasscutter.getLogger().error("Invalid chest type for BP reward.");
-            }
-        }
+        return BattlePassUnlockStatusOuterClass.BattlePassUnlockStatus.BattlePassUnlockStatus_BATTLE_PASS_UNLOCK_INVALID;
     }
 
     public static void clearSession(int n) {

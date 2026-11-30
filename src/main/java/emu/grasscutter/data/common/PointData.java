@@ -86,6 +86,15 @@ public final class PointData {
         return $type;
     }
 
+    /** Slip-revive points use a zero placeholder in tranPos and put the real checkpoint in pos. */
+    public Position getTeleportDestination() {
+        if (tranPos == null || (pos != null && "DungeonSlipRevivePoint".equals($type)
+                && tranPos.getX() == 0 && tranPos.getY() == 0 && tranPos.getZ() == 0)) {
+            return pos;
+        }
+        return tranPos;
+    }
+
     public void updateDailyDungeon() {
         if (this.dungeonRandomList == null || this.dungeonRandomList.length == 0) {
             return;

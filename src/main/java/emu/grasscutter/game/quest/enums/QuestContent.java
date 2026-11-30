@@ -19,7 +19,7 @@ public enum QuestContent implements QuestTrigger {
     QUEST_CONTENT_ENTER_MY_WORLD(10),
     QUEST_CONTENT_FINISH_DUNGEON(11),
     QUEST_CONTENT_DESTROY_GADGET(12),
-    QUEST_CONTENT_OBTAIN_MATERIAL_WITH_SUBTYPE(13), // missing, finish
+    QUEST_CONTENT_OBTAIN_MATERIAL_WITH_SUBTYPE(13),
     QUEST_CONTENT_NICK_NAME(14), // missing, currently unused
     QUEST_CONTENT_WORKTOP_SELECT(15), // currently unused
     QUEST_CONTENT_SEAL_BATTLE_RESULT(16), // missing, currently unused
@@ -48,7 +48,7 @@ public enum QuestContent implements QuestTrigger {
     QUEST_CONTENT_QUEST_VAR_EQUAL(119),
     QUEST_CONTENT_QUEST_VAR_GREATER(120),
     QUEST_CONTENT_QUEST_VAR_LESS(121),
-    QUEST_CONTENT_OBTAIN_VARIOUS_ITEM(122), // missing, finish
+    QUEST_CONTENT_OBTAIN_VARIOUS_ITEM(122),
     QUEST_CONTENT_FINISH_TOWER_LEVEL(123), // missing, currently unused
     QUEST_CONTENT_BARGAIN_SUCC(124),
     QUEST_CONTENT_BARGAIN_FAIL(125),
@@ -93,6 +93,13 @@ public enum QuestContent implements QuestTrigger {
     QUEST_CONTENT_PRESENT_AT_SPECIFIC_SCENE(177),
     QUEST_CONTENT_LEAVE_VEHICLE(182),
     QUEST_CONTENT_PARENT_QUEST_STATE_EQUAL(186),
+    // Name-based resource conditions use distinct internal handler keys.
+    QUEST_CONTENT_SPECIFIC_WIDGET_ATTACHED(-1),
+    QUEST_CONTENT_LEAVE_SCENE_RANGE_AND_ROOM(-5),
+    // The resource names identify these events. Negative values are handler keys only.
+    QUEST_CONTENT_ENTER_FEATURE_TAG_VEHICLE(-2),
+    QUEST_CONTENT_LEAVE_FEATURE_TAG_VEHICLE(-3),
+    QUEST_CONTENT_FINISH_ANY_FOOD_COOK(-4),
     QUEST_CONTENT_UNKNOWN(9999);
 
     private final int value;
@@ -112,7 +119,7 @@ public enum QuestContent implements QuestTrigger {
         Stream.of(values())
                 .forEach(
                         e -> {
-                            contentMap.put(e.getValue(), e);
+                            if (e.getValue() >= 0) contentMap.put(e.getValue(), e);
                             contentStringMap.put(e.name(), e);
                         });
     }

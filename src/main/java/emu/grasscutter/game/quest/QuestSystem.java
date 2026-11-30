@@ -7,6 +7,7 @@ import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.quest.conditions.BaseCondition;
 import emu.grasscutter.game.quest.content.BaseContent;
 import emu.grasscutter.game.quest.enums.QuestExec;
+import emu.grasscutter.game.quest.exec.ExecNotifyGroupLua;
 import emu.grasscutter.game.quest.handlers.QuestExecHandler;
 import emu.grasscutter.server.game.*;
 
@@ -56,9 +57,9 @@ public final class QuestSystem extends BaseGameSystem {
                 QuestValueContent opcode = handlerClass.getAnnotation(QuestValueContent.class);
                 value = opcode.value().getValue();
                 var handler = handlerClass.getDeclaredConstructor().newInstance();
-                if (value > 0) map.put(value, handler);
+                if (value != 0) map.put(value, handler);
                 for (var alias : opcode.aliases()) {
-                    if (alias.getValue() > 0) map.put(alias.getValue(), handler);
+                    if (alias.getValue() != 0) map.put(alias.getValue(), handler);
                 }
                 return;
             } else if (handlerClass.isAnnotationPresent(QuestValueCond.class)) {
@@ -131,8 +132,12 @@ public final class QuestSystem extends BaseGameSystem {
             return;
         }
 
+        var actionState = quest.getState();
         Runnable execute = () -> {
-            if (!handler.execute(quest, execParam, params)) {
+            boolean executed = handler instanceof ExecNotifyGroupLua notify
+                    ? notify.executeForState(quest, actionState, params)
+                    : handler.execute(quest, execParam, params);
+            if (!executed) {
                 Grasscutter.getLogger()
                         .debug("Execute trigger failed for {} at {}.", type, quest.getQuestData());
             }

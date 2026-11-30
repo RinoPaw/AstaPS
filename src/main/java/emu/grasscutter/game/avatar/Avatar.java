@@ -97,6 +97,8 @@ public class Avatar {
 
     @Getter @Setter private int flyCloak;
     @Getter @Setter private int costume;
+    /** Saved Beyond outfit protobuf; kept separate from Teyvat's costume ID. */
+    @Getter @Setter private byte[] beyondCostumeSet;
     @Getter @Setter private int weaponSkinId;
     @Getter private int bornTime;
 
@@ -488,9 +490,13 @@ public class Avatar {
     public boolean equipItem(GameItem item, boolean shouldRecalc) {
         // Sanity check equip type
         EquipType itemEquipType = item.getItemData().getEquipType();
-        if (itemEquipType == EquipType.EQUIP_NONE) {
+        if (itemEquipType == null || itemEquipType == EquipType.EQUIP_NONE) {
             return false;
         }
+        if (itemEquipType == EquipType.EQUIP_WEAPON && !acceptsWeaponType(item.getItemData())) {
+            return false;
+        }
+        if (getEquipBySlot(itemEquipType) == item) return true;
 
         // Check if other avatars have this item equipped
         Avatar otherAvatar = getPlayer().getAvatars().getAvatarById(item.getEquipCharacter());
@@ -504,7 +510,10 @@ public class Avatar {
             // Swap with other avatar
             if (getEquips().containsKey(itemEquipType.getValue())) {
                 GameItem toSwap = this.getEquipBySlot(itemEquipType);
-                otherAvatar.equipItem(toSwap, false);
+                if (!otherAvatar.equipItem(toSwap, false)) {
+                    // Legacy equipment can hold a weapon the previous owner cannot equip.
+                    unequipItem(itemEquipType);
+                }
             }
             // Recalc
             otherAvatar.recalcStats();
@@ -541,6 +550,14 @@ public class Avatar {
         }
 
         return true;
+    }
+
+    private boolean acceptsWeaponType(ItemData item) {
+        WeaponType avatarWeaponType = avatarData == null ? null : avatarData.getWeaponType();
+        WeaponType itemWeaponType = item.getWeaponType();
+        return avatarWeaponType == null || avatarWeaponType == WeaponType.WEAPON_NONE
+                || itemWeaponType == null || itemWeaponType == WeaponType.WEAPON_NONE
+                || avatarWeaponType == itemWeaponType;
     }
 
     public boolean unequipItem(EquipType slot) {
@@ -1129,12 +1146,15 @@ public class Avatar {
     }
 
     public boolean upgradeSkill(int skillId) {
+        if (this.skillDepot == null
+                || this.skillDepot.getSkillsAndEnergySkill().noneMatch(id -> id == skillId)
+                || !this.skillLevelMap.containsKey(skillId)) return false;
         AvatarSkillData skillData = GameData.getAvatarSkillDataMap().get(skillId);
         if (skillData == null) return false;
 
         // Get data for next skill level
-        int newLevel = this.skillLevelMap.getOrDefault(skillId, 0) + 1;
-        if (newLevel > 10) return false;
+        int newLevel = this.skillLevelMap.get(skillId) + 1;
+        if (newLevel > 10 || !canSetSkillLevel(skillId, newLevel)) return false;
 
         // Proud skill data
         int proudSkillId = (skillData.getProudSkillGroupId() * 100) + newLevel;
@@ -1148,14 +1168,17 @@ public class Avatar {
         if (!this.getPlayer().getInventory().payItems(proudSkill.getTotalCostItems())) return false;
 
         // Upgrade skill
-        this.setSkillLevel(skillId, newLevel);
-        return true;
+        return this.setSkillLevel(skillId, newLevel);
+    }
+
+    private static boolean canSetSkillLevel(int skillId, int level) {
+        if (level < 0 || level > 15) return false;
+        var validLevels = GameData.getAvatarSkillLevels(skillId);
+        return validLevels == null || validLevels.contains(level);
     }
 
     public boolean setSkillLevel(int skillId, int level) {
-        if (level < 0 || level > 15) return false;
-        var validLevels = GameData.getAvatarSkillLevels(skillId);
-        if (validLevels != null && !validLevels.contains(level)) return false;
+        if (!canSetSkillLevel(skillId, level)) return false;
         int oldLevel =
                 this.skillLevelMap.getOrDefault(
                         skillId, 0); // just taking the return value of put would have null concerns
@@ -1177,7 +1200,8 @@ public class Avatar {
 
     public boolean unlockConstellation(boolean skipPayment) {
         int currentTalentLevel = this.getCoreProudSkillLevel();
-        if (currentTalentLevel < 0) return false;
+        if (this.skillDepot == null || currentTalentLevel < 0
+                || currentTalentLevel >= this.skillDepot.getTalents().size()) return false;
         int talentId = this.skillDepot.getTalents().get(currentTalentLevel);
         return this.unlockConstellation(talentId, skipPayment);
     }
@@ -1191,6 +1215,12 @@ public class Avatar {
     }
 
     private boolean unlockConstellation(int talentId, boolean skipPayment, boolean finalizeChange) {
+        int currentTalentLevel = this.getCoreProudSkillLevel();
+        if (this.skillDepot == null || currentTalentLevel < 0
+                || currentTalentLevel >= this.skillDepot.getTalents().size()
+                || this.skillDepot.getTalents().get(currentTalentLevel) != talentId
+                || this.talentIdList.contains(talentId)) return false;
+
         // Get talent
         AvatarTalentData talentData = GameData.getAvatarTalentDataMap().get(talentId);
         if (talentData == null) return false;
@@ -1281,6 +1311,11 @@ public class Avatar {
 
     public void save() {
         DatabaseHelper.saveAvatar(this);
+    }
+
+    public boolean isTrialAvatar() {
+        // The type exists only in memory. The retired trial rows already on disk still carry an ID.
+        return this.avatarType == Type.TRIAL.getNumber() || this.trialAvatarId > 0;
     }
 
     /**
@@ -1383,6 +1418,9 @@ public class Avatar {
                         .setCostumeId(this.getCostume())
                         .setTraceEffectId(this.getTraceEffect())
                         .setWeaponSkinId(this.getWeaponSkinId());
+
+        var beyondOutfit = emu.grasscutter.game.beyond.BeyondAvatarSystem.outfit(this);
+        if (beyondOutfit != null) avatarInfo.setAvatarCostumeSet(beyondOutfit);
 
         this.getSkillExtraChargeMap()
                 .forEach(

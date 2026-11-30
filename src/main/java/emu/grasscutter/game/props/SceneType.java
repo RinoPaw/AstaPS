@@ -1,6 +1,9 @@
 package emu.grasscutter.game.props;
 
+import com.google.gson.annotations.SerializedName;
+
 import it.unimi.dsi.fastutil.ints.*;
+
 import java.util.*;
 import java.util.stream.Stream;
 
@@ -8,6 +11,11 @@ public enum SceneType {
     SCENE_NONE(0),
     SCENE_WORLD(1),
     SCENE_DUNGEON(2),
+    // Use the server's room lifecycle for hall resources. This is an internal alias,
+    // not the client's numeric Hall scene type; entry uses EnterType_ENTER_HALL.
+    @SerializedName(
+            value = "SCENE_ROOM",
+            alternate = {"SCENE_HALL_WORLD"})
     SCENE_ROOM(3),
     SCENE_HOME_WORLD(4),
     SCENE_HOME_ROOM(5),
@@ -23,6 +31,7 @@ public enum SceneType {
                             map.put(e.getValue(), e);
                             stringMap.put(e.name(), e);
                         });
+        stringMap.put("SCENE_HALL_WORLD", SCENE_ROOM);
     }
 
     private final int value;

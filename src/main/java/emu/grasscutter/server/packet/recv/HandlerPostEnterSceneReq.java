@@ -39,16 +39,17 @@ public class HandlerPostEnterSceneReq extends PacketHandler {
         switch (scene.getSceneType()) {
             case SCENE_ROOM ->
                     questManager.queueEvent(QuestContent.QUEST_CONTENT_ENTER_ROOM, scene.getId(), 0);
-            case SCENE_WORLD ->
-                    questManager.queueEvent(QuestContent.QUEST_CONTENT_ENTER_MY_WORLD, scene.getId());
+            case SCENE_WORLD -> queueOwnOverworldEntryQuestEvent(player, scene);
             case SCENE_HOME_WORLD -> queueHomeEntryQuestEvent(player, scene);
             case SCENE_DUNGEON -> {
                 var dungeonManager = scene.getDungeonManager();
-                if (dungeonManager != null) dungeonManager.startDungeon();
+                if (dungeonManager != null) dungeonManager.onPlayerLoaded(player);
             }
         }
         queueOwnWorldSceneEntryQuestEvent(player, scene);
-        questManager.queueEvent(QuestContent.QUEST_CONTENT_LEAVE_SCENE, scene.getPrevScene());
+        if (player.getSceneLoadState() == SceneLoadState.LOADED) {
+            questManager.onSceneReady(scene.getId());
+        }
         questManager.queueEvent(QuestContent.QUEST_CONTENT_PRESENT_AT_SPECIFIC_SCENE, scene.getId());
 
         if (!freshPlayerBootstrap) session.send(new PacketPostEnterSceneRsp(player));
@@ -71,6 +72,12 @@ public class HandlerPostEnterSceneReq extends PacketHandler {
             case SCENE_WORLD, SCENE_ROOM, SCENE_DUNGEON ->
                     player.getQuestManager()
                             .queueEvent(QuestContent.QUEST_CONTENT_ENTER_MY_WORLD_SCENE, scene.getId());
+        }
+    }
+
+    static void queueOwnOverworldEntryQuestEvent(Player player, Scene scene) {
+        if (player.getSceneLoadState() == SceneLoadState.LOADED && scene.getWorld().getHost() == player) {
+            player.getQuestManager().queueEvent(QuestContent.QUEST_CONTENT_ENTER_MY_WORLD, scene.getId());
         }
     }
 

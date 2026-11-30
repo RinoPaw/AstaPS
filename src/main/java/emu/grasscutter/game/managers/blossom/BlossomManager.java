@@ -148,7 +148,7 @@ public class BlossomManager {
                     var type = Blossom.Type.fromRefresh(refresh.getRefreshType());
                     var city = GameData.getCityDataMap().get(refresh.getCityId());
                     return type != null && refresh.getRefreshCount() > 0
-                            && BlossomManager.refreshEligible(refresh, rank)
+                            && refreshEligible(refresh, rank, unlockedAreas)
                             && city != null && city.getSceneId() == scene.getId();
                 })
                 .sorted(Comparator.comparingInt(BlossomRefreshExcelConfigData::getCityId)
@@ -511,7 +511,7 @@ public class BlossomManager {
                 var kind = Blossom.Type.fromRefresh(refresh.getRefreshType());
                 var city = GameData.getCityDataMap().get(refresh.getCityId());
                 if (kind == null || city == null || city.getSceneId() != scene.getId()
-                        || !refreshEligible(refresh, rank)) continue;
+                        || !refreshEligible(refresh, rank, unlocked)) continue;
                 var starts = graphFor(refresh.getCityId()).initialCamps;
                 var gadgets = starts.stream().map(node -> resolveCampGadget(node.campId, kind))
                         .filter(Objects::nonNull).toList();
@@ -531,14 +531,31 @@ public class BlossomManager {
         return activeSetRevision;
     }
 
-    /** Temporary adventure-rank gates for Mondstadt and Liyue. */
-    static boolean refreshEligible(BlossomRefreshExcelConfigData refresh, int adventureRank) {
-        return switch (refresh.getCityId()) {
-            case 1 -> adventureRank >= (Blossom.Type.fromRefresh(refresh.getRefreshType())
-                    == Blossom.Type.WEALTH ? 12 : 8);
-            case 2 -> adventureRank >= 18;
-            default -> true;
-        };
+    /** Apply the native refresh conditions to both camp selection and map visibility. */
+    static boolean refreshEligible(
+            BlossomRefreshExcelConfigData refresh, int adventureRank, Collection<Integer> unlockedAreas) {
+        var conditions = refresh.getRefreshCondVec();
+        if (conditions == null) return true;
+        for (var condition : conditions) {
+            if (condition == null || condition.getType() == null || condition.getType().isBlank()) {
+                continue; // The authored condition vectors are padded with empty entries.
+            }
+            var params = condition.getParam();
+            if (params == null || params.isEmpty() || params.getFirst() == null) return false;
+            int parameter = params.getFirst();
+            switch (condition.getType()) {
+                case "BLOSSOM_REFRESH_COND_PLAYER_LEVEL_EQUAL_GREATER" -> {
+                    if (adventureRank < parameter) return false;
+                }
+                case "BLOSSOM_REFRESH_COND_UNLOCK_ANY_AREA_IN_CITY" -> {
+                    var city = GameData.getCityDataMap().get(parameter);
+                    if (city == null || city.getAreaIdVec() == null
+                            || Collections.disjoint(city.getAreaIdVec(), unlockedAreas)) return false;
+                }
+                default -> { return false; }
+            }
+        }
+        return true;
     }
 
     public BlossomManager(Scene scene) {
@@ -687,7 +704,8 @@ public class BlossomManager {
             int campId = spawn.campId;
             var refresh = GameData.getBlossomRefreshExcelConfigDataMap().get(refreshId);
             if (type == null || refresh == null
-                    || !refreshEligible(refresh, player.getLevel()))
+                    || !refreshEligible(refresh, player.getLevel(),
+                            player.getUnlockedSceneAreas(scene.getId())))
                 continue;
             int previewReward = getPreviewReward(refresh, worldLevel);
             blossoms.add(BlossomBriefInfoOuterClass.BlossomBriefInfo.newBuilder()

@@ -56,6 +56,7 @@ public final class TeamManager extends BasePlayerDataManager {
     @Transient private List<TeamInfo> temporaryTeam;
     @Transient @Getter @Setter private boolean usingTrialTeam;
     @Transient @Getter @Setter private TeamInfo trialAvatarTeam;
+    @Transient private boolean useOwnedAvatarsInTrial;
 
     @Transient @Getter @Setter private Map<Integer, Avatar> trialAvatars;
 
@@ -192,6 +193,10 @@ public final class TeamManager extends BasePlayerDataManager {
     }
 
     public TeamInfo getCurrentTeamInfo() {
+        return this.usingTrialTeam ? this.trialAvatarTeam : this.getNonTrialTeamInfo();
+    }
+
+    private TeamInfo getNonTrialTeamInfo() {
         if (useTemporarilyTeamIndex >= 0 && useTemporarilyTeamIndex < temporaryTeam.size()) {
             return temporaryTeam.get(useTemporarilyTeamIndex);
         }
@@ -201,14 +206,7 @@ public final class TeamManager extends BasePlayerDataManager {
         return this.getTeams().get(this.currentTeamIndex);
     }
 
-    /**
-     * Drops avatar ids the player does not own from every saved team. A trial avatar is added to
-     * the current team while it is in use (see {@link #addAvatarToTrialTeam}); one left behind, by
-     * leaving through a path that did not remove it or by logging out mid-dungeon, gets saved, and
-     * the next team rebuild has no avatar for it.
-     *
-     * @return whether anything was removed.
-     */
+    /** Repairs saved teams whose avatar IDs no longer resolve to owned characters. */
     public boolean removeUnownedAvatarsFromTeams() {
         var avatars = this.getPlayer().getAvatars();
         boolean changed = false;
@@ -482,7 +480,7 @@ public final class TeamManager extends BasePlayerDataManager {
                     EntityCreationEvent.call(
                         EntityAvatar.class,
                         new Class<?>[] {Scene.class, Avatar.class},
-                        new Object[] {player.getScene(), player.getAvatars().getAvatarById(avatarId)});
+                        new Object[] {player.getScene(), this.getPartyAvatar(avatarId)});
             }
 
             // An id with no owned avatar behind it (a trial avatar's) gives no entity.
@@ -597,11 +595,14 @@ public final class TeamManager extends BasePlayerDataManager {
         }
     }
 
-    public void setupMpTeam(List<Long> list) {
+    public synchronized void setupMpTeam(List<Long> list) {
 
-        if (list.size() == 0
-            || list.size() > this.getMaxTeamSize()
-            || !this.getPlayer().isInMultiplayer()) {
+        if (!this.getPlayer().isInMultiplayer()) {
+            this.getPlayer().sendPacket(new PacketChangeMpTeamAvatarRsp(Retcode.RET_MP_NOT_IN_MP_MODE));
+            return;
+        }
+        if (list.isEmpty() || list.size() > this.getMaxTeamSize()) {
+            this.getPlayer().sendPacket(new PacketChangeMpTeamAvatarRsp(Retcode.RET_TEAM_COST_EXCEED_LIMIT));
             return;
         }
 
@@ -611,33 +612,40 @@ public final class TeamManager extends BasePlayerDataManager {
         for (Long aLong : list) {
             Avatar avatar = this.getPlayer().getAvatars().getAvatarByGuid(aLong);
             if (avatar == null || newTeam.contains(avatar)) {
-
+                this.getPlayer().sendPacket(new PacketChangeMpTeamAvatarRsp(Retcode.RET_AVATAR_ID_ERROR));
                 return;
             }
             newTeam.add(avatar);
         }
 
+        var previousRoster = List.copyOf(teamInfo.getAvatars());
         teamInfo.getAvatars().clear();
-        this.addAvatarsToTeam(teamInfo, newTeam);
+        if (!this.addAvatarsToTeam(teamInfo, newTeam)) {
+            teamInfo.getAvatars().addAll(previousRoster);
+            this.getPlayer().sendPacket(new PacketChangeMpTeamAvatarRsp(Retcode.RET_TEAM_COST_EXCEED_LIMIT));
+        }
     }
 
     public void setupTrialAvatars(boolean save) {
-        // Repeated quest grants must not replace the original roster with one containing trials.
-        if (!this.isUsingTrialTeam()) {
-            this.setPreviousIndex(this.getCurrentCharacterIndex());
-            this.getTrialAvatarTeam().copyFrom(this.getCurrentTeamInfo());
-            // Old trial cleanup could persist an owned fifth avatar in a normal four-slot team.
-            this.getCurrentTeamInfo().copyFrom(this.getTrialAvatarTeam());
-            var originalIds = new HashSet<>(this.getTrialAvatarTeam().getAvatars());
-            this.getActiveTeam().removeIf(entity -> {
-                if (originalIds.contains(entity.getAvatar().getAvatarId())) return false;
-                if (this.getPlayer().getScene() != null)
-                    this.getPlayer().getScene().removeEntity(
-                        entity, VisionTypeOuterClass.VisionType.VisionType_VISION_REMOVE);
-                return true;
-            });
+        if (this.usingTrialTeam) return;
+        this.setPreviousIndex(this.getCurrentCharacterIndex());
+        this.useOwnedAvatarsInTrial = save;
+        if (save) {
+            var regularTeam = this.getNonTrialTeamInfo();
+            this.trialAvatarTeam.copyFrom(regularTeam);
+            if (regularTeam == this.getCurrentSinglePlayerTeamInfo()
+                    && regularTeam.size() > this.trialAvatarTeam.size()) {
+                regularTeam.copyFrom(this.trialAvatarTeam);
+            }
         }
-        if (!save) this.getActiveTeam().clear();
+        var originalIds = new HashSet<>(this.trialAvatarTeam.getAvatars());
+        var scene = this.getPlayer().getScene();
+        this.getActiveTeam().removeIf(entity -> {
+            if (originalIds.contains(entity.getAvatar().getAvatarId())) return false;
+            if (scene != null) scene.removeEntity(
+                    entity, VisionTypeOuterClass.VisionType.VisionType_VISION_REMOVE);
+            return true;
+        });
         this.usingTrialTeam = true;
     }
 
@@ -668,7 +676,10 @@ public final class TeamManager extends BasePlayerDataManager {
                     new Object[] {player.getScene(), trialAvatar});
         if (trialEntity != null) this.getActiveTeam().add(trialEntity);
         this.getCurrentTeamInfo().addAvatar(trialAvatar);
-        this.getTrialAvatars().put(trialAvatar.getAvatarId(), trialAvatar);
+        var old = this.getTrialAvatars().put(trialAvatar.getAvatarId(), trialAvatar);
+        if (old != null) {
+            this.getPlayer().sendPacket(new PacketAvatarDelNotify(List.of(old.getGuid())));
+        }
     }
 
     public long getTrialAvatarGuid(int trialAvatarId) {
@@ -677,6 +688,11 @@ public final class TeamManager extends BasePlayerDataManager {
             .map(Avatar::getGuid)
             .findFirst()
             .orElse(0L);
+    }
+
+    public Avatar getPartyAvatar(int avatarId) {
+        var trial = this.usingTrialTeam ? this.trialAvatars.get(avatarId) : null;
+        return trial != null ? trial : this.getPlayer().getAvatars().getAvatarById(avatarId);
     }
 
     public void unsetTrialAvatarTeam() {
@@ -708,13 +724,10 @@ public final class TeamManager extends BasePlayerDataManager {
         this.getTrialAvatars().values().removeIf(avatar -> ids.contains(avatar.getTrialAvatarId()));
         this.getActiveTeam().removeIf(entity -> ids.contains(entity.getAvatar().getTrialAvatarId()));
         if (!this.getTrialAvatars().isEmpty()) {
-            this.getCurrentTeamInfo().getAvatars().removeIf(
-                id -> removedAvatarIds.contains(id) && !this.getTrialAvatarTeam().getAvatars().contains(id));
+            this.trialAvatarTeam.getAvatars().removeIf(id -> removedAvatarIds.contains(id)
+                    && (!this.useOwnedAvatarsInTrial || !this.getNonTrialTeamInfo().getAvatars().contains(id)));
             return false;
         }
-        // Ownership cannot distinguish the trial Amber from an owned Amber added as the fifth slot.
-        if (this.getTrialAvatarTeam().size() > 0)
-            this.getCurrentTeamInfo().copyFrom(this.getTrialAvatarTeam());
         this.usingTrialTeam = false;
         this.trialAvatarTeam = new TeamInfo();
         this.removeUnownedAvatarsFromTeams();
@@ -732,8 +745,7 @@ public final class TeamManager extends BasePlayerDataManager {
         this.getActiveTeam().clear();
         if (scene != null) {
             for (int avatarId : this.getCurrentTeamInfo().getAvatars()) {
-                var avatar = this.getTrialAvatars().get(avatarId);
-                if (avatar == null) avatar = player.getAvatars().getAvatarById(avatarId);
+                var avatar = this.getPartyAvatar(avatarId);
                 if (avatar == null) continue;
                 var entity = EntityCreationEvent.call(EntityAvatar.class,
                     new Class<?>[] {Scene.class, Avatar.class}, new Object[] {scene, avatar});
@@ -919,14 +931,15 @@ public final class TeamManager extends BasePlayerDataManager {
                 });
     }
 
-    public void onAvatarDie(long dieGuid) {
+    public void onAvatarDie(long dieGuid, int skillId) {
         EntityAvatar deadAvatar = this.getCurrentAvatarEntity();
-        if (deadAvatar == null || deadAvatar.getId() != dieGuid) return;
+        if (deadAvatar == null || dieGuid == 0
+                || (deadAvatar.getAvatar().getGuid() != dieGuid && deadAvatar.getId() != dieGuid)) return;
 
         // Already rescued by Barbara C6 in killEntity - do not switch characters.
         float curHp = deadAvatar.getFightProperty(FightProperty.FIGHT_PROP_CUR_HP);
         if (deadAvatar.isAlive() && curHp > 0f) {
-            this.getPlayer().sendPacket(new PacketAvatarDieAnimationEndRsp(deadAvatar.getId(), 0));
+            this.getPlayer().sendPacket(new PacketAvatarDieAnimationEndRsp(dieGuid, skillId));
             return;
         }
 
@@ -937,7 +950,7 @@ public final class TeamManager extends BasePlayerDataManager {
                 if (scene != null && scene.getEntityById(deadAvatar.getId()) == null) {
                     scene.addEntity(deadAvatar);
                 }
-                this.getPlayer().sendPacket(new PacketAvatarDieAnimationEndRsp(deadAvatar.getId(), 0));
+                this.getPlayer().sendPacket(new PacketAvatarDieAnimationEndRsp(dieGuid, skillId));
                 return;
             }
         } catch (Throwable t) {
@@ -986,7 +999,7 @@ public final class TeamManager extends BasePlayerDataManager {
             }
         }
 
-        this.getPlayer().sendPacket(new PacketAvatarDieAnimationEndRsp(deadAvatar.getId(), 0));
+        this.getPlayer().sendPacket(new PacketAvatarDieAnimationEndRsp(dieGuid, skillId));
     }
 
     /**
@@ -1232,10 +1245,8 @@ public final class TeamManager extends BasePlayerDataManager {
 
     public synchronized void removeCustomTeam(int id) {
 
-        if (!this.teams.containsKey(id)) {
+        if (id <= GameConstants.DEFAULT_TEAMS || id == this.getCurrentTeamId() || !this.teams.containsKey(id)) {
             player.sendPacket(new PacketDelBackupAvatarTeamRsp(Retcode.RET_FAIL, id));
-            // Without this the failure reply is followed by the success path below, so a team that
-            // does not exist is reported as dissolved anyway.
             return;
         }
 
@@ -1382,6 +1393,14 @@ public final class TeamManager extends BasePlayerDataManager {
 
     public void removeTrialAvatar(int trialAvatarId) {
         this.removeTrialAvatar(List.of(trialAvatarId));
+    }
+
+    public void removeQuestTrialAvatars(int parentQuestId) {
+        if (parentQuestId <= 0) return;
+        this.removeTrialAvatar(this.getTrialAvatars().values().stream()
+                .filter(avatar -> avatar.getFromParentQuestId() == parentQuestId
+                        && avatar.getGrantReason() == GrantReason.GRANT_REASON_BY_QUEST.getNumber())
+                .map(Avatar::getTrialAvatarId).toList());
     }
 
     public void removeTrialAvatar(List<Integer> trialAvatarIds) {

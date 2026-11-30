@@ -146,15 +146,8 @@ public final class SystemMailHelper {
             ArrayList<Integer> arrayList = new ArrayList<Integer>();
             for (Mail mail : entry.getValue()) {
                 if (player != null && player.isOnline()) {
-                    ObjectId objectId = mail.getId();
-                    List list2 = player.getAllMail();
-                    for (int i = 0; i < list2.size(); ++i) {
-                        Mail mail2 = (Mail)list2.get(i);
-                        if (mail2.getId() == null || !mail2.getId().equals((Object)objectId)) continue;
-                        list2.remove(i);
-                        arrayList.add(i);
-                        break;
-                    }
+                    int clientId = player.getMailHandler().removeLoadedMail(mail.getId());
+                    if (clientId > 0) arrayList.add(clientId);
                 }
                 DatabaseHelper.deleteMail((Mail)mail);
                 ++n2;

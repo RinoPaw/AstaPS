@@ -51,7 +51,10 @@ public class SceneScriptManager {
     private final SceneScriptInitGate initialization = new SceneScriptInitGate();
     private boolean noCacheGroupGridsToDisk;
 
-    private final Map<String, SceneTimeAxis> timeAxis = new ConcurrentHashMap<>();
+    private record TimeAxisKey(int groupId, String identifier) {}
+
+    private final Map<TimeAxisKey, SceneTimeAxis> timeAxes = new HashMap<>();
+    private final Map<Integer, Map<String, Integer>> groupTempValues = new HashMap<>();
     private final Map<Integer, Set<Integer>> pendingCutsceneGroups = new HashMap<>();
 
     /** current triggers controlled by RefreshGroup */
@@ -1101,8 +1104,10 @@ public class SceneScriptManager {
         if (LiyueCloudDungeonSupport.isFireLinkGroup(getScene(), params.getGroupId())) {
             return enqueueLiyueFireEvent(params);
         }
-        // 同组的供奉等级按顺序执行，避免批量升级后物件状态倒退。
-        if (params.type == EventType.EVENT_OFFERING_LEVELUP) return enqueueGroupEvent(params);
+        // Same-group offering updates and time-axis markers must reach Lua in order.
+        if (params.type == EventType.EVENT_OFFERING_LEVELUP || params.type == EventType.EVENT_TIME_AXIS_PASS) {
+            return enqueueGroupEvent(params);
+        }
         var activeScene = getScene();
         if (activeScene.getSceneType() == SceneType.SCENE_WORLD
                 && activeScene.getBlossomManager() != null
@@ -1678,34 +1683,35 @@ public class SceneScriptManager {
                         });
     }
 
-    /**
-     * Registers a new time axis for this scene. Starts the time axis after.
-     *
-     * @param timeAxis The time axis.
-     */
-    public void initTimeAxis(SceneTimeAxis timeAxis) {
-        if (this.destroyed) {
-            timeAxis.stop();
-            return;
-        }
-        // Each time axis owns a Timer thread; one replaced without being stopped keeps firing
-        // (and keeps its thread) until the server stops.
-        var previous = this.timeAxis.put(timeAxis.getIdentifier(), timeAxis);
-        if (previous != null && previous != timeAxis) {
-            previous.stop();
+    synchronized boolean initTimeAxis(SceneTimeAxis axis) {
+        if (destroyed) return false;
+        var key = new TimeAxisKey(axis.getGroupId(), axis.getIdentifier());
+        var previous = timeAxes.put(key, axis);
+        if (previous != null) previous.stop();
+        axis.start(() -> tickTimeAxis(key, axis));
+        return true;
+    }
+
+    private synchronized void tickTimeAxis(TimeAxisKey key, SceneTimeAxis axis) {
+        if (timeAxes.get(key) == axis && axis.tick()) {
+            timeAxes.remove(key, axis);
+            axis.stop();
         }
     }
 
-    /**
-     * Terminates a time axis.
-     *
-     * @param identifier The identifier of the time axis.
-     */
-    public void stopTimeAxis(String identifier) {
-        var timeAxis = this.timeAxis.remove(identifier);
-        if (timeAxis != null) {
-            timeAxis.stop();
-        }
+    synchronized void stopTimeAxis(int groupId, String identifier) {
+        var axis = timeAxes.remove(new TimeAxisKey(groupId, identifier));
+        if (axis != null) axis.stop();
+    }
+
+    synchronized int getGroupTempValue(int groupId, String name) {
+        return groupTempValues.getOrDefault(groupId, Map.of()).getOrDefault(name, 0);
+    }
+
+    synchronized boolean setGroupTempValue(int groupId, String name, int value) {
+        if (destroyed) return false;
+        groupTempValues.computeIfAbsent(groupId, ignored -> new HashMap<>()).put(name, value);
+        return true;
     }
 
     /** Associates a scene cutscene with the groups waiting for its completion. */
@@ -1750,16 +1756,9 @@ public class SceneScriptManager {
                                 }));
         activeGroupTimers.clear();
 
-        // SceneTimeAxis owns a java.util.Timer. Stopping it is required to release the manager,
-        // scene and player graph after the scene has been deregistered.
-        for (SceneTimeAxis axis : new ArrayList<>(timeAxis.values())) {
-            try {
-                axis.stop();
-            } catch (Throwable ignored) {
-                // A cancelled timer is already in the desired state.
-            }
-        }
-        timeAxis.clear();
+        timeAxes.values().forEach(SceneTimeAxis::stop);
+        timeAxes.clear();
+        groupTempValues.clear();
 
         if (scriptMonsterTideService != null) {
             try {

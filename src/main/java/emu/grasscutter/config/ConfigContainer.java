@@ -405,6 +405,7 @@ public class ConfigContainer {
         public InventoryLimits inventoryLimits = new InventoryLimits();
         public AvatarLimits avatarLimits = new AvatarLimits();
         public int sceneEntityLimit = 1000; // Unenforced. TODO: Implement.
+        public IceCreatureOptions iceCreature = new IceCreatureOptions();
 
         /**
          * Caps entity loading to 500m around the player, in both the group grid and the spawn
@@ -443,6 +444,14 @@ public class ConfigContainer {
          * reach. This only guarantees none of them came from here.
          */
         public boolean disableCutscenes = false;
+
+        public static class IceCreatureOptions {
+            /** Positive values override each type's area cap, up to Integer.MAX_VALUE; 0 uses the tables. */
+            public int areaLimitOverride = 0;
+
+            /** Keep build material full instead of reserving it for standing creatures. */
+            public boolean unlimitedMaterial = false;
+        }
 
         /**
          * Lists every official 5-star artifact piece in a shop. Buying one rolls it the way an

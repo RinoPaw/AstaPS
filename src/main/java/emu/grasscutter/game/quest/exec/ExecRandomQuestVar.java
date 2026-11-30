@@ -26,8 +26,7 @@ public class ExecRandomQuestVar extends QuestExecHandler {
         }
 
         var main = quest.getMainQuest();
-        var vars = main.getQuestVars();
-        if (vars == null || index < 0 || index >= vars.length || low > high) return false;
+        if (!main.hasQuestVarSlot(index) || low > high) return false;
 
         if (condition.getType() == QuestExec.QUEST_EXEC_RANDOM_CLOSED_QUEST_VAR) {
             // The widened bound also supports a closed range ending at Integer.MAX_VALUE.

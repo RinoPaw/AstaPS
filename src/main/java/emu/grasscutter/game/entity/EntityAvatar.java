@@ -242,18 +242,21 @@ public class EntityAvatar extends GameEntity {
         }
         return hp;
     }
-        public FightProperty GetEnergyProp(Avatar avatar) {
-        if(avatar.getSkillDepot().getEnergySkillData().getSpecialEnergyMin() > 0){
+    public FightProperty GetEnergyProp(Avatar avatar) {
+        var depot = avatar.getSkillDepot();
+        // Some Beyond/trial avatars have no burst. They have no energy property to clear.
+        if (depot == null || depot.getEnergySkillData() == null) return null;
+        if (depot.getEnergySkillData().getSpecialEnergyMin() > 0) {
             return FightProperty.FIGHT_PROP_CUR_SPECIAL_ENERGY;
-        }else{
-            return avatar.getSkillDepot().getElementType().getCurEnergyProp();
+        } else {
+            return depot.getElementType().getCurEnergyProp();
         }
-
     }
 
     public void clearEnergy(ChangeEnergyReason reason) {
 
         val curEnergyProp = GetEnergyProp(this.getAvatar());
+        if (curEnergyProp == null) return;
         float curEnergy = this.getFightProperty(curEnergyProp);
         Grasscutter.getLogger().debug("EnergyProp: "+curEnergyProp.name());
 
@@ -275,6 +278,7 @@ public class EntityAvatar extends GameEntity {
      */
     public void consumeEnergy(float amount, ChangeEnergyReason reason) {
         val curEnergyProp = GetEnergyProp(this.getAvatar());
+        if (curEnergyProp == null) return;
         if (curEnergyProp == FightProperty.FIGHT_PROP_CUR_SPECIAL_ENERGY) {
             clearEnergy(reason);
             return;
@@ -393,6 +397,10 @@ public class EntityAvatar extends GameEntity {
                         .setWeaponSkinId(avatar.getWeaponSkinId())
                         .setBornTime(avatar.getBornTime());
 
+        var beyondOutfit = emu.grasscutter.game.beyond.BeyondAvatarSystem.outfit(avatar);
+        if (beyondOutfit != null) {
+            avatarInfo.setAvatarCostumeSet(beyondOutfit).addCostumeSetList(beyondOutfit);
+        }
         for (GameItem item : avatar.getEquips().values()) {
             if (item.getItemData().getEquipType() == EquipType.EQUIP_WEAPON) {
                 avatarInfo.setWeapon(item.createSceneWeaponInfo(avatar.getWeaponSkinId()));

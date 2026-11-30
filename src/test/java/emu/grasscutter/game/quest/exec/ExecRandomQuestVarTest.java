@@ -80,7 +80,7 @@ final class ExecRandomQuestVarTest {
         assertFalse(handler.execute(quest, action, "1", "2"));
         assertFalse(handler.execute(quest, action, "1", "not-a-number", "3"));
         assertFalse(handler.execute(quest, action, "-1", "1", "3"));
-        assertFalse(handler.execute(quest, action, Integer.toString(parent.getQuestVars().length), "1", "3"));
+        assertFalse(handler.execute(quest, action, "20", "1", "3"));
         assertFalse(handler.execute(quest, action, "1", "3", "1"));
         assertEquals(0, parent.getQuestVar(1));
         assertEquals(0, parent.saves);

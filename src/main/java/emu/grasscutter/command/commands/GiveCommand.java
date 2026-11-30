@@ -56,7 +56,7 @@ public final class GiveCommand implements CommandHandler {
         private final Player sender;
         private final Player targetPlayer;
 
-        @Parameters(index = "0", paramLabel = "<id|name|all|weapons|mats|avatars>")
+        @Parameters(index = "0", paramLabel = "<id|name|all|weapons|mats|avatars|beyond>")
         private String target;
 
         @Option(names = {"-n", "--amount"}, defaultValue = "1", paramLabel = "<count>")
@@ -108,6 +108,15 @@ public final class GiveCommand implements CommandHandler {
             param.skillLevelGiven = skillLevel != null;
 
             switch (target.toLowerCase(Locale.ROOT)) {
+                case "beyond" -> {
+                    var result = emu.grasscutter.game.beyond.BeyondInventorySystem.grantAll(targetPlayer, amount);
+                    CommandOutput.sendMessage(sender,
+                            "千星奇域物品已发放给 " + targetPlayer.getUid() + "："
+                                    + result.definitions() + " 种物品，新增 " + result.uniqueUnlocks()
+                                    + " 项解锁，存入 " + result.stored() + " 个物品。"
+                                    + (result.rejected() > 0 ? "达到上限或未存入：" + result.rejected() + "。" : ""));
+                    return;
+                }
                 case "all" -> {
                     param.constellation = constellation == null ? 6 : constellation;
                     reportBulkGrant(sender, giveAll(targetPlayer, param));

@@ -71,7 +71,7 @@ public class HomeModuleManager {
         this.cancelSummonEventsIfAvatarLeave();
     }
 
-    private void fireAllAvatarRewardEvents() {
+    private synchronized void fireAllAvatarRewardEvents() {
         this.rewardEvents.clear();
         var allBlockItems =
                 Stream.of(this.getOutdoorSceneItem(), this.getIndoorSceneItem())
@@ -135,21 +135,24 @@ public class HomeModuleManager {
         this.summonEvents.removeIf(event -> !avatars.contains(event.getAvatarId()));
     }
 
-    public Either<List<GameItem>, Integer> claimAvatarRewards(int eventId) {
+    public synchronized Either<List<GameItem>, Integer> claimAvatarRewards(int eventId) {
         if (this.rewardEvents.isEmpty()) {
             return Either.right(Retcode.RET_FAIL_VALUE);
         }
 
-        var event = this.rewardEvents.remove(0);
-        if (event.getEventId() != eventId) {
+        var event = this.rewardEvents.getFirst();
+        if (event.getEventId() != eventId || this.home.isRewardEventFinished(eventId)) {
             return Either.right(Retcode.RET_FAIL_VALUE);
         }
 
-        if (!this.homeOwner.getHome().onClaimAvatarRewards(eventId)) {
-            return Either.right(Retcode.RET_FAIL_VALUE);
+        var rewards = event.giveRewards();
+        if (rewards.isEmpty()) {
+            return Either.right(Retcode.RET_HOME_EVENT_COND_NOT_SATISFIED_VALUE);
         }
 
-        return Either.left(event.giveRewards());
+        this.home.onClaimAvatarRewards(eventId);
+        this.rewardEvents.removeIf(candidate -> candidate.getEventId() == eventId);
+        return Either.left(rewards);
     }
 
     public Either<HomeAvatarSummonEvent, Integer> fireAvatarSummonEvent(
@@ -196,7 +199,7 @@ public class HomeModuleManager {
         this.summonEvents.removeIf(event -> event.getEventId() == eventId);
     }
 
-    public HomeAvatarRewardEventNotify toRewardEventProto() {
+    public synchronized HomeAvatarRewardEventNotify toRewardEventProto() {
         var notify = HomeAvatarRewardEventNotify.newBuilder();
         if (!this.rewardEvents.isEmpty()) {
             notify.setRewardEvent(this.rewardEvents.get(0).toProto()).setIsEventTrigger(true);

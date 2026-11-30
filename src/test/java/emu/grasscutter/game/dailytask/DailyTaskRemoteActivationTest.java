@@ -68,6 +68,9 @@ class DailyTaskRemoteActivationTest {
         player.scene = scene;
         manager = new DailyTaskManager(player);
         player.manager = manager;
+        var generationDate = DailyTaskManager.class.getDeclaredField("lastGenerationDate");
+        generationDate.setAccessible(true);
+        generationDate.setInt(manager, manager.getCurrentDateKey());
         manager
                 .getDailyTasks()
                 .add(gson.fromJson("{\"taskId\":" + TASK + ",\"finishProgress\":1}", DailyTask.class));

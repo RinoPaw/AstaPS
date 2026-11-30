@@ -30,7 +30,9 @@ import emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo;
 import emu.grasscutter.net.proto.SceneGadgetInfoOuterClass.SceneGadgetInfo;
 import emu.grasscutter.net.proto.VectorOuterClass.Vector;
 import emu.grasscutter.net.proto.VehicleInfoOuterClass.VehicleInfo;
+import emu.grasscutter.net.proto.VehicleInteractTypeOuterClass.VehicleInteractType;
 import emu.grasscutter.net.proto.VehicleMemberOuterClass.VehicleMember;
+import emu.grasscutter.server.packet.send.PacketVehicleInteractRsp;
 import emu.grasscutter.utils.helpers.ProtoHelper;
 import it.unimi.dsi.fastutil.ints.*;
 import java.util.*;
@@ -93,12 +95,19 @@ public class EntityVehicle extends EntityBaseGadget {
                                 .findFirst()
                                 .orElse(null);
         if (rider != null) {
-            rider.getQuestManager()
-                    .queueEvent(
-                            boarding
-                                    ? QuestContent.QUEST_CONTENT_ENTER_VEHICLE
-                                    : QuestContent.QUEST_CONTENT_LEAVE_VEHICLE,
-                            gadgetId);
+            var quests = rider.getQuestManager();
+            quests.queueEvent(
+                    boarding ? QuestContent.QUEST_CONTENT_ENTER_VEHICLE : QuestContent.QUEST_CONTENT_LEAVE_VEHICLE,
+                    gadgetId);
+            var vehicle = GameData.getVehicleDataMap().get(gadgetId);
+            var group = vehicle == null ? null
+                    : GameData.getFeatureTagGroupDataMap().get(vehicle.getFeatureTagGroupID());
+            if (group != null && group.getTagIds() != null) {
+                quests.queueEvent(
+                        boarding ? QuestContent.QUEST_CONTENT_ENTER_FEATURE_TAG_VEHICLE
+                                : QuestContent.QUEST_CONTENT_LEAVE_FEATURE_TAG_VEHICLE,
+                        group.getTagIds());
+            }
         }
         return true;
     }
@@ -207,11 +216,12 @@ public class EntityVehicle extends EntityBaseGadget {
     @Override
     public void onDeath(int killerId) {
         super.onDeath(killerId);
+        ejectMembers();
+    }
 
-        if (!NatsaurusVehicleHelper.isNatsaurusMount(this)) return;
-        if (this.vehicleMembers.isEmpty()) return;
-
-        for (var member : new ArrayList<>(this.vehicleMembers)) {
+    public synchronized void ejectMembers() {
+        boolean isSaurian = NatsaurusVehicleHelper.isNatsaurusMount(this);
+        for (var member : List.copyOf(this.vehicleMembers)) {
             Player rider = null;
             for (var player : getScene().getPlayers()) {
                 if (player.getUid() == member.getUid()) {
@@ -223,7 +233,13 @@ public class EntityVehicle extends EntityBaseGadget {
                 this.vehicleMembers.remove(member);
                 continue;
             }
-            NatsaurusVehicleHelper.dismount(rider, this, member);
+            if (isSaurian) {
+                NatsaurusVehicleHelper.dismount(rider, this, member);
+            } else {
+                var type = VehicleInteractType.VehicleInteractType_VEHICLE_INTERACT_OUT;
+                rider.getStaminaManager().handleVehicleInteractReq(rider.getSession(), getId(), type);
+                getScene().broadcastPacket(new PacketVehicleInteractRsp(this, member, type));
+            }
         }
     }
 }

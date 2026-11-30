@@ -9,6 +9,7 @@ import emu.grasscutter.game.dungeons.dungeon_results.BaseDungeonResult;
 import emu.grasscutter.game.dungeons.enums.DungeonPassConditionType;
 import emu.grasscutter.game.inventory.GameItem;
 import emu.grasscutter.game.player.Player;
+import emu.grasscutter.game.player.Player.SceneLoadState;
 import emu.grasscutter.game.props.*;
 import emu.grasscutter.game.quest.enums.*;
 import emu.grasscutter.game.tps.TpsAvatarSystem;
@@ -21,6 +22,7 @@ import emu.grasscutter.utils.Utils;
 import it.unimi.dsi.fastutil.ints.*;
 import java.util.*;
 import java.util.concurrent.CompletableFuture;
+import java.util.concurrent.atomic.AtomicBoolean;
 import java.util.stream.*;
 import javax.annotation.Nullable;
 import lombok.*;
@@ -59,9 +61,11 @@ public final class DungeonManager {
     }
     private final Set<Integer> activeDungeonWayPoints = new HashSet<>();
     private final CompletableFuture<Void> domainPreparation = new CompletableFuture<>();
-    private boolean ended = false;
-    private int newestWayPoint = 0;
-    @Getter private int startSceneTime = 0;
+    private final AtomicBoolean ended = new AtomicBoolean();
+    private volatile int newestWayPoint = 0;
+    private volatile int startSceneTime = -1;
+    private boolean started;
+    private final Map<Integer, Integer> loadedEntryTokens = new HashMap<>();
     @Setter @Getter private boolean towerDungeon = false;
 
     DungeonTrialTeam trialTeam = null;
@@ -91,12 +95,23 @@ public final class DungeonManager {
     }
 
     public void triggerEvent(DungeonPassConditionType conditionType, int... params) {
-        if (ended) {
+        if (isEnded()) {
             return;
         }
+        int runStart = startSceneTime;
+        int elapsedSeconds = -1;
         for (int i = 0; i < passConfigData.getConds().size(); i++) {
             var cond = passConfigData.getConds().get(i);
-            if (conditionType == cond.getCondType()) {
+            if (cond.getCondType() == DungeonPassConditionType.DUNGEON_COND_IN_TIME) {
+                if (runStart < 0) continue;
+                if (elapsedSeconds < 0) {
+                    elapsedSeconds = Math.max(0, scene.getSceneTimeSeconds() - runStart);
+                }
+                // A previous in-time result must expire before a late objective is accepted.
+                finishedConditions[i] =
+                        scene.getWorld().getServer().getDungeonSystem().triggerCondition(cond, elapsedSeconds)
+                                ? 1 : 0;
+            } else if (conditionType == cond.getCondType()) {
                 if (getScene().getWorld().getServer().getDungeonSystem().triggerCondition(cond, params)) {
                     finishedConditions[i] = 1;
                 }
@@ -151,24 +166,30 @@ public final class DungeonManager {
         }
     }
 
-    public boolean isWayPointActive(int pointId) {
+    public synchronized boolean isWayPointActive(int pointId) {
         return activeDungeonWayPoints.contains(pointId);
     }
 
     public boolean activateRespawnPoint(int pointId) {
+        return activateRespawnPoint(pointId, null);
+    }
+
+    public synchronized boolean activateRespawnPoint(int pointId, @Nullable String clientPointType) {
+        if (pointId <= 0 || pointId > 0xffff) return false;
         val respawnPoint = GameData.getScenePointEntryById(scene.getId(), pointId);
 
         if (respawnPoint == null) {
             Grasscutter.getLogger().warn("trying to activate unknown respawn point {}", pointId);
             return false;
         }
-
-        scene.broadcastPacket(
-                new PacketDungeonWayPointNotify(
-                        activeDungeonWayPoints.add(pointId), activeDungeonWayPoints));
+        if (clientPointType != null && !clientPointType.equals(respawnPoint.getPointData().getType())) {
+            return false;
+        }
+        boolean newlyActivated = activeDungeonWayPoints.add(pointId);
+        if (!newlyActivated && clientPointType != null) return true;
         newestWayPoint = pointId;
 
-        Grasscutter.getLogger().debug("[unimplemented respawn] activated respawn point {}", pointId);
+        scene.broadcastPacket(new PacketDungeonWayPointNotify(newlyActivated, activeDungeonWayPoints));
         return true;
     }
 
@@ -177,7 +198,7 @@ public final class DungeonManager {
             return null;
         }
         var pointData = GameData.getScenePointEntryById(scene.getId(), newestWayPoint).getPointData();
-        return pointData.getTranPos() != null ? pointData.getTranPos() : pointData.getPos();
+        return pointData.getTeleportDestination();
     }
 
     public Position getRespawnRotation() {
@@ -323,24 +344,47 @@ public final class DungeonManager {
         this.trialTeam = null;
     }
 
+    /** Explicit server start; per-player readiness still goes through onPlayerLoaded. */
     public void startDungeon() {
-        this.startSceneTime = scene.getSceneTimeSeconds();
-        scene
-                .getPlayers()
-                .forEach(
-                        p -> {
-                            p.getQuestManager()
-                                    .queueEvent(QuestContent.QUEST_CONTENT_ENTER_DUNGEON, dungeonData.getId());
-                            applyTrialTeam(p);
-                        });
+        int sceneTime = scene.getSceneTimeSeconds();
+        synchronized (this) {
+            if (isEnded()) return;
+            if (!started) {
+                startSceneTime = sceneTime;
+                started = true;
+            }
+        }
+        for (var player : List.copyOf(scene.getPlayers())) onPlayerLoaded(player);
+    }
+
+    public void onPlayerLoaded(Player player) {
+        // The scene clock takes the scene monitor. Read it before taking the run monitor.
+        int sceneTime = scene.getSceneTimeSeconds();
+        synchronized (this) {
+            if (isEnded() || player.getScene() != scene || scene.getDungeonManager() != this
+                    || player.getSceneLoadState() != SceneLoadState.LOADED
+                    || !scene.getPlayers().contains(player)) return;
+
+            int enterToken = player.getEnterSceneToken();
+            if (Objects.equals(loadedEntryTokens.put(player.getUid(), enterToken), enterToken)) {
+                return;
+            }
+            if (!started) {
+                startSceneTime = sceneTime;
+                started = true;
+            }
+        }
+
+        player.getQuestManager().queueEvent(QuestContent.QUEST_CONTENT_ENTER_DUNGEON, dungeonData.getId());
+        applyTrialTeam(player);
+    }
+
+    public int getStartSceneTime() {
+        return Math.max(0, startSceneTime);
     }
 
     public void finishDungeon() {
-        // Set ended first: EVENT_DUNGEON_SETTLE can re-enter, and reward statues call this again.
-        if (ended) return;
-        ended = true;
-        this.notifyEndDungeon(true);
-        this.endDungeon(BaseDungeonResult.DungeonEndReason.COMPLETED);
+        if (!settleDungeon(BaseDungeonResult.DungeonEndReason.COMPLETED)) return;
 
         // Call PlayerFinishDungeonEvent.
         new PlayerFinishDungeonEvent(this.getScene().getPlayers(), this.getScene(), this).call();
@@ -357,16 +401,24 @@ public final class DungeonManager {
     }
 
     public void quitDungeon() {
-        // Leaving a dungeon that already settled - many have no pass condition and are completed by
-        // their script - is not a quit, and must not fail the quests waiting on it.
-        if (this.ended) return;
-        this.notifyEndDungeon(false);
-        this.endDungeon(BaseDungeonResult.DungeonEndReason.QUIT);
+        settleDungeon(BaseDungeonResult.DungeonEndReason.QUIT);
     }
 
     public void failDungeon() {
-        this.notifyEndDungeon(false);
-        this.endDungeon(BaseDungeonResult.DungeonEndReason.FAILED);
+        settleDungeon(BaseDungeonResult.DungeonEndReason.FAILED);
+    }
+
+    public boolean isEnded() {
+        return ended.get();
+    }
+
+    private boolean settleDungeon(BaseDungeonResult.DungeonEndReason reason) {
+        // Settle Lua can call CauseDungeonFail again, and another thread can request settlement
+        // while we wait for Lua. Claim the result before either can dispatch another one.
+        if (!ended.compareAndSet(false, true)) return false;
+        notifyEndDungeon(reason.isSuccess());
+        dispatchSettlement(reason);
+        return true;
     }
 
     public void notifyEndDungeon(boolean successfully) {
@@ -421,13 +473,16 @@ public final class DungeonManager {
     }
 
     public void endDungeon(BaseDungeonResult.DungeonEndReason endReason) {
+        if (ended.compareAndSet(false, true)) dispatchSettlement(endReason);
+    }
+
+    private void dispatchSettlement(BaseDungeonResult.DungeonEndReason endReason) {
         if (scene.getDungeonSettleListeners() != null) {
             scene.getDungeonSettleListeners().forEach(o -> o.onDungeonSettle(this, endReason));
         }
         if (isTowerDungeon()) {
             scene.getPlayers().get(0).getTowerManager().onEnd();
         }
-        ended = true;
     }
 
     public synchronized void restartDungeon() {
@@ -435,8 +490,11 @@ public final class DungeonManager {
         this.rewardedPlayers.clear();
         this.claimRunIdentity.restart();
         Arrays.fill(finishedConditions, 0);
-        this.ended = false;
+        this.started = false;
+        this.startSceneTime = -1;
+        this.loadedEntryTokens.clear();
         this.activeDungeonWayPoints.clear();
+        this.ended.set(false);
     }
 
     public void cleanUpScene() {

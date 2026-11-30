@@ -7,13 +7,13 @@ import emu.grasscutter.net.proto.AvatarWearFlycloakRspOuterClass.AvatarWearFlycl
 import emu.grasscutter.net.proto.RetcodeOuterClass;
 
 public class PacketAvatarWearFlycloakRsp extends BasePacket {
-    public PacketAvatarWearFlycloakRsp(long avatarGuid, int costumeId) {
+    public PacketAvatarWearFlycloakRsp(List<Long> avatarGuids, int flycloakId) {
         super(PacketOpcodes.AvatarWearFlycloakRsp);
 
         AvatarWearFlycloakRsp proto =
                 AvatarWearFlycloakRsp.newBuilder()
-                        .addAvatarGuidList(avatarGuid) // 7.0: avatar_guid became a list
-                        .setFlycloakId(costumeId)
+                        .addAllAvatarGuidList(avatarGuids)
+                        .setFlycloakId(flycloakId)
                         .build();
 
         this.setData(proto);

@@ -54,6 +54,7 @@ public class ShopInfo {
     }
 
     public ShopRefreshType getShopRefreshType() {
+        if (shopRefreshType != null) return shopRefreshType;
         if (refreshType == null) return ShopRefreshType.NONE;
         return switch (refreshType) {
             case "SHOP_REFRESH_DAILY" -> ShopInfo.ShopRefreshType.SHOP_REFRESH_DAILY;

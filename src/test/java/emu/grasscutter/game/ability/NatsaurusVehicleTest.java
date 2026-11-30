@@ -18,6 +18,7 @@ import org.junit.jupiter.api.*;
 import java.nio.file.*;
 import java.util.HashMap;
 import java.util.List;
+import java.util.Map;
 
 /**
  * Natlan's Saurian riding (龙之魂附): the mixins that drive it, and the monster-to-vehicle lookup.
@@ -52,19 +53,38 @@ public final class NatsaurusVehicleTest {
         "{\"id\":45003010,\"type\":\"Vehicle\"}"
     };
 
+    private final Map<Integer, GadgetData> previousVehicleRows = new HashMap<>();
+    private Object previousTribeCache;
+    private Object previousVehicleCache;
+
     @BeforeEach
-    public void loadVehicleRows() {
+    public void loadVehicleRows() throws ReflectiveOperationException {
         for (String row : VEHICLE_ROWS) {
             var data = JsonUtils.decode(row, GadgetData.class);
-            GameData.getGadgetDataMap().put(data.getId(), data);
+            previousVehicleRows.put(data.getId(), GameData.getGadgetDataMap().put(data.getId(), data));
         }
+        var tribeCache = cacheField("tribeToGadgetId");
+        var vehicleCache = cacheField("vehicleGadgetIds");
+        previousTribeCache = tribeCache.get(null);
+        previousVehicleCache = vehicleCache.get(null);
+        tribeCache.set(null, null);
+        vehicleCache.set(null, null);
     }
 
     @AfterEach
-    public void unloadVehicleRows() {
-        for (String row : VEHICLE_ROWS) {
-            GameData.getGadgetDataMap().remove(JsonUtils.decode(row, GadgetData.class).getId());
-        }
+    public void unloadVehicleRows() throws ReflectiveOperationException {
+        previousVehicleRows.forEach((id, row) -> {
+            if (row == null) GameData.getGadgetDataMap().remove(id);
+            else GameData.getGadgetDataMap().put(id, row);
+        });
+        cacheField("tribeToGadgetId").set(null, previousTribeCache);
+        cacheField("vehicleGadgetIds").set(null, previousVehicleCache);
+    }
+
+    private static java.lang.reflect.Field cacheField(String name) throws ReflectiveOperationException {
+        var field = NatsaurusVehicleHelper.class.getDeclaredField(name);
+        field.setAccessible(true);
+        return field;
     }
 
     @Test

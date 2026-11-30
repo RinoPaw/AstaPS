@@ -12,8 +12,11 @@ import emu.grasscutter.data.excels.DailyTaskLevelData;
 import emu.grasscutter.data.excels.DailyTaskRewardData;
 import emu.grasscutter.data.excels.RewardPreviewData;
 import emu.grasscutter.database.DatabaseHelper;
+import emu.grasscutter.game.inventory.GameItem;
+import emu.grasscutter.game.inventory.InventoryGrantBuilder;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.props.ActionReason;
+import emu.grasscutter.game.props.WatcherTriggerType;
 import emu.grasscutter.game.world.Position;
 import emu.grasscutter.game.world.Scene;
 import emu.grasscutter.game.entity.EntityMonster;
@@ -80,6 +83,7 @@ public class DailyTaskManager {
     private transient Player player;
 
     private List<DailyTask> dailyTasks = new ArrayList<>();
+    private List<Integer> pendingTaskRewards = new ArrayList<>();
 
     /*
      * 1 = Mondstadt
@@ -95,6 +99,7 @@ public class DailyTaskManager {
      * It represents the reward obtained after all four commissions are done.
      */
     private boolean scoreRewardTaken;
+    private int claimedScoreRewardId;
 	
 	/*
 	 * Calendar day for which dailyTasks was generated.
@@ -145,6 +150,7 @@ public class DailyTaskManager {
 		 * it will NEVER reroll it merely because the server restarted.
 		 */
 		this.ensureDailyTasksForToday(false);
+        if (this.retryPendingTaskRewards()) this.save();
 
 		/*
 		 * Do not remove supposedly unsupported tasks here.
@@ -321,6 +327,7 @@ public class DailyTaskManager {
 		}
 
 		this.scoreRewardTaken = false;
+        this.claimedScoreRewardId = 0;
 
 		if (this.dailyTasks.size() < DAILY_TASK_COUNT) {
 			Grasscutter.getLogger()
@@ -639,8 +646,12 @@ public class DailyTaskManager {
 	}
 
 	public Set<Integer> getActiveGroupIds() {
-		return Set.copyOf(this.collectTaskGroupIds(true));
+		return this.hasCurrentBoard() ? Set.copyOf(this.collectTaskGroupIds(true)) : Set.of();
 	}
+
+    public boolean hasCurrentBoard() {
+        return this.lastGenerationDate == this.getCurrentDateKey();
+    }
 
 	private boolean isGroupLoaded(Scene scene, int groupId) {
 		if (scene == null) {
@@ -762,6 +773,7 @@ public class DailyTaskManager {
     }
 
     public int getScoreRewardId() {
+        if (scoreRewardTaken && claimedScoreRewardId > 0) return claimedScoreRewardId;
         DailyTaskLevelData levelData = this.getCurrentLevelData();
 
         if (levelData == null) {
@@ -777,7 +789,8 @@ public class DailyTaskManager {
 			Position deathPos) {
 		if (groupId <= 0
 				|| this.player == null
-				|| this.dailyTasks == null) {
+				|| this.dailyTasks == null
+                || !this.hasCurrentBoard()) {
 			return;
 		}
 		if (!isNearAnyPlayer(scene, deathPos)) {
@@ -825,15 +838,14 @@ public class DailyTaskManager {
 			this.broadcastProgress(task);
 
 			if (task.isFinished()) {
+				this.recordBattlePassCompletion();
 				Grasscutter.getLogger()
 						.info(
 								"[DailyTask] Commission {} completed from group {}.",
 								task.getTaskId(),
 								groupId);
 
-				this.grantPreviewReward(
-						task.getRewardId(),
-						ActionReason.DailyTaskHost);
+                this.queueTaskReward(task.getRewardId());
 
 				this.unloadTaskGroups(
 						scene,
@@ -886,8 +898,7 @@ public class DailyTaskManager {
 			return;
 		}
 
-		int taskId =
-				task.getTaskId();
+        int scheduledGeneration = this.generationSerial;
 
 		/*
 		 * Give the Lua ANY_MONSTER_DIE trigger plenty of opportunity
@@ -899,9 +910,7 @@ public class DailyTaskManager {
 				.getScheduler()
 				.scheduleDelayedTask(
 						() ->
-								this.recoverStalledTwoSuiteTask(
-										scene,
-										taskId),
+								this.recoverStalledTwoSuiteTask(scene, task, scheduledGeneration),
 						// The scheduler counts server ticks, not seconds.
 						(int) Math.max(
 								1,
@@ -932,25 +941,26 @@ public class DailyTaskManager {
 														monster.getGroupId()));
 	}
 
+    boolean isCurrentWaveRecoveryTask(DailyTask task, int scheduledGeneration) {
+        return generationSerial == scheduledGeneration && task != null && !task.isFinished()
+                && getDailyTask(task.getTaskId()) == task;
+    }
+
 	private synchronized void recoverStalledTwoSuiteTask(
 			Scene scene,
-			int taskId) {
+			DailyTask task,
+            int scheduledGeneration) {
 		if (this.player == null
 				|| scene == null
 				|| this.player.getScene() != scene) {
 			return;
 		}
 
+        if (!isCurrentWaveRecoveryTask(task, scheduledGeneration)) return;
+        int taskId = task.getTaskId();
+
         // A delayed wave repair must not recreate a proximity-suspended encounter.
         if (!DailyTaskGroupLifecycle.isActive(this, scene, taskId)) return;
-
-		DailyTask task =
-				this.getDailyTask(taskId);
-
-		if (task == null
-				|| task.isFinished()) {
-			return;
-		}
 
 		DailyTaskData data =
 				GameData.getDailyTaskDataMap()
@@ -1078,6 +1088,7 @@ public class DailyTaskManager {
 	}
 
 	public synchronized boolean finishDailyTask(int taskId) {
+        if (!this.hasCurrentBoard()) return false;
 		DailyTask task =
 				this.getDailyTask(taskId);
 
@@ -1088,12 +1099,11 @@ public class DailyTaskManager {
 		if (!task.finish()) {
 			return false;
 		}
+		this.recordBattlePassCompletion();
 
 		this.broadcastProgress(task);
 
-		this.grantPreviewReward(
-				task.getRewardId(),
-				ActionReason.DailyTaskHost);
+        this.queueTaskReward(task.getRewardId());
 
 		if (this.player != null
 				&& this.player.getScene() != null) {
@@ -1114,8 +1124,20 @@ public class DailyTaskManager {
 		return true;
 	}
 
+    private void recordBattlePassCompletion() {
+        var battlePass = player == null ? null : player.getBattlePassManager();
+        if (battlePass == null) return;
+        try {
+            battlePass.triggerMission(WatcherTriggerType.TRIGGER_DAILY_TASK);
+        } catch (RuntimeException e) {
+            Grasscutter.getLogger().warn(
+                    "Commission finished but battle-pass progress could not be recorded for UID {}",
+                    player.getUid(), e);
+        }
+    }
+
 	private boolean tryAutoClaimScoreReward() {
-		if (this.player == null) {
+		if (this.player == null || !this.hasCurrentBoard()) {
 			return false;
 		}
 
@@ -1142,6 +1164,7 @@ public class DailyTaskManager {
 			return false;
 		}
 
+        this.claimedScoreRewardId = rewardId;
 		this.scoreRewardTaken = true;
 
 		Grasscutter.getLogger()
@@ -1177,7 +1200,9 @@ public class DailyTaskManager {
 			return List.of();
 		}
 
-		return Arrays.asList(reward.getPreviewItems());
+		return Arrays.stream(reward.getPreviewItems())
+				.filter(item -> item != null && item.getId() > 0 && item.getCount() > 0)
+				.toList();
 	}
 
 	public synchronized boolean claimScoreReward() {
@@ -1190,6 +1215,27 @@ public class DailyTaskManager {
 
 		return true;
 	}
+
+    private void queueTaskReward(int rewardId) {
+        if (rewardId > 0) {
+            if (pendingTaskRewards == null) pendingTaskRewards = new ArrayList<>();
+            pendingTaskRewards.add(rewardId);
+        }
+        this.retryPendingTaskRewards();
+    }
+
+    private synchronized boolean retryPendingTaskRewards() {
+        if (pendingTaskRewards == null || pendingTaskRewards.isEmpty()) return false;
+        boolean paid = false;
+        // Same preview can be earned by several different tasks. Keep each payout until admitted.
+        for (var pending = pendingTaskRewards.iterator(); pending.hasNext(); ) {
+            if (grantPreviewReward(pending.next(), ActionReason.DailyTaskHost)) {
+                pending.remove();
+                paid = true;
+            }
+        }
+        return paid;
+    }
 
     private boolean grantPreviewReward(
             int rewardPreviewId,
@@ -1220,11 +1266,21 @@ public class DailyTaskManager {
             return false;
         }
 
-        this.player
-                .getInventory()
-                .addItemParamDatas(
-                        Arrays.asList(items),
-                        reason);
+        List<GameItem> grant = new ArrayList<>();
+        for (var item : items) {
+            if (item == null) {
+                return false;
+            }
+            // Commission previews can include a placeholder with a zero count.
+            if (item.getCount() == 0) continue;
+            var data = GameData.getItemDataMap().get(item.getId());
+            try {
+                grant.addAll(InventoryGrantBuilder.create(data, item.getCount(), 1));
+            } catch (IllegalArgumentException ex) {
+                return false;
+            }
+        }
+        if (grant.isEmpty() || !this.player.getInventory().addItems(grant, reason).allAccepted()) return false;
 
         /*
          * Material inventory entries save themselves, but commission rewards
@@ -1234,6 +1290,7 @@ public class DailyTaskManager {
 
         return true;
     }
+
 
     private void broadcastProgress(DailyTask task) {
         if (this.player == null || !this.player.isOnline()) {
@@ -1268,7 +1325,7 @@ public class DailyTaskManager {
 				.count();
 	}
 
-	private static int getCurrentDateKey() {
+	int getCurrentDateKey() {
 		return GameDay.dateKey(Utils.getCurrentSeconds());
 	}
 

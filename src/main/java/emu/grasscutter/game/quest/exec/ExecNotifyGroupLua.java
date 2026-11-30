@@ -15,6 +15,10 @@ import emu.grasscutter.scripts.data.ScriptArgs;
 public class ExecNotifyGroupLua extends QuestExecHandler {
     @Override
     public boolean execute(GameQuest quest, QuestData.QuestExecParam condition, String... params) {
+        return executeForState(quest, quest.getState(), params);
+    }
+
+    public boolean executeForState(GameQuest quest, QuestState actionState, String... params) {
         if (params == null || params.length < 2) return false;
         final int sceneId, groupId;
         try {
@@ -32,13 +36,13 @@ public class ExecNotifyGroupLua extends QuestExecHandler {
         if (scene == null) return false;
         var scriptManager = scene.getScriptManager();
 
-        // A queued callback must not turn an originally finished action into
-        // a later quest start/failure event.
-        QuestState dispatchedState = quest.getState();
+        // The action's phase was captured before earlier actions, such as a rollback, ran.
+        // Independently ensure a deferred callback still belongs to this invocation.
+        QuestState stateWhenQueuedForScene = quest.getState();
         Runnable dispatch = () -> {
             boolean sceneGone = world.getScenes().get(sceneId) != scene;
             if (player.getWorld() != world
-                    || !canDeliver(dispatchedState, quest.getState(), sceneId,
+                    || !canDeliver(stateWhenQueuedForScene, quest.getState(), sceneId,
                             player.getSceneId(), sceneGone)) {
                 return;
             }
@@ -51,8 +55,8 @@ public class ExecNotifyGroupLua extends QuestExecHandler {
                 return;
             }
             scriptManager.callEvent(
-                    new ScriptArgs(groupId, eventTypeFor(dispatchedState), quest.getSubQuestId(),
-                            dispatchedState == QuestState.QUEST_STATE_FINISHED ? 1 : 0)
+                    new ScriptArgs(groupId, eventTypeFor(actionState), quest.getSubQuestId(),
+                            questSucceeded(actionState))
                             .setEventSource(quest.getSubQuestId()));
         };
 
@@ -78,8 +82,12 @@ public class ExecNotifyGroupLua extends QuestExecHandler {
     }
 
     static int eventTypeFor(QuestState state) {
-        return state == QuestState.QUEST_STATE_FINISHED
+        return state == QuestState.QUEST_STATE_FINISHED || state == QuestState.QUEST_STATE_FAILED
                 ? EventType.EVENT_QUEST_FINISH
                 : EventType.EVENT_QUEST_START;
+    }
+
+    static int questSucceeded(QuestState state) {
+        return state == QuestState.QUEST_STATE_FINISHED ? 1 : 0;
     }
 }

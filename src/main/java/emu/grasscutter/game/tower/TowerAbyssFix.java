@@ -222,6 +222,7 @@ public final class TowerAbyssFix {
             current = element.getCurEnergyProp();
         }
 
+        if (current == null) return;
         FightProperty maximum;
         if (current == FightProperty.FIGHT_PROP_CUR_SPECIAL_ENERGY) {
             maximum = FightProperty.FIGHT_PROP_MAX_SPECIAL_ENERGY;

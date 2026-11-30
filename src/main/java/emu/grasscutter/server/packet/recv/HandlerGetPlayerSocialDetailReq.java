@@ -25,9 +25,7 @@ public class HandlerGetPlayerSocialDetailReq extends PacketHandler {
         emu.grasscutter.Grasscutter.getLogger().debug("MIAO social982 seq={} reqUid={} selfUid={} isSelf={}", seq, req.getUid(), session.getPlayer().getUid(), req.getUid() == session.getPlayer().getUid());
         emu.grasscutter.Grasscutter.getLogger().debug("MIAO social982 param={} seq={}", req.getParam(), seq);
         if (req.getUid() == session.getPlayer().getUid()) {
-            // 自查：多人/任务/好友/手册等界面渲染要用，必须回成功；
-            // 先回空 detail 试探（既不让客户端弹资料卡，也不报服务器内部错误）。
-            session.send(new PacketGetPlayerSocialDetailRsp(SocialDetail.newBuilder(), seq));
+            session.send(new PacketGetPlayerSocialDetailRsp(session.getPlayer().getSocialDetail(), seq));
             return;
         }
         SocialDetail.Builder detail = session.getServer().getSocialDetailByUid(req.getUid());

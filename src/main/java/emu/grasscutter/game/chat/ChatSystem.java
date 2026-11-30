@@ -63,6 +63,14 @@ public class ChatSystem implements ChatSystemHandler {
                 this.history.getOrDefault(uid, Map.of()).getOrDefault(partnerId, List.of()));
     }
 
+    private synchronized List<ChatInfo> recentConversations(int uid) {
+        return this.history.getOrDefault(uid, Map.of()).values().stream()
+                .filter(messages -> !messages.isEmpty())
+                .map(List::getLast)
+                .sorted(Comparator.comparingInt(ChatInfo::getTime))
+                .toList();
+    }
+
     public void handlePullPrivateChatReq(Player player, int partnerId) {
         player.sendPacket(new PacketPullPrivateChatRsp(copyHistory(player.getUid(), partnerId)));
     }
@@ -131,7 +139,8 @@ public class ChatSystem implements ChatSystemHandler {
         // Fetch the new target.
         if (!GameConstants.isServerBotUid(targetUid)) {
             targetUid = event.getTargetUid();
-            if (targetUid == -1) return;
+            target = getServer().getPlayerByUid(targetUid);
+            if (target == null) return;
         }
 
         // Fetch the new message.
@@ -159,7 +168,7 @@ public class ChatSystem implements ChatSystemHandler {
         // Check if command
         var isCommand = tryInvokeCommand(player, target, message);
 
-        if (target != null && !isCommand) {
+        if (target != null && target != player && !isCommand) {
             target.sendPacket(packet);
             this.putInHistory(targetUid, player.getUid(), packet.getChatInfo());
         }
@@ -180,7 +189,8 @@ public class ChatSystem implements ChatSystemHandler {
         // Fetch the new target.
         if (!GameConstants.isServerBotUid(targetUid)) {
             targetUid = event.getTargetUid();
-            if (targetUid == -1) return;
+            target = getServer().getPlayerByUid(targetUid);
+            if (target == null) return;
         }
         // Fetch the new emote.
         emote = event.getMessageAsInt();
@@ -193,7 +203,7 @@ public class ChatSystem implements ChatSystemHandler {
         player.sendPacket(packet);
         this.putInHistory(player.getUid(), targetUid, packet.getChatInfo());
 
-        if (target != null) {
+        if (target != null && target != player) {
             target.sendPacket(packet);
             this.putInHistory(targetUid, player.getUid(), packet.getChatInfo());
         }
@@ -271,13 +281,9 @@ public class ChatSystem implements ChatSystemHandler {
             serverHistory = copyHistory(player.getUid(), GameConstants.SERVER_CONSOLE_UID);
         }
 
-        if (serverHistory.isEmpty()) {
-            return;
+        player.sendPacket(new PacketPullRecentChatRsp(recentConversations(player.getUid())));
+        if (!serverHistory.isEmpty()) {
+            player.sendPacket(new PacketPullPrivateChatRsp(serverHistory));
         }
-
-        int historyLength = serverHistory.size();
-        var recentMessages = serverHistory.subList(Math.max(historyLength - 3, 0), historyLength);
-        player.sendPacket(new PacketPullRecentChatRsp(recentMessages));
-        player.sendPacket(new PacketPullPrivateChatRsp(serverHistory));
     }
 }

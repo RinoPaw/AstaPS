@@ -8,12 +8,15 @@ import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.common.ItemParamData;
 import emu.grasscutter.data.excels.*;
 import emu.grasscutter.game.avatar.*;
+import emu.grasscutter.game.battlepass.BattlePassManager;
 import emu.grasscutter.game.inventory.*;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.props.ActionReason;
+import emu.grasscutter.game.props.WatcherTriggerType;
 import emu.grasscutter.game.quest.QuestEventRecorder;
 import emu.grasscutter.game.quest.QuestManager;
 import emu.grasscutter.game.quest.enums.QuestContent;
+import emu.grasscutter.game.systems.InventorySystem;
 import emu.grasscutter.net.packet.*;
 import emu.grasscutter.net.proto.PlayerCookReqOuterClass.PlayerCookReq;
 import emu.grasscutter.net.proto.PlayerCookRspOuterClass.PlayerCookRsp;
@@ -69,14 +72,61 @@ final class CookingManagerTest {
     }
 
     private PlayerCookRsp cook(int count, int assistant) throws Exception {
+        return cook(count, assistant, 3);
+    }
+
+    private PlayerCookRsp cook(int count, int assistant, int quality) throws Exception {
         player.cooking.handlePlayerCookReq(
                 PlayerCookReq.newBuilder()
                         .setRecipeId(RECIPE)
                         .setCookCount(count)
-                        .setQteQuality(3)
+                        .setQteQuality(quality)
                         .setAssistAvatar(assistant)
                         .build());
         return PlayerCookRsp.parseFrom(player.packets.getLast().getData());
+    }
+
+    @Test
+    void invalidQualityCannotBecomeAPerfectCook() throws Exception {
+        assertNotEquals(0, cook(1, 0, 4).getRetcode());
+        assertNotEquals(0, cook(1, 0, -1).getRetcode());
+        assertEquals(20, player.inventory.stock);
+        assertEquals(0, player.getUnlockedRecipies().get(RECIPE));
+        assertEquals(0, player.inventory.payments);
+    }
+
+    @Test
+    void specialtyReplacementUsesTheAuthoredRateForTheCookedQuality() throws Exception {
+        final int specialty = 991334;
+        var items = GameData.getItemDataMap();
+        var previousSpecialty = items.put(specialty, GSON.fromJson(
+                """
+                {"id":991334,"itemType":"ITEM_MATERIAL","rankLevel":1,"stackLimit":99}
+                """, ItemData.class));
+        try {
+            player.ownsAssistant = true;
+            GameData.getCookRecipeDataMap().put(RECIPE, GSON.fromJson(
+                    """
+                    {"id":991330,"maxProficiency":10,"inputVec":[{"id":100001,"count":2}],
+                     "qualityOutputVec":[{"id":991331,"count":1},{"id":991331,"count":1},{"id":991331,"count":1}]}
+                    """, CookRecipeData.class));
+            GameData.getCookBonusDataMap().put(ASSISTANT, GSON.fromJson(
+                    """
+                    {"avatarId":991332,"recipeId":991330,"paramVec":[991334,0],"complexParamVec":[0,0,100]}
+                    """, CookBonusData.class));
+
+            var normal = cook(4, ASSISTANT, 1);
+            assertEquals(1, normal.getItemListCount());
+            assertEquals(FOOD, normal.getItemList(0).getItemId());
+            assertEquals(4, normal.getItemList(0).getCount());
+            var delicious = cook(4, ASSISTANT, 3);
+            assertEquals(1, delicious.getItemListCount());
+            assertEquals(specialty, delicious.getItemList(0).getItemId());
+            assertEquals(4, delicious.getItemList(0).getCount());
+        } finally {
+            if (previousSpecialty == null) items.remove(specialty);
+            else items.put(specialty, previousSpecialty);
+        }
     }
 
     @Test
@@ -163,11 +213,59 @@ final class CookingManagerTest {
         assertEquals(2, player.quests.types().size());
     }
 
+    @Test
+    void successfullyCookedServingsAdvanceTheWeeklyMission() throws Exception {
+        player.inventory.refuse = true;
+        assertNotEquals(0, cook(3, 0).getRetcode());
+        assertEquals(0, player.cookedForMission);
+
+        player.inventory.refuse = false;
+        assertEquals(0, cook(3, 0).getRetcode());
+        assertEquals(3, player.cookedForMission);
+    }
+
+    @Test
+    void alreadyKnownOrMissingRecipesDoNotConsumeTheBook() {
+        var bookData = GSON.fromJson("""
+                {"id":991335,"itemType":"ITEM_MATERIAL","useTarget":"ITEM_USE_TARGET_NONE",
+                 "itemUse":[{"useOp":"ITEM_USE_UNLOCK_COOK_RECIPE","useParam":["%d"]}]}
+                """.formatted(RECIPE), ItemData.class);
+        bookData.onLoad();
+        player.inventory.book = new GameItem(bookData, 2);
+        var system = new InventorySystem(null);
+        assertNull(system.useItem(player, 0, 1, 1, 0, false));
+        assertEquals(2, player.inventory.book.getCount());
+
+        player.getUnlockedRecipies().remove(RECIPE);
+        var recipe = GameData.getCookRecipeDataMap().remove(RECIPE);
+        try {
+            assertNull(system.useItem(player, 0, 1, 1, 0, false));
+            assertEquals(2, player.inventory.book.getCount());
+        } finally {
+            GameData.getCookRecipeDataMap().put(RECIPE, recipe);
+        }
+
+        assertSame(player.inventory.book, system.useItem(player, 0, 1, 1, 0, false));
+        assertEquals(1, player.inventory.book.getCount());
+        assertTrue(player.cooking.isRecipeUnlocked(RECIPE));
+        assertNull(system.useItem(player, 0, 1, 1, 0, false));
+        assertEquals(1, player.inventory.book.getCount());
+    }
+
     private static class TestPlayer extends Player {
         final List<BasePacket> packets = new ArrayList<>();
         final QuestEventRecorder quests = new QuestEventRecorder(this);
         final TestInventory inventory = new TestInventory(this);
         final CookingManager cooking = new CookingManager(this);
+        int cookedForMission;
+        final BattlePassManager battlePass = new BattlePassManager(this) {
+            @Override
+            public void triggerMission(WatcherTriggerType type, int param, int progress) {
+                assertEquals(WatcherTriggerType.TRIGGER_DO_COOK, type);
+                assertEquals(1, param);
+                cookedForMission += progress;
+            }
+        };
         boolean ownsAssistant;
         final AvatarStorage storage =
                 new AvatarStorage(this) {
@@ -180,6 +278,16 @@ final class CookingManagerTest {
         @Override
         public Inventory getInventory() {
             return inventory;
+        }
+
+        @Override
+        public CookingManager getCookingManager() {
+            return cooking;
+        }
+
+        @Override
+        public BattlePassManager getBattlePassManager() {
+            return battlePass;
         }
 
         @Override
@@ -203,9 +311,22 @@ final class CookingManagerTest {
         int payments;
         int received;
         boolean refuse;
+        GameItem book;
 
         TestInventory(Player player) {
             super(player);
+        }
+
+        @Override
+        public GameItem getItemByGuid(long guid) {
+            return guid == 1 ? book : null;
+        }
+
+        @Override
+        public boolean removeItem(GameItem item, int count) {
+            if (item != book || count > book.getCount()) return false;
+            book.setCount(book.getCount() - count);
+            return true;
         }
 
         @Override

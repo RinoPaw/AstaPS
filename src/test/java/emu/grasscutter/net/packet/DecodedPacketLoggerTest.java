@@ -22,6 +22,21 @@ final class DecodedPacketLoggerTest {
     }
 
     @Test
+    void includesRawWireFieldsAlongsideDecodedPayloadWhenEnabled() {
+        byte[] payload = EvtBulletDeactiveNotify.newBuilder()
+                .setEntityId(42).build().toByteArray();
+
+        String decodedOnly = DecodedPacketLogger.formatPayload(
+                PacketOpcodes.EvtBulletDeactiveNotify, payload, null);
+        String decodedAndRaw = DecodedPacketLogger.formatPayload(
+                PacketOpcodes.EvtBulletDeactiveNotify, payload, null, true);
+
+        assertFalse(decodedOnly.contains("rawWireFields="));
+        assertTrue(decodedAndRaw.contains("entity_id: 42"));
+        assertTrue(decodedAndRaw.contains("rawWireFields=#5=varint(42)"));
+    }
+
+    @Test
     void unknownOpcodeWithoutHandlerRetainsWireFieldsAndHex() {
         String rendered = DecodedPacketLogger.formatPayload(987654, new byte[] {8, 5}, null);
         assertTrue(rendered.contains("payload=0805"));
@@ -60,6 +75,12 @@ final class DecodedPacketLoggerTest {
             Grasscutter.getConfig().server.game.logPackets = ServerDebugMode.BLACKLIST;
             assertFalse(DecodedPacketLogger.shouldDump(987654));
             assertTrue(DecodedPacketLogger.shouldDump(123456));
+
+            Grasscutter.getConfig().server.game.logPackets = ServerDebugMode.MISSING;
+            assertTrue(DecodedPacketLogger.shouldDump(987654, true, null));
+            assertFalse(DecodedPacketLogger.shouldDump(987654, false, null));
+            assertFalse(DecodedPacketLogger.shouldDump(
+                    987654, true, new HandlerUnionCmdNotify()));
         } finally {
             Grasscutter.getConfig().server.game.logPackets = oldMode;
             Grasscutter.getConfig().server.game.isShowLoopPackets = oldLoops;

@@ -56,6 +56,10 @@ jobs:
           --tests 'emu.grasscutter.command.commands.ReloadAndStopCommandTest'
           --tests 'emu.grasscutter.command.commands.SayCommandTest'
           --tests 'emu.grasscutter.command.commands.CommandRedundancyTest'
+          --tests 'emu.grasscutter.command.commands.ProtoCommandTest'
+          --tests 'emu.grasscutter.net.packet.DecodedPacketLoggerTest'
+          --tests 'emu.grasscutter.net.packet.ProtoFieldNumberOverridesTest'
+          --tests 'emu.grasscutter.server.packet.send.PacketGetSceneAreaRspTest'
           jar -PskipHandbook=1 -Dorg.gradle.jvmargs=-Xmx4g
 
       - name: Verify CLI without server resources

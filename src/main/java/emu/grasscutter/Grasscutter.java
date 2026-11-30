@@ -313,7 +313,7 @@ public final class Grasscutter {
 
     private static final Set<String> LIVE_CONFIG_FIELDS = Set.of(
             "server.logCommands", "server.debugWhitelist", "server.debugBlacklist",
-            "server.game.logPackets", "server.game.isShowPacketPayload",
+            "server.game.logPackets", "server.game.isShowPacketPayload", "server.game.isShowPacketRawFields",
             "server.game.isShowLoopPackets", "server.dispatch.logRequests");
 
     /** Reload logging settings without replacing constructed server components. */
@@ -351,6 +351,7 @@ public final class Grasscutter {
         current.debugBlacklist = next.debugBlacklist;
         current.game.logPackets = next.game.logPackets;
         current.game.isShowPacketPayload = next.game.isShowPacketPayload;
+        current.game.isShowPacketRawFields = next.game.isShowPacketRawFields;
         current.game.isShowLoopPackets = next.game.isShowLoopPackets;
         current.dispatch.logRequests = next.dispatch.logRequests;
         loadedConfigSnapshot = JsonUtils.toJson(updated);

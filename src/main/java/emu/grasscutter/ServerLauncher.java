@@ -131,6 +131,7 @@ public final class ServerLauncher implements Callable<Integer> {
         if (debug == Debug.ALL) {
             Grasscutter.getConfig().server.game.isShowLoopPackets = Grasscutter.getConfig().server.debugMode.isShowLoopPackets;
             Grasscutter.getConfig().server.game.isShowPacketPayload = Grasscutter.getConfig().server.debugMode.isShowPacketPayload;
+            Grasscutter.getConfig().server.game.isShowPacketRawFields = Grasscutter.getConfig().server.debugMode.isShowPacketRawFields;
             Grasscutter.getConfig().server.game.logPackets = Grasscutter.getConfig().server.debugMode.logPackets;
             Grasscutter.getConfig().server.dispatch.logRequests = Grasscutter.getConfig().server.debugMode.logRequests;
 

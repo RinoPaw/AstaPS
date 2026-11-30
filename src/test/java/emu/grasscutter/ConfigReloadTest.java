@@ -37,6 +37,7 @@ final class ConfigReloadTest {
         var next = cloneOf(current);
         next.server.logCommands = !current.server.logCommands;
         next.server.game.isShowPacketPayload = !current.server.game.isShowPacketPayload;
+        next.server.game.isShowPacketRawFields = !current.server.game.isShowPacketRawFields;
         next.server.debugWhitelist = Set.of(1234, 5678);
 
         Grasscutter.applyConfigReload(next);
@@ -44,6 +45,7 @@ final class ConfigReloadTest {
         assertSame(current, Grasscutter.getConfig());
         assertEquals(next.server.logCommands, current.server.logCommands);
         assertEquals(next.server.game.isShowPacketPayload, current.server.game.isShowPacketPayload);
+        assertEquals(next.server.game.isShowPacketRawFields, current.server.game.isShowPacketRawFields);
         assertEquals(next.server.debugWhitelist, current.server.debugWhitelist);
     }
 

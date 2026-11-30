@@ -15,7 +15,8 @@ import java.nio.charset.StandardCharsets;
 import java.util.concurrent.Callable;
 import java.util.concurrent.atomic.AtomicInteger;
 import org.jline.shell.Shell;
-import org.jline.terminal.TerminalBuilder;
+import org.jline.terminal.Terminal;
+import org.jline.terminal.impl.DumbTerminal;
 import org.junit.jupiter.api.Test;
 import picocli.CommandLine;
 
@@ -67,11 +68,8 @@ final class CommandFailureStatusTest {
             commands.registerCommand("probe", new ProbeCommand(executions));
             var out = new ByteArrayOutputStream();
 
-            try (var terminal = TerminalBuilder.builder()
-                            .system(false)
-                            .dumb(true)
-                            .streams(new ByteArrayInputStream(new byte[0]), out)
-                            .build();
+            try (var terminal = new DumbTerminal("shell-test", Terminal.TYPE_DUMB,
+                            new ByteArrayInputStream(new byte[0]), out, StandardCharsets.UTF_8);
                     var shell = ServerShellFactory.create(commands, terminal)) {
                 shell.dispatcher().initialize(null);
                 assertChain(shell, out, executions, "proto mode bogus",

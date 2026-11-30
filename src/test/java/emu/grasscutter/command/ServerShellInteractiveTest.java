@@ -11,7 +11,9 @@ import java.io.PipedOutputStream;
 import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
 import java.util.List;
+import org.jline.terminal.Terminal;
 import org.jline.terminal.TerminalBuilder;
+import org.jline.terminal.impl.DumbTerminal;
 import org.junit.jupiter.api.Test;
 import picocli.CommandLine;
 
@@ -54,11 +56,11 @@ final class ServerShellInteractiveTest {
             var echo = new EchoCommand();
             map.registerCommand("echo", echo);
             var out = new ByteArrayOutputStream();
-            // Keep input open until readLine finishes; finite streams can race with EOF on Linux.
+            // Keep input open during readLine. Direct output capture avoids a race with the PTY pump.
             try (var in = new PipedInputStream();
                     var feeder = new PipedOutputStream(in);
-                    var terminal = TerminalBuilder.builder().system(false).dumb(true)
-                            .streams(in, out).build();
+                    var terminal = new DumbTerminal("shell-test", Terminal.TYPE_DUMB,
+                            in, out, StandardCharsets.UTF_8);
                     var shell = ServerShellFactory.create(map, terminal)) {
                 feeder.write("E  first  \"two words\"\n".getBytes(StandardCharsets.UTF_8));
                 feeder.flush();

@@ -9,6 +9,7 @@ import emu.grasscutter.game.inventory.ItemType;
 import emu.grasscutter.game.player.Player;
 import java.util.List;
 import java.util.Locale;
+import java.util.concurrent.Callable;
 import java.util.stream.Stream;
 import picocli.CommandLine;
 import picocli.CommandLine.Option;
@@ -44,7 +45,7 @@ public final class ClearCommand implements CommandHandler {
     }
 
     @CommandLine.Command(name = "clear")
-    private final class Args implements Runnable {
+    private final class Args implements Callable<Integer> {
         private final Player sender;
         private final Player targetPlayer;
 
@@ -69,11 +70,11 @@ public final class ClearCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             if (level < 0 || refinement < 0 || rarity < 0) {
-                throw new CommandLine.ParameterException(
-                        createCommandLine(sender, targetPlayer),
-                        "level, refinement and rarity must be non-negative");
+                CommandOutput.sendMessage(
+                        sender, "level, refinement and rarity must be non-negative");
+                return 1;
             }
 
             Inventory inventory = targetPlayer.getInventory();
@@ -91,7 +92,7 @@ public final class ClearCommand implements CommandHandler {
                                 + " item stacks ("
                                 + preview.quantity()
                                 + " total items). No items changed.");
-                return;
+                return 0;
             }
 
             switch (scope) {
@@ -109,6 +110,7 @@ public final class ClearCommand implements CommandHandler {
                 }
                 case ALL -> clearAll(sender, inventory, playerName, level, refinement, rarity);
             }
+            return 0;
         }
     }
 

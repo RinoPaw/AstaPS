@@ -8,9 +8,13 @@ import emu.grasscutter.Grasscutter.ServerRunMode;
 import emu.grasscutter.command.commands.AccountCommand;
 import emu.grasscutter.command.commands.AnnounceCommand;
 import emu.grasscutter.command.commands.BarrierCommand;
+import emu.grasscutter.command.commands.ClearCommand;
+import emu.grasscutter.command.commands.NameCardCommand;
+import emu.grasscutter.command.commands.PositionCommand;
 import emu.grasscutter.command.commands.ProtoCommand;
 import emu.grasscutter.command.commands.SayCommand;
 import emu.grasscutter.command.commands.UnbanCommand;
+import emu.grasscutter.command.commands.WeatherCommand;
 import emu.grasscutter.game.player.Player;
 import java.io.ByteArrayInputStream;
 import java.io.ByteArrayOutputStream;
@@ -98,6 +102,10 @@ final class CommandFailureStatusTest {
         assertTrue(commandObject(new ProtoCommand(), "mode") instanceof Callable<?>);
         assertTrue(commandObject(new BarrierCommand(), null) instanceof Callable<?>);
         assertTrue(commandObject(new AnnounceCommand(), "template") instanceof Callable<?>);
+        assertTrue(commandObject(new ClearCommand(), null) instanceof Callable<?>);
+        assertTrue(commandObject(new NameCardCommand(), null) instanceof Callable<?>);
+        assertTrue(commandObject(new PositionCommand(), null) instanceof Callable<?>);
+        assertTrue(commandObject(new WeatherCommand(), null) instanceof Callable<?>);
 
         assertEquals(1, new ProtoCommand().createCommandLine(null, null).execute("mode", "bogus"));
         assertEquals(0, new ProtoCommand().createCommandLine(null, null).execute());
@@ -106,6 +114,8 @@ final class CommandFailureStatusTest {
         assertEquals(1, new AccountCommand().createCommandLine(null, null).execute("create", "sample", "@123", "@456"));
         assertEquals(1, new SayCommand().createCommandLine(null, null).execute(" "));
         assertEquals(1, new UnbanCommand().createCommandLine(null, null).execute("bogus"));
+        assertEquals(1, new ClearCommand().createCommandLine(null, null).execute("materials", "--level", "-1"));
+        assertEquals(1, new NameCardCommand().createCommandLine(null, null).execute("-1"));
     }
 
     private static Object commandObject(CommandHandler handler, String subcommand) {

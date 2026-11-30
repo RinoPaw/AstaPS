@@ -6,6 +6,7 @@ import emu.grasscutter.command.CommandOutput;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.props.ClimateType;
 import java.util.Locale;
+import java.util.concurrent.Callable;
 import picocli.CommandLine;
 import picocli.CommandLine.Parameters;
 
@@ -38,7 +39,7 @@ public final class WeatherCommand implements CommandHandler {
     }
 
     @CommandLine.Command(name = "weather")
-    private static final class Args implements Runnable {
+    private static final class Args implements Callable<Integer> {
         private final Player sender;
         private final Player targetPlayer;
 
@@ -51,14 +52,14 @@ public final class WeatherCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             if (tokens.length == 0) {
                 CommandOutput.sendTranslatedMessage(
                         sender,
                         "commands.weather.status",
                         targetPlayer.getWeatherId(),
                         targetPlayer.getClimate().getShortName());
-                return;
+                return 0;
             }
 
             int weatherId = targetPlayer.getWeatherId();
@@ -74,6 +75,7 @@ public final class WeatherCommand implements CommandHandler {
                     "commands.weather.success",
                     weatherId,
                     targetPlayer.getClimate().getShortName());
+            return 0;
         }
     }
 }

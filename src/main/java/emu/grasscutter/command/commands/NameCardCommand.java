@@ -12,6 +12,7 @@ import java.nio.file.Files;
 import java.util.HashSet;
 import java.util.List;
 import java.util.Set;
+import java.util.concurrent.Callable;
 import picocli.CommandLine;
 import picocli.CommandLine.Parameters;
 
@@ -47,7 +48,7 @@ public final class NameCardCommand implements CommandHandler {
     }
 
     @CommandLine.Command(name = "namecard")
-    private final class Args implements Runnable {
+    private final class Args implements Callable<Integer> {
         private final Player sender;
         private final Player targetPlayer;
 
@@ -60,11 +61,11 @@ public final class NameCardCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             int nameCardId = nameCard.id();
             if (!isValidNameCardId(nameCardId)) {
                 CommandOutput.sendMessage(sender, "Invalid namecard ID: " + nameCardId);
-                return;
+                return 1;
             }
 
             if (targetPlayer.getNameCardId() == nameCardId) {
@@ -75,7 +76,7 @@ public final class NameCardCommand implements CommandHandler {
                                 + " is already using namecard "
                                 + nameCardId
                                 + ".");
-                return;
+                return 0;
             }
 
             boolean newlyUnlocked = targetPlayer.getNameCardList().add(nameCardId);
@@ -96,6 +97,7 @@ public final class NameCardCommand implements CommandHandler {
                             + " for player "
                             + targetPlayer.getUid()
                             + ".");
+            return 0;
         }
     }
 

@@ -4,6 +4,7 @@ import emu.grasscutter.command.Command;
 import emu.grasscutter.command.CommandHandler;
 import emu.grasscutter.command.CommandOutput;
 import emu.grasscutter.game.player.Player;
+import java.util.concurrent.Callable;
 import picocli.CommandLine;
 
 @Command(
@@ -16,7 +17,7 @@ public final class PositionCommand implements CommandHandler {
     }
 
     @CommandLine.Command(name = "position")
-    private static final class Args implements Runnable {
+    private static final class Args implements Callable<Integer> {
         private final Player sender;
         private final Player targetPlayer;
 
@@ -26,7 +27,7 @@ public final class PositionCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             var pos = targetPlayer.getPosition();
             var rot = targetPlayer.getRotation();
             CommandOutput.sendTranslatedMessage(
@@ -39,6 +40,7 @@ public final class PositionCommand implements CommandHandler {
                     rot.getY(),
                     rot.getZ(),
                     targetPlayer.getSceneId());
+            return 0;
         }
     }
 }

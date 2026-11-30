@@ -45,6 +45,7 @@ jobs:
           --tests 'emu.grasscutter.utils.objects.JLineLogbackAppenderTest'
           --tests 'emu.grasscutter.command.CommandMapParsingTest'
           --tests 'emu.grasscutter.command.CommandResultTest'
+          --tests 'emu.grasscutter.command.CommandFailureStatusTest'
           --tests 'emu.grasscutter.command.DispatchCommandAvailabilityTest'
           --tests 'emu.grasscutter.ConsoleStartupTest'
           --tests 'emu.grasscutter.ServerLauncherTest'

@@ -5,6 +5,7 @@ import emu.grasscutter.command.CommandHandler;
 import emu.grasscutter.command.CommandOutput;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.server.packet.send.PacketOpenStateChangeNotify;
+import java.util.concurrent.Callable;
 import picocli.CommandLine;
 import picocli.CommandLine.Parameters;
 
@@ -41,7 +42,7 @@ public final class BarrierCommand implements CommandHandler {
     }
 
     @CommandLine.Command(name = "barrier")
-    private static final class Args implements Runnable {
+    private static final class Args implements Callable<Integer> {
         private final Player sender;
         private final Player targetPlayer;
 
@@ -54,15 +55,16 @@ public final class BarrierCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             if (targetPlayer == null || !targetPlayer.isOnline()
                     || targetPlayer.getSession() == null || !targetPlayer.getSession().isActive()) {
                 CommandOutput.sendMessage(sender, "Barrier control requires an online player.");
-                return;
+                return 1;
             }
             boolean enabled = state == State.ON;
             targetPlayer.sendPacket(barrierStatePacket(enabled));
             CommandOutput.sendMessage(sender, enabled ? "Restored barrier" : "Removed barrier");
+            return 0;
         }
     }
 }

@@ -1,0 +1,140 @@
+package emu.grasscutter.command;
+
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertTrue;
+
+import emu.grasscutter.Grasscutter;
+import emu.grasscutter.Grasscutter.ServerRunMode;
+import emu.grasscutter.command.commands.AnnounceCommand;
+import emu.grasscutter.command.commands.BarrierCommand;
+import emu.grasscutter.command.commands.ProtoCommand;
+import emu.grasscutter.game.player.Player;
+import java.io.ByteArrayInputStream;
+import java.io.ByteArrayOutputStream;
+import java.nio.charset.StandardCharsets;
+import java.util.List;
+import java.util.concurrent.Callable;
+import java.util.concurrent.atomic.AtomicInteger;
+import org.jline.shell.Shell;
+import org.jline.terminal.TerminalBuilder;
+import org.junit.jupiter.api.Test;
+import picocli.CommandLine;
+
+/** Business failures must drive real JLine 4 {@code &&} / {@code ||} decisions. */
+final class CommandFailureStatusTest {
+    @Command(
+            label = "probe",
+            targetRequirement = Command.TargetRequirement.NONE,
+            dispatchCompatible = true)
+    private static final class ProbeCommand implements CommandHandler {
+        private final AtomicInteger executions;
+
+        private ProbeCommand(AtomicInteger executions) {
+            this.executions = executions;
+        }
+
+        @Override
+        public CommandLine createCommandLine(Player sender, Player targetPlayer) {
+            return new CommandLine(new Probe(executions));
+        }
+
+        @CommandLine.Command(name = "probe")
+        private static final class Probe implements Callable<Integer> {
+            private final AtomicInteger executions;
+
+            private Probe(AtomicInteger executions) {
+                this.executions = executions;
+            }
+
+            @Override
+            public Integer call() {
+                executions.incrementAndGet();
+                CommandOutput.sendMessage(null, "probe ran");
+                return 0;
+            }
+        }
+    }
+
+    @Test
+    void convertedFailuresAndSuccessesDriveRealShellChains() throws Exception {
+        var original = Grasscutter.getPermissionHandler();
+        Grasscutter.setPermissionHandler(new DefaultPermissionHandler());
+        try {
+            var executions = new AtomicInteger();
+            var commands = new CommandMap(false, ServerRunMode.GAME_ONLY);
+            commands.registerCommand("proto", new ProtoCommand());
+            commands.registerCommand("barrier", new BarrierCommand());
+            commands.registerCommand("announce", new AnnounceCommand());
+            commands.registerCommand("probe", new ProbeCommand(executions));
+            var out = new ByteArrayOutputStream();
+
+            try (var terminal = TerminalBuilder.builder()
+                            .system(false)
+                            .dumb(true)
+                            .streams(new ByteArrayInputStream(new byte[0]), out)
+                            .build();
+                    var shell = ServerShellFactory.create(commands, terminal)) {
+                shell.dispatcher().initialize(null);
+                assertChain(shell, out, executions, "proto mode bogus",
+                        "Unknown packet logging mode", 0, 1);
+                assertChain(shell, out, executions, "barrier on",
+                        "Barrier control requires an online player.", 0, 1);
+                assertChain(shell, out, executions, "announce template 0",
+                        "Announcement ID must be positive.", 0, 1);
+                assertChain(shell, out, executions, "proto",
+                        "Changes apply immediately and are not saved to config.json.", 1, 0);
+                shell.dispatcher().cleanUp();
+            }
+        } finally {
+            Grasscutter.setPermissionHandler(original);
+        }
+    }
+
+    @Test
+    void convertedBodiesExposeExplicitZeroAndOne() {
+        assertTrue(commandObject(new ProtoCommand(), "mode") instanceof Callable<?>);
+        assertTrue(commandObject(new BarrierCommand(), null) instanceof Callable<?>);
+        assertTrue(commandObject(new AnnounceCommand(), "template") instanceof Callable<?>);
+
+        assertEquals(1, new ProtoCommand().createCommandLine(null, null).execute("mode", "bogus"));
+        assertEquals(0, new ProtoCommand().createCommandLine(null, null).execute());
+        assertEquals(1, new BarrierCommand().createCommandLine(null, null).execute("on"));
+        assertEquals(1, new AnnounceCommand().createCommandLine(null, null).execute("template", "0"));
+    }
+
+    private static Object commandObject(CommandHandler handler, String subcommand) {
+        var commandLine = handler.createCommandLine(null, null);
+        var child = subcommand == null ? commandLine : commandLine.getSubcommands().get(subcommand);
+        return child.getCommandSpec().userObject();
+    }
+
+    private static void assertChain(
+            Shell shell,
+            ByteArrayOutputStream out,
+            AtomicInteger executions,
+            String command,
+            String expectedText,
+            int expectedAfterAnd,
+            int expectedAfterOr)
+            throws Exception {
+        out.reset();
+        executions.set(0);
+        shell.dispatcher().execute(command + " && probe");
+        String andOutput = out.toString(StandardCharsets.UTF_8);
+        assertTrue(andOutput.contains(expectedText), command + " && probe: " + andOutput);
+        assertEquals(
+                expectedAfterAnd,
+                executions.get(),
+                command + " && probe: execution count, output " + andOutput);
+
+        out.reset();
+        executions.set(0);
+        shell.dispatcher().execute(command + " || probe");
+        String orOutput = out.toString(StandardCharsets.UTF_8);
+        assertTrue(orOutput.contains(expectedText), command + " || probe: " + orOutput);
+        assertEquals(
+                expectedAfterOr,
+                executions.get(),
+                command + " || probe: execution count, output " + orOutput);
+    }
+}

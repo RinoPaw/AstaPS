@@ -8,6 +8,7 @@ import emu.grasscutter.command.CommandHandler;
 import emu.grasscutter.command.CommandOutput;
 import emu.grasscutter.game.player.Player;
 import java.util.Collections;
+import java.util.concurrent.Callable;
 import java.util.List;
 import picocli.CommandLine;
 import picocli.CommandLine.Parameters;
@@ -39,7 +40,7 @@ public final class AnnounceCommand implements CommandHandler {
     }
 
     @CommandLine.Command(name = "announce")
-    private final class Root implements Runnable {
+    private final class Root implements Callable<Integer> {
         private final Player sender;
 
         private Root(Player sender) {
@@ -47,13 +48,14 @@ public final class AnnounceCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             AnnounceCommand.this.sendUsageMessage(sender);
+            return 1;
         }
     }
 
     @CommandLine.Command(name = "send")
-    private static final class Broadcast implements Runnable {
+    private static final class Broadcast implements Callable<Integer> {
         private final Player sender;
 
         @Parameters(index = "0..*", arity = "1..*", paramLabel = "<content...>")
@@ -64,19 +66,20 @@ public final class AnnounceCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             String text = String.join(" ", content);
             if (!validContent(text)) {
                 CommandOutput.sendMessage(sender, "Announcement content must not be blank.");
-                return;
+                return 1;
             }
             int id = Grasscutter.getGameServer().getAnnouncementSystem().broadcastTemporary(text);
             CommandOutput.sendMessage(sender, translate(sender, "commands.announce.send_success", id));
+            return 0;
         }
     }
 
     @CommandLine.Command(name = "template")
-    private static final class Template implements Runnable {
+    private static final class Template implements Callable<Integer> {
         private final Player sender;
 
         @Parameters(index = "0", paramLabel = "<templateId>")
@@ -87,26 +90,27 @@ public final class AnnounceCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
-            var manager = Grasscutter.getGameServer().getAnnouncementSystem();
+        public Integer call() {
             if (!validId(templateId)) {
                 CommandOutput.sendMessage(sender, "Announcement ID must be positive.");
-                return;
+                return 1;
             }
+            var manager = Grasscutter.getGameServer().getAnnouncementSystem();
             var template = manager.getAnnounceConfigItemMap().get(templateId);
             if (template == null) {
                 CommandOutput.sendMessage(
                         sender, translate(sender, "commands.announce.not_found", templateId));
-                return;
+                return 1;
             }
             manager.broadcast(Collections.singletonList(template));
             CommandOutput.sendMessage(
                     sender, translate(sender, "commands.announce.send_success", template.getTemplateId()));
+            return 0;
         }
     }
 
     @CommandLine.Command(name = "refresh")
-    private static final class Refresh implements Runnable {
+    private static final class Refresh implements Callable<Integer> {
         private final Player sender;
 
         private Refresh(Player sender) {
@@ -114,15 +118,16 @@ public final class AnnounceCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             int count = Grasscutter.getGameServer().getAnnouncementSystem().refresh();
             CommandOutput.sendMessage(
                     sender, translate(sender, "commands.announce.refresh_success", count));
+            return 0;
         }
     }
 
     @CommandLine.Command(name = "revoke")
-    private static final class Revoke implements Runnable {
+    private static final class Revoke implements Callable<Integer> {
         private final Player sender;
 
         @Parameters(index = "0", paramLabel = "<templateId>")
@@ -133,17 +138,18 @@ public final class AnnounceCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             if (!validId(templateId)) {
                 CommandOutput.sendMessage(sender, "Announcement ID must be positive.");
-                return;
+                return 1;
             }
             if (!Grasscutter.getGameServer().getAnnouncementSystem().revokeKnown(templateId)) {
                 CommandOutput.sendMessage(sender, "Announcement " + templateId + " does not exist or has expired.");
-                return;
+                return 1;
             }
             CommandOutput.sendMessage(
                     sender, translate(sender, "commands.announce.revoke_done", templateId));
+            return 0;
         }
     }
 }

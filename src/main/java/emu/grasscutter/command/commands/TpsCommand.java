@@ -7,6 +7,7 @@ import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.tps.TpsWeaponSystem;
 import emu.grasscutter.server.packet.send.PacketStoreItemChangeNotify;
 import java.util.*;
+import java.util.concurrent.Callable;
 import picocli.CommandLine;
 import picocli.CommandLine.Parameters;
 
@@ -26,7 +27,7 @@ public final class TpsCommand implements CommandHandler {
     }
 
     @picocli.CommandLine.Command(name = "tps")
-    private final class Root implements Runnable {
+    private final class Root implements Callable<Integer> {
         private final Player sender;
 
         private Root(Player sender) {
@@ -34,13 +35,14 @@ public final class TpsCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             TpsCommand.this.sendUsageMessage(sender);
+            return 1;
         }
     }
 
     @picocli.CommandLine.Command(name = "give")
-    private final class Give implements Runnable {
+    private final class Give implements Callable<Integer> {
         private final Player sender;
         private final Player target;
 
@@ -53,14 +55,14 @@ public final class TpsCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
-            TpsCommand.this.give(
+        public Integer call() {
+            return TpsCommand.this.give(
                     sender, target, weaponId == null ? List.of() : List.of(weaponId));
         }
     }
 
     @picocli.CommandLine.Command(name = "accessory")
-    private final class Accessory implements Runnable {
+    private final class Accessory implements Callable<Integer> {
         private final Player sender;
         private final Player target;
 
@@ -70,13 +72,13 @@ public final class TpsCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
-            TpsCommand.this.unlockAccessories(sender, target);
+        public Integer call() {
+            return TpsCommand.this.unlockAccessories(sender, target);
         }
     }
 
     @picocli.CommandLine.Command(name = "wear")
-    private final class Wear implements Runnable {
+    private final class Wear implements Callable<Integer> {
         private final Player sender;
         private final Player target;
 
@@ -89,13 +91,13 @@ public final class TpsCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
-            TpsCommand.this.wear(sender, target, weaponIds);
+        public Integer call() {
+            return TpsCommand.this.wear(sender, target, weaponIds);
         }
     }
 
     @picocli.CommandLine.Command(name = "refill")
-    private static final class Refill implements Runnable {
+    private static final class Refill implements Callable<Integer> {
         private final Player sender;
         private final Player target;
 
@@ -105,14 +107,15 @@ public final class TpsCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             TpsWeaponSystem.refillAmmunition(target);
             CommandOutput.sendMessage(sender, "TPS ammunition refilled.");
+            return 0;
         }
     }
 
     @picocli.CommandLine.Command(name = "ammo")
-    private final class Ammo implements Runnable {
+    private final class Ammo implements Callable<Integer> {
         private final Player sender;
         private final Player target;
 
@@ -125,25 +128,28 @@ public final class TpsCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
-            TpsCommand.this.ammo(sender, target, settings);
+        public Integer call() {
+            return TpsCommand.this.ammo(sender, target, settings);
         }
     }
 
-    private void give(Player sender, Player target, List<String> args) {
+    /** @return 0 when weapons were handed out, 1 when the request could not be served. */
+    private int give(Player sender, Player target, List<String> args) {
         var ids = new ArrayList<Integer>();
         if (args.isEmpty()) {
             ids.addAll(GameData.getTpsWeaponDataMap().keySet());
         } else {
             var id = parseWeaponId(sender, args.get(0));
-            if (id == null) return;
+            if (id == null) return 1;
             ids.add(id);
         }
         ids.forEach(target.getInventory()::addItem);
         CommandOutput.sendMessage(sender, "Gave TPS weapons " + ids + ".");
+        return 0;
     }
 
-    private void unlockAccessories(Player sender, Player target) {
+    /** Unlocking accessories has no failure branch: repeat runs simply change nothing. */
+    private int unlockAccessories(Player sender, Player target) {
         var changed = new ArrayList<GameItem>();
         for (var accessory : GameData.getTpsWeaponAccessoryDataMap().values()) {
             var item = TpsWeaponSystem.findOwnedWeapon(target, accessory.getTpsWeaponId());
@@ -162,24 +168,26 @@ public final class TpsCommand implements CommandHandler {
         }
         CommandOutput.sendMessage(
                 sender, "Unlocked accessories on " + changed.size() + " TPS weapons.");
+        return 0;
     }
 
-    private void wear(Player sender, Player target, List<String> args) {
+    /** @return 0 when the wear went through, 1 for missing avatar/weapon or a non-zero retcode. */
+    private int wear(Player sender, Player target, List<String> args) {
         var entity = target.getTeamManager().getCurrentAvatarEntity();
         if (entity == null) {
             CommandOutput.sendMessage(sender, "No avatar on the field.");
-            return;
+            return 1;
         }
 
         var guids = new ArrayList<Long>();
         for (String arg : args) {
             var id = parseWeaponId(sender, arg);
-            if (id == null) return;
+            if (id == null) return 1;
             var item = TpsWeaponSystem.findOwnedWeapon(target, id);
             if (item == null) {
                 CommandOutput.sendMessage(
                         sender, "TPS weapon " + id + " is not owned; /tps give first.");
-                return;
+                return 1;
             }
             guids.add(item.getGuid());
         }
@@ -190,13 +198,16 @@ public final class TpsCommand implements CommandHandler {
                 retcode == 0
                         ? "TPS weapons now worn: " + args
                         : "Wear failed, retcode " + retcode + ".");
+        return retcode == 0 ? 0 : 1;
     }
 
     /**
      * Ammunition experiments: what the client reads from the weapons' ammunition list is not
      * settled, so the fill can be switched in game and the server-to-client pushes tried by hand.
+     *
+     * @return 0 after applying the settings, 1 on an unknown or malformed setting.
      */
-    private void ammo(Player sender, Player target, List<String> args) {
+    private int ammo(Player sender, Player target, List<String> args) {
         boolean resend = false;
         for (int i = 0; i < args.size(); i++) {
             String arg = args.get(i).toLowerCase();
@@ -220,7 +231,7 @@ public final class TpsCommand implements CommandHandler {
                                 TpsWeaponSystem.ammoCurrent = TpsWeaponSystem.AmmoCurrent.FIXED;
                             } catch (NumberFormatException e) {
                                 sendUsageMessage(sender);
-                                return;
+                                return 1;
                             }
                         }
                     }
@@ -241,7 +252,7 @@ public final class TpsCommand implements CommandHandler {
                                         + " avatars.");
                 default -> {
                     sendUsageMessage(sender);
-                    return;
+                    return 1;
                 }
             }
         }
@@ -255,6 +266,7 @@ public final class TpsCommand implements CommandHandler {
                         + (TpsWeaponSystem.ammoCurrent == TpsWeaponSystem.AmmoCurrent.FIXED
                                 ? "(" + TpsWeaponSystem.ammoFixed + ")"
                                 : ""));
+        return 0;
     }
 
     private static Integer parseWeaponId(Player sender, String arg) {

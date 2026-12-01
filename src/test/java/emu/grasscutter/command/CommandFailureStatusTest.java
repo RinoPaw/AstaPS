@@ -40,6 +40,7 @@ import emu.grasscutter.command.commands.TeamCommand;
 import emu.grasscutter.command.commands.TeapotCommand;
 import emu.grasscutter.command.commands.TeleportCommand;
 import emu.grasscutter.command.commands.TrackMatCommand;
+import emu.grasscutter.command.commands.TpsCommand;
 import emu.grasscutter.command.commands.TrialAvatarActivityCommand;
 import emu.grasscutter.command.commands.UnbanCommand;
 import emu.grasscutter.command.commands.UnlockAllCommand;
@@ -236,6 +237,12 @@ final class CommandFailureStatusTest {
         assertTrue(commandObject(new QuestCommand(), "triggers") instanceof Callable<?>);
         assertTrue(commandObject(new QuestCommand(), "grouptriggers") instanceof Callable<?>);
         assertTrue(commandObject(new QuestCommand(), "list") instanceof Callable<?>);
+        assertTrue(commandObject(new TpsCommand(), null) instanceof Callable<?>);
+        assertTrue(commandObject(new TpsCommand(), "give") instanceof Callable<?>);
+        assertTrue(commandObject(new TpsCommand(), "accessory") instanceof Callable<?>);
+        assertTrue(commandObject(new TpsCommand(), "wear") instanceof Callable<?>);
+        assertTrue(commandObject(new TpsCommand(), "refill") instanceof Callable<?>);
+        assertTrue(commandObject(new TpsCommand(), "ammo") instanceof Callable<?>);
 
         assertEquals(1, new ProtoCommand().createCommandLine(null, null).execute("mode", "bogus"));
         assertEquals(0, new ProtoCommand().createCommandLine(null, null).execute());
@@ -310,6 +317,10 @@ final class CommandFailureStatusTest {
         assertEquals(1, new QuestCommand().createCommandLine(null, null).execute());
         assertEquals(1, new QuestCommand().createCommandLine(null, null).execute("add", "bogus"));
         assertEquals(1, new QuestCommand().createCommandLine(null, null).execute("list", "--page", "0"));
+        assertEquals(1, new TpsCommand().createCommandLine(null, null).execute());
+        assertEquals(1, new TpsCommand().createCommandLine(null, null).execute("give", "bogus"));
+        assertEquals(1, new TpsCommand().createCommandLine(null, null).execute("ammo", "bogus"));
+        assertEquals(1, new TpsCommand().createCommandLine(null, null).execute("ammo", "current", "bogus"));
         // Root/usage-only invocations report failure so a trailing && does not run.
         assertEquals(1, new AchievementCommand().createCommandLine(null, null).execute());
         assertEquals(1, new BattlePassCommand().createCommandLine(null, null).execute());

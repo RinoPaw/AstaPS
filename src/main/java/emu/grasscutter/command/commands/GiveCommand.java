@@ -32,6 +32,7 @@ import emu.grasscutter.server.packet.send.PacketSceneEntityAppearNotify;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Locale;
+import java.util.concurrent.Callable;
 import picocli.CommandLine;
 import picocli.CommandLine.Option;
 import picocli.CommandLine.Parameters;
@@ -52,11 +53,11 @@ public final class GiveCommand implements CommandHandler {
     }
 
     @CommandLine.Command(name = "give")
-    private final class Args implements Runnable {
+    private final class Args implements Callable<Integer> {
         private final Player sender;
         private final Player targetPlayer;
 
-        @Parameters(index = "0", paramLabel = "<id|name|all|weapons|mats|avatars|beyond>")
+        @Parameters(index = "0", arity = "0..1", paramLabel = "<id|name|all|weapons|mats|avatars|beyond>")
         private String target;
 
         @Option(names = {"-n", "--amount"}, defaultValue = "1", paramLabel = "<count>")
@@ -86,15 +87,19 @@ public final class GiveCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
+            if (target == null || target.isBlank()) {
+                CommandOutput.sendMessage(sender, GiveCommand.this.getUsageString(sender));
+                return 1;
+            }
             if (amount < 1) {
                 CommandOutput.sendTranslatedMessage(sender, "commands.generic.invalid.amount");
-                return;
+                return 1;
             }
             refinement = Math.max(1, Math.min(5, refinement));
             if (constellation != null && (constellation < 0 || constellation > 6)) {
                 CommandOutput.sendTranslatedMessage(sender, "commands.setConst.range_error");
-                return;
+                return 1;
             }
 
             GiveItemParameters param = new GiveItemParameters();
@@ -115,50 +120,46 @@ public final class GiveCommand implements CommandHandler {
                                     + result.definitions() + " 种物品，新增 " + result.uniqueUnlocks()
                                     + " 项解锁，存入 " + result.stored() + " 个物品。"
                                     + (result.rejected() > 0 ? "达到上限或未存入：" + result.rejected() + "。" : ""));
-                    return;
+                    return 0;
                 }
                 case "all" -> {
                     param.constellation = constellation == null ? 6 : constellation;
-                    reportBulkGrant(sender, giveAll(targetPlayer, param));
-                    return;
+                    return reportBulkGrant(sender, giveAll(targetPlayer, param));
                 }
                 case "weapons" -> {
-                    reportBulkGrant(sender, giveAllWeapons(targetPlayer, param));
-                    return;
+                    return reportBulkGrant(sender, giveAllWeapons(targetPlayer, param));
                 }
                 case "mats", "materials" -> {
-                    reportBulkGrant(sender, giveAllMats(targetPlayer, param));
-                    return;
+                    return reportBulkGrant(sender, giveAllMats(targetPlayer, param));
                 }
                 case "avatars", "characters" -> {
                     param.constellation = constellation == null ? 6 : constellation;
                     giveAllAvatars(targetPlayer, param);
-                    reportBulkGrant(sender, 0);
-                    return;
+                    return reportBulkGrant(sender, 0);
                 }
                 default -> {
-                    if (!resolveTarget(sender, target, param)) return;
+                    if (!resolveTarget(sender, target, param)) return 1;
                 }
             }
 
             if (param.recipeId > 0) {
                 if (amount != 1) {
                     CommandOutput.sendMessage(sender, "A cooking recipe is unlocked once; --amount must be 1.");
-                    return;
+                    return 1;
                 }
                 if (!targetPlayer.getCookingManager().unlockRecipe(param.recipeId)) {
                     CommandOutput.sendMessage(sender, "Cooking recipe already unlocked: " + target);
-                    return;
+                    return 1;
                 }
                 CommandOutput.sendTranslatedMessage(
                         sender, "commands.give.given", 1, target, targetPlayer.getUid());
-                return;
+                return 0;
             }
 
             if (param.avatarData != null) {
                 if (target.startsWith("genshin.avatar.") && amount != 1) {
                     CommandOutput.sendMessage(sender, "An avatar is granted once; --amount must be 1.");
-                    return;
+                    return 1;
                 }
                 Avatar owned = targetPlayer.getAvatars().getAvatarById(param.avatarData.getId());
                 if (owned != null) updateAvatar(targetPlayer, owned, param);
@@ -169,23 +170,22 @@ public final class GiveCommand implements CommandHandler {
                         NameIndex.describe(param.id),
                         param.lvl,
                         targetPlayer.getUid());
-                return;
+                return 0;
             }
 
             if (param.data == null) {
                 CommandOutput.sendTranslatedMessage(sender, "commands.generic.invalid.itemId");
-                return;
+                return 1;
             }
 
             if (param.data.getItemType() == ItemType.ITEM_RELIQUARY) {
                 configureArtifact(sender, param, mainStat, substats);
                 if (!param.setPieces.isEmpty()) {
-                    giveWholeSet(sender, targetPlayer, param);
-                    return;
+                    return giveWholeSet(sender, targetPlayer, param);
                 }
                 if (!targetPlayer.getInventory().addItems(makeArtifacts(param), ActionReason.SubfieldDrop).allAccepted()) {
                     CommandOutput.sendTranslatedMessage(sender, "commands.give.grant_failed");
-                    return;
+                    return 1;
                 }
                 CommandOutput.sendTranslatedMessage(
                         sender,
@@ -194,13 +194,13 @@ public final class GiveCommand implements CommandHandler {
                         param.lvl,
                         param.amount,
                         targetPlayer.getUid());
-                return;
+                return 0;
             }
 
             if (param.data.getItemType() == ItemType.ITEM_WEAPON) {
                 if (!targetPlayer.getInventory().addItems(makeUnstackableItems(param), ActionReason.SubfieldDrop).allAccepted()) {
                     CommandOutput.sendTranslatedMessage(sender, "commands.give.grant_failed");
-                    return;
+                    return 1;
                 }
                 CommandOutput.sendTranslatedMessage(
                         sender,
@@ -210,13 +210,13 @@ public final class GiveCommand implements CommandHandler {
                         param.refinement,
                         param.amount,
                         targetPlayer.getUid());
-                return;
+                return 0;
             }
 
             if (!targetPlayer.getInventory().addItem(
                     new GameItem(param.data, param.amount), ActionReason.SubfieldDrop)) {
                 CommandOutput.sendTranslatedMessage(sender, "commands.give.grant_failed");
-                return;
+                return 1;
             }
             CommandOutput.sendTranslatedMessage(
                     sender,
@@ -224,6 +224,7 @@ public final class GiveCommand implements CommandHandler {
                     param.amount,
                     NameIndex.describe(param.id),
                     targetPlayer.getUid());
+            return 0;
         }
     }
 
@@ -509,7 +510,7 @@ public final class GiveCommand implements CommandHandler {
         return giveAllMats(player, param) + giveAllWeapons(player, param);
     }
 
-    private static void giveWholeSet(Player sender, Player targetPlayer, GiveItemParameters param) {
+    private static int giveWholeSet(Player sender, Player targetPlayer, GiveItemParameters param) {
         param.mainPropId = -1;
         param.appendPropIdList = null;
         List<GameItem> items = new ArrayList<>();
@@ -517,7 +518,7 @@ public final class GiveCommand implements CommandHandler {
             ItemData data = GameData.getItemDataMap().get(piece);
             if (data == null) {
                 CommandOutput.sendTranslatedMessage(sender, "commands.give.grant_failed");
-                return;
+                return 1;
             }
             var pieceParam = param.copy();
             pieceParam.data = data;
@@ -526,18 +527,20 @@ public final class GiveCommand implements CommandHandler {
         }
         if (!targetPlayer.getInventory().addItems(items, ActionReason.SubfieldDrop).allAccepted()) {
             CommandOutput.sendTranslatedMessage(sender, "commands.give.grant_failed");
-            return;
+            return 1;
         }
         CommandOutput.sendTranslatedMessage(
                 sender, "commands.give.given", items.size(), "artifacts of the set", targetPlayer.getUid());
+        return 0;
     }
 
-    private static void reportBulkGrant(Player sender, long rejected) {
+    private static int reportBulkGrant(Player sender, long rejected) {
         if (rejected > 0) {
             CommandOutput.sendTranslatedMessage(sender, "commands.give.giveall_partial", rejected);
         } else {
             CommandOutput.sendTranslatedMessage(sender, "commands.give.giveall_success");
         }
+        return 0;
     }
 
     private static final class GiveItemParameters {

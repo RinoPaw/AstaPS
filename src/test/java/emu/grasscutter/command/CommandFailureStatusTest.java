@@ -16,6 +16,7 @@ import emu.grasscutter.command.commands.DPSCommand;
 import emu.grasscutter.command.commands.DailyTaskCommand;
 import emu.grasscutter.command.commands.EnterDungeonCommand;
 import emu.grasscutter.command.commands.EntityCommand;
+import emu.grasscutter.command.commands.GiveCommand;
 import emu.grasscutter.command.commands.GroupCommand;
 import emu.grasscutter.command.commands.KillCommand;
 import emu.grasscutter.command.commands.MailCommand;
@@ -244,6 +245,7 @@ final class CommandFailureStatusTest {
         assertTrue(commandObject(new TpsCommand(), "wear") instanceof Callable<?>);
         assertTrue(commandObject(new TpsCommand(), "refill") instanceof Callable<?>);
         assertTrue(commandObject(new TpsCommand(), "ammo") instanceof Callable<?>);
+        assertTrue(commandObject(new GiveCommand(), null) instanceof Callable<?>);
         assertTrue(commandObject(new MailCommand(), null) instanceof Callable<?>);
         assertTrue(commandObject(new MailCommand(), "send") instanceof Callable<?>);
         assertTrue(commandObject(new MailCommand(), "system") instanceof Callable<?>);
@@ -331,6 +333,10 @@ final class CommandFailureStatusTest {
         assertEquals(1, new TpsCommand().createCommandLine(null, null).execute("give", "bogus"));
         assertEquals(1, new TpsCommand().createCommandLine(null, null).execute("ammo", "bogus"));
         assertEquals(1, new TpsCommand().createCommandLine(null, null).execute("ammo", "current", "bogus"));
+        assertEquals(1, new GiveCommand().createCommandLine(null, null).execute());
+        assertEquals(1, new GiveCommand().createCommandLine(null, null).execute("1002", "-n", "0"));
+        assertEquals(1, new GiveCommand().createCommandLine(null, null).execute("1002", "-c", "7"));
+        assertEquals(1, new GiveCommand().createCommandLine(null, null).execute("not-a-real-item-name-xyz"));
         assertEquals(1, new MailCommand().createCommandLine(null, null).execute());
         assertEquals(1, new MailCommand().createCommandLine(null, null).execute("system"));
         // Root/usage-only invocations report failure so a trailing && does not run.

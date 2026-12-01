@@ -27,6 +27,7 @@ import emu.grasscutter.game.world.Scene;
 import emu.grasscutter.scripts.data.SceneGroup;
 import java.util.ArrayList;
 import java.util.List;
+import java.util.concurrent.Callable;
 import picocli.CommandLine;
 import picocli.CommandLine.Option;
 import picocli.CommandLine.Parameters;
@@ -44,7 +45,7 @@ public final class SpawnCommand implements CommandHandler {
     }
 
     @CommandLine.Command(name = "spawn")
-    private final class Args implements Runnable {
+    private final class Args implements Callable<Integer> {
         private final Player sender;
         private final Player targetPlayer;
 
@@ -96,20 +97,20 @@ public final class SpawnCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             if (targetPlayer.getScene() == null) {
                 CommandOutput.sendMessage(sender, "Target player has no active scene.");
-                return;
+                return 1;
             }
             if (amount <= 0 || level <= 0) {
                 CommandOutput.sendMessage(sender, "amount and level must be positive");
-                return;
+                return 1;
             }
 
             int id = resolveEntityId(entity);
             if (id == 0) {
                 CommandOutput.sendMessage(sender, translate(sender, "commands.generic.invalid.entityId"));
-                return;
+                return 1;
             }
 
             Position pos = new Position(targetPlayer.getPosition());
@@ -126,7 +127,7 @@ public final class SpawnCommand implements CommandHandler {
                 }
             } catch (NumberFormatException ignored) {
                 CommandOutput.sendMessage(sender, translate(sender, "commands.execution.argument_error"));
-                return;
+                return 1;
             }
 
             MonsterData monsterData = GameData.getMonsterDataMap().get(id);
@@ -134,7 +135,7 @@ public final class SpawnCommand implements CommandHandler {
             ItemData itemData = GameData.getItemDataMap().get(id);
             if (monsterData == null && gadgetData == null && itemData == null) {
                 CommandOutput.sendMessage(sender, translate(sender, "commands.generic.invalid.entityId"));
-                return;
+                return 1;
             }
 
             SpawnParameters param = new SpawnParameters();
@@ -162,7 +163,7 @@ public final class SpawnCommand implements CommandHandler {
                         0);
                 CommandOutput.sendMessage(
                         sender, translate(sender, "commands.spawn.limit_reached", param.amount));
-                if (param.amount <= 0) return;
+                if (param.amount <= 0) return 1;
             }
 
             double maxRadius = Math.sqrt(param.amount * 0.2 / Math.PI);
@@ -183,6 +184,7 @@ public final class SpawnCommand implements CommandHandler {
             CommandOutput.sendMessage(
                     sender,
                     translate(sender, "commands.spawn.success", param.amount, NameIndex.describe(param.id)));
+            return 0;
         }
     }
 

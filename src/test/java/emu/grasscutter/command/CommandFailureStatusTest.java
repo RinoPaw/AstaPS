@@ -9,10 +9,14 @@ import emu.grasscutter.command.commands.AccountCommand;
 import emu.grasscutter.command.commands.AnnounceCommand;
 import emu.grasscutter.command.commands.BarrierCommand;
 import emu.grasscutter.command.commands.ClearCommand;
+import emu.grasscutter.command.commands.EnterDungeonCommand;
+import emu.grasscutter.command.commands.EntityCommand;
 import emu.grasscutter.command.commands.NameCardCommand;
+import emu.grasscutter.command.commands.NpcCommand;
 import emu.grasscutter.command.commands.PositionCommand;
 import emu.grasscutter.command.commands.ProtoCommand;
 import emu.grasscutter.command.commands.SayCommand;
+import emu.grasscutter.command.commands.SpawnCommand;
 import emu.grasscutter.command.commands.UnbanCommand;
 import emu.grasscutter.command.commands.WeatherCommand;
 import emu.grasscutter.game.player.Player;
@@ -103,8 +107,12 @@ final class CommandFailureStatusTest {
         assertTrue(commandObject(new BarrierCommand(), null) instanceof Callable<?>);
         assertTrue(commandObject(new AnnounceCommand(), "template") instanceof Callable<?>);
         assertTrue(commandObject(new ClearCommand(), null) instanceof Callable<?>);
+        assertTrue(commandObject(new EnterDungeonCommand(), null) instanceof Callable<?>);
+        assertTrue(commandObject(new EntityCommand(), null) instanceof Callable<?>);
         assertTrue(commandObject(new NameCardCommand(), null) instanceof Callable<?>);
+        assertTrue(commandObject(new NpcCommand(), null) instanceof Callable<?>);
         assertTrue(commandObject(new PositionCommand(), null) instanceof Callable<?>);
+        assertTrue(commandObject(new SpawnCommand(), null) instanceof Callable<?>);
         assertTrue(commandObject(new WeatherCommand(), null) instanceof Callable<?>);
 
         assertEquals(1, new ProtoCommand().createCommandLine(null, null).execute("mode", "bogus"));
@@ -115,6 +123,8 @@ final class CommandFailureStatusTest {
         assertEquals(1, new SayCommand().createCommandLine(null, null).execute(" "));
         assertEquals(1, new UnbanCommand().createCommandLine(null, null).execute("bogus"));
         assertEquals(1, new ClearCommand().createCommandLine(null, null).execute("materials", "--level", "-1"));
+        assertEquals(1, new EnterDungeonCommand().createCommandLine(null, null).execute("1001"));
+        assertEquals(1, new EntityCommand().createCommandLine(null, null).execute("101"));
         assertEquals(1, new NameCardCommand().createCommandLine(null, null).execute("-1"));
     }
 

@@ -10,6 +10,7 @@ import emu.grasscutter.server.packet.send.PacketGroupSuiteNotify;
 import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.List;
+import java.util.concurrent.Callable;
 import picocli.CommandLine;
 import picocli.CommandLine.Parameters;
 
@@ -27,7 +28,7 @@ public final class NpcCommand implements CommandHandler {
     }
 
     @CommandLine.Command(name = "npc")
-    private static final class Args implements Runnable {
+    private static final class Args implements Callable<Integer> {
         private final Player sender;
         private final Player targetPlayer;
 
@@ -40,23 +41,22 @@ public final class NpcCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             var scene = targetPlayer.getScene();
             if (scene == null) {
                 CommandOutput.sendMessage(sender, "Target player has no active scene.");
-                return;
+                return 1;
             }
 
             String op = args.get(0);
             if (op.equalsIgnoreCase("near")) {
-                listNearby(sender, targetPlayer, args);
-                return;
+                return listNearby(sender, targetPlayer, args);
             }
 
             if (op.equalsIgnoreCase("group")) {
                 if (args.size() < 3) {
                     usage(sender);
-                    return;
+                    return 1;
                 }
                 try {
                     int groupId = Integer.parseInt(args.get(1));
@@ -64,10 +64,11 @@ public final class NpcCommand implements CommandHandler {
                     targetPlayer.sendPacket(new PacketGroupSuiteNotify(groupId, suiteId));
                     CommandOutput.sendTranslatedMessage(
                             sender, "commands.npc.group_sent", groupId, suiteId);
+                    return 0;
                 } catch (NumberFormatException e) {
                     usage(sender);
+                    return 1;
                 }
-                return;
             }
 
             if (op.equalsIgnoreCase("clear")) {
@@ -77,7 +78,7 @@ public final class NpcCommand implements CommandHandler {
                 }
                 placed.forEach(scene::removeEntity);
                 CommandOutput.sendTranslatedMessage(sender, "commands.npc.cleared", placed.size());
-                return;
+                return 0;
             }
 
             int npcId;
@@ -85,11 +86,11 @@ public final class NpcCommand implements CommandHandler {
                 npcId = Integer.parseInt(op);
             } catch (NumberFormatException e) {
                 usage(sender);
-                return;
+                return 1;
             }
             if (!GameData.getNpcDataMap().containsKey(npcId)) {
                 CommandOutput.sendTranslatedMessage(sender, "commands.npc.not_found", npcId);
-                return;
+                return 1;
             }
 
             double yaw = Math.toRadians(targetPlayer.getRotation().getY());
@@ -118,17 +119,18 @@ public final class NpcCommand implements CommandHandler {
                             npc.getBlockId(),
                             pos);
             CommandOutput.sendTranslatedMessage(sender, "commands.npc.spawned", npcId);
+            return 0;
         }
     }
 
-    private static void listNearby(Player sender, Player targetPlayer, List<String> args) {
+    private static Integer listNearby(Player sender, Player targetPlayer, List<String> args) {
         float radius = 15f;
         if (args.size() > 1) {
             try {
                 radius = Float.parseFloat(args.get(1));
             } catch (NumberFormatException e) {
                 usage(sender);
-                return;
+                return 1;
             }
         }
 
@@ -152,10 +154,12 @@ public final class NpcCommand implements CommandHandler {
         }
 
         if (lines.isEmpty()) {
+            // Nothing to report is not a failure.
             CommandOutput.sendTranslatedMessage(sender, "commands.npc.none_near", radius);
-            return;
+            return 0;
         }
         CommandOutput.sendMessage(sender, String.join("\n", lines));
+        return 0;
     }
 
     private static void usage(Player sender) {

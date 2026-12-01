@@ -15,6 +15,7 @@ import emu.grasscutter.server.event.entity.EntityDamageEvent;
 import emu.grasscutter.server.packet.send.PacketEntityFightPropUpdateNotify;
 import java.util.ArrayList;
 import java.util.List;
+import java.util.concurrent.Callable;
 import picocli.CommandLine;
 import picocli.CommandLine.Option;
 import picocli.CommandLine.Parameters;
@@ -28,7 +29,7 @@ public final class EntityCommand implements CommandHandler {
     }
 
     @CommandLine.Command(name = "entity")
-    private static final class Args implements Runnable {
+    private static final class Args implements Callable<Integer> {
         private final Player sender;
         private final Player targetPlayer;
 
@@ -62,21 +63,21 @@ public final class EntityCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             if (targetPlayer == null || !targetPlayer.isOnline() || targetPlayer.getScene() == null) {
                 CommandOutput.sendMessage(sender, "Entity operations require an online player in a scene.");
-                return;
+                return 1;
             }
             if (configId <= 0) {
                 CommandOutput.sendMessage(sender, "Entity identifier must be positive.");
-                return;
+                return 1;
             }
             GameEntity entity = byEntityId
                     ? targetPlayer.getScene().getEntityById(configId)
                     : targetPlayer.getScene().getFirstEntityByConfigId(configId);
             if (entity == null) {
                 CommandOutput.sendMessage(sender, translate(sender, "commands.entity.not_found_error"));
-                return;
+                return 1;
             }
             if (state == null && ai == null && maxHp == null && hp == null && atk == null && def == null) {
                 CommandOutput.sendMessage(sender,
@@ -84,22 +85,23 @@ public final class EntityCommand implements CommandHandler {
                                 + ", type=" + entity.getClass().getSimpleName()
                                 + ", HP=" + entity.getFightProperty(FightProperty.FIGHT_PROP_CUR_HP)
                                 + "/" + entity.getFightProperty(FightProperty.FIGHT_PROP_MAX_HP));
-                return;
+                return 0;
             }
             if ((state != null && !(entity instanceof EntityGadget))
                     || (ai != null && !(entity instanceof EntityMonster))) {
                 CommandOutput.sendMessage(sender, "Requested state/AI operation is not supported by this entity type.");
-                return;
+                return 1;
             }
             if (!validStats(maxHp, hp, atk, def) || (state != null && state < 0)
                     || (ai != null && ai < 0)) {
                 CommandOutput.sendMessage(sender, "Entity properties must be non-negative (max HP must be positive).");
-                return;
+                return 1;
             }
             applyFightProps(entity, maxHp, hp, atk, def);
             if (state != null && entity instanceof EntityGadget gadget) gadget.updateState(state);
             if (ai != null && entity instanceof EntityMonster monster) monster.setAiId(ai);
             CommandOutput.sendMessage(sender, translate(sender, "commands.status.success"));
+            return 0;
         }
     }
 

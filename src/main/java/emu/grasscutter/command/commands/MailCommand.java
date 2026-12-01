@@ -14,6 +14,7 @@ import emu.grasscutter.game.player.Player;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Objects;
+import java.util.concurrent.Callable;
 import picocli.CommandLine;
 import picocli.CommandLine.Option;
 import picocli.CommandLine.Parameters;
@@ -81,7 +82,7 @@ public final class MailCommand implements CommandHandler {
     }
 
     @CommandLine.Command(name = "mail")
-    private final class Root implements Runnable {
+    private final class Root implements Callable<Integer> {
         private final Player sender;
 
         private Root(Player sender) {
@@ -89,13 +90,14 @@ public final class MailCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             MailCommand.this.sendUsageMessage(sender);
+            return 1;
         }
     }
 
     @CommandLine.Command(name = "system")
-    private static final class SystemRoot implements Runnable {
+    private static final class SystemRoot implements Callable<Integer> {
         private final Player sender;
 
         private SystemRoot(Player sender) {
@@ -103,13 +105,14 @@ public final class MailCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             CommandOutput.sendMessage(sender, "Usage: mail system <send|update|retitle|delete|clear> ...");
+            return 1;
         }
     }
 
     @CommandLine.Command(name = "send")
-    private static final class Send implements Runnable {
+    private static final class Send implements Callable<Integer> {
         private final Player sender;
 
         @Parameters(index = "0", paramLabel = "<playerSelector|all>")
@@ -132,7 +135,7 @@ public final class MailCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             Mail mail = new Mail();
             fillMail(mail, title, body, senderName, attachments);
 
@@ -155,7 +158,7 @@ public final class MailCommand implements CommandHandler {
                                 + " ("
                                 + count[0]
                                 + ")");
-                return;
+                return 0;
             }
 
             final Player stored;
@@ -163,7 +166,7 @@ public final class MailCommand implements CommandHandler {
                 stored = CommandMap.findPlayer(recipient.target());
             } catch (IllegalArgumentException mismatch) {
                 CommandOutput.sendMessage(sender, mismatch.getMessage());
-                return;
+                return 1;
             }
             if (stored == null) {
                 CommandOutput.sendMessage(
@@ -172,7 +175,7 @@ public final class MailCommand implements CommandHandler {
                                 sender,
                                 "commands.sendMail.user_not_exist",
                                 recipient.target().toString()));
-                return;
+                return 1;
             }
             int uid = stored.getUid();
             Player target =
@@ -181,11 +184,12 @@ public final class MailCommand implements CommandHandler {
             target.sendMail(mail);
             CommandOutput.sendMessage(
                     sender, translate(sender, "commands.sendMail.send_done", uid));
+            return 0;
         }
     }
 
     @CommandLine.Command(name = "send")
-    private static final class SystemSend implements Runnable {
+    private static final class SystemSend implements Callable<Integer> {
         private final Player sender;
 
         @Option(names = "--title", required = true, arity = "1..*", paramLabel = "<title>")
@@ -205,7 +209,7 @@ public final class MailCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             Mail mail = SystemMailHelper.newSystemMail();
             fillMail(mail, title, body, senderName, attachments);
             mail.mailContent.title = SystemMailHelper.normalizeTitle(mail.mailContent.title);
@@ -225,11 +229,12 @@ public final class MailCommand implements CommandHandler {
             CommandOutput.sendMessage(
                     sender,
                     "Sent a system mail to " + sent[0] + " player(s): " + mail.mailContent.title);
+            return 0;
         }
     }
 
     @CommandLine.Command(name = "update")
-    private static final class SystemUpdate implements Runnable {
+    private static final class SystemUpdate implements Callable<Integer> {
         private final Player sender;
 
         @Parameters(index = "0", paramLabel = "<titleKeyword>")
@@ -243,18 +248,19 @@ public final class MailCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             int count = SystemMailHelper.updateContentByTitle(keyword, String.join(" ", body));
             CommandOutput.sendMessage(
                     sender,
                     count > 0
                             ? "Updated the body of " + count + " system mail(s)."
                             : "No matching system mail.");
+            return count > 0 ? 0 : 1;
         }
     }
 
     @CommandLine.Command(name = "retitle")
-    private static final class SystemRetitle implements Runnable {
+    private static final class SystemRetitle implements Callable<Integer> {
         private final Player sender;
 
         @Parameters(index = "0", paramLabel = "<titleKeyword>")
@@ -268,18 +274,19 @@ public final class MailCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             int count = SystemMailHelper.updateTitle(keyword, String.join(" ", title));
             CommandOutput.sendMessage(
                     sender,
                     count > 0
                             ? "Updated the title of " + count + " system mail(s)."
                             : "No matching system mail.");
+            return count > 0 ? 0 : 1;
         }
     }
 
     @CommandLine.Command(name = "delete")
-    private static final class SystemDelete implements Runnable {
+    private static final class SystemDelete implements Callable<Integer> {
         private final Player sender;
 
         @Parameters(index = "0..*", arity = "1..*", paramLabel = "<titleKeyword>")
@@ -290,18 +297,19 @@ public final class MailCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             int count = SystemMailHelper.deleteByTitle(String.join(" ", keyword));
             CommandOutput.sendMessage(
                     sender,
                     count > 0
                             ? "Deleted " + count + " system mail(s)."
                             : "No matching system mail.");
+            return count > 0 ? 0 : 1;
         }
     }
 
     @CommandLine.Command(name = "clear")
-    private static final class SystemClear implements Runnable {
+    private static final class SystemClear implements Callable<Integer> {
         private final Player sender;
 
         private SystemClear(Player sender) {
@@ -309,13 +317,14 @@ public final class MailCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             int count = SystemMailHelper.deleteAllProtected();
             CommandOutput.sendMessage(
                     sender,
                     count > 0
                             ? "Deleted all " + count + " system mail(s)."
                             : "There is no system mail to delete.");
+            return count > 0 ? 0 : 1;
         }
     }
 

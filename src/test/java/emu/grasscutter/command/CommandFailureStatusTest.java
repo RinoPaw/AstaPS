@@ -18,6 +18,7 @@ import emu.grasscutter.command.commands.EnterDungeonCommand;
 import emu.grasscutter.command.commands.EntityCommand;
 import emu.grasscutter.command.commands.GroupCommand;
 import emu.grasscutter.command.commands.KillCommand;
+import emu.grasscutter.command.commands.MailCommand;
 import emu.grasscutter.command.commands.NameCardCommand;
 import emu.grasscutter.command.commands.NpcCommand;
 import emu.grasscutter.command.commands.OpenStateCommand;
@@ -243,6 +244,15 @@ final class CommandFailureStatusTest {
         assertTrue(commandObject(new TpsCommand(), "wear") instanceof Callable<?>);
         assertTrue(commandObject(new TpsCommand(), "refill") instanceof Callable<?>);
         assertTrue(commandObject(new TpsCommand(), "ammo") instanceof Callable<?>);
+        assertTrue(commandObject(new MailCommand(), null) instanceof Callable<?>);
+        assertTrue(commandObject(new MailCommand(), "send") instanceof Callable<?>);
+        assertTrue(commandObject(new MailCommand(), "system") instanceof Callable<?>);
+        CommandLine mailSystem = new MailCommand().createCommandLine(null, null).getSubcommands().get("system");
+        assertTrue(mailSystem.getSubcommands().get("send").getCommandSpec().userObject() instanceof Callable<?>);
+        assertTrue(mailSystem.getSubcommands().get("update").getCommandSpec().userObject() instanceof Callable<?>);
+        assertTrue(mailSystem.getSubcommands().get("retitle").getCommandSpec().userObject() instanceof Callable<?>);
+        assertTrue(mailSystem.getSubcommands().get("delete").getCommandSpec().userObject() instanceof Callable<?>);
+        assertTrue(mailSystem.getSubcommands().get("clear").getCommandSpec().userObject() instanceof Callable<?>);
 
         assertEquals(1, new ProtoCommand().createCommandLine(null, null).execute("mode", "bogus"));
         assertEquals(0, new ProtoCommand().createCommandLine(null, null).execute());
@@ -321,6 +331,8 @@ final class CommandFailureStatusTest {
         assertEquals(1, new TpsCommand().createCommandLine(null, null).execute("give", "bogus"));
         assertEquals(1, new TpsCommand().createCommandLine(null, null).execute("ammo", "bogus"));
         assertEquals(1, new TpsCommand().createCommandLine(null, null).execute("ammo", "current", "bogus"));
+        assertEquals(1, new MailCommand().createCommandLine(null, null).execute());
+        assertEquals(1, new MailCommand().createCommandLine(null, null).execute("system"));
         // Root/usage-only invocations report failure so a trailing && does not run.
         assertEquals(1, new AchievementCommand().createCommandLine(null, null).execute());
         assertEquals(1, new BattlePassCommand().createCommandLine(null, null).execute());

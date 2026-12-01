@@ -12,6 +12,7 @@ import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.world.Position;
 import emu.grasscutter.server.packet.send.PacketSceneEntityAppearNotify;
 import java.util.Locale;
+import java.util.concurrent.Callable;
 import picocli.CommandLine;
 import picocli.CommandLine.Parameters;
 
@@ -35,7 +36,7 @@ public final class seCommand implements CommandHandler {
     }
 
     @CommandLine.Command(name = "switchelement")
-    private final class Args implements Runnable {
+    private final class Args implements Callable<Integer> {
         private final Player sender;
         private final Player targetPlayer;
 
@@ -51,12 +52,12 @@ public final class seCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             int constLevel = constellation == null ? 0 : Math.max(0, Math.min(6, constellation));
             var currentEntity = targetPlayer.getTeamManager().getCurrentAvatarEntity();
             if (currentEntity == null) {
                 CommandOutput.sendMessage(sender, "Switch failed: no active character");
-                return;
+                return 1;
             }
 
             int activeAvatarId = currentEntity.getAvatar().getAvatarId();
@@ -67,13 +68,13 @@ public final class seCommand implements CommandHandler {
                         "Switch failed: the active character is "
                                 + activeAvatarId
                                 + ", switch to the Traveler first");
-                return;
+                return 1;
             }
 
             String failure = changeAvatarElement(targetPlayer, activeAvatarId, element.value());
             if (failure != null) {
                 CommandOutput.sendMessage(sender, "Switch failed: " + failure);
-                return;
+                return 1;
             }
 
             ConstellationsHandler.change(targetPlayer, element.value(), constLevel);
@@ -84,8 +85,10 @@ public final class seCommand implements CommandHandler {
                 targetPlayer.getWorld().transferPlayerToScene(targetPlayer, sceneId, position);
                 targetPlayer.getScene().broadcastPacket(new PacketSceneEntityAppearNotify(targetPlayer));
                 CommandOutput.sendMessage(sender, "Switched to " + element.value().name());
+                return 0;
             } catch (Exception ignored) {
                 CommandOutput.sendMessage(sender, "Failed to switch to " + element.value().name());
+                return 1;
             }
         }
     }

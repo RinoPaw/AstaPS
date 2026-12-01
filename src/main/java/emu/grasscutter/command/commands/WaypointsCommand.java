@@ -13,6 +13,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.Set;
 import java.util.TreeMap;
+import java.util.concurrent.Callable;
 import picocli.CommandLine;
 import picocli.CommandLine.Parameters;
 
@@ -58,7 +59,7 @@ public final class WaypointsCommand implements CommandHandler {
     }
 
     @CommandLine.Command(name = "waypoints")
-    private final class Unlock implements Runnable {
+    private final class Unlock implements Callable<Integer> {
         private final Player sender;
         private final Player targetPlayer;
 
@@ -71,12 +72,12 @@ public final class WaypointsCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             int sceneId = targetPlayer.getSceneId();
             var waypoints = collectWaypoints(sceneId);
             if (waypoints.isEmpty()) {
                 CommandOutput.sendMessage(sender, "No waypoints are known for scene " + sceneId + ".");
-                return;
+                return 1;
             }
 
             var selected = selectWaypoints(waypoints, areaIds);
@@ -85,7 +86,7 @@ public final class WaypointsCommand implements CommandHandler {
 
             if (points.isEmpty()) {
                 CommandOutput.sendMessage(sender, "No waypoints matched those areas. Try /waypoints list");
-                return;
+                return 1;
             }
 
             var alreadyUnlocked = targetPlayer.getUnlockedScenePoints(sceneId);
@@ -115,11 +116,12 @@ public final class WaypointsCommand implements CommandHandler {
                                     ? " across the scene."
                                     : " in the selected areas.")
                             + " If a region is still blocked, inspect its scene tags with /tag list.");
+            return 0;
         }
     }
 
     @CommandLine.Command(name = "list")
-    private final class ListAreas implements Runnable {
+    private final class ListAreas implements Callable<Integer> {
         private final Player sender;
         private final Player targetPlayer;
 
@@ -129,12 +131,12 @@ public final class WaypointsCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             int sceneId = targetPlayer.getSceneId();
             var waypoints = collectWaypoints(sceneId);
             if (waypoints.isEmpty()) {
                 CommandOutput.sendMessage(sender, "No waypoints are known for scene " + sceneId + ".");
-                return;
+                return 1;
             }
 
             var perArea = new TreeMap<Integer, int[]>();
@@ -157,6 +159,7 @@ public final class WaypointsCommand implements CommandHandler {
                                     .append("/")
                                     .append(counts[0]));
             CommandOutput.sendMessage(sender, message.toString());
+            return 0;
         }
     }
 

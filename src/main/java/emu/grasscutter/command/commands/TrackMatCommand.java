@@ -5,6 +5,7 @@ import emu.grasscutter.command.CommandHandler;
 import emu.grasscutter.command.CommandOutput;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.world.SpecialtyMaterialTrackHelper;
+import java.util.concurrent.Callable;
 import picocli.CommandLine;
 import picocli.CommandLine.Parameters;
 
@@ -23,7 +24,7 @@ public final class TrackMatCommand implements CommandHandler {
     }
 
     @CommandLine.Command(name = "trackmat")
-    private static final class Track implements Runnable {
+    private static final class Track implements Callable<Integer> {
         private final Player sender;
         private final Player targetPlayer;
 
@@ -36,19 +37,19 @@ public final class TrackMatCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             String query = String.join(" ", material);
             int itemId = SpecialtyMaterialTrackHelper.resolveItemId(query);
             if (itemId <= 0) {
                 CommandOutput.sendMessage(sender, "Unrecognised material: " + query);
-                return;
+                return 1;
             }
 
             int count = SpecialtyMaterialTrackHelper.track(targetPlayer, itemId);
             if (count <= 0) {
                 CommandOutput.sendMessage(
                         sender, "No specialty point data found for itemId=" + itemId + ".");
-                return;
+                return 1;
             }
 
             CommandOutput.sendMessage(
@@ -58,11 +59,12 @@ public final class TrackMatCommand implements CommandHandler {
                             + ", "
                             + count
                             + " gather points, on the world map. Use /trackmat clear to remove them.");
+            return 0;
         }
     }
 
     @CommandLine.Command(name = "clear")
-    private static final class Clear implements Runnable {
+    private static final class Clear implements Callable<Integer> {
         private final Player sender;
         private final Player targetPlayer;
 
@@ -72,9 +74,10 @@ public final class TrackMatCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             int count = SpecialtyMaterialTrackHelper.clear(targetPlayer);
             CommandOutput.sendMessage(sender, "Cleared " + count + " material map markers.");
+            return 0;
         }
     }
 }

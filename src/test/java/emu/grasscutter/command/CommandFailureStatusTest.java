@@ -19,10 +19,14 @@ import emu.grasscutter.command.commands.ResetShopLimitCommand;
 import emu.grasscutter.command.commands.SayCommand;
 import emu.grasscutter.command.commands.SetPropCommand;
 import emu.grasscutter.command.commands.SgvCommand;
+import emu.grasscutter.command.commands.SoundCommand;
 import emu.grasscutter.command.commands.SpawnCommand;
 import emu.grasscutter.command.commands.SupportCommand;
+import emu.grasscutter.command.commands.TrackMatCommand;
 import emu.grasscutter.command.commands.UnbanCommand;
+import emu.grasscutter.command.commands.WaypointsCommand;
 import emu.grasscutter.command.commands.WeatherCommand;
+import emu.grasscutter.command.commands.seCommand;
 import emu.grasscutter.game.player.Player;
 import java.io.ByteArrayInputStream;
 import java.io.ByteArrayOutputStream;
@@ -119,9 +123,13 @@ final class CommandFailureStatusTest {
         assertTrue(commandObject(new ResetShopLimitCommand(), null) instanceof Callable<?>);
         assertTrue(commandObject(new SetPropCommand(), null) instanceof Callable<?>);
         assertTrue(commandObject(new SgvCommand(), null) instanceof Callable<?>);
+        assertTrue(commandObject(new SoundCommand(), null) instanceof Callable<?>);
         assertTrue(commandObject(new SpawnCommand(), null) instanceof Callable<?>);
         assertTrue(commandObject(new SupportCommand(), null) instanceof Callable<?>);
+        assertTrue(commandObject(new TrackMatCommand(), null) instanceof Callable<?>);
+        assertTrue(commandObject(new WaypointsCommand(), null) instanceof Callable<?>);
         assertTrue(commandObject(new WeatherCommand(), null) instanceof Callable<?>);
+        assertTrue(commandObject(new seCommand(), null) instanceof Callable<?>);
 
         assertEquals(1, new ProtoCommand().createCommandLine(null, null).execute("mode", "bogus"));
         assertEquals(0, new ProtoCommand().createCommandLine(null, null).execute());
@@ -134,6 +142,9 @@ final class CommandFailureStatusTest {
         assertEquals(1, new EnterDungeonCommand().createCommandLine(null, null).execute("1001"));
         assertEquals(1, new EntityCommand().createCommandLine(null, null).execute("101"));
         assertEquals(1, new NameCardCommand().createCommandLine(null, null).execute("-1"));
+        assertEquals(1, new SoundCommand().createCommandLine(null, null).execute());
+        assertEquals(1, new SoundCommand().createCommandLine(null, null).execute("list", "--page", "0"));
+        assertEquals(1, new TrackMatCommand().createCommandLine(null, null).execute("not-a-real-material-name-xyz"));
         assertEquals(1, new SupportCommand().createCommandLine(null, null).execute("bogus"));
         assertEquals(1, new SupportCommand().createCommandLine(null, null).execute("pierro", "maybe"));
     }

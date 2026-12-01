@@ -9,6 +9,7 @@ import emu.grasscutter.game.world.Position;
 import emu.grasscutter.server.packet.send.PacketScenePlayerSoundNotify;
 import java.util.List;
 import java.util.Stack;
+import java.util.concurrent.Callable;
 import picocli.CommandLine;
 import picocli.CommandLine.Option;
 import picocli.CommandLine.Parameters;
@@ -60,7 +61,7 @@ public final class SoundCommand implements CommandHandler {
     }
 
     @CommandLine.Command(name = "sound", description = "Play a sound or list observed sound names.")
-    private static final class Play implements Runnable {
+    private static final class Play implements Callable<Integer> {
         private final Player sender;
         private final Player targetPlayer;
 
@@ -78,10 +79,10 @@ public final class SoundCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             if (name == null) {
                 CommandOutput.sendMessage(sender, "Usage: sound <sound> [x y z] or sound list [filter] [--page N]");
-                return;
+                return 1;
             }
             Position playPosition = coordinates.length == 3
                     ? new Position(coordinates[0], coordinates[1], coordinates[2])
@@ -89,11 +90,12 @@ public final class SoundCommand implements CommandHandler {
             targetPlayer.getScene().broadcastPacket(
                     new PacketScenePlayerSoundNotify(playPosition, name, 1));
             CommandOutput.sendMessage(sender, "Sent sound: " + name);
+            return 0;
         }
     }
 
     @CommandLine.Command(name = "list", description = "List observed 7.1 sound event names (not exhaustive).")
-    private static final class ListSounds implements Runnable {
+    private static final class ListSounds implements Callable<Integer> {
         private final Player sender;
 
         @Parameters(index = "0", arity = "0..1", paramLabel = "[filter]")
@@ -107,22 +109,22 @@ public final class SoundCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             if (page < 1) {
                 CommandOutput.sendMessage(sender, "Page must be at least 1.");
-                return;
+                return 1;
             }
 
             List<String> matches = SoundRegistry.names(filter);
             if (matches.isEmpty()) {
                 CommandOutput.sendMessage(sender, "No observed sound names match this search. "
                         + "Names are learned when scene scripts or sound commands play them.");
-                return;
+                return 1;
             }
             int pages = 1 + (matches.size() - 1) / PAGE_SIZE;
             if (page > pages) {
                 CommandOutput.sendMessage(sender, "Page out of range (1-" + pages + ").");
-                return;
+                return 1;
             }
 
             CommandOutput.sendMessage(sender, "Observed sounds ("
@@ -137,6 +139,7 @@ public final class SoundCommand implements CommandHandler {
                         + (filter == null ? "" : filter + " ")
                         + "--page " + (page + 1));
             }
+            return 0;
         }
     }
 }

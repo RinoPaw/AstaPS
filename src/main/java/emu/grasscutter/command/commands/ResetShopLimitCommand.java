@@ -6,6 +6,7 @@ import emu.grasscutter.command.Command;
 import emu.grasscutter.command.CommandHandler;
 import emu.grasscutter.command.CommandOutput;
 import emu.grasscutter.game.player.Player;
+import java.util.concurrent.Callable;
 import picocli.CommandLine;
 
 @Command(
@@ -20,7 +21,7 @@ public final class ResetShopLimitCommand implements CommandHandler {
     }
 
     @CommandLine.Command(name = "resetShopLimit")
-    private static final class Args implements Runnable {
+    private static final class Args implements Callable<Integer> {
         private final Player sender;
         private final Player targetPlayer;
 
@@ -30,10 +31,11 @@ public final class ResetShopLimitCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             targetPlayer.getShopLimit().forEach(x -> x.setNextRefreshTime(0));
             targetPlayer.save();
             CommandOutput.sendMessage(sender, translate(sender, "commands.resetShopLimit.success"));
+            return 0;
         }
     }
 }

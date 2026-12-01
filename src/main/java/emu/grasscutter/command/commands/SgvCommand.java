@@ -6,6 +6,7 @@ import emu.grasscutter.command.CommandOutput;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.server.packet.send.PacketServerGlobalValueChangeNotify;
 import emu.grasscutter.utils.Utils;
+import java.util.concurrent.Callable;
 import picocli.CommandLine;
 import picocli.CommandLine.Parameters;
 
@@ -18,7 +19,7 @@ public final class SgvCommand implements CommandHandler {
     }
 
     @CommandLine.Command(name = "sgv")
-    private static final class Args implements Runnable {
+    private static final class Args implements Callable<Integer> {
         private final Player sender;
         private final Player targetPlayer;
 
@@ -34,7 +35,7 @@ public final class SgvCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             targetPlayer.sendPacket(
                     new PacketServerGlobalValueChangeNotify(
                             targetPlayer.getTeamManager().getEntity().getId(), name, value));
@@ -43,6 +44,7 @@ public final class SgvCommand implements CommandHandler {
             if (name.equalsIgnoreCase("SGV_PlayerTeam_Phlogiston")) {
                 targetPlayer.setPhlogistonValue(value);
             }
+            return 0;
         }
     }
 }

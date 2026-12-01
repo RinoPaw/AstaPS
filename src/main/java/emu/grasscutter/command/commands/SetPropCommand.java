@@ -6,6 +6,7 @@ import emu.grasscutter.game.props.PlayerProperty;
 import emu.grasscutter.game.tower.TowerLevelRecord;
 import emu.grasscutter.server.packet.send.*;
 import java.util.*;
+import java.util.concurrent.Callable;
 import picocli.CommandLine;
 import picocli.CommandLine.Parameters;
 
@@ -116,7 +117,7 @@ public final class SetPropCommand implements CommandHandler {
     @picocli.CommandLine.Command(
             name = "prop",
             description = "Query a player property, or set it by supplying a value.")
-    private final class Args implements Runnable {
+    private final class Args implements Callable<Integer> {
         private final Player sender;
         private final Player targetPlayer;
 
@@ -132,21 +133,22 @@ public final class SetPropCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             Prop prop = property.value();
             if (requestedValue == null) {
                 String current = readProperty(targetPlayer, prop);
                 if (current == null) {
                     CommandOutput.sendMessage(sender,
                             "Property " + prop.name + " does not have a readable value.");
+                    return 1;
                 } else {
                     CommandOutput.sendMessage(sender, prop.name + " = " + current);
+                    return 0;
                 }
-                return;
             }
             if (requestedValue.value() == null) {
                 CommandOutput.sendTranslatedMessage(sender, "commands.execution.argument_error");
-                return;
+                return 1;
             }
 
             int value = requestedValue.value();
@@ -176,12 +178,15 @@ public final class SetPropCommand implements CommandHandler {
                             uidStr,
                             requestedValue.text());
                 }
-            } else if (prop.prop != PlayerProperty.PROP_NONE) {
+                return 0;
+            }
+            if (prop.prop != PlayerProperty.PROP_NONE) {
                 int min = targetPlayer.getPropertyMin(prop.prop);
                 int max = targetPlayer.getPropertyMax(prop.prop);
                 CommandOutput.sendTranslatedMessage(
                         sender, "commands.generic.invalid.value_between", prop.name, min, max);
             }
+            return 1;
         }
     }
 

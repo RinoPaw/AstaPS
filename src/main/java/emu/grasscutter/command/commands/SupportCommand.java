@@ -7,6 +7,7 @@ import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Locale;
 import java.util.Map;
+import java.util.concurrent.Callable;
 import picocli.CommandLine;
 import picocli.CommandLine.Parameters;
 
@@ -39,7 +40,7 @@ public final class SupportCommand implements CommandHandler {
     }
 
     @CommandLine.Command(name = "support")
-    private static final class Args implements Runnable {
+    private static final class Args implements Callable<Integer> {
         private final Player sender;
         private final Player targetPlayer;
 
@@ -55,12 +56,12 @@ public final class SupportCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             String key = which.toLowerCase(Locale.ROOT);
             List<String> abilities = selectAbilities(key);
             if (abilities.isEmpty()) {
                 CommandOutput.sendMessage(sender, "Unknown support button: " + which);
-                return;
+                return 1;
             }
 
             boolean enable;
@@ -72,7 +73,7 @@ public final class SupportCommand implements CommandHandler {
                     case "off" -> enable = false;
                     default -> {
                         CommandOutput.sendMessage(sender, "State must be on or off.");
-                        return;
+                        return 1;
                     }
                 }
             }
@@ -80,6 +81,7 @@ public final class SupportCommand implements CommandHandler {
             TeamAbilityToggle.set(targetPlayer, abilities, enable);
             CommandOutput.sendTranslatedMessage(
                     sender, enable ? "commands.support.on" : "commands.support.off", key);
+            return 0;
         }
     }
 }

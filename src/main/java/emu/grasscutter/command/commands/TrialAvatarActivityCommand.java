@@ -12,6 +12,7 @@ import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.props.ActivityType;
 import emu.grasscutter.server.packet.send.PacketActivityInfoNotify;
 import emu.grasscutter.utils.JsonUtils;
+import java.util.concurrent.Callable;
 import picocli.CommandLine;
 import picocli.CommandLine.Parameters;
 
@@ -54,7 +55,7 @@ public final class TrialAvatarActivityCommand implements CommandHandler {
     }
 
     @CommandLine.Command(name = "trial")
-    private final class Root implements Runnable {
+    private final class Root implements Callable<Integer> {
         private final Player sender;
 
         private Root(Player sender) {
@@ -62,12 +63,13 @@ public final class TrialAvatarActivityCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             TrialAvatarActivityCommand.this.sendUsageMessage(sender);
+            return 1;
         }
     }
 
-    private abstract class ActivityCommand implements Runnable {
+    private abstract class ActivityCommand implements Callable<Integer> {
         protected final Player sender;
         protected final Player targetPlayer;
 
@@ -122,10 +124,10 @@ public final class TrialAvatarActivityCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             Context context = context();
             if (context == null) {
-                return;
+                return 1;
             }
             if (TrialAvatarPlayerData.getAvatarIdList(scheduleId).isEmpty()) {
                 CommandOutput.sendMessage(
@@ -134,7 +136,7 @@ public final class TrialAvatarActivityCommand implements CommandHandler {
                                 sender,
                                 "commands.trial.schedule_not_found",
                                 scheduleId));
-                return;
+                return 1;
             }
 
             context.playerData().setDetail(TrialAvatarPlayerData.create(scheduleId));
@@ -150,6 +152,7 @@ public final class TrialAvatarActivityCommand implements CommandHandler {
                                             targetPlayer
                                                     .getActivityManager()
                                                     .getConditionExecutor())));
+            return 0;
         }
     }
 
@@ -162,10 +165,10 @@ public final class TrialAvatarActivityCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             Context context = context();
             if (context == null) {
-                return;
+                return 1;
             }
             if (selection.all()) {
                 context.detail().getRewardInfoList().forEach(
@@ -174,14 +177,14 @@ public final class TrialAvatarActivityCommand implements CommandHandler {
                 CommandOutput.sendMessage(
                         sender,
                         translate(sender, "commands.trial.success_dungeon_all"));
-                return;
+                return 0;
             }
 
             int offset = selection.index() - 1;
             if (offset < 0 || offset >= context.detail().getRewardInfoList().size()) {
                 CommandOutput.sendMessage(
                         sender, translate(sender, "commands.trial.invalid_param"));
-                return;
+                return 1;
             }
             var reward = context.detail().getRewardInfoList().get(offset);
             reward.setPassedDungeon(!reward.isPassedDungeon());
@@ -192,6 +195,7 @@ public final class TrialAvatarActivityCommand implements CommandHandler {
                             sender,
                             "commands.trial.success_dungeon",
                             selection.index()));
+            return 0;
         }
     }
 
@@ -204,10 +208,10 @@ public final class TrialAvatarActivityCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             Context context = context();
             if (context == null) {
-                return;
+                return 1;
             }
             if (selection.all()) {
                 context.detail().getRewardInfoList().forEach(
@@ -216,14 +220,14 @@ public final class TrialAvatarActivityCommand implements CommandHandler {
                 CommandOutput.sendMessage(
                         sender,
                         translate(sender, "commands.trial.success_reward_all"));
-                return;
+                return 0;
             }
 
             int offset = selection.index() - 1;
             if (offset < 0 || offset >= context.detail().getRewardInfoList().size()) {
                 CommandOutput.sendMessage(
                         sender, translate(sender, "commands.trial.invalid_param"));
-                return;
+                return 1;
             }
             var reward = context.detail().getRewardInfoList().get(offset);
             reward.setReceivedReward(!reward.isReceivedReward());
@@ -234,6 +238,7 @@ public final class TrialAvatarActivityCommand implements CommandHandler {
                             sender,
                             "commands.trial.success_reward",
                             selection.index()));
+            return 0;
         }
     }
 }

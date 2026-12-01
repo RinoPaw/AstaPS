@@ -33,8 +33,11 @@ import emu.grasscutter.command.commands.SoundCommand;
 import emu.grasscutter.command.commands.SpawnCommand;
 import emu.grasscutter.command.commands.SupportCommand;
 import emu.grasscutter.command.commands.TeamCommand;
+import emu.grasscutter.command.commands.TeapotCommand;
 import emu.grasscutter.command.commands.TrackMatCommand;
+import emu.grasscutter.command.commands.TrialAvatarActivityCommand;
 import emu.grasscutter.command.commands.UnbanCommand;
+import emu.grasscutter.command.commands.UnlockAllCommand;
 import emu.grasscutter.command.commands.WaypointsCommand;
 import emu.grasscutter.command.commands.WeatherCommand;
 import emu.grasscutter.command.commands.seCommand;
@@ -176,6 +179,18 @@ final class CommandFailureStatusTest {
         assertTrue(commandObject(new TeamCommand(), null) instanceof Callable<?>);
         assertTrue(commandObject(new TeamCommand(), "add") instanceof Callable<?>);
         assertTrue(commandObject(new TeamCommand(), "switch") instanceof Callable<?>);
+        assertTrue(commandObject(new TeapotCommand(), null) instanceof Callable<?>);
+        assertTrue(commandObject(new TeapotCommand(), "setlevel") instanceof Callable<?>);
+        assertTrue(commandObject(new TeapotCommand(), "unlockmodule") instanceof Callable<?>);
+        assertTrue(commandObject(new TeapotCommand(), "lockmodule") instanceof Callable<?>);
+        assertTrue(commandObject(new TeapotCommand(), "giveallfurniture") instanceof Callable<?>);
+        assertTrue(commandObject(new TrialAvatarActivityCommand(), null) instanceof Callable<?>);
+        assertTrue(commandObject(new TrialAvatarActivityCommand(), "change") instanceof Callable<?>);
+        assertTrue(commandObject(new TrialAvatarActivityCommand(), "toggledungeon") instanceof Callable<?>);
+        assertTrue(commandObject(new TrialAvatarActivityCommand(), "togglereward") instanceof Callable<?>);
+        assertTrue(commandObject(new UnlockAllCommand(), null) instanceof Callable<?>);
+        assertTrue(commandObject(new UnlockAllCommand(), "all") instanceof Callable<?>);
+        assertTrue(commandObject(new UnlockAllCommand(), "map") instanceof Callable<?>);
 
         assertEquals(1, new ProtoCommand().createCommandLine(null, null).execute("mode", "bogus"));
         assertEquals(0, new ProtoCommand().createCommandLine(null, null).execute());
@@ -213,6 +228,16 @@ final class CommandFailureStatusTest {
         assertEquals(1, new DPSCommand().createCommandLine(null, null).execute("stop"));
         assertEquals(1, new KillCommand().createCommandLine(null, null).execute());
         assertEquals(1, new KillCommand().createCommandLine(null, null).execute("all"));
+        assertEquals(1, new TeapotCommand().createCommandLine(null, null).execute());
+        assertEquals(1, new TeapotCommand().createCommandLine(null, null).execute("setlevel", "0"));
+        assertEquals(1, new TeapotCommand().createCommandLine(null, null).execute("unlockmodule", "0"));
+        assertEquals(1, new TeapotCommand().createCommandLine(null, null).execute("lockmodule", "0"));
+        assertEquals(1, new TeapotCommand().createCommandLine(null, null).execute("giveallfurniture", "0"));
+        assertEquals(1, new TrialAvatarActivityCommand().createCommandLine(null, null).execute());
+        assertEquals(1, new TrialAvatarActivityCommand().createCommandLine(null, null).execute("change", "1"));
+        assertEquals(1, new TrialAvatarActivityCommand().createCommandLine(null, null).execute("toggledungeon", "all"));
+        assertEquals(1, new TrialAvatarActivityCommand().createCommandLine(null, null).execute("togglereward", "all"));
+        assertEquals(1, new UnlockAllCommand().createCommandLine(null, null).execute());
         // Root/usage-only invocations report failure so a trailing && does not run.
         assertEquals(1, new AchievementCommand().createCommandLine(null, null).execute());
         assertEquals(1, new BattlePassCommand().createCommandLine(null, null).execute());

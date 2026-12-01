@@ -20,6 +20,7 @@ import picocli.CommandLine.Option;
 
 import java.util.ArrayList;
 import java.util.List;
+import java.util.concurrent.Callable;
 
 @Command(
         label = "unlock",
@@ -42,7 +43,7 @@ public final class UnlockAllCommand implements CommandHandler {
     }
 
     @CommandLine.Command(name = "unlock")
-    private final class Root implements Runnable {
+    private final class Root implements Callable<Integer> {
         private final Player sender;
 
         private Root(Player sender) {
@@ -50,13 +51,14 @@ public final class UnlockAllCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             UnlockAllCommand.this.sendUsageMessage(sender);
+            return 1;
         }
     }
 
     @CommandLine.Command(name = "all")
-    private static final class All implements Runnable {
+    private static final class All implements Callable<Integer> {
         private final Player sender;
         private final Player targetPlayer;
 
@@ -66,7 +68,7 @@ public final class UnlockAllCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             for (var state : GameData.getOpenStateList()) {
                 if (PlayerProgressManager.BLACKLIST_OPEN_STATES.contains(state.getId())) {
                     continue;
@@ -126,6 +128,7 @@ public final class UnlockAllCommand implements CommandHandler {
                     sender,
                     translate(sender, "commands.unlockall.success", targetPlayer.getNickname()));
             CommandOutput.sendMessage(sender, "Scene tags left unchanged.");
+            return 0;
         }
     }
 
@@ -184,7 +187,7 @@ public final class UnlockAllCommand implements CommandHandler {
     }
 
     @CommandLine.Command(name = "map")
-    private static final class MapUnlock implements Runnable {
+    private static final class MapUnlock implements Callable<Integer> {
         private final Player sender;
         private final Player targetPlayer;
 
@@ -197,7 +200,7 @@ public final class UnlockAllCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             MapUnlockResult result = unlockMap(targetPlayer, force);
             for (int sceneId : GameData.getScenePointsPerScene().keySet()) {
                 targetPlayer.sendPacket(
@@ -222,6 +225,7 @@ public final class UnlockAllCommand implements CommandHandler {
                             + result.areaFlags()
                             + " new area flag(s)."
                             + (force ? " Quest-protected points included." : ""));
+            return 0;
         }
     }
 }

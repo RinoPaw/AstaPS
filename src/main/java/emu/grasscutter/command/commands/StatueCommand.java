@@ -11,6 +11,7 @@ import emu.grasscutter.server.packet.send.PacketGetSceneAreaRsp;
 import emu.grasscutter.server.packet.send.PacketGetScenePointRsp;
 import emu.grasscutter.server.packet.send.PacketLevelupCityRsp;
 import emu.grasscutter.server.packet.send.PacketScenePointUnlockNotify;
+import java.util.concurrent.Callable;
 import picocli.CommandLine;
 import picocli.CommandLine.Parameters;
 
@@ -34,7 +35,7 @@ public final class StatueCommand implements CommandHandler {
     }
 
     @CommandLine.Command(name = "statue")
-    private final class Root implements Runnable {
+    private final class Root implements Callable<Integer> {
         private final Player sender;
 
         private Root(Player sender) {
@@ -42,8 +43,9 @@ public final class StatueCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             StatueCommand.this.sendUsageMessage(sender);
+            return 1;
         }
     }
 
@@ -53,7 +55,7 @@ public final class StatueCommand implements CommandHandler {
         STATUS
     }
 
-    private static final class PointAction implements Runnable {
+    private static final class PointAction implements Callable<Integer> {
         private final Player sender;
         private final Player targetPlayer;
         private final PointMode mode;
@@ -68,25 +70,25 @@ public final class StatueCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             int sceneId = targetPlayer.getSceneId();
             int point = pointId != null ? pointId : nearestStatue(targetPlayer, sceneId);
             if (point <= 0) {
                 CommandOutput.sendMessage(
                         sender, "No statue found in this scene. Pass a point ID explicitly.");
-                return;
+                return 1;
             }
 
-            switch (mode) {
+            return switch (mode) {
                 case LOCK -> lock(sender, targetPlayer, sceneId, point);
                 case UNLOCK -> unlock(sender, targetPlayer, sceneId, point);
                 case STATUS -> status(sender, targetPlayer, sceneId, point);
-            }
+            };
         }
     }
 
     @CommandLine.Command(name = "level")
-    private static final class Level implements Runnable {
+    private static final class Level implements Callable<Integer> {
         private final Player sender;
         private final Player targetPlayer;
 
@@ -102,13 +104,13 @@ public final class StatueCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
-            setCityLevel(sender, targetPlayer, cityId, level);
+        public Integer call() {
+            return setCityLevel(sender, targetPlayer, cityId, level);
         }
     }
 
     @CommandLine.Command(name = "reset")
-    private static final class Reset implements Runnable {
+    private static final class Reset implements Callable<Integer> {
         private final Player sender;
         private final Player targetPlayer;
 
@@ -121,13 +123,13 @@ public final class StatueCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
-            setCityLevel(sender, targetPlayer, cityId, 1);
+        public Integer call() {
+            return setCityLevel(sender, targetPlayer, cityId, 1);
         }
     }
 
     @CommandLine.Command(name = "city")
-    private static final class City implements Runnable {
+    private static final class City implements Callable<Integer> {
         private final Player sender;
         private final Player targetPlayer;
 
@@ -140,17 +142,17 @@ public final class StatueCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             var sots = targetPlayer.getSotsManager();
             if (sots == null) {
                 CommandOutput.sendMessage(sender, "No SotS manager");
-                return;
+                return 1;
             }
             if (cityId == null) {
                 var map = targetPlayer.getCityInfoData();
                 if (map == null || map.isEmpty()) {
                     CommandOutput.sendMessage(sender, "cityInfo empty");
-                    return;
+                    return 1;
                 }
                 StringBuilder message =
                         new StringBuilder("cityInfo uid=").append(targetPlayer.getUid());
@@ -163,7 +165,7 @@ public final class StatueCommand implements CommandHandler {
                                         .append(" crystal=")
                                         .append(info.getNumCrystal()));
                 CommandOutput.sendMessage(sender, message.toString());
-                return;
+                return 0;
             }
 
             var info = sots.getCityInfo(cityId);
@@ -177,10 +179,11 @@ public final class StatueCommand implements CommandHandler {
                             + info.getLevel()
                             + " crystal="
                             + info.getNumCrystal());
+            return 0;
         }
     }
 
-    private static void lock(Player sender, Player player, int sceneId, int pointId) {
+    private static int lock(Player sender, Player player, int sceneId, int pointId) {
         player.getUnlockedScenePoints(sceneId).remove(pointId);
         player.getForceLockedScenePoints(sceneId).add(pointId);
         player.save();
@@ -195,9 +198,10 @@ public final class StatueCommand implements CommandHandler {
                         + " for uid "
                         + player.getUid()
                         + ".");
+        return 0;
     }
 
-    private static void unlock(Player sender, Player player, int sceneId, int pointId) {
+    private static int unlock(Player sender, Player player, int sceneId, int pointId) {
         player.getForceLockedScenePoints(sceneId).remove(pointId);
         boolean unlocked = player.getProgressManager().unlockTransPoint(sceneId, pointId, true);
         if (!unlocked) {
@@ -213,9 +217,10 @@ public final class StatueCommand implements CommandHandler {
                         + sceneId
                         + " point "
                         + pointId);
+        return 0;
     }
 
-    private static void status(Player sender, Player player, int sceneId, int pointId) {
+    private static int status(Player sender, Player player, int sceneId, int pointId) {
         boolean forceLocked = player.isScenePointForceLocked(sceneId, pointId);
         boolean unlocked = player.getUnlockedScenePoints(sceneId).contains(pointId);
         var entry = GameData.getScenePointEntryById(sceneId, pointId);
@@ -235,17 +240,18 @@ public final class StatueCommand implements CommandHandler {
                         + unlocked
                         + " maxSpring="
                         + spring);
+        return 0;
     }
 
-    private static void setCityLevel(Player sender, Player player, int cityId, int level) {
+    private static int setCityLevel(Player sender, Player player, int cityId, int level) {
         if (cityId < 1 || cityId > 8 || level < 1 || level > 10) {
             CommandOutput.sendMessage(sender, "cityId 1-8, level 1-10");
-            return;
+            return 1;
         }
         var sots = player.getSotsManager();
         if (sots == null) {
             CommandOutput.sendMessage(sender, "No SotS manager");
-            return;
+            return 1;
         }
 
         var info = sots.getCityInfo(cityId);
@@ -269,6 +275,7 @@ public final class StatueCommand implements CommandHandler {
                         + " (crystal=0) for uid "
                         + player.getUid()
                         + ".");
+        return 0;
     }
 
     private static final Set<Integer> STATUE_GADGET_IDS =

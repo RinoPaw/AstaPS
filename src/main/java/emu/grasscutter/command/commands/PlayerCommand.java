@@ -34,7 +34,7 @@ public final class PlayerCommand implements CommandHandler {
     }
 
     @CommandLine.Command(name = "player")
-    private final class Root implements Runnable {
+    private final class Root implements java.util.concurrent.Callable<Integer> {
         private final Player sender;
 
         private Root(Player sender) {
@@ -42,8 +42,9 @@ public final class PlayerCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             PlayerCommand.this.sendUsageMessage(sender);
+            return 1;
         }
     }
 
@@ -116,7 +117,7 @@ public final class PlayerCommand implements CommandHandler {
     }
 
     @CommandLine.Command(name = "list")
-    private static final class ListPlayers implements Runnable {
+    private static final class ListPlayers implements java.util.concurrent.Callable<Integer> {
         private final Player sender;
 
         private ListPlayers(Player sender) {
@@ -124,11 +125,11 @@ public final class PlayerCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             Map<Integer, Player> playersMap = Grasscutter.getGameServer().getPlayers();
 
             CommandOutput.sendMessage(sender, translate(sender, "commands.player.success", playersMap.size()));
-            if (playersMap.isEmpty()) return;
+            if (playersMap.isEmpty()) return 0;
 
             String players =
                     playersMap.values().stream()
@@ -136,6 +137,7 @@ public final class PlayerCommand implements CommandHandler {
                             .reduce((left, right) -> left + ", " + right)
                             .orElse("");
             CommandOutput.sendMessage(sender, players);
+            return 0;
         }
     }
 }

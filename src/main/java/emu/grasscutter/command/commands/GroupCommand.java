@@ -24,7 +24,7 @@ public final class GroupCommand implements CommandHandler {
     }
 
     @CommandLine.Command(name = "group")
-    private final class Root implements Runnable {
+    private final class Root implements java.util.concurrent.Callable<Integer> {
         private final Player sender;
 
         private Root(Player sender) {
@@ -32,13 +32,14 @@ public final class GroupCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             GroupCommand.this.sendUsageMessage(sender);
+            return 1;
         }
     }
 
     @CommandLine.Command(name = "refresh")
-    private static final class Refresh implements Runnable {
+    private static final class Refresh implements java.util.concurrent.Callable<Integer> {
         private final Player sender;
         private final Player targetPlayer;
 
@@ -54,17 +55,17 @@ public final class GroupCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             if (targetPlayer.getScene() == null) {
                 CommandOutput.sendMessage(sender, "Target player has no active scene.");
-                return;
+                return 1;
             }
             SceneGroupInstance groupInstance =
                     targetPlayer.getScene().getScriptManager().getGroupInstanceById(groupId);
             if (groupInstance == null) {
                 CommandOutput.sendMessage(
                         sender, translate(sender, "commands.group.group_not_found", groupId));
-                return;
+                return 1;
             }
 
             if (suiteId == null) {
@@ -73,6 +74,7 @@ public final class GroupCommand implements CommandHandler {
                 targetPlayer.getScene().getScriptManager().refreshGroup(groupInstance, suiteId, false);
             }
             CommandOutput.sendMessage(sender, translate(sender, "commands.group.refreshed", groupId));
+            return 0;
         }
     }
 }

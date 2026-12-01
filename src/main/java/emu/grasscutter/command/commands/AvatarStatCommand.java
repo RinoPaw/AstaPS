@@ -78,7 +78,7 @@ final class AvatarStatCommand {
     }
 
     @CommandLine.Command(name = "stat")
-    private static final class Root implements Runnable {
+    private static final class Root implements java.util.concurrent.Callable<Integer> {
         private final Player sender;
         @Spec private CommandSpec spec;
 
@@ -87,12 +87,13 @@ final class AvatarStatCommand {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             CommandOutput.sendMessage(sender, spec.commandLine().getUsageMessage().stripTrailing());
+            return 1;
         }
     }
 
-    private abstract class StatOperation implements Runnable {
+    private abstract class StatOperation implements java.util.concurrent.Callable<Integer> {
         protected final Player sender;
         protected final Player target;
 
@@ -126,16 +127,16 @@ final class AvatarStatCommand {
         }
 
         @Override
-        public void run() {
-            if (!permitted()) return;
+        public Integer call() {
+            if (!permitted()) return 1;
             Avatar avatar = avatar();
-            if (avatar == null) return;
+            if (avatar == null) return 1;
             float parsed;
             try {
                 parsed = parsePercent(value);
             } catch (NumberFormatException invalid) {
                 CommandOutput.sendTranslatedMessage(sender, "commands.generic.invalid.statValue");
-                return;
+                return 1;
             }
 
             // Active-team entities need the scene packet; off-team avatars have no entity.
@@ -149,6 +150,7 @@ final class AvatarStatCommand {
                         new PacketEntityFightPropUpdateNotify(entity, stat.stat().prop));
             }
             report(sender, target, Action.ACTION_SET, stat.stat(), parsed);
+            return 0;
         }
     }
 
@@ -165,10 +167,10 @@ final class AvatarStatCommand {
         }
 
         @Override
-        public void run() {
-            if (!permitted()) return;
+        public Integer call() {
+            if (!permitted()) return 1;
             Avatar avatar = avatar();
-            if (avatar == null) return;
+            if (avatar == null) return 1;
             float parsed;
             if (value == null) {
                 parsed = avatar.getFightProperty(stat.stat().prop);
@@ -177,12 +179,13 @@ final class AvatarStatCommand {
                     parsed = parsePercent(value);
                 } catch (NumberFormatException invalid) {
                     CommandOutput.sendTranslatedMessage(sender, "commands.generic.invalid.statValue");
-                    return;
+                    return 1;
                 }
             }
             avatar.getFightPropOverrides().put(stat.stat().prop.getId(), parsed);
             avatar.recalcStats();
             report(sender, target, Action.ACTION_LOCK, stat.stat(), parsed);
+            return 0;
         }
     }
 
@@ -196,14 +199,15 @@ final class AvatarStatCommand {
         }
 
         @Override
-        public void run() {
-            if (!permitted()) return;
+        public Integer call() {
+            if (!permitted()) return 1;
             Avatar avatar = avatar();
-            if (avatar == null) return;
+            if (avatar == null) return 1;
             float previous = avatar.getFightProperty(stat.stat().prop);
             avatar.getFightPropOverrides().remove(stat.stat().prop.getId());
             avatar.recalcStats();
             report(sender, target, Action.ACTION_UNLOCK, stat.stat(), previous);
+            return 0;
         }
     }
 

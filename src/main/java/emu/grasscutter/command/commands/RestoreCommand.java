@@ -14,6 +14,7 @@ import emu.grasscutter.server.packet.send.PacketAvatarFightPropUpdateNotify;
 import emu.grasscutter.server.packet.send.PacketAvatarLifeStateChangeNotify;
 import emu.grasscutter.server.packet.send.PacketEntityFightPropChangeReasonNotify;
 import emu.grasscutter.server.packet.send.PacketEntityFightPropUpdateNotify;
+import java.util.concurrent.Callable;
 import picocli.CommandLine;
 import picocli.CommandLine.Option;
 
@@ -39,7 +40,7 @@ public final class RestoreCommand implements CommandHandler {
     }
 
     @CommandLine.Command(name = "restore")
-    private final class Root implements Runnable {
+    private final class Root implements Callable<Integer> {
         private final Player sender;
 
         private Root(Player sender) {
@@ -47,13 +48,14 @@ public final class RestoreCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             RestoreCommand.this.sendUsageMessage(sender);
+            return 1;
         }
     }
 
     @CommandLine.Command(name = "hp")
-    private static final class Hp implements Runnable {
+    private static final class Hp implements Callable<Integer> {
         private final Player sender;
         private final Player targetPlayer;
 
@@ -66,8 +68,8 @@ public final class RestoreCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
-            if (!hasPermission(sender, targetPlayer, "player.heal", "player.heal.others")) return;
+        public Integer call() {
+            if (!hasPermission(sender, targetPlayer, "player.heal", "player.heal.others")) return 1;
             restoreHp(targetPlayer);
             if (all) {
                 int offTeam = targetPlayer.getTeamManager().healAllAvatars();
@@ -76,11 +78,12 @@ public final class RestoreCommand implements CommandHandler {
             } else {
                 CommandOutput.sendMessage(sender, translate(sender, "commands.heal.success"));
             }
+            return 0;
         }
     }
 
     @CommandLine.Command(name = "energy")
-    private static final class Energy implements Runnable {
+    private static final class Energy implements Callable<Integer> {
         private final Player sender;
         private final Player targetPlayer;
 
@@ -90,15 +93,16 @@ public final class RestoreCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
-            if (!hasPermission(sender, targetPlayer, "player.setprop", "player.setprop.others")) return;
+        public Integer call() {
+            if (!hasPermission(sender, targetPlayer, "player.setprop", "player.setprop.others")) return 1;
             restoreEnergy(targetPlayer);
             CommandOutput.sendMessage(sender, "Restored elemental energy successfully.");
+            return 0;
         }
     }
 
     @CommandLine.Command(name = "all")
-    private static final class All implements Runnable {
+    private static final class All implements Callable<Integer> {
         private final Player sender;
         private final Player targetPlayer;
 
@@ -108,12 +112,13 @@ public final class RestoreCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
-            if (!hasPermission(sender, targetPlayer, "player.heal", "player.heal.others")) return;
-            if (!hasPermission(sender, targetPlayer, "player.setprop", "player.setprop.others")) return;
+        public Integer call() {
+            if (!hasPermission(sender, targetPlayer, "player.heal", "player.heal.others")) return 1;
+            if (!hasPermission(sender, targetPlayer, "player.setprop", "player.setprop.others")) return 1;
             restoreHp(targetPlayer);
             restoreEnergy(targetPlayer);
             CommandOutput.sendMessage(sender, "Restored HP and elemental energy successfully.");
+            return 0;
         }
     }
 

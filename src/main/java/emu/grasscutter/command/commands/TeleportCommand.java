@@ -11,6 +11,7 @@ import emu.grasscutter.data.GameData;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.world.Position;
 import emu.grasscutter.server.event.player.PlayerTeleportEvent.TeleportType;
+import java.util.concurrent.Callable;
 import picocli.CommandLine;
 import picocli.CommandLine.Parameters;
 
@@ -31,7 +32,7 @@ public final class TeleportCommand implements CommandHandler {
     }
 
     @CommandLine.Command(name = "teleport")
-    private final class Root implements Runnable {
+    private final class Root implements Callable<Integer> {
         private final Player sender;
         private final Player targetPlayer;
 
@@ -48,32 +49,31 @@ public final class TeleportCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             if (args.isEmpty()) {
                 TeleportCommand.this.sendUsageMessage(sender);
-                return;
+                return 1;
             }
             if (args.size() >= 3) {
                 Integer scene = args.size() == 4 ? parseIntOrNull(args.get(3)) : null;
                 if (args.size() == 4 && scene == null) {
                     TeleportCommand.this.sendUsageMessage(sender);
-                    return;
+                    return 1;
                 }
-                new PositionTeleport(sender, targetPlayer, args.get(0), args.get(1), args.get(2), scene)
-                        .run();
-                return;
+                return new PositionTeleport(sender, targetPlayer, args.get(0), args.get(1), args.get(2), scene)
+                        .call();
             }
 
             Integer pointId = parseIntOrNull(args.get(0));
             Integer sceneId = args.size() == 2 ? parseIntOrNull(args.get(1)) : null;
             if (pointId == null || (args.size() == 2 && sceneId == null)) {
                 TeleportCommand.this.sendUsageMessage(sender);
-                return;
+                return 1;
             }
 
             Player target = resolveTarget(sender, targetPlayer);
-            if (target == null) return;
-            teleportToScenePoint(sender, target, pointId, sceneId);
+            if (target == null) return 1;
+            return teleportToScenePoint(sender, target, pointId, sceneId);
         }
     }
 
@@ -85,16 +85,16 @@ public final class TeleportCommand implements CommandHandler {
         }
     }
 
-    private static void teleportToScenePoint(
+    private static int teleportToScenePoint(
             Player sender, Player targetPlayer, int pointId, Integer requestedSceneId) {
-        if (!hasPermission(sender, targetPlayer, "player.teleport", "player.teleport.others")) return;
+        if (!hasPermission(sender, targetPlayer, "player.teleport", "player.teleport.others")) return 1;
 
         int sceneId = requestedSceneId == null ? targetPlayer.getSceneId() : requestedSceneId;
         var entry = GameData.getScenePointEntryById(sceneId, pointId);
         if (entry == null || entry.getPointData() == null) {
             CommandOutput.sendMessage(
                     sender, "Scene point " + sceneId + ":" + pointId + " does not exist.");
-            return;
+            return 1;
         }
 
         var point = entry.getPointData();
@@ -102,7 +102,7 @@ public final class TeleportCommand implements CommandHandler {
         if (sourcePos == null) {
             CommandOutput.sendMessage(
                     sender, "Scene point " + sceneId + ":" + pointId + " has no position.");
-            return;
+            return 1;
         }
 
         // GM point teleport is deliberately independent from map unlock state. This allows testing
@@ -121,7 +121,7 @@ public final class TeleportCommand implements CommandHandler {
         if (!transferred) {
             CommandOutput.sendMessage(
                     sender, "Failed to teleport to scene point " + sceneId + ":" + pointId + ".");
-            return;
+            return 1;
         }
 
         CommandOutput.sendMessage(
@@ -133,10 +133,11 @@ public final class TeleportCommand implements CommandHandler {
                         + ":"
                         + pointId
                         + ".");
+        return 0;
     }
 
     @CommandLine.Command(name = "pos")
-    private static final class PositionTeleport implements Runnable {
+    private static final class PositionTeleport implements Callable<Integer> {
         private final Player sender;
         private final Player targetPlayer;
 
@@ -167,10 +168,10 @@ public final class TeleportCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             Player target = resolveTarget(sender, targetPlayer);
-            if (target == null) return;
-            if (!hasPermission(sender, target, "player.teleport", "player.teleport.others")) return;
+            if (target == null) return 1;
+            if (!hasPermission(sender, target, "player.teleport", "player.teleport.others")) return 1;
 
             Position basePosition = new Position(target.getPosition());
             Position rotation = new Position(target.getRotation());
@@ -180,7 +181,7 @@ public final class TeleportCommand implements CommandHandler {
             } catch (NumberFormatException ignored) {
                 CommandOutput.sendMessage(
                         sender, translate(sender, "commands.teleport.invalid_position"));
-                return;
+                return 1;
             }
 
             int destinationScene = sceneId == null ? target.getSceneId() : sceneId;
@@ -193,7 +194,7 @@ public final class TeleportCommand implements CommandHandler {
                                     destination);
             if (!transferred) {
                 CommandOutput.sendMessage(sender, translate(sender, "commands.teleport.exists_error"));
-                return;
+                return 1;
             }
 
             CommandOutput.sendMessage(
@@ -206,11 +207,12 @@ public final class TeleportCommand implements CommandHandler {
                             destination.getY(),
                             destination.getZ(),
                             destinationScene));
+            return 0;
         }
     }
 
     @CommandLine.Command(name = "scene")
-    private static final class SceneTeleport implements Runnable {
+    private static final class SceneTeleport implements Callable<Integer> {
         private final Player sender;
         private final Player targetPlayer;
 
@@ -223,15 +225,15 @@ public final class TeleportCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             Player target = resolveTarget(sender, targetPlayer);
-            if (target == null) return;
-            if (!hasPermission(sender, target, "player.teleport", "player.teleport.others")) return;
+            if (target == null) return 1;
+            if (!hasPermission(sender, target, "player.teleport", "player.teleport.others")) return 1;
 
             var scene = target.getWorld().getSceneById(sceneId);
             if (scene == null) {
                 CommandOutput.sendMessage(sender, "Scene " + sceneId + " does not exist.");
-                return;
+                return 1;
             }
 
             var config = scene.getScriptManager().getConfig();
@@ -239,7 +241,7 @@ public final class TeleportCommand implements CommandHandler {
                 CommandOutput.sendMessage(
                         sender,
                         "Scene " + sceneId + " has no spawn position; use teleport pos with coordinates.");
-                return;
+                return 1;
             }
 
             Position destination = config.born_pos;
@@ -250,7 +252,7 @@ public final class TeleportCommand implements CommandHandler {
                                     target, sceneId, TeleportType.COMMAND, destination);
             if (!transferred) {
                 CommandOutput.sendMessage(sender, "Failed to enter scene " + sceneId + ".");
-                return;
+                return 1;
             }
 
             var pos = target.getPosition();
@@ -265,11 +267,12 @@ public final class TeleportCommand implements CommandHandler {
                     rot.getY(),
                     rot.getZ(),
                     target.getSceneId());
+            return 0;
         }
     }
 
     @CommandLine.Command(name = "all")
-    private static final class TeleportAll implements Runnable {
+    private static final class TeleportAll implements Callable<Integer> {
         private final Player sender;
         private final Player targetPlayer;
 
@@ -279,13 +282,13 @@ public final class TeleportCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             Player target = resolveTarget(sender, targetPlayer);
-            if (target == null) return;
-            if (!hasPermission(sender, target, "player.tpall", "player.tpall.others")) return;
+            if (target == null) return 1;
+            if (!hasPermission(sender, target, "player.tpall", "player.tpall.others")) return 1;
             if (!target.getWorld().isMultiplayer()) {
                 CommandOutput.sendMessage(sender, translate(sender, "commands.teleportAll.error"));
-                return;
+                return 1;
             }
 
             for (Player player : target.getWorld().getPlayers()) {
@@ -299,6 +302,7 @@ public final class TeleportCommand implements CommandHandler {
             }
 
             CommandOutput.sendMessage(sender, translate(sender, "commands.teleportAll.success"));
+            return 0;
         }
     }
 

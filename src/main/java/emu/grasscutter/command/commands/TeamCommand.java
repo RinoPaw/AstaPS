@@ -8,6 +8,7 @@ import emu.grasscutter.data.NameIndex;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.server.packet.send.PacketChangeMpTeamAvatarRsp;
 import java.util.*;
+import java.util.concurrent.Callable;
 import picocli.CommandLine;
 import picocli.CommandLine.Parameters;
 
@@ -31,7 +32,7 @@ public final class TeamCommand implements CommandHandler {
     }
 
     @picocli.CommandLine.Command(name = "team")
-    private final class Root implements Runnable {
+    private final class Root implements Callable<Integer> {
         private final Player sender;
 
         private Root(Player sender) {
@@ -39,12 +40,13 @@ public final class TeamCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             TeamCommand.this.sendUsageMessage(sender);
+            return 1;
         }
     }
 
-    private abstract class TeamMutation implements Runnable {
+    private abstract class TeamMutation implements Callable<Integer> {
         protected final Player sender;
         protected final Player targetPlayer;
 
@@ -56,14 +58,15 @@ public final class TeamCommand implements CommandHandler {
         protected abstract boolean mutate();
 
         @Override
-        public final void run() {
-            if (!mutate()) return;
+        public final Integer call() {
+            if (!mutate()) return 1;
             targetPlayer
                     .getTeamManager()
                     .updateTeamEntities(
                             new PacketChangeMpTeamAvatarRsp(
                                     targetPlayer,
                                     targetPlayer.getTeamManager().getCurrentTeamInfo()));
+            return 0;
         }
     }
 
@@ -246,7 +249,7 @@ public final class TeamCommand implements CommandHandler {
     }
 
     @picocli.CommandLine.Command(name = "switch")
-    private final class Switch implements Runnable {
+    private final class Switch implements Callable<Integer> {
         @Parameters(index = "0", paramLabel = "<index>")
         private int index;
 
@@ -259,16 +262,17 @@ public final class TeamCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             var teamManager = targetPlayer.getTeamManager();
-            if (teamManager == null) return;
+            if (teamManager == null) return 1;
             var team = teamManager.getTeams().get(index);
             if (team == null || team.getAvatars().isEmpty()) {
                 CommandOutput.sendTranslatedMessage(sender, "commands.team.index_out_of_range");
-                return;
+                return 1;
             }
             // Switches the active party preset; the manager pushes the change to the client itself.
             teamManager.setCurrentTeam(index);
+            return 0;
         }
     }
 

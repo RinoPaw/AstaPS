@@ -8,6 +8,7 @@ import emu.grasscutter.Grasscutter.ServerRunMode;
 import emu.grasscutter.command.commands.AccountCommand;
 import emu.grasscutter.command.commands.AchievementCommand;
 import emu.grasscutter.command.commands.AnnounceCommand;
+import emu.grasscutter.command.commands.AvatarCommand;
 import emu.grasscutter.command.commands.BarrierCommand;
 import emu.grasscutter.command.commands.BattlePassCommand;
 import emu.grasscutter.command.commands.ClearCommand;
@@ -28,6 +29,7 @@ import emu.grasscutter.command.commands.SgvCommand;
 import emu.grasscutter.command.commands.SoundCommand;
 import emu.grasscutter.command.commands.SpawnCommand;
 import emu.grasscutter.command.commands.SupportCommand;
+import emu.grasscutter.command.commands.TeamCommand;
 import emu.grasscutter.command.commands.TrackMatCommand;
 import emu.grasscutter.command.commands.UnbanCommand;
 import emu.grasscutter.command.commands.WaypointsCommand;
@@ -152,6 +154,12 @@ final class CommandFailureStatusTest {
         assertTrue(commandObject(new WaypointsCommand(), null) instanceof Callable<?>);
         assertTrue(commandObject(new WeatherCommand(), null) instanceof Callable<?>);
         assertTrue(commandObject(new seCommand(), null) instanceof Callable<?>);
+        assertTrue(commandObject(new AvatarCommand(), null) instanceof Callable<?>);
+        assertTrue(commandObject(new AvatarCommand(), "list") instanceof Callable<?>);
+        assertTrue(commandObject(new AvatarCommand(), "max") instanceof Callable<?>);
+        assertTrue(commandObject(new TeamCommand(), null) instanceof Callable<?>);
+        assertTrue(commandObject(new TeamCommand(), "add") instanceof Callable<?>);
+        assertTrue(commandObject(new TeamCommand(), "switch") instanceof Callable<?>);
 
         assertEquals(1, new ProtoCommand().createCommandLine(null, null).execute("mode", "bogus"));
         assertEquals(0, new ProtoCommand().createCommandLine(null, null).execute());
@@ -171,6 +179,13 @@ final class CommandFailureStatusTest {
         assertEquals(1, new TrackMatCommand().createCommandLine(null, null).execute("not-a-real-material-name-xyz"));
         assertEquals(1, new SupportCommand().createCommandLine(null, null).execute("bogus"));
         assertEquals(1, new SupportCommand().createCommandLine(null, null).execute("pierro", "maybe"));
+        assertEquals(1, new AvatarCommand().createCommandLine(null, null).execute());
+        assertEquals(1, new AvatarCommand().createCommandLine(null, null).execute("list"));
+        assertEquals(1, new AvatarCommand().createCommandLine(null, null).execute("constellation", "set", "7"));
+        assertEquals(1, new AvatarCommand().createCommandLine(null, null).execute("talent", "set", "10001", "10"));
+        assertEquals(1, new TeamCommand().createCommandLine(null, null).execute());
+        assertEquals(1, new TeamCommand().createCommandLine(null, null).execute("add", "10000002"));
+        assertEquals(1, new TeamCommand().createCommandLine(null, null).execute("switch", "99"));
         // Root/usage-only invocations report failure so a trailing && does not run.
         assertEquals(1, new AchievementCommand().createCommandLine(null, null).execute());
         assertEquals(1, new BattlePassCommand().createCommandLine(null, null).execute());

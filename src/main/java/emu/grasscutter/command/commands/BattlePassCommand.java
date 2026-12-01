@@ -10,6 +10,7 @@ import emu.grasscutter.server.packet.send.PacketBattlePassCurScheduleUpdateNotif
 import emu.grasscutter.server.packet.send.PacketBeyondBattlePassAllDataNotify;
 import emu.grasscutter.server.packet.send.PacketBeyondBattlePassCurScheduleUpdateNotify;
 import java.util.Locale;
+import java.util.concurrent.Callable;
 import picocli.CommandLine;
 import picocli.CommandLine.Parameters;
 
@@ -41,7 +42,7 @@ public final class BattlePassCommand implements CommandHandler {
     }
 
     @CommandLine.Command(name = "battlepass")
-    private final class Root implements Runnable {
+    private final class Root implements Callable<Integer> {
         private final Player sender;
 
         private Root(Player sender) {
@@ -49,12 +50,13 @@ public final class BattlePassCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             BattlePassCommand.this.sendUsageMessage(sender);
+            return 1;
         }
     }
 
-    private abstract static class PlayerCommand implements Runnable {
+    private abstract static class PlayerCommand implements Callable<Integer> {
         protected final Player sender;
         protected final Player targetPlayer;
 
@@ -86,32 +88,32 @@ public final class BattlePassCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             Player player = player();
-            if (player == null) return;
+            if (player == null) return 1;
             if (levels <= 0) {
                 CommandOutput.sendMessage(sender, "levels must be > 0");
-                return;
+                return 1;
             }
 
             BattlePassManager battlePass = battlePass(player);
-            if (battlePass == null) return;
+            if (battlePass == null) return 1;
 
             var quote = BattlePassManager.quoteLevelPurchase(battlePass.getLevel(), levels);
             if (quote.levels() == 0) {
                 CommandOutput.sendMessage(sender, "Already at max BP level.");
-                return;
+                return 0;
             }
             if (player.getPrimogems() < quote.cost()) {
                 CommandOutput.sendMessage(
                         sender, "Need " + quote.cost() + " primogems, have " + player.getPrimogems());
-                return;
+                return 1;
             }
 
             int bought = battlePass.buyLevels(levels);
             if (bought == 0) {
                 CommandOutput.sendMessage(sender, "BP level purchase failed; primogems were not charged.");
-                return;
+                return 1;
             }
             CommandOutput.sendMessage(
                     sender,
@@ -121,6 +123,7 @@ public final class BattlePassCommand implements CommandHandler {
                             + quote.cost()
                             + " primogems. Now level "
                             + battlePass.getLevel());
+            return 0;
         }
     }
 
@@ -134,15 +137,15 @@ public final class BattlePassCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             Player player = player();
-            if (player == null) return;
+            if (player == null) return 1;
             BattlePassManager battlePass = battlePass(player);
-            if (battlePass == null) return;
+            if (battlePass == null) return 1;
 
             if (paid == null) {
                 CommandOutput.sendMessage(sender, "Pearl BP paid=" + battlePass.isPaid());
-                return;
+                return 0;
             }
 
             battlePass.setPaid(paid.value());
@@ -158,6 +161,7 @@ public final class BattlePassCommand implements CommandHandler {
                             + " (isPaid="
                             + battlePass.isPaid()
                             + ")");
+            return 0;
         }
     }
 }

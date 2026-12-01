@@ -9,6 +9,7 @@ import emu.grasscutter.command.CommandOutput;
 import emu.grasscutter.database.DatabaseHelper;
 import emu.grasscutter.game.Account;
 import emu.grasscutter.game.player.Player;
+import java.util.concurrent.Callable;
 import picocli.CommandLine;
 import picocli.CommandLine.Parameters;
 
@@ -29,7 +30,7 @@ public final class PermissionCommand implements CommandHandler {
     }
 
     @CommandLine.Command(name = "permission")
-    private final class Root implements Runnable {
+    private final class Root implements Callable<Integer> {
         private final Player sender;
 
         private Root(Player sender) {
@@ -37,12 +38,13 @@ public final class PermissionCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             PermissionCommand.this.sendUsageMessage(sender);
+            return 1;
         }
     }
 
-    private abstract static class PermissionAction implements Runnable {
+    private abstract static class PermissionAction implements Callable<Integer> {
         protected final Player sender;
         protected final Player targetPlayer;
 
@@ -74,15 +76,17 @@ public final class PermissionCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             Account account = account();
-            if (account == null) return;
+            if (account == null) return 1;
             if (account.addPermission(permission)) {
                 DatabaseHelper.saveAccountFields(account, "permissions");
                 CommandOutput.sendMessage(sender, translate(sender, "commands.permission.add"));
             } else {
+                // Permission was already present: the requested state is already in effect.
                 CommandOutput.sendMessage(sender, translate(sender, "commands.permission.has_error"));
             }
+            return 0;
         }
     }
 
@@ -96,16 +100,18 @@ public final class PermissionCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             Account account = account();
-            if (account == null) return;
+            if (account == null) return 1;
             if (account.removePermission(permission)) {
                 DatabaseHelper.saveAccountFields(account, "permissions");
                 CommandOutput.sendMessage(sender, translate(sender, "commands.permission.remove"));
             } else {
+                // Permission was already absent: the requested state is already in effect.
                 CommandOutput.sendMessage(
                         sender, translate(sender, "commands.permission.not_have_error"));
             }
+            return 0;
         }
     }
 
@@ -116,12 +122,13 @@ public final class PermissionCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             Account account = account();
-            if (account == null) return;
+            if (account == null) return 1;
             account.clearPermission();
             DatabaseHelper.saveAccountFields(account, "permissions");
             CommandOutput.sendMessage(sender, translate(sender, "commands.permission.remove"));
+            return 0;
         }
     }
 
@@ -132,10 +139,11 @@ public final class PermissionCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             Account account = account();
-            if (account == null) return;
+            if (account == null) return 1;
             CommandOutput.sendMessage(sender, String.join("\n", account.getPermissions()));
+            return 0;
         }
     }
 }

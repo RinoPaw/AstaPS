@@ -6,6 +6,7 @@ import emu.grasscutter.command.CommandOutput;
 import emu.grasscutter.game.achievement.AchievementControlReturns;
 import emu.grasscutter.game.achievement.Achievements;
 import emu.grasscutter.game.player.Player;
+import java.util.concurrent.Callable;
 import picocli.CommandLine;
 import picocli.CommandLine.Parameters;
 
@@ -44,7 +45,7 @@ public final class AchievementCommand implements CommandHandler {
     }
 
     @CommandLine.Command(name = "achievement")
-    private final class Root implements Runnable {
+    private final class Root implements Callable<Integer> {
         private final Player sender;
 
         private Root(Player sender) {
@@ -52,12 +53,13 @@ public final class AchievementCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             AchievementCommand.this.sendUsageMessage(sender);
+            return 1;
         }
     }
 
-    private abstract static class AchievementCommandBase implements Runnable {
+    private abstract static class AchievementCommandBase implements Callable<Integer> {
         protected final Player sender;
         protected final Player targetPlayer;
 
@@ -81,21 +83,30 @@ public final class AchievementCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             if (selection.all()) {
                 int changed = achievements().grantAll();
                 sendSuccessMessage(sender, "grantall", changed, targetPlayer.getNickname());
-                return;
+                return 0;
             }
 
             var result = achievements().grant(selection.achievementId());
             switch (result.getRet()) {
-                case SUCCESS -> sendSuccessMessage(sender, "grant", targetPlayer.getNickname());
-                case ACHIEVEMENT_NOT_FOUND -> CommandOutput.sendTranslatedMessage(
-                        sender, result.getRet().getKey());
-                case ALREADY_ACHIEVED -> CommandOutput.sendTranslatedMessage(
-                        sender, result.getRet().getKey(), targetPlayer.getNickname());
+                case SUCCESS -> {
+                    sendSuccessMessage(sender, "grant", targetPlayer.getNickname());
+                    return 0;
+                }
+                case ACHIEVEMENT_NOT_FOUND -> {
+                    CommandOutput.sendTranslatedMessage(sender, result.getRet().getKey());
+                    return 1;
+                }
+                case ALREADY_ACHIEVED -> {
+                    CommandOutput.sendTranslatedMessage(
+                            sender, result.getRet().getKey(), targetPlayer.getNickname());
+                    return 0;
+                }
             }
+            return 1;
         }
     }
 
@@ -109,20 +120,31 @@ public final class AchievementCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             if (selection.all()) {
                 int changed = achievements().revokeAll();
                 sendSuccessMessage(sender, "revokeall", changed, targetPlayer.getNickname());
-                return;
+                return 0;
             }
 
             var result = achievements().revoke(selection.achievementId());
             switch (result.getRet()) {
-                case SUCCESS -> sendSuccessMessage(sender, "revoke", targetPlayer.getNickname());
-                case ACHIEVEMENT_NOT_FOUND -> CommandOutput.sendTranslatedMessage(
-                        sender, result.getRet().getKey());
-                case NOT_YET_ACHIEVED -> CommandOutput.sendTranslatedMessage(
-                        sender, result.getRet().getKey(), targetPlayer.getNickname());
+                case SUCCESS -> {
+                    sendSuccessMessage(sender, "revoke", targetPlayer.getNickname());
+                    return 0;
+                }
+                case ACHIEVEMENT_NOT_FOUND -> {
+                    CommandOutput.sendTranslatedMessage(sender, result.getRet().getKey());
+                    return 1;
+                }
+                case NOT_YET_ACHIEVED -> {
+                    CommandOutput.sendTranslatedMessage(
+                            sender, result.getRet().getKey(), targetPlayer.getNickname());
+                    return 0;
+                }
+                default -> {
+                    return 1;
+                }
             }
         }
     }
@@ -139,13 +161,21 @@ public final class AchievementCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             var result = achievements().progress(achievementId, progress);
             switch (result.getRet()) {
-                case SUCCESS -> sendSuccessMessage(
-                        sender, "progress", targetPlayer.getNickname(), achievementId, progress);
-                case ACHIEVEMENT_NOT_FOUND -> CommandOutput.sendTranslatedMessage(
-                        sender, result.getRet().getKey());
+                case SUCCESS -> {
+                    sendSuccessMessage(
+                            sender, "progress", targetPlayer.getNickname(), achievementId, progress);
+                    return 0;
+                }
+                case ACHIEVEMENT_NOT_FOUND -> {
+                    CommandOutput.sendTranslatedMessage(sender, result.getRet().getKey());
+                    return 1;
+                }
+                default -> {
+                    return 1;
+                }
             }
         }
     }

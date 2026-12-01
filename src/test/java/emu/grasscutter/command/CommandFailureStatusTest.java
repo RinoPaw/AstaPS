@@ -6,13 +6,17 @@ import static org.junit.jupiter.api.Assertions.assertTrue;
 import emu.grasscutter.Grasscutter;
 import emu.grasscutter.Grasscutter.ServerRunMode;
 import emu.grasscutter.command.commands.AccountCommand;
+import emu.grasscutter.command.commands.AchievementCommand;
 import emu.grasscutter.command.commands.AnnounceCommand;
 import emu.grasscutter.command.commands.BarrierCommand;
+import emu.grasscutter.command.commands.BattlePassCommand;
 import emu.grasscutter.command.commands.ClearCommand;
 import emu.grasscutter.command.commands.EnterDungeonCommand;
 import emu.grasscutter.command.commands.EntityCommand;
 import emu.grasscutter.command.commands.NameCardCommand;
 import emu.grasscutter.command.commands.NpcCommand;
+import emu.grasscutter.command.commands.OpenStateCommand;
+import emu.grasscutter.command.commands.PermissionCommand;
 import emu.grasscutter.command.commands.PositionCommand;
 import emu.grasscutter.command.commands.ProtoCommand;
 import emu.grasscutter.command.commands.ResetShopLimitCommand;
@@ -112,13 +116,24 @@ final class CommandFailureStatusTest {
     @Test
     void convertedBodiesExposeExplicitZeroAndOne() {
         assertTrue(commandObject(new ProtoCommand(), "mode") instanceof Callable<?>);
+        assertTrue(commandObject(new AchievementCommand(), "grant") instanceof Callable<?>);
+        assertTrue(commandObject(new AchievementCommand(), "revoke") instanceof Callable<?>);
+        assertTrue(commandObject(new AchievementCommand(), "progress") instanceof Callable<?>);
         assertTrue(commandObject(new BarrierCommand(), null) instanceof Callable<?>);
+        assertTrue(commandObject(new BattlePassCommand(), "buy") instanceof Callable<?>);
+        assertTrue(commandObject(new BattlePassCommand(), "paid") instanceof Callable<?>);
         assertTrue(commandObject(new AnnounceCommand(), "template") instanceof Callable<?>);
         assertTrue(commandObject(new ClearCommand(), null) instanceof Callable<?>);
         assertTrue(commandObject(new EnterDungeonCommand(), null) instanceof Callable<?>);
         assertTrue(commandObject(new EntityCommand(), null) instanceof Callable<?>);
         assertTrue(commandObject(new NameCardCommand(), null) instanceof Callable<?>);
         assertTrue(commandObject(new NpcCommand(), null) instanceof Callable<?>);
+        assertTrue(commandObject(new OpenStateCommand(), null) instanceof Callable<?>);
+        assertTrue(commandObject(new OpenStateCommand(), "list") instanceof Callable<?>);
+        assertTrue(commandObject(new PermissionCommand(), "add") instanceof Callable<?>);
+        assertTrue(commandObject(new PermissionCommand(), "remove") instanceof Callable<?>);
+        assertTrue(commandObject(new PermissionCommand(), "clear") instanceof Callable<?>);
+        assertTrue(commandObject(new PermissionCommand(), "list") instanceof Callable<?>);
         assertTrue(commandObject(new PositionCommand(), null) instanceof Callable<?>);
         assertTrue(commandObject(new ResetShopLimitCommand(), null) instanceof Callable<?>);
         assertTrue(commandObject(new SetPropCommand(), null) instanceof Callable<?>);
@@ -147,6 +162,16 @@ final class CommandFailureStatusTest {
         assertEquals(1, new TrackMatCommand().createCommandLine(null, null).execute("not-a-real-material-name-xyz"));
         assertEquals(1, new SupportCommand().createCommandLine(null, null).execute("bogus"));
         assertEquals(1, new SupportCommand().createCommandLine(null, null).execute("pierro", "maybe"));
+        // Root/usage-only invocations report failure so a trailing && does not run.
+        assertEquals(1, new AchievementCommand().createCommandLine(null, null).execute());
+        assertEquals(1, new BattlePassCommand().createCommandLine(null, null).execute());
+        assertEquals(1, new PermissionCommand().createCommandLine(null, null).execute());
+        // Missing player, unavailable resource, and page guards are genuine failures.
+        assertEquals(1, new BattlePassCommand().createCommandLine(null, null).execute("buy", "5"));
+        assertEquals(1, new BattlePassCommand().createCommandLine(null, null).execute("paid"));
+        assertEquals(1, new OpenStateCommand().createCommandLine(null, null).execute());
+        assertEquals(1, new OpenStateCommand().createCommandLine(null, null).execute("7100"));
+        assertEquals(1, new OpenStateCommand().createCommandLine(null, null).execute("list", "--page", "0"));
     }
 
     private static Object commandObject(CommandHandler handler, String subcommand) {

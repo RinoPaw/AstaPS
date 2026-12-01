@@ -8,6 +8,7 @@ import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.player.PlayerProgressManager;
 import java.util.List;
 import java.util.Locale;
+import java.util.concurrent.Callable;
 import picocli.CommandLine;
 import picocli.CommandLine.Option;
 import picocli.CommandLine.Parameters;
@@ -48,7 +49,7 @@ public final class OpenStateCommand implements CommandHandler {
     @CommandLine.Command(
             name = "openstate",
             description = "Query or set an open state by name (numeric ID also accepted).")
-    private final class Args implements Runnable {
+    private final class Args implements Callable<Integer> {
         private final Player sender;
         private final Player targetPlayer;
 
@@ -69,17 +70,17 @@ public final class OpenStateCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             if (state == null) {
                 OpenStateCommand.this.sendUsageMessage(sender);
-                return;
+                return 1;
             }
             int id = state.id();
             String display = OpenStateNames.display(id);
             if (!GameData.getOpenStateDataMap().containsKey(id)) {
                 CommandOutput.sendMessage(sender, "Open state " + display
                         + " is not available in the loaded resources.");
-                return;
+                return 1;
             }
             if (value == null) {
                 // Same saved-value/default precedence as the login snapshot.
@@ -88,18 +89,19 @@ public final class OpenStateCommand implements CommandHandler {
                         : PlayerProgressManager.DEFAULT_OPEN_STATES.contains(id) ? 1 : 0;
                 CommandOutput.sendMessage(sender, "Open state " + display
                         + " = " + (current != 0));
-                return;
+                return 0;
             }
 
             targetPlayer.getProgressManager().forceSetOpenState(id, value.value());
             targetPlayer.save();
             CommandOutput.sendMessage(sender, "Open state " + display
                     + " = " + (value.value() != 0));
+            return 0;
         }
     }
 
     @CommandLine.Command(name = "list", description = "Find available open state names and IDs.")
-    private static final class ListStates implements Runnable {
+    private static final class ListStates implements Callable<Integer> {
         private static final int PAGE_SIZE = 20;
 
         private final Player sender;
@@ -115,21 +117,21 @@ public final class OpenStateCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             if (page < 1) {
                 CommandOutput.sendMessage(sender, "Page must be at least 1.");
-                return;
+                return 1;
             }
             var matches = OpenStateNames.entries(GameData.getOpenStateDataMap().keySet(), filter);
             if (matches.isEmpty()) {
                 CommandOutput.sendMessage(sender, "No open states matched"
                         + (filter == null ? "." : ": " + filter));
-                return;
+                return 1;
             }
             int pages = 1 + (matches.size() - 1) / PAGE_SIZE;
             if (page > pages) {
                 CommandOutput.sendMessage(sender, "Page out of range (1-" + pages + ").");
-                return;
+                return 1;
             }
             StringBuilder message = new StringBuilder(
                     "Open states (" + page + "/" + pages + ", " + matches.size() + " matches):");
@@ -143,6 +145,7 @@ public final class OpenStateCommand implements CommandHandler {
                 message.append(" --page ").append(page + 1);
             }
             CommandOutput.sendMessage(sender, message.toString());
+            return 0;
         }
     }
 }

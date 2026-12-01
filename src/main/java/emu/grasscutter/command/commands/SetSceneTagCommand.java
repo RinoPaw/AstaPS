@@ -15,6 +15,8 @@ import java.util.Set;
 import picocli.CommandLine;
 import picocli.CommandLine.Parameters;
 
+import java.util.concurrent.Callable;
+
 @Command(
         label = "setSceneTag",
         aliases = {"tag"},
@@ -40,7 +42,7 @@ public final class SetSceneTagCommand implements CommandHandler {
     }
 
     @CommandLine.Command(name = "setSceneTag")
-    private final class Root implements Runnable {
+    private final class Root implements Callable<Integer> {
         private final Player sender;
 
         private Root(Player sender) {
@@ -48,12 +50,13 @@ public final class SetSceneTagCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             SetSceneTagCommand.this.sendUsageMessage(sender);
+            return 1;
         }
     }
 
-    private final class SetTag implements Runnable {
+    private final class SetTag implements Callable<Integer> {
         private final Player sender;
         private final Player targetPlayer;
         private final boolean enabled;
@@ -68,11 +71,11 @@ public final class SetSceneTagCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             SceneTagData data = sceneTagData.get(sceneTagId);
             if (data == null) {
                 CommandOutput.sendTranslatedMessage(sender, "commands.generic.invalid.id");
-                return;
+                return 1;
             }
 
             if (enabled) {
@@ -82,11 +85,12 @@ public final class SetSceneTagCommand implements CommandHandler {
             }
             CommandOutput.sendTranslatedMessage(
                     sender, "commands.generic.set_to", sceneTagId, enabled ? "add" : "remove");
+            return 0;
         }
     }
 
     @CommandLine.Command(name = "unlock")
-    private final class UnlockAll implements Runnable {
+    private final class UnlockAll implements Callable<Integer> {
         @Parameters(index = "0", paramLabel = "<all>")
         private Scope scope;
 
@@ -97,7 +101,7 @@ public final class SetSceneTagCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             var allData = sceneTagData.values();
             allData.forEach(
                     sceneTag -> {
@@ -119,11 +123,12 @@ public final class SetSceneTagCommand implements CommandHandler {
 
             setSceneTags(targetPlayer);
             CommandOutput.sendMessage(targetPlayer, "All scene tags unlocked.");
+            return 0;
         }
     }
 
     @CommandLine.Command(name = "reset")
-    private final class Reset implements Runnable {
+    private final class Reset implements Callable<Integer> {
         private final Player targetPlayer;
 
         private Reset(Player targetPlayer) {
@@ -131,7 +136,7 @@ public final class SetSceneTagCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             targetPlayer.getSceneTags().clear();
             sceneTagData.values().stream()
                     .filter(SceneTagData::isDefaultValid)
@@ -144,11 +149,12 @@ public final class SetSceneTagCommand implements CommandHandler {
                             });
             setSceneTags(targetPlayer);
             CommandOutput.sendMessage(targetPlayer, "Scene tags reset to defaults.");
+            return 0;
         }
     }
 
     @CommandLine.Command(name = "list")
-    private final class ListTags implements Runnable {
+    private final class ListTags implements Callable<Integer> {
         private final Player sender;
         private final Player targetPlayer;
 
@@ -158,7 +164,7 @@ public final class SetSceneTagCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             int sceneId = targetPlayer.getSceneId();
             Set<Integer> active = targetPlayer.getSceneTags().getOrDefault(sceneId, Set.of());
             List<SceneTagData> sceneTags =
@@ -169,7 +175,7 @@ public final class SetSceneTagCommand implements CommandHandler {
 
             if (sceneTags.isEmpty()) {
                 CommandOutput.sendMessage(sender, "No scene tag data for scene " + sceneId + ".");
-                return;
+                return 1;
             }
 
             StringBuilder message =
@@ -204,6 +210,7 @@ public final class SetSceneTagCommand implements CommandHandler {
             }
 
             CommandOutput.sendMessage(sender, message.toString());
+            return 0;
         }
     }
 

@@ -13,6 +13,8 @@ import emu.grasscutter.utils.LuaShell;
 import picocli.CommandLine;
 import picocli.CommandLine.Parameters;
 
+import java.util.concurrent.Callable;
+
 import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
@@ -48,7 +50,7 @@ public final class WindyCommand implements CommandHandler {
     static final Path CUSTOM_SCRIPTS = Path.of("lua");
 
     @CommandLine.Command(name = "windy")
-    private final class Root implements Runnable {
+    private final class Root implements Callable<Integer> {
         private final Player sender;
         private final Player targetPlayer;
 
@@ -65,28 +67,29 @@ public final class WindyCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             if (script == null) {
                 WindyCommand.this.sendUsageMessage(sender);
-                return;
+                return 1;
             }
             // Any chunk on disk runs in the client, so this keeps the pre-port server.windy gate.
-            if (!hasPermission(sender, targetPlayer) || !hasNode(sender, "server.windy")) return;
+            if (!hasPermission(sender, targetPlayer) || !hasNode(sender, "server.windy")) return 1;
             Path path = resolveCustomScript(script);
             if (path == null) {
                 CommandOutput.sendMessage(sender, "Invalid Lua script name: " + script);
-                return;
+                return 1;
             }
             final byte[] chunk;
             try {
                 chunk = Files.readAllBytes(path);
             } catch (IOException e) {
                 CommandOutput.sendMessage(sender, "Error reading Lua script: " + e.getMessage());
-                return;
+                return 1;
             }
             targetPlayer.sendPacket(new PacketWindSeedClientNotify(chunk));
             CommandOutput.sendMessage(
                     sender, "Read BYTECODE from Lua script: " + path.toAbsolutePath());
+            return 0;
         }
     }
 
@@ -99,7 +102,7 @@ public final class WindyCommand implements CommandHandler {
     }
 
     @CommandLine.Command(name = "packaged")
-    private static final class Packaged implements Runnable {
+    private static final class Packaged implements Callable<Integer> {
         private final Player sender;
         private final Player targetPlayer;
         private final String script;
@@ -113,15 +116,16 @@ public final class WindyCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
-            if (!hasPermission(sender, targetPlayer)) return;
+        public Integer call() {
+            if (!hasPermission(sender, targetPlayer)) return 1;
             targetPlayer.sendPacket(new PacketWindy(script));
             CommandOutput.sendMessage(sender, success);
+            return 0;
         }
     }
 
     @CommandLine.Command(name = "speed")
-    private final class Speed implements Runnable {
+    private final class Speed implements Callable<Integer> {
         private final Player sender;
         private final Player targetPlayer;
 
@@ -139,8 +143,8 @@ public final class WindyCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
-            if (!hasPermission(sender, targetPlayer)) return;
+        public Integer call() {
+            if (!hasPermission(sender, targetPlayer)) return 1;
             if (multiplier == null || multiplier.equalsIgnoreCase("list")) {
                 CommandOutput.sendMessage(
                         sender,
@@ -154,7 +158,7 @@ public final class WindyCommand implements CommandHandler {
                                                                 + "x")
                                         .collect(java.util.stream.Collectors.joining(", "))
                                 + ". Custom: /speed 12.5x. Reset: /speed 1x.");
-                return;
+                return 0;
             }
             final double speed;
             try {
@@ -164,15 +168,16 @@ public final class WindyCommand implements CommandHandler {
                         sender,
                         "Use a positive finite multiplier, e.g. /speed 0.05x or /speed 12.5. Reset:"
                             + " /speed 1x.");
-                return;
+                return 1;
             }
             targetPlayer.sendPacket(new PacketWindy(GameSpeedScript.forMultiplier(speed)));
             CommandOutput.sendMessage(sender, "GameSpeed changed to " + speed + "x.");
+            return 0;
         }
     }
 
     @CommandLine.Command(name = "uid")
-    private static final class Uid implements Runnable {
+    private static final class Uid implements Callable<Integer> {
         private final Player sender;
         private final Player targetPlayer;
 
@@ -190,12 +195,12 @@ public final class WindyCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
-            if (!hasPermission(sender, targetPlayer)) return;
+        public Integer call() {
+            if (!hasPermission(sender, targetPlayer)) return 1;
             if (text.isEmpty() || (text.size() == 1 && text.get(0).equalsIgnoreCase("default"))) {
                 targetPlayer.sendPacket(new PacketWindSeedClientNotify(LuaShell.getLuaShell()));
                 CommandOutput.sendMessage(sender, "Loaded the default login Lua shell watermark.");
-                return;
+                return 0;
             }
             String joined = String.join(" ", text);
             byte[] chunk = UidWatermarkScript.forText(joined);
@@ -205,10 +210,11 @@ public final class WindyCommand implements CommandHandler {
                         "Watermark text is limited to "
                                 + UidWatermarkScript.MAX_TEXT_BYTES
                                 + " UTF-8 bytes.");
-                return;
+                return 1;
             }
             targetPlayer.sendPacket(new PacketWindSeedClientNotify(chunk));
             CommandOutput.sendMessage(sender, "UID watermark set to " + joined);
+            return 0;
         }
     }
 

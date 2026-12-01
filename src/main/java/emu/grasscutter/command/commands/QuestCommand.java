@@ -12,6 +12,7 @@ import emu.grasscutter.game.quest.enums.*;
 import emu.grasscutter.utils.Utils;
 import emu.grasscutter.utils.lang.Language;
 import java.util.*;
+import java.util.concurrent.Callable;
 import java.util.stream.Collectors;
 import picocli.CommandLine;
 import picocli.CommandLine.Parameters;
@@ -67,11 +68,20 @@ public final class QuestCommand implements CommandHandler {
                     }
                 });
 
+        setFailureExitCodes(commandLine);
         return commandLine;
     }
 
+    private static void setFailureExitCodes(CommandLine commandLine) {
+        commandLine.getCommandSpec().exitCodeOnInvalidInput(1);
+        commandLine.getCommandSpec().exitCodeOnExecutionException(1);
+        for (CommandLine child : new java.util.HashSet<>(commandLine.getSubcommands().values())) {
+            setFailureExitCodes(child);
+        }
+    }
+
     @picocli.CommandLine.Command(name = "quest")
-    private final class Root implements Runnable {
+    private final class Root implements Callable<Integer> {
         private final Player sender;
 
         private Root(Player sender) {
@@ -79,12 +89,13 @@ public final class QuestCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             QuestCommand.this.sendUsageMessage(sender);
+            return 1;
         }
     }
 
-    private abstract class QuestIdCommand implements Runnable {
+    private abstract class QuestIdCommand implements Callable<Integer> {
         protected final Player sender;
         protected final Player targetPlayer;
 
@@ -98,7 +109,7 @@ public final class QuestCommand implements CommandHandler {
     }
 
     @picocli.CommandLine.Command(name = "forcefinish")
-    private final class ForceFinish implements Runnable {
+    private final class ForceFinish implements Callable<Integer> {
         private final Player sender;
         private final Player targetPlayer;
 
@@ -111,16 +122,21 @@ public final class QuestCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             var ids =
                     selection.all()
                             ? emu.grasscutter.game.quest.ForcedQuests.allMainQuests()
                             : List.of(selection.questId());
+            if (ids.isEmpty()) {
+                CommandOutput.sendMessage(sender, "No main quest ids are available to force-finish.");
+                return 1;
+            }
             int added = emu.grasscutter.game.quest.ForcedQuests.apply(targetPlayer, ids);
             CommandOutput.sendMessage(
                     sender,
                     "Force-finished " + ids.size() + " main quest(s), " + added + " newly."
                             + " This is saved and re-sent on every login.");
+            return 0;
         }
     }
 
@@ -131,15 +147,16 @@ public final class QuestCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             // Works with questing off too: the added quest line is shown and tracked on its own.
             var quest = targetPlayer.getQuestManager().addQuestByCommand(questId.value());
             if (quest != null) {
                 CommandOutput.sendMessage(
                         sender, translate(sender, "commands.quest.added", questId.value()));
-                return;
+                return 0;
             }
             CommandOutput.sendMessage(sender, translate(sender, "commands.quest.not_found"));
+            return 1;
         }
     }
 
@@ -150,15 +167,16 @@ public final class QuestCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             var quest = targetPlayer.getQuestManager().getQuestById(questId.value());
             if (quest == null) {
                 CommandOutput.sendMessage(sender, translate(sender, "commands.quest.not_found"));
-                return;
+                return 1;
             }
             quest.finish();
             CommandOutput.sendMessage(
                     sender, translate(sender, "commands.quest.finished", questId.value()));
+            return 0;
         }
     }
 
@@ -169,11 +187,11 @@ public final class QuestCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             var quest = targetPlayer.getQuestManager().getQuestById(questId.value());
             if (quest == null) {
                 CommandOutput.sendMessage(sender, translate(sender, "commands.quest.not_found"));
-                return;
+                return 1;
             }
 
             CommandOutput.sendMessage(
@@ -195,6 +213,7 @@ public final class QuestCommand implements CommandHandler {
                                         case QUEST_STATE_FAILED, FAILED -> "commands.quest.state.failed";
                                     }),
                             quest.getState().getValue()));
+            return 0;
         }
     }
 
@@ -205,11 +224,11 @@ public final class QuestCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             var mainQuest = targetPlayer.getQuestManager().getMainQuestByTalkId(questId.value());
             if (mainQuest == null) {
                 CommandOutput.sendMessage(sender, translate(sender, "commands.quest.not_found"));
-                return;
+                return 1;
             }
 
             var talk = mainQuest.getTalks().get(questId.value());
@@ -224,11 +243,12 @@ public final class QuestCommand implements CommandHandler {
                                     : translate(sender, "commands.quest.state.exists"),
                             mainQuest.getParentQuestId(),
                             mainQuest.getState().getValue()));
+            return 0;
         }
     }
 
     @picocli.CommandLine.Command(name = "dungeons")
-    private final class Dungeons implements Runnable {
+    private final class Dungeons implements Callable<Integer> {
         private final Player sender;
         private final Player targetPlayer;
 
@@ -238,12 +258,13 @@ public final class QuestCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             var dungeons = targetPlayer.getPlayerProgress().getCompletedDungeons();
             CommandOutput.sendMessage(
                     sender,
                     "Dungeons completed: "
                             + String.join(", ", dungeons.intStream().mapToObj(String::valueOf).toList()));
+            return 0;
         }
     }
 
@@ -254,7 +275,7 @@ public final class QuestCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             var loggedQuests = targetPlayer.getQuestManager().getLoggedQuests();
             var shouldAdd = !loggedQuests.contains(questId.value());
             if (shouldAdd) loggedQuests.add(questId.value());
@@ -266,6 +287,7 @@ public final class QuestCommand implements CommandHandler {
                             .formatted(
                                     questId.value(),
                                     shouldAdd ? "now be logged" : "no longer be logged"));
+            return 0;
         }
     }
 
@@ -276,11 +298,11 @@ public final class QuestCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             var quest = targetPlayer.getQuestManager().getQuestById(questId.value());
             if (quest == null) {
                 CommandOutput.sendMessage(sender, translate(sender, "commands.quest.not_found"));
-                return;
+                return 1;
             }
             CommandOutput.sendMessage(
                     sender,
@@ -288,6 +310,7 @@ public final class QuestCommand implements CommandHandler {
                             .formatted(
                                     questId.value(),
                                     String.join(", ", quest.getTriggers().keySet())));
+            return 0;
         }
     }
 
@@ -298,16 +321,16 @@ public final class QuestCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             if (targetPlayer.getScene() == null) {
                 CommandOutput.sendMessage(sender, "Target player has no active scene.");
-                return;
+                return 1;
             }
             var scriptManager = targetPlayer.getScene().getScriptManager();
             var group = scriptManager.getGroupById(questId.value());
             if (group == null) {
                 CommandOutput.sendMessage(sender, "The group does not exist.");
-                return;
+                return 1;
             }
 
             CommandOutput.sendMessage(
@@ -315,6 +338,7 @@ public final class QuestCommand implements CommandHandler {
                     group.triggers.entrySet().stream()
                             .map(entry -> "%s: %s".formatted(entry.getKey(), entry.getValue()))
                             .collect(Collectors.joining(", ")));
+            return 0;
         }
     }
 
@@ -352,7 +376,7 @@ public final class QuestCommand implements CommandHandler {
     }
 
     @picocli.CommandLine.Command(name = "list")
-    private final class ListQuests implements Runnable {
+    private final class ListQuests implements Callable<Integer> {
         private static final int PAGE_SIZE = 10;
         private final Player sender;
         private final Player targetPlayer;
@@ -372,7 +396,7 @@ public final class QuestCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             var mainQuests = targetPlayer.getQuestManager().getActiveMainQuests();
             var all = activeQuests(mainQuests, true);
             var visible = activeQuests(mainQuests, false);
@@ -382,7 +406,7 @@ public final class QuestCommand implements CommandHandler {
             int pages = Math.max(1, (selected.size() + PAGE_SIZE - 1) / PAGE_SIZE);
             if (page < 1 || page > pages) {
                 CommandOutput.sendMessage(sender, "Quest list page must be between 1 and " + pages + ".");
-                return;
+                return 1;
             }
 
             String language = requestedLanguage != null
@@ -390,7 +414,7 @@ public final class QuestCommand implements CommandHandler {
                     : Utils.getLanguageCode(targetPlayer.getAccount().getLocale());
             if (!Language.TextStrings.MAP_GC_LANGUAGES.containsKey(language)) {
                 CommandOutput.sendMessage(sender, "Unsupported quest text language: " + language);
-                return;
+                return 1;
             }
             String header =
                     "Quests: " + selected.size() + " active"
@@ -421,6 +445,7 @@ public final class QuestCommand implements CommandHandler {
                             + (!includeHidden && hiddenCount > 0
                                     ? "\nUse quest list --all to inspect hidden quests."
                                     : ""));
+            return 0;
         }
     }
 }

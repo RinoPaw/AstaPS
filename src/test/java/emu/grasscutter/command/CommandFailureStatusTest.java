@@ -25,6 +25,7 @@ import emu.grasscutter.command.commands.PermissionCommand;
 import emu.grasscutter.command.commands.PlayerCommand;
 import emu.grasscutter.command.commands.PositionCommand;
 import emu.grasscutter.command.commands.ProtoCommand;
+import emu.grasscutter.command.commands.QuestCommand;
 import emu.grasscutter.command.commands.ResetShopLimitCommand;
 import emu.grasscutter.command.commands.RestoreCommand;
 import emu.grasscutter.command.commands.SayCommand;
@@ -216,6 +217,17 @@ final class CommandFailureStatusTest {
         assertTrue(commandObject(new UnlockAllCommand(), null) instanceof Callable<?>);
         assertTrue(commandObject(new UnlockAllCommand(), "all") instanceof Callable<?>);
         assertTrue(commandObject(new UnlockAllCommand(), "map") instanceof Callable<?>);
+        assertTrue(commandObject(new QuestCommand(), null) instanceof Callable<?>);
+        assertTrue(commandObject(new QuestCommand(), "forcefinish") instanceof Callable<?>);
+        assertTrue(commandObject(new QuestCommand(), "add") instanceof Callable<?>);
+        assertTrue(commandObject(new QuestCommand(), "finish") instanceof Callable<?>);
+        assertTrue(commandObject(new QuestCommand(), "running") instanceof Callable<?>);
+        assertTrue(commandObject(new QuestCommand(), "talking") instanceof Callable<?>);
+        assertTrue(commandObject(new QuestCommand(), "dungeons") instanceof Callable<?>);
+        assertTrue(commandObject(new QuestCommand(), "debug") instanceof Callable<?>);
+        assertTrue(commandObject(new QuestCommand(), "triggers") instanceof Callable<?>);
+        assertTrue(commandObject(new QuestCommand(), "grouptriggers") instanceof Callable<?>);
+        assertTrue(commandObject(new QuestCommand(), "list") instanceof Callable<?>);
 
         assertEquals(1, new ProtoCommand().createCommandLine(null, null).execute("mode", "bogus"));
         assertEquals(0, new ProtoCommand().createCommandLine(null, null).execute());
@@ -278,6 +290,9 @@ final class CommandFailureStatusTest {
         assertEquals(1, new SetSceneTagCommand().createCommandLine(null, null).execute("add", "99999999"));
         assertEquals(1, new SetSceneTagCommand().createCommandLine(null, null).execute("remove", "99999999"));
         assertEquals(1, new UnlockAllCommand().createCommandLine(null, null).execute());
+        assertEquals(1, new QuestCommand().createCommandLine(null, null).execute());
+        assertEquals(1, new QuestCommand().createCommandLine(null, null).execute("add", "bogus"));
+        assertEquals(1, new QuestCommand().createCommandLine(null, null).execute("list", "--page", "0"));
         // Root/usage-only invocations report failure so a trailing && does not run.
         assertEquals(1, new AchievementCommand().createCommandLine(null, null).execute());
         assertEquals(1, new BattlePassCommand().createCommandLine(null, null).execute());

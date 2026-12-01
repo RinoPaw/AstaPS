@@ -7,6 +7,7 @@ import emu.grasscutter.data.GameData;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.dailytask.DailyTaskManager;
 import java.util.Locale;
+import java.util.concurrent.Callable;
 import picocli.CommandLine;
 import picocli.CommandLine.Parameters;
 
@@ -43,7 +44,7 @@ public final class DailyTaskCommand implements CommandHandler {
     }
 
     @CommandLine.Command(name = "dailytask")
-    private final class Root implements Runnable {
+    private final class Root implements Callable<Integer> {
         private final Player sender;
 
         private Root(Player sender) {
@@ -51,12 +52,13 @@ public final class DailyTaskCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             DailyTaskCommand.this.sendUsageMessage(sender);
+            return 1;
         }
     }
 
-    private abstract static class DailyCommand implements Runnable {
+    private abstract static class DailyCommand implements Callable<Integer> {
         protected final Player sender;
         protected final Player targetPlayer;
 
@@ -82,8 +84,8 @@ public final class DailyTaskCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
-            if (!loadManager()) return;
+        public Integer call() {
+            if (!loadManager()) return 1;
             var manager = targetPlayer.getDailyTaskManager();
             CommandOutput.sendMessage(
                     sender,
@@ -100,7 +102,7 @@ public final class DailyTaskCommand implements CommandHandler {
 
             if (manager.getDailyTasks().isEmpty()) {
                 CommandOutput.sendMessage(sender, "No daily commissions are currently active.");
-                return;
+                return 0;
             }
 
             for (var task : manager.getDailyTasks()) {
@@ -120,6 +122,7 @@ public final class DailyTaskCommand implements CommandHandler {
                                         task.getRewardId(),
                                         groups));
             }
+            return 0;
         }
     }
 
@@ -130,11 +133,11 @@ public final class DailyTaskCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
-            if (!loadManager()) return;
+        public Integer call() {
+            if (!loadManager()) return 1;
             if (targetPlayer.getScene() == null) {
                 CommandOutput.sendMessage(sender, "The target player has no active scene.");
-                return;
+                return 1;
             }
             var manager = targetPlayer.getDailyTaskManager();
             int ready = manager.loadActiveGroups(targetPlayer.getScene());
@@ -145,6 +148,7 @@ public final class DailyTaskCommand implements CommandHandler {
                                     ready,
                                     manager.getActiveGroupIds().size(),
                                     targetPlayer.getSceneId()));
+            return 0;
         }
     }
 
@@ -155,14 +159,15 @@ public final class DailyTaskCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
-            if (!loadManager()) return;
+        public Integer call() {
+            if (!loadManager()) return 1;
             var manager = targetPlayer.getDailyTaskManager();
             int count = manager.resetDailyTasks();
             CommandOutput.sendMessage(
                     sender,
                     "Generated %d daily commissions for city %d."
                             .formatted(count, manager.getCityId()));
+            return 0;
         }
     }
 
@@ -175,8 +180,8 @@ public final class DailyTaskCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
-            if (!loadManager()) return;
+        public Integer call() {
+            if (!loadManager()) return 1;
             var manager = targetPlayer.getDailyTaskManager();
             if (!manager.setCityIdAndReset(city.id())) {
                 CommandOutput.sendMessage(
@@ -185,7 +190,7 @@ public final class DailyTaskCommand implements CommandHandler {
                                 .formatted(getCityName(city.id()), city.id()));
                 CommandOutput.sendMessage(
                         sender, "Supported city IDs: " + manager.getSupportedCityIds());
-                return;
+                return 1;
             }
             CommandOutput.sendMessage(
                     sender,
@@ -195,6 +200,7 @@ public final class DailyTaskCommand implements CommandHandler {
                                     manager.getCityId(),
                                     getCityName(manager.getActiveCityId()),
                                     manager.getActiveCityId()));
+            return 0;
         }
     }
 
@@ -207,21 +213,22 @@ public final class DailyTaskCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
-            if (!loadManager()) return;
+        public Integer call() {
+            if (!loadManager()) return 1;
             var manager = targetPlayer.getDailyTaskManager();
             if (!manager.finishDailyTask(taskId)) {
                 CommandOutput.sendMessage(
                         sender,
                         "Daily task %d was not active or was already finished.".formatted(taskId));
-                return;
+                return 1;
             }
             CommandOutput.sendMessage(sender, "Daily task %d completed.".formatted(taskId));
+            return 0;
         }
     }
 
     @CommandLine.Command(name = "support")
-    private static final class Support implements Runnable {
+    private static final class Support implements Callable<Integer> {
         private final Player sender;
 
         private Support(Player sender) {
@@ -229,7 +236,7 @@ public final class DailyTaskCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             var cityIds =
                     GameData.getDailyTaskDataMap().values().stream()
                             .map(data -> data.getCityId())
@@ -246,6 +253,7 @@ public final class DailyTaskCommand implements CommandHandler {
                                 .formatted(
                                         getCityName(cityId), cityId, resourceBacked, defined));
             }
+            return 0;
         }
     }
 
@@ -256,15 +264,16 @@ public final class DailyTaskCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
-            if (!loadManager()) return;
+        public Integer call() {
+            if (!loadManager()) return 1;
             if (!targetPlayer.getDailyTaskManager().claimScoreReward()) {
                 CommandOutput.sendMessage(
                         sender,
                         "The four-commission bonus cannot be claimed yet, was already claimed, or its reward data was unavailable.");
-                return;
+                return 1;
             }
             CommandOutput.sendMessage(sender, "Daily commission completion bonus claimed.");
+            return 0;
         }
     }
 

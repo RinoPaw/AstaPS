@@ -14,6 +14,7 @@ import emu.grasscutter.game.world.Scene;
 import emu.grasscutter.net.proto.PlayerDieTypeOuterClass.PlayerDieType;
 import emu.grasscutter.server.packet.send.PacketEntityFightPropUpdateNotify;
 import java.util.List;
+import java.util.concurrent.Callable;
 import picocli.CommandLine;
 import picocli.CommandLine.Parameters;
 
@@ -29,7 +30,7 @@ public final class KillCommand implements CommandHandler {
     }
 
     @CommandLine.Command(name = "kill")
-    private static final class Root implements Runnable {
+    private static final class Root implements Callable<Integer> {
         private final Player sender;
         private final Player targetPlayer;
 
@@ -39,13 +40,17 @@ public final class KillCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
-            new KillCharacter(sender, targetPlayer).run();
+        public Integer call() {
+            if (targetPlayer == null || !targetPlayer.isOnline()) {
+                CommandOutput.sendMessage(sender, "Kill operations require an online target player.");
+                return 1;
+            }
+            return new KillCharacter(sender, targetPlayer).call();
         }
     }
 
     @CommandLine.Command(name = "all")
-    private static final class KillAll implements Runnable {
+    private static final class KillAll implements Callable<Integer> {
         private final Player sender;
         private final Player targetPlayer;
 
@@ -58,8 +63,8 @@ public final class KillCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
-            if (!hasPermission(sender, targetPlayer, "server.killall", "server.killall.others")) return;
+        public Integer call() {
+            if (!hasPermission(sender, targetPlayer, "server.killall", "server.killall.others")) return 1;
             Scene scene =
                     sceneId == null
                             ? targetPlayer.getScene()
@@ -67,7 +72,7 @@ public final class KillCommand implements CommandHandler {
             if (scene == null) {
                 CommandOutput.sendMessage(
                         sender, translate(sender, "commands.killall.scene_not_found_in_player_world"));
-                return;
+                return 1;
             }
 
             List<GameEntity> toKill =
@@ -82,11 +87,12 @@ public final class KillCommand implements CommandHandler {
                             "commands.killall.kill_monsters_in_scene",
                             toKill.size(),
                             scene.getId()));
+            return 0;
         }
     }
 
     /** Default kill action; no separate character subcommand. */
-    private static final class KillCharacter implements Runnable {
+    private static final class KillCharacter implements Callable<Integer> {
         private final Player sender;
         private final Player targetPlayer;
 
@@ -96,17 +102,17 @@ public final class KillCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             if (!hasPermission(
                     sender,
                     targetPlayer,
                     "player.killcharacter",
-                    "player.killcharacter.others")) return;
+                    "player.killcharacter.others")) return 1;
 
             EntityAvatar entity = targetPlayer.getTeamManager().getCurrentAvatarEntity();
             if (entity == null) {
                 CommandOutput.sendMessage(sender, "No active character.");
-                return;
+                return 1;
             }
 
             boolean wasAlive = !entity.isDead();
@@ -123,6 +129,7 @@ public final class KillCommand implements CommandHandler {
 
             CommandOutput.sendMessage(
                     sender, translate(sender, "commands.killCharacter.success", targetPlayer.getNickname()));
+            return 0;
         }
     }
 

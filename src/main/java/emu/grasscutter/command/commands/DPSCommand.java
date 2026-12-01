@@ -5,6 +5,7 @@ import emu.grasscutter.command.CommandHandler;
 import emu.grasscutter.command.CommandOutput;
 import emu.grasscutter.game.dps.DPSMeter;
 import emu.grasscutter.game.player.Player;
+import java.util.concurrent.Callable;
 import picocli.CommandLine;
 import picocli.CommandLine.Parameters;
 
@@ -20,7 +21,7 @@ public final class DPSCommand implements CommandHandler {
     }
 
     @CommandLine.Command(name = "dps")
-    private final class Root implements Runnable {
+    private final class Root implements Callable<Integer> {
         private final Player sender;
 
         private Root(Player sender) {
@@ -28,13 +29,14 @@ public final class DPSCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
+        public Integer call() {
             DPSCommand.this.sendUsageMessage(sender);
+            return 1;
         }
     }
 
     @CommandLine.Command(name = "start")
-    private static final class Start implements Runnable {
+    private static final class Start implements Callable<Integer> {
         private final Player sender;
         private final Player targetPlayer;
 
@@ -50,21 +52,22 @@ public final class DPSCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
-            if (!onlineTarget(sender, targetPlayer)) return;
+        public Integer call() {
+            if (!onlineTarget(sender, targetPlayer)) return 1;
             int duration = seconds == null ? DPSMeter.DEFAULT_SECONDS : seconds;
             int count = targetCount == null ? 1 : targetCount;
             if (duration < DPSMeter.MIN_SECONDS || duration > DPSMeter.MAX_SECONDS
                     || count < 1 || count > DPSMeter.MAX_TARGETS) {
                 CommandOutput.sendMessage(sender, "seconds must be 1..120 and targetCount must be 1..10.");
-                return;
+                return 1;
             }
             DPSMeter.start(targetPlayer, duration, count);
+            return 0;
         }
     }
 
     @CommandLine.Command(name = "stop")
-    private static final class Stop implements Runnable {
+    private static final class Stop implements Callable<Integer> {
         private final Player sender;
         private final Player targetPlayer;
 
@@ -74,9 +77,10 @@ public final class DPSCommand implements CommandHandler {
         }
 
         @Override
-        public void run() {
-            if (!onlineTarget(sender, targetPlayer)) return;
+        public Integer call() {
+            if (!onlineTarget(sender, targetPlayer)) return 1;
             DPSMeter.stop(targetPlayer);
+            return 0;
         }
     }
     private static boolean onlineTarget(Player sender, Player target) {

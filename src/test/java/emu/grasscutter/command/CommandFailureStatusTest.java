@@ -31,6 +31,7 @@ import emu.grasscutter.command.commands.QuestCommand;
 import emu.grasscutter.command.commands.ResetShopLimitCommand;
 import emu.grasscutter.command.commands.RestoreCommand;
 import emu.grasscutter.command.commands.SayCommand;
+import emu.grasscutter.command.commands.SendMailCommand;
 import emu.grasscutter.command.commands.SetPropCommand;
 import emu.grasscutter.command.commands.SetSceneTagCommand;
 import emu.grasscutter.command.commands.SgvCommand;
@@ -108,6 +109,7 @@ final class CommandFailureStatusTest {
             commands.registerCommand("barrier", new BarrierCommand());
             commands.registerCommand("announce", new AnnounceCommand());
             commands.registerCommand("unban", new UnbanCommand());
+            commands.registerCommand("sendMail", new SendMailCommand());
             commands.registerCommand("probe", new ProbeCommand(executions));
             var out = new ByteArrayOutputStream();
 
@@ -125,6 +127,8 @@ final class CommandFailureStatusTest {
                         "Changes apply immediately and are not saved to config.json.", 1, 0);
                 assertChain(shell, out, executions, "unban bogus",
                         "Invalid ban target: bogus", 0, 1);
+                assertChain(shell, out, executions, "sendMail",
+                        "Invalid arguments.", 0, 1);
                 shell.dispatcher().cleanUp();
             }
         } finally {
@@ -246,6 +250,7 @@ final class CommandFailureStatusTest {
         assertTrue(commandObject(new TpsCommand(), "refill") instanceof Callable<?>);
         assertTrue(commandObject(new TpsCommand(), "ammo") instanceof Callable<?>);
         assertTrue(commandObject(new GiveCommand(), null) instanceof Callable<?>);
+        assertTrue(commandObject(new SendMailCommand(), null) instanceof Callable<?>);
         assertTrue(commandObject(new MailCommand(), null) instanceof Callable<?>);
         assertTrue(commandObject(new MailCommand(), "send") instanceof Callable<?>);
         assertTrue(commandObject(new MailCommand(), "system") instanceof Callable<?>);
@@ -337,6 +342,9 @@ final class CommandFailureStatusTest {
         assertEquals(1, new GiveCommand().createCommandLine(null, null).execute("1002", "-n", "0"));
         assertEquals(1, new GiveCommand().createCommandLine(null, null).execute("1002", "-c", "7"));
         assertEquals(1, new GiveCommand().createCommandLine(null, null).execute("not-a-real-item-name-xyz"));
+        assertEquals(1, new SendMailCommand().createCommandLine(null, null).execute());
+        assertEquals(1, new SendMailCommand().createCommandLine(null, null).execute("not-a-uid"));
+        assertEquals(0, new SendMailCommand().createCommandLine(null, null).execute("help"));
         assertEquals(1, new MailCommand().createCommandLine(null, null).execute());
         assertEquals(1, new MailCommand().createCommandLine(null, null).execute("system"));
         // Root/usage-only invocations report failure so a trailing && does not run.
@@ -349,6 +357,22 @@ final class CommandFailureStatusTest {
         assertEquals(1, new OpenStateCommand().createCommandLine(null, null).execute());
         assertEquals(1, new OpenStateCommand().createCommandLine(null, null).execute("7100"));
         assertEquals(1, new OpenStateCommand().createCommandLine(null, null).execute("list", "--page", "0"));
+    }
+
+    @Test
+    void sendMailBuilderPropagatesStepFailuresAndSuccesses() {
+        var command = new SendMailCommand();
+        assertEquals(0, command.createCommandLine(null, null).execute("all"));
+        try {
+            assertEquals(1, command.createCommandLine(null, null).execute("finish"));
+            assertEquals(0, command.createCommandLine(null, null).execute("Test title"));
+            assertEquals(0, command.createCommandLine(null, null).execute("Test body"));
+            assertEquals(0, command.createCommandLine(null, null).execute("Test sender"));
+            assertEquals(1, command.createCommandLine(null, null).execute("not-an-item-id"));
+            assertEquals(0, command.createCommandLine(null, null).execute("help"));
+        } finally {
+            assertEquals(0, command.createCommandLine(null, null).execute("stop"));
+        }
     }
 
     private static Object commandObject(CommandHandler handler, String subcommand) {

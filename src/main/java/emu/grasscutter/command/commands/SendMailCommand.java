@@ -8,6 +8,9 @@ import emu.grasscutter.database.DatabaseHelper;
 import emu.grasscutter.game.mail.Mail;
 import emu.grasscutter.game.player.Player;
 import java.util.*;
+import java.util.concurrent.Callable;
+import picocli.CommandLine;
+import picocli.CommandLine.Parameters;
 
 @SuppressWarnings("ConstantConditions")
 @Command(
@@ -31,9 +34,31 @@ public final class SendMailCommand implements CommandHandler {
     private static final HashMap<Integer, MailBuilder> mailBeingConstructed =
             new HashMap<Integer, MailBuilder>();
 
-    // Yes this is awful and I hate it.
     @Override
-    public void execute(Player sender, Player targetPlayer, List<String> args) {
+    public CommandLine createCommandLine(Player sender, Player targetPlayer) {
+        var commandLine = new CommandLine(new Args(sender));
+        commandLine.setExpandAtFiles(false);
+        return commandLine;
+    }
+
+    @CommandLine.Command(name = "sendMail")
+    private final class Args implements Callable<Integer> {
+        private final Player sender;
+
+        @Parameters(arity = "0..*", paramLabel = "<argument>")
+        private List<String> args = new ArrayList<>();
+
+        private Args(Player sender) {
+            this.sender = sender;
+        }
+
+        @Override
+        public Integer call() {
+            return SendMailCommand.this.execute(sender, args);
+        }
+    }
+
+    private int execute(Player sender, List<String> args) {
         int senderId;
         if (sender != null) {
             senderId = sender.getUid();
@@ -48,14 +73,21 @@ public final class SendMailCommand implements CommandHandler {
                     switch (args.get(0).toLowerCase()) {
                         case "help" -> {
                             sendUsageMessage(sender);
-                            return;
+                            return 0;
                         }
                         case "all" -> mailBuilder = new MailBuilder(true, new Mail());
                         default -> {
-                            if (DatabaseHelper.getPlayerByUid(Integer.parseInt(args.get(0)))
-                                    != null) {
-                                mailBuilder =
-                                        new MailBuilder(Integer.parseInt(args.get(0)), new Mail());
+                            int recipient;
+                            try {
+                                recipient = Integer.parseInt(args.get(0));
+                            } catch (NumberFormatException invalid) {
+                                CommandHandler.sendMessage(
+                                        sender,
+                                        translate(sender, "commands.sendMail.invalid_arguments"));
+                                return 1;
+                            }
+                            if (DatabaseHelper.getPlayerByUid(recipient) != null) {
+                                mailBuilder = new MailBuilder(recipient, new Mail());
                             } else {
                                 CommandHandler.sendMessage(
                                         sender,
@@ -63,7 +95,7 @@ public final class SendMailCommand implements CommandHandler {
                                                 sender,
                                                 "commands.sendMail.user_not_exist",
                                                 args.get(0)));
-                                return;
+                                return 1;
                             }
                         }
                     }
@@ -74,9 +106,11 @@ public final class SendMailCommand implements CommandHandler {
                 case 2 ->
                         CommandHandler.sendMessage(
                                 sender, translate(sender, "commands.sendMail.templates"));
-                default ->
-                        CommandHandler.sendMessage(
-                                sender, translate(sender, "commands.sendMail.invalid_arguments"));
+                default -> {
+                    CommandHandler.sendMessage(
+                            sender, translate(sender, "commands.sendMail.invalid_arguments"));
+                    return 1;
+                }
             }
         } else {
             MailBuilder mailBuilder = mailBeingConstructed.get(senderId);
@@ -122,6 +156,7 @@ public final class SendMailCommand implements CommandHandler {
                                             "commands.sendMail.not_composition_end",
                                             getConstructionArgs(
                                                     mailBuilder.constructionStage, sender)));
+                            return 1;
                         }
                     }
                     case "help" -> {
@@ -132,6 +167,7 @@ public final class SendMailCommand implements CommandHandler {
                                         "commands.sendMail.please_use",
                                         getConstructionArgs(
                                                 mailBuilder.constructionStage, sender)));
+                        return 0;
                     }
                     default -> {
                         switch (mailBuilder.constructionStage) {
@@ -182,7 +218,7 @@ public final class SendMailCommand implements CommandHandler {
                                                     translate(
                                                             sender,
                                                             "commands.generic.invalid.itemRefinement"));
-                                            return;
+                                            return 1;
                                         } // Fallthrough
                                     case 3: // <itemId|itemName> [amount] [level]
                                         try {
@@ -193,7 +229,7 @@ public final class SendMailCommand implements CommandHandler {
                                                     translate(
                                                             sender,
                                                             "commands.generic.invalid.itemLevel"));
-                                            return;
+                                            return 1;
                                         } // Fallthrough
                                     case 2: // <itemId|itemName> [amount]
                                         try {
@@ -204,7 +240,7 @@ public final class SendMailCommand implements CommandHandler {
                                                     translate(
                                                             sender,
                                                             "commands.generic.invalid.amount"));
-                                            return;
+                                            return 1;
                                         } // Fallthrough
                                     case 1: // <itemId|itemName>
                                         try {
@@ -216,13 +252,13 @@ public final class SendMailCommand implements CommandHandler {
                                                     translate(
                                                             sender,
                                                             "commands.generic.invalid.itemId"));
-                                            return;
+                                            return 1;
                                         }
                                         break;
                                     default: // *No args*
                                         CommandHandler.sendTranslatedMessage(
                                                 sender, "commands.sendMail.give_usage");
-                                        return;
+                                        return 1;
                                 }
                                 mailBuilder.mail.itemList.add(new Mail.MailItem(item, amount, lvl));
                                 CommandHandler.sendMessage(
@@ -244,8 +280,10 @@ public final class SendMailCommand implements CommandHandler {
                                 sender,
                                 "commands.sendMail.invalid_arguments_please_use",
                                 getConstructionArgs(mailBuilder.constructionStage, sender)));
+                return 1;
             }
         }
+        return 0;
     }
 
     private String getConstructionArgs(int stage, Player sender) {

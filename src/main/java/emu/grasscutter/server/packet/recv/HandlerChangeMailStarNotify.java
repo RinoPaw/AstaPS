@@ -7,7 +7,6 @@ import emu.grasscutter.net.packet.PacketOpcodes;
 import emu.grasscutter.net.proto.ChangeMailStarNotifyOuterClass.ChangeMailStarNotify;
 import emu.grasscutter.server.game.GameSession;
 import emu.grasscutter.server.packet.send.PacketMailChangeNotify;
-
 import java.util.ArrayList;
 import java.util.List;
 
@@ -15,21 +14,13 @@ import java.util.List;
 public class HandlerChangeMailStarNotify extends PacketHandler {
 
     @Override
-    public void handle(
-            GameSession session,
-            byte[] header,
-            byte[] payload)
-            throws Exception {
+    public void handle(GameSession session, byte[] header, byte[] payload) throws Exception {
 
-        ChangeMailStarNotify req =
-                ChangeMailStarNotify.parseFrom(
-                        payload);
+        ChangeMailStarNotify req = ChangeMailStarNotify.parseFrom(payload);
 
-        var player =
-                session.getPlayer();
+        var player = session.getPlayer();
 
-        var mailHandler =
-                player.getMailHandler();
+        var mailHandler = player.getMailHandler();
 
         int importance = req.getIsStar() ? 1 : 0;
         synchronized (player) {

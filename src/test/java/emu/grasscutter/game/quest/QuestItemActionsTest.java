@@ -23,12 +23,13 @@ final class QuestItemActionsTest {
         var player = new RecordingPlayer();
         var potion = new GameItem(material(120448, "MATERIAL_QUEST"), 1);
         player.items.put(120448, potion);
-        var inventorySystem = new InventorySystem(null) {
-            @Override
-            public boolean useItemDirect(ItemData data, UseItemParams params) {
-                return true;
-            }
-        };
+        var inventorySystem =
+                new InventorySystem(null) {
+                    @Override
+                    public boolean useItemDirect(ItemData data, UseItemParams params) {
+                        return true;
+                    }
+                };
 
         assertNull(inventorySystem.useItem(player, 0, 120448, 0, 0, false));
         assertNull(inventorySystem.useItem(player, 0, 120448, 2, 0, false));
@@ -49,18 +50,19 @@ final class QuestItemActionsTest {
     private static final class RecordingPlayer extends Player {
         private final HashMap<Integer, GameItem> items = new HashMap<>();
         private final QuestEventRecorder recorder = new QuestEventRecorder(this);
-        private final Inventory inventory = new Inventory(this) {
-            @Override
-            public GameItem getItemByGuid(long guid) {
-                return items.get((int) guid);
-            }
+        private final Inventory inventory =
+                new Inventory(this) {
+                    @Override
+                    public GameItem getItemByGuid(long guid) {
+                        return items.get((int) guid);
+                    }
 
-            @Override
-            public synchronized boolean removeItem(GameItem item, int count) {
-                if (count != item.getCount()) return false;
-                return items.remove(item.getItemId(), item);
-            }
-        };
+                    @Override
+                    public synchronized boolean removeItem(GameItem item, int count) {
+                        if (count != item.getCount()) return false;
+                        return items.remove(item.getItemId(), item);
+                    }
+                };
 
         @Override
         public Inventory getInventory() {

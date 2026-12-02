@@ -45,8 +45,16 @@ final class ForgeCancellationTest {
         putItem(FIRST_MATERIAL, "ITEM_MATERIAL");
         putItem(SECOND_MATERIAL, "ITEM_MATERIAL");
         putItem(MORA, "ITEM_VIRTUAL");
-        previousForge = GameData.getForgeDataMap().put(FORGE, recipe(5, List.of(
-                "{id:" + FIRST_MATERIAL + ",count:1}", "{id:" + SECOND_MATERIAL + ",count:1}", "{}")));
+        previousForge =
+                GameData.getForgeDataMap()
+                        .put(
+                                FORGE,
+                                recipe(
+                                        5,
+                                        List.of(
+                                                "{id:" + FIRST_MATERIAL + ",count:1}",
+                                                "{id:" + SECOND_MATERIAL + ",count:1}",
+                                                "{}")));
         player = new RecordingPlayer();
         player.setMora(40);
         player.setForgePoints(299_990);
@@ -81,7 +89,8 @@ final class ForgeCancellationTest {
         var refund = request(1, ForgeQueueManipulateType_STOP_FORGE);
         assertEquals(Retcode.RET_SUCC.getNumber(), refund.getRetcode());
         var items = new HashMap<Integer, Integer>();
-        refund.getReturnItemListList().forEach(item -> items.put(item.getItemId(), item.getCount()));
+        refund.getReturnItemListList()
+                .forEach(item -> items.put(item.getItemId(), item.getCount()));
         assertEquals(Map.of(FIRST_MATERIAL, 2, SECOND_MATERIAL, 2, MORA, 10), items);
         assertTrue(player.getActiveForges().isEmpty());
         assertEquals(5, first.getCount());
@@ -89,7 +98,8 @@ final class ForgeCancellationTest {
         assertEquals(50, player.getMora());
         assertEquals(300_000, player.getForgePoints());
 
-        assertEquals(Retcode.RET_FORGE_QUEUE_NOT_FOUND.getNumber(),
+        assertEquals(
+                Retcode.RET_FORGE_QUEUE_NOT_FOUND.getNumber(),
                 request(1, ForgeQueueManipulateType_STOP_FORGE).getRetcode());
         assertEquals(50, player.getMora());
         assertEquals(5, first.getCount());
@@ -113,8 +123,10 @@ final class ForgeCancellationTest {
     void invalidSlotsAndAlreadyFinishedOrdersAreNotMutated() throws Exception {
         var forge = addOrder(1, FORGE_SECONDS + 1);
 
-        for (var type : List.of(ForgeQueueManipulateType_STOP_FORGE,
-                ForgeQueueManipulateType_RECEIVE_OUTPUT)) {
+        for (var type :
+                List.of(
+                        ForgeQueueManipulateType_STOP_FORGE,
+                        ForgeQueueManipulateType_RECEIVE_OUTPUT)) {
             for (int invalidSlot : new int[] {0, 2, Integer.MIN_VALUE}) {
                 var rsp = request(invalidSlot, type);
                 assertEquals(Retcode.RET_FORGE_QUEUE_NOT_FOUND.getNumber(), rsp.getRetcode());
@@ -123,7 +135,8 @@ final class ForgeCancellationTest {
                 assertTrue(rsp.getReturnItemListList().isEmpty());
             }
         }
-        assertNotEquals(Retcode.RET_SUCC.getNumber(),
+        assertNotEquals(
+                Retcode.RET_SUCC.getNumber(),
                 request(1, ForgeQueueManipulateType_STOP_FORGE).getRetcode());
         assertEquals(List.of(forge), player.getActiveForges());
         assertEquals(40, player.getMora());
@@ -138,15 +151,18 @@ final class ForgeCancellationTest {
     }
 
     private void putItem(int id, String type) {
-        var item = GSON.fromJson("{id:%d,itemType:%s,stackLimit:10}".formatted(id, type), ItemData.class);
+        var item =
+                GSON.fromJson(
+                        "{id:%d,itemType:%s,stackLimit:10}".formatted(id, type), ItemData.class);
         previousItems.put(id, GameData.getItemDataMap().put(id, item));
     }
 
     private GameItem stock(int id, int count) {
-        var item = new GameItem(GameData.getItemDataMap().get(id), count) {
-            @Override
-            public void save() {}
-        };
+        var item =
+                new GameItem(GameData.getItemDataMap().get(id), count) {
+                    @Override
+                    public void save() {}
+                };
         player.getInventory().getInventoryTab(ItemType.ITEM_MATERIAL).onAddItem(item);
         return item;
     }
@@ -161,13 +177,20 @@ final class ForgeCancellationTest {
         return forge;
     }
 
-    private ForgeQueueManipulateRsp request(int queueId, ForgeQueueManipulateType type) throws Exception {
+    private ForgeQueueManipulateRsp request(int queueId, ForgeQueueManipulateType type)
+            throws Exception {
         player.packets.clear();
-        player.getForgingManager().handleForgeQueueManipulateReq(
-                ForgeQueueManipulateReq.newBuilder().setForgeQueueId(queueId).setManipulateType(type).build());
-        var packets = player.packets.stream()
-                .filter(packet -> packet.getOpcode() == PacketOpcodes.ForgeQueueManipulateRsp)
-                .toList();
+        player.getForgingManager()
+                .handleForgeQueueManipulateReq(
+                        ForgeQueueManipulateReq.newBuilder()
+                                .setForgeQueueId(queueId)
+                                .setManipulateType(type)
+                                .build());
+        var packets =
+                player.packets.stream()
+                        .filter(packet ->
+                                packet.getOpcode() == PacketOpcodes.ForgeQueueManipulateRsp)
+                        .toList();
         assertEquals(1, packets.size());
         return ForgeQueueManipulateRsp.parseFrom(packets.getFirst().getData());
     }

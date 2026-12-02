@@ -6,7 +6,8 @@ import emu.grasscutter.net.proto.AvatarExpeditionCallBackRspOuterClass.AvatarExp
 import java.util.Map;
 
 public class PacketAvatarExpeditionCallBackRsp extends BasePacket {
-    public PacketAvatarExpeditionCallBackRsp(Map<Long, ExpeditionInfo> expeditionInfo, int retcode) {
+    public PacketAvatarExpeditionCallBackRsp(
+            Map<Long, ExpeditionInfo> expeditionInfo, int retcode) {
         super(PacketOpcodes.AvatarExpeditionCallBackRsp);
 
         AvatarExpeditionCallBackRsp.Builder proto =

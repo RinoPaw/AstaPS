@@ -7,7 +7,6 @@ import emu.grasscutter.game.inventory.Inventory;
 import emu.grasscutter.game.inventory.InventoryGrantBuilder;
 import emu.grasscutter.game.inventory.ItemType;
 import emu.grasscutter.game.props.*;
-
 import java.util.ArrayList;
 import java.util.List;
 import java.util.concurrent.ThreadLocalRandom;
@@ -47,9 +46,12 @@ public class ItemUseOpenRandomChest extends ItemUseInt {
 
             if (!reliquaryItems.isEmpty()) {
                 for (int i = 0; i < count; i++) {
-                    var entry = reliquaryItems.get(ThreadLocalRandom.current().nextInt(reliquaryItems.size()));
+                    var entry =
+                            reliquaryItems.get(
+                                    ThreadLocalRandom.current().nextInt(reliquaryItems.size()));
                     var definition = GameData.getItemDataMap().get(entry.getItemId());
-                    rewardItems.addAll(InventoryGrantBuilder.create(definition, entry.getItemCount(), 1));
+                    rewardItems.addAll(
+                            InventoryGrantBuilder.create(definition, entry.getItemCount(), 1));
                 }
             }
         } catch (IllegalArgumentException | ArithmeticException e) {

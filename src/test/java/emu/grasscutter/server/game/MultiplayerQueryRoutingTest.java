@@ -11,15 +11,13 @@ import emu.grasscutter.net.packet.PacketHandler;
 import emu.grasscutter.net.proto.GetWorldMpInfoRspOuterClass.GetWorldMpInfoRsp;
 import emu.grasscutter.net.proto.PlayerGetForceQuitBanInfoRspOuterClass.PlayerGetForceQuitBanInfoRsp;
 import emu.grasscutter.net.proto.RetcodeOuterClass.Retcode;
-
+import java.util.ArrayList;
+import java.util.HexFormat;
+import java.util.List;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.ValueSource;
-
-import java.util.ArrayList;
-import java.util.HexFormat;
-import java.util.List;
 
 @ExtendWith(ServerResourceFixture.class)
 final class MultiplayerQueryRoutingTest {

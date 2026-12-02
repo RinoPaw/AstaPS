@@ -92,7 +92,8 @@ Parked at field 20000 and up until verified. These are not current client field 
 - `EnterSceneDoneRsp`: PPKIKFGEINK
 - `EntityFightPropChangeReasonNotify`: EFIBMPKIJJH
 - `EvtAvatarEnterFocusNotify`: KLNNOPGOMKN, JLNKDGGPICE, ADMFCLBHILF
-- `EvtBeingHealedNotify`: GOKLCPHOLGL, real_heal_amount, CMCCNKMGKHG, heal_amount
+- `EvtBeingHealedNotify`: real_heal_amount, heal_amount. The tag and mute fields now use 2 and 13;
+  the two float fields at 9 and 12 remain semantically ambiguous and are not guessed.
 - `EvtBulletHitNotify`: single_bullet_id, hit_entity_id
 - `EvtCreateGadgetNotify`: AAMABJDMIFN, NHNFGNMNDDE, LMLMALLLGBB, PBLACGNNCDF
 - `FurnitureMakeRsp`: NDADFCDJOBK
@@ -170,8 +171,8 @@ Pairs where a message has exactly one unmatched 7.1 field and one unmatched 7.2 
 - DailyDungeonEntryInfo.ODDLACNLJOF: 20000 -> 1 (7.1 HAOOOFEBAMI = 7.2 BMOKOMEOKCP, single-message)
 - EnterSceneDoneRsp.PPKIKFGEINK: 20000 -> 12 (7.1 OGCIHDJAHHL = 7.2 MFLHLEMFIGI, single-message)
 - EntityFightPropChangeReasonNotify.EFIBMPKIJJH: 20000 -> 3 (7.1 HNBCFDELLDN = 7.2 GCFBFOHHHJJ, single-message)
-- EvtBeingHealedNotify.CMCCNKMGKHG: 20002 -> 13 (7.1 AFAHAOFIJJO = 7.2 is_mute, single-message)
-- EvtBeingHealedNotify.GOKLCPHOLGL: 20000 -> 2 (7.1 JONDCAMLJOF = 7.2 heal_tag, single-message)
+- EvtBeingHealedNotify.CMCCNKMGKHG: 20002 -> 13 (applied 2026-12-01 as is_mute)
+- EvtBeingHealedNotify.GOKLCPHOLGL: 20000 -> 2 (applied 2026-12-01 as heal_tag)
 - ParentQuest.GFFBOKNBJLC: 20000 -> 7 (7.1 PAJJMIMGHHI = 7.2 KANNCEMKHIG, single-message)
 - FurnitureMakeRsp.NDADFCDJOBK: 20000 -> 11 (7.1 IKCDMDEPMDC = 7.2 OEGCONFIHLI, single-message)
 - IceCreatureAllGadgetInfoNotify.ice_creature_gadget_info_list: 20000 -> 10 (7.1 \_ice_creature_gadget_info_list = 7.2 \_ice_creature_info_list, single-message)

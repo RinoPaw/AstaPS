@@ -9,11 +9,11 @@ import java.util.List;
 public class PacketReliquaryUpgradeRsp extends BasePacket {
     public PacketReliquaryUpgradeRsp(long targetGuid, Retcode error) {
         super(PacketOpcodes.ReliquaryUpgradeRsp);
-        this.setData(ReliquaryUpgradeRsp.newBuilder()
-                .setTargetReliquaryGuid(targetGuid)
-                .setRetcode(error.getNumber()));
+        this.setData(
+                ReliquaryUpgradeRsp.newBuilder()
+                        .setTargetReliquaryGuid(targetGuid)
+                        .setRetcode(error.getNumber()));
     }
-
 
     public PacketReliquaryUpgradeRsp(
             GameItem relic, int rate, int oldLevel, List<Integer> oldAppendPropIdList) {

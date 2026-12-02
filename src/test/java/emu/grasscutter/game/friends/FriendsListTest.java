@@ -88,14 +88,16 @@ final class FriendsListTest {
 
         recipient.getFriendsList().handleFriendRequest(asker.getUid(), DECLINE);
 
-        var rsp = DealAddFriendRsp.parseFrom(recipient.sent.get(recipient.sent.size() - 1).getData());
+        var rsp =
+                DealAddFriendRsp.parseFrom(recipient.sent.get(recipient.sent.size() - 1).getData());
         assertEquals(ACCEPT, rsp.getDealAddFriendResult());
         assertTrue(mine.isFriend());
         assertEquals(0, mine.deletes + theirs.deletes);
     }
 
     @Test
-    void repeatedOrInvalidFriendApplicationsReturnAResultWithoutDuplicatingTheRequest() throws Exception {
+    void repeatedOrInvalidFriendApplicationsReturnAResultWithoutDuplicatingTheRequest()
+            throws Exception {
         var friends = asker.getFriendsList();
         friends.sendFriendRequest(recipient.getUid());
         var duplicate = AskAddFriendRsp.parseFrom(asker.sent.getLast().getData());
@@ -106,15 +108,18 @@ final class FriendsListTest {
         assertTrue(recipient.sent.isEmpty());
 
         friends.sendFriendRequest(asker.getUid());
-        assertEquals(Retcode.RET_CANNOT_ADD_SELF_FRIEND_VALUE,
+        assertEquals(
+                Retcode.RET_CANNOT_ADD_SELF_FRIEND_VALUE,
                 AskAddFriendRsp.parseFrom(asker.sent.getLast().getData()).getRetcode());
         friends.sendFriendRequest(GameConstants.SERVER_CONSOLE_UID);
-        assertEquals(Retcode.RET_PLAYER_NOT_EXIST_VALUE,
+        assertEquals(
+                Retcode.RET_PLAYER_NOT_EXIST_VALUE,
                 AskAddFriendRsp.parseFrom(asker.sent.getLast().getData()).getRetcode());
 
         recipient.getFriendsList().handleFriendRequest(asker.getUid(), ACCEPT);
         friends.sendFriendRequest(recipient.getUid());
-        assertEquals(Retcode.RET_PLAYER_ALREADY_IS_FRIEND_VALUE,
+        assertEquals(
+                Retcode.RET_PLAYER_ALREADY_IS_FRIEND_VALUE,
                 AskAddFriendRsp.parseFrom(asker.sent.getLast().getData()).getRetcode());
     }
 

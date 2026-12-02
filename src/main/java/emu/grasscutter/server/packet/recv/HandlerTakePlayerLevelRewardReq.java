@@ -1,13 +1,13 @@
 package emu.grasscutter.server.packet.recv;
 
 import com.google.protobuf.CodedInputStream;
-import emu.grasscutter.net.proto.TakePlayerLevelRewardReqOuterClass.TakePlayerLevelRewardReq;
 import emu.grasscutter.data.GameData;
 import emu.grasscutter.game.inventory.GameItem;
 import emu.grasscutter.game.inventory.InventoryGrantBuilder;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.props.ActionReason;
 import emu.grasscutter.net.packet.*;
+import emu.grasscutter.net.proto.TakePlayerLevelRewardReqOuterClass.TakePlayerLevelRewardReq;
 import emu.grasscutter.server.game.GameSession;
 import emu.grasscutter.server.packet.send.PacketTakePlayerLevelRewardRsp;
 import java.io.IOException;
@@ -52,15 +52,20 @@ public class HandlerTakePlayerLevelRewardReq extends PacketHandler {
             List<GameItem> rewardItems = new ArrayList<>();
             try {
                 for (var item : rewardData.getAllRewardItems()) {
-                    rewardItems.addAll(InventoryGrantBuilder.create(
-                            GameData.getItemDataMap().get(item.getId()), item.getCount(), 1));
+                    rewardItems.addAll(
+                            InventoryGrantBuilder.create(
+                                    GameData.getItemDataMap().get(item.getId()),
+                                    item.getCount(),
+                                    1));
                 }
             } catch (IllegalArgumentException invalidReward) {
                 session.send(new PacketTakePlayerLevelRewardRsp(level, 0));
                 return;
             }
             if (rewardItems.isEmpty()
-                    || !pl.getInventory().addItems(rewardItems, ActionReason.PlayerUpgradeReward).allAccepted()) {
+                    || !pl.getInventory()
+                            .addItems(rewardItems, ActionReason.PlayerUpgradeReward)
+                            .allAccepted()) {
                 session.send(new PacketTakePlayerLevelRewardRsp(level, 0));
                 return;
             }
@@ -72,7 +77,9 @@ public class HandlerTakePlayerLevelRewardReq extends PacketHandler {
         }
     }
 
-    /** Validate the complete request (level on field 9 in 7.2) before entering the reward boundary. */
+    /**
+     * Validate the complete request (level on field 9 in 7.2) before entering the reward boundary.
+     */
     private static int readLevel(byte[] payload) throws IOException {
         if (payload == null || payload.length == 0) return 0;
         CodedInputStream input = CodedInputStream.newInstance(payload);

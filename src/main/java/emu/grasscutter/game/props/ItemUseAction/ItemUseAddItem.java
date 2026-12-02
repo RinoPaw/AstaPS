@@ -29,8 +29,7 @@ public class ItemUseAddItem extends ItemUseInt {
         }
         long quantity = (long) this.count * params.count;
         if (this.count <= 0 || quantity <= 0 || quantity > Integer.MAX_VALUE) return false;
-        return params
-                .player
+        return params.player
                 .getInventory()
                 .addItem(this.i, (int) quantity, ActionReason.PlayerUseItem);
     }

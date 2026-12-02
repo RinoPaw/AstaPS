@@ -92,30 +92,29 @@ public class HomeModuleManager {
         allBlockItems.stream()
                 .map(HomeBlockItem::getDeployNPCList)
                 .flatMap(Collection::stream)
-                .forEach(
-                        avatar -> {
-                            suites.forEach(
-                                    suite -> {
-                                        var data =
-                                                SuiteEventType.HOME_AVATAR_REWARD_EVENT.getEventDataFrom(
-                                                        avatar.getAvatarId(), suite.getSuiteId());
-                                        if (data == null || this.home.isRewardEventFinished(data.getId())) {
-                                            return;
-                                        }
+                .forEach(avatar -> {
+                    suites.forEach(suite -> {
+                        var data =
+                                SuiteEventType.HOME_AVATAR_REWARD_EVENT.getEventDataFrom(
+                                        avatar.getAvatarId(), suite.getSuiteId());
+                        if (data == null || this.home.isRewardEventFinished(data.getId())) {
+                            return;
+                        }
 
-                                        this.rewardEvents.add(
-                                                new HomeAvatarRewardEvent(
-                                                        homeOwner,
-                                                        data.getId(),
-                                                        data.getRewardID(),
-                                                        data.getAvatarID(),
-                                                        data.getSuiteId(),
-                                                        suite.getGuid()));
-                                    });
-                        });
+                        this.rewardEvents.add(
+                                new HomeAvatarRewardEvent(
+                                        homeOwner,
+                                        data.getId(),
+                                        data.getRewardID(),
+                                        data.getAvatarID(),
+                                        data.getSuiteId(),
+                                        suite.getGuid()));
+                    });
+                });
 
         if (this.summonEvents != null) {
-            var suiteIdList = this.rewardEvents.stream().map(HomeAvatarRewardEvent::getSuiteId).toList();
+            var suiteIdList =
+                    this.rewardEvents.stream().map(HomeAvatarRewardEvent::getSuiteId).toList();
             this.summonEvents.removeIf(event -> suiteIdList.contains(event.getSuiteId()));
         }
     }
@@ -176,7 +175,8 @@ public class HomeModuleManager {
             return Either.right(Retcode.RET_HOME_FURNITURE_GUID_ERROR_VALUE);
         }
 
-        this.summonEvents.removeIf(event -> event.getGuid() == guid || event.getAvatarId() == avatarId);
+        this.summonEvents.removeIf(
+                event -> event.getGuid() == guid || event.getAvatarId() == avatarId);
 
         if (targetSuite == null) {
             return Either.right(Retcode.RET_HOME_CLIENT_PARAM_INVALID_VALUE);

@@ -1,7 +1,6 @@
 package emu.grasscutter.game.dailytask;
 
 import com.google.gson.Gson;
-
 import emu.grasscutter.Grasscutter;
 import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.excels.DailyTaskData;
@@ -14,7 +13,6 @@ import emu.grasscutter.scripts.*;
 import emu.grasscutter.scripts.data.*;
 import emu.grasscutter.scripts.service.ScriptMonsterTideService;
 import emu.grasscutter.server.packet.send.PacketSceneEntityAppearNotify;
-
 import java.util.*;
 import java.util.concurrent.CompletableFuture;
 
@@ -127,7 +125,9 @@ public final class DailyTaskGroupLifecycle {
     }
 
     static Position center(DailyTaskData data) {
-        return validDistances(data) ? SceneDummyPoints.fromSceneData(3, data.getCenterPosition()) : null;
+        return validDistances(data)
+                ? SceneDummyPoints.fromSceneData(3, data.getCenterPosition())
+                : null;
     }
 
     static Position center(DailyTaskData data, State state) {
@@ -465,12 +465,11 @@ public final class DailyTaskGroupLifecycle {
 
     static boolean hasMonsters(Scene scene, int group) {
         return scene.getEntities().values().stream()
-                .anyMatch(
-                        e ->
-                                e instanceof EntityMonster
-                                        && e.getGroupId() == group
-                                        && e.isAlive()
-                                        && e.getFightProperty(FightProperty.FIGHT_PROP_CUR_HP) > 0);
+                .anyMatch(e ->
+                        e instanceof EntityMonster
+                                && e.getGroupId() == group
+                                && e.isAlive()
+                                && e.getFightProperty(FightProperty.FIGHT_PROP_CUR_HP) > 0);
     }
 
     static boolean finite(Thing t) {
@@ -509,13 +508,11 @@ public final class DailyTaskGroupLifecycle {
                 || task.isFinished()) return false;
         boolean visitor =
                 scene.getPlayers().stream()
-                        .anyMatch(
-                                p ->
-                                        p != null
-                                                && p.getWorld() == scene.getWorld()
-                                                && p.getScene() == scene
-                                                && p.getSceneLoadState()
-                                                        == Player.SceneLoadState.LOADED);
+                        .anyMatch(p ->
+                                p != null
+                                        && p.getWorld() == scene.getWorld()
+                                        && p.getScene() == scene
+                                        && p.getSceneLoadState() == Player.SceneLoadState.LOADED);
         if (!visitor) return false;
         if (near(scene, plan.center, plan.exit)) return true;
         if (state.settling.contains(group)) return true;
@@ -596,12 +593,11 @@ public final class DailyTaskGroupLifecycle {
         return current != null
                 && !current.isFinished()
                 && state.owned.values().stream()
-                        .anyMatch(
-                                p ->
-                                        p.task == task
-                                                && p.date == manager.getLastGenerationDate()
-                                                && loaded(scene, p.group)
-                                                && near(scene, p.center, p.exit));
+                        .anyMatch(p ->
+                                p.task == task
+                                        && p.date == manager.getLastGenerationDate()
+                                        && loaded(scene, p.group)
+                                        && near(scene, p.center, p.exit));
     }
 
     /**
@@ -616,16 +612,24 @@ public final class DailyTaskGroupLifecycle {
         return refresh(scripts, instance, suite, excludePrevious, false);
     }
 
-    /** Scene reloads retain ordinary puzzle progress; commission snapshots keep their own policy. */
+    /**
+     * Scene reloads retain ordinary puzzle progress; commission snapshots keep their own policy.
+     */
     public static int load(SceneScriptManager scripts, SceneGroupInstance instance, int suite) {
         return refresh(scripts, instance, suite, false, true);
     }
 
-    private static int refresh(SceneScriptManager scripts, SceneGroupInstance instance,
-            int suite, boolean excludePrevious, boolean loading) {
-        java.util.function.IntSupplier ordinary = () -> loading
-                ? scripts.restoreGroup(instance, suite)
-                : scripts.refreshGroup(instance, suite, excludePrevious);
+    private static int refresh(
+            SceneScriptManager scripts,
+            SceneGroupInstance instance,
+            int suite,
+            boolean excludePrevious,
+            boolean loading) {
+        java.util.function.IntSupplier ordinary =
+                () ->
+                        loading
+                                ? scripts.restoreGroup(instance, suite)
+                                : scripts.refreshGroup(instance, suite, excludePrevious);
         var scene = scripts.getScene();
         if (scene == null || scene.getWorld() == null || scene.getWorld().getHost() == null)
             return ordinary.getAsInt();

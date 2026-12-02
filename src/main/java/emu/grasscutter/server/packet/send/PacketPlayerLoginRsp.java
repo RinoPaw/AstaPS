@@ -31,7 +31,8 @@ public class PacketPlayerLoginRsp extends BasePacket {
                     // todo: we might want to push custom config to client
                     RegionInfo serverRegion =
                             RegionInfo.newBuilder()
-                                    .setGateserverIp(lr(Grasscutter.getConfig().server.game.accessAddress, Grasscutter.getConfig().server.game.bindAddress))
+                                    .setGateserverIp(
+                                            lr(Grasscutter.getConfig().server.game.accessAddress, Grasscutter.getConfig().server.game.bindAddress))
                                     .setGateserverPort(lr(Grasscutter.getConfig().server.game.accessPort, Grasscutter.getConfig().server.game.bindPort))
                                     .build();
 
@@ -52,20 +53,20 @@ public class PacketPlayerLoginRsp extends BasePacket {
 
         PlayerLoginRsp p =
                 PlayerLoginRsp.newBuilder()
-                        //.setIsUseAbilityHash(true) // true
-                        //.setAbilityHashCode(1844674) // 1844674
-                        //.setGameBiz("hk4e_global")
-                        //.setClientDataVersion(info.getClientDataVersion())
-                        //.setClientSilenceDataVersion(info.getClientSilenceDataVersion())
-                        //.setClientMd5(info.getClientDataMd5())
-                        //.setClientSilenceMd5(info.getClientSilenceDataMd5())
+                        // .setIsUseAbilityHash(true) // true
+                        // .setAbilityHashCode(1844674) // 1844674
+                        // .setGameBiz("hk4e_global")
+                        // .setClientDataVersion(info.getClientDataVersion())
+                        // .setClientSilenceDataVersion(info.getClientSilenceDataVersion())
+                        // .setClientMd5(info.getClientDataMd5())
+                        // .setClientSilenceMd5(info.getClientSilenceDataMd5())
                         .setResVersionConfig(info.getResVersionConfig())
-                        //.setClientVersionSuffix(info.getClientVersionSuffix())
-                        //.setClientSilenceVersionSuffix(info.getClientSilenceVersionSuffix())
+                        // .setClientVersionSuffix(info.getClientVersionSuffix())
+                        // .setClientSilenceVersionSuffix(info.getClientSilenceVersionSuffix())
                         // .setIsScOpen(false)
                         // .setScInfo(ByteString.copyFrom(new byte[] {}))
                         // .setRegisterCps("mihoyo")
-                        //.setCountryCode("US")
+                        // .setCountryCode("US")
                         .build();
 
         this.setData(p.toByteArray());

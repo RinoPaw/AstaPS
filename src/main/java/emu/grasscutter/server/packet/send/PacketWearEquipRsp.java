@@ -14,8 +14,11 @@ public class PacketWearEquipRsp extends BasePacket {
         super(PacketOpcodes.WearEquipRsp);
 
         WearEquipRsp proto =
-                WearEquipRsp.newBuilder().setAvatarGuid(avatarGuid).setEquipGuid(equipGuid)
-                        .setRetcode(retcode.getNumber()).build();
+                WearEquipRsp.newBuilder()
+                        .setAvatarGuid(avatarGuid)
+                        .setEquipGuid(equipGuid)
+                        .setRetcode(retcode.getNumber())
+                        .build();
 
         this.setData(proto);
     }

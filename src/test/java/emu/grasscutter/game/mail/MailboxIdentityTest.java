@@ -41,7 +41,8 @@ class MailboxIdentityTest {
         assertEquals(0, handler.toInternalMailIndex(2));
         handler.getMail().add(new Mail());
         assertEquals(List.of(2, 3), listIds(player));
-        var update = MailChangeNotify.parseFrom(new PacketMailChangeNotify(player, second).getData());
+        var update =
+                MailChangeNotify.parseFrom(new PacketMailChangeNotify(player, second).getData());
         assertEquals(2, update.getMailList(0).getMailId());
     }
 
@@ -49,12 +50,13 @@ class MailboxIdentityTest {
     void playerDeletionCannotRemoveProtectedAnnouncements() throws Exception {
         var player = new Player();
         var packets = new ArrayList<BasePacket>();
-        var session = new GameSession(null) {
-            @Override
-            public void send(BasePacket packet) {
-                packets.add(packet);
-            }
-        };
+        var session =
+                new GameSession(null) {
+                    @Override
+                    public void send(BasePacket packet) {
+                        packets.add(packet);
+                    }
+                };
         session.setPlayer(player);
 
         var announcement = SystemMailHelper.newSystemMail();
@@ -73,7 +75,11 @@ class MailboxIdentityTest {
     }
 
     private static List<Integer> listIds(Player player) throws Exception {
-        return GetAllMailResultNotify.parseFrom(new PacketGetAllMailResultNotify(player, false).getData())
-                .getMailListList().stream().map(MailData::getMailId).toList();
+        return GetAllMailResultNotify.parseFrom(
+                        new PacketGetAllMailResultNotify(player, false).getData())
+                .getMailListList()
+                .stream()
+                .map(MailData::getMailId)
+                .toList();
     }
 }

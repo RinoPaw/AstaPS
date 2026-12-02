@@ -5,20 +5,19 @@ import emu.grasscutter.data.excels.avatar.AvatarData;
 import emu.grasscutter.data.excels.avatar.AvatarSkillDepotData;
 import emu.grasscutter.database.DatabaseHelper;
 import emu.grasscutter.game.entity.EntityAvatar;
-import emu.grasscutter.game.inventory.GameItem;
 import emu.grasscutter.game.inventory.EquipType;
+import emu.grasscutter.game.inventory.GameItem;
+import emu.grasscutter.game.player.BasePlayerManager;
+import emu.grasscutter.game.player.Player;
 import emu.grasscutter.net.proto.VisionTypeOuterClass.VisionType;
+import emu.grasscutter.server.event.entity.EntityCreationEvent;
+import emu.grasscutter.server.packet.send.PacketAvatarChangeCostumeNotify;
 import emu.grasscutter.server.packet.send.PacketAvatarEquipChangeNotify;
+import emu.grasscutter.server.packet.send.PacketAvatarFlycloakChangeNotify;
+import emu.grasscutter.server.packet.send.PacketAvatarTraceEffectChangeNotify;
 import emu.grasscutter.server.packet.send.PacketAvatarWeaponSkinDataNotify;
 import emu.grasscutter.server.packet.send.PacketSceneEntityUpdateNotify;
 import emu.grasscutter.server.packet.send.PacketSceneTeamUpdateNotify;
-import emu.grasscutter.game.player.BasePlayerManager;
-import emu.grasscutter.game.player.Player;
-import emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo;
-import emu.grasscutter.server.event.entity.EntityCreationEvent;
-import emu.grasscutter.server.packet.send.PacketAvatarChangeCostumeNotify;
-import emu.grasscutter.server.packet.send.PacketAvatarFlycloakChangeNotify;
-import emu.grasscutter.server.packet.send.PacketAvatarTraceEffectChangeNotify;
 import it.unimi.dsi.fastutil.ints.Int2ObjectMap;
 import it.unimi.dsi.fastutil.ints.Int2ObjectOpenHashMap;
 import it.unimi.dsi.fastutil.longs.Long2ObjectMap;
@@ -91,7 +90,8 @@ public class AvatarStorage extends BasePlayerManager implements Iterable<Avatar>
     }
 
     public boolean wearFlycloak(List<Long> avatarGuids, int flycloakId) {
-        if (avatarGuids.isEmpty() || !getPlayer().getFlyCloakList().contains(flycloakId)) return false;
+        if (avatarGuids.isEmpty() || !getPlayer().getFlyCloakList().contains(flycloakId))
+            return false;
 
         var targets = new java.util.LinkedHashSet<Avatar>();
         for (long guid : avatarGuids) {
@@ -116,7 +116,8 @@ public class AvatarStorage extends BasePlayerManager implements Iterable<Avatar>
 
         if (costumeId != 0) {
             var costume = GameData.getAvatarCostumeDataMap().get(costumeId);
-            if (costume == null || costume.getCharacterId() != avatar.getAvatarId()
+            if (costume == null
+                    || costume.getCharacterId() != avatar.getAvatarId()
                     || !getPlayer().getCostumeList().contains(costumeId)) return false;
         }
 
@@ -128,7 +129,9 @@ public class AvatarStorage extends BasePlayerManager implements Iterable<Avatar>
         if (entity == null) {
             entity =
                     EntityCreationEvent.call(
-                            EntityAvatar.class, new Class<?>[] {Avatar.class}, new Object[] {avatar});
+                            EntityAvatar.class,
+                            new Class<?>[] {Avatar.class},
+                            new Object[] {avatar});
             getPlayer().getWorld().broadcastPacket(new PacketAvatarChangeCostumeNotify(entity));
         } else {
             getPlayer().getWorld().broadcastPacket(new PacketAvatarChangeCostumeNotify(entity));
@@ -140,10 +143,14 @@ public class AvatarStorage extends BasePlayerManager implements Iterable<Avatar>
         // Done
         return true;
     }
+
     public boolean canChangeWeaponSkin(List<Long> avatarGuids, int weaponSkinId) {
-        return avatarGuids != null && !avatarGuids.isEmpty()
-                && weaponSkinId >= 0 && this.getPlayer().hasWeaponSkin(weaponSkinId)
-                && avatarGuids.stream().allMatch(guid -> guid != null && this.getAvatarByGuid(guid) != null);
+        return avatarGuids != null
+                && !avatarGuids.isEmpty()
+                && weaponSkinId >= 0
+                && this.getPlayer().hasWeaponSkin(weaponSkinId)
+                && avatarGuids.stream()
+                        .allMatch(guid -> guid != null && this.getAvatarByGuid(guid) != null);
     }
 
     public boolean changeWeaponSkin(List<Long> avatarGuids, int weaponSkinId) {
@@ -200,10 +207,13 @@ public class AvatarStorage extends BasePlayerManager implements Iterable<Avatar>
                     if (item.getItemData() == null) continue;
                     if (item.getItemData().getEquipType() != EquipType.EQUIP_WEAPON) continue;
                     if (item.getGuid() == weapon.getGuid()) continue;
-                    int tier = item.getItemId() == initialId ? 0
-                            : ((item.getItemId() / 1000) % 10 == wantDigit ? 1 : 2);
-                    boolean inUse = this.avatars.values().stream()
-                            .anyMatch(a -> a.getEquips().containsValue(item));
+                    int tier =
+                            item.getItemId() == initialId
+                                    ? 0
+                                    : ((item.getItemId() / 1000) % 10 == wantDigit ? 1 : 2);
+                    boolean inUse =
+                            this.avatars.values().stream()
+                                    .anyMatch(a -> a.getEquips().containsValue(item));
                     int score = tier * 2 + (inUse ? 1 : 0);
                     if (score < bestScore) {
                         bestScore = score;
@@ -221,7 +231,9 @@ public class AvatarStorage extends BasePlayerManager implements Iterable<Avatar>
 
     public boolean changeTraceEffect(long avatarGuid, int traceEffectId) {
         Avatar avatar = this.getAvatarByGuid(avatarGuid);
-        if (avatar == null || (traceEffectId != 0 && !getPlayer().getTraceEffectList().contains(traceEffectId))) {
+        if (avatar == null
+                || (traceEffectId != 0
+                        && !getPlayer().getTraceEffectList().contains(traceEffectId))) {
             return false;
         }
         if (avatar.getTraceEffect() == traceEffectId) return true;
@@ -235,7 +247,6 @@ public class AvatarStorage extends BasePlayerManager implements Iterable<Avatar>
         }
         return true;
     }
-
 
     public void loadFromDatabase() {
         if (this.isLoaded()) return;

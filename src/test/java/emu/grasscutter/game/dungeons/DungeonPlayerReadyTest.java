@@ -40,7 +40,11 @@ final class DungeonPlayerReadyTest {
         guest.setWorld(world);
         world.getPlayers().add(guest);
         scene = new TimedScene(world);
-        data = new Gson().fromJson("{\"id\":" + DUNGEON + ",\"sceneId\":" + SCENE + "}", DungeonData.class);
+        data =
+                new Gson()
+                        .fromJson(
+                                "{\"id\":" + DUNGEON + ",\"sceneId\":" + SCENE + "}",
+                                DungeonData.class);
         manager = new DungeonManager(scene, data);
         scene.setDungeonManager(manager);
         attach(host, 1770);

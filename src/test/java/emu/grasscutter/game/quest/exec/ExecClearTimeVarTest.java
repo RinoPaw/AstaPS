@@ -44,8 +44,12 @@ final class ExecClearTimeVarTest {
         triggerQuest.getTimeVar()[0] = 60;
         player.getActiveQuestTimers().add(TIMER_QUEST);
         player.getActiveQuestTimers().add(TRIGGER_QUEST);
-        step = new GameQuest(triggerQuest, JsonUtils.decode(
-                "{subId:7183001,mainId:71830,finishCond:[],failCond:[]}", QuestData.class));
+        step =
+                new GameQuest(
+                        triggerQuest,
+                        JsonUtils.decode(
+                                "{subId:7183001,mainId:71830,finishCond:[],failCond:[]}",
+                                QuestData.class));
     }
 
     @AfterEach
@@ -56,8 +60,10 @@ final class ExecClearTimeVarTest {
 
     @Test
     void authoredOneArgumentActionClearsAndSavesTheOtherQuestsDefaultTimer() throws Exception {
-        var action = JsonUtils.decode(
-                "{type:'QUEST_EXEC_CLEAR_TIME_VAR',param:['71035']}", QuestData.QuestExecParam.class);
+        var action =
+                JsonUtils.decode(
+                        "{type:'QUEST_EXEC_CLEAR_TIME_VAR',param:['71035']}",
+                        QuestData.QuestExecParam.class);
         assertEquals(QuestExec.QUEST_EXEC_CLEAR_TIME_VAR, action.getType());
         new QuestSystem(null).triggerExec(step, action, action.getParam());
         QuestManager.eventExecutor.submit(() -> {}).get(5, TimeUnit.SECONDS);

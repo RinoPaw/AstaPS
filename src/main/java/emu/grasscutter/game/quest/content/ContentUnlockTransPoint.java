@@ -4,7 +4,6 @@ import static emu.grasscutter.game.quest.enums.QuestContent.*;
 
 import emu.grasscutter.data.excels.quest.QuestData;
 import emu.grasscutter.game.quest.*;
-
 import java.util.Arrays;
 
 @QuestValueContent(

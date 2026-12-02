@@ -33,12 +33,13 @@ class AvatarExpeditionStartTest {
     @BeforeEach
     void setUp() {
         player = new TestPlayer();
-        session = new GameSession(null) {
-            @Override
-            public void send(BasePacket packet) {
-                sent.add(packet);
-            }
-        };
+        session =
+                new GameSession(null) {
+                    @Override
+                    public void send(BasePacket packet) {
+                        sent.add(packet);
+                    }
+                };
         session.setPlayer(player);
     }
 
@@ -69,13 +70,16 @@ class AvatarExpeditionStartTest {
     @Test
     void malformedBatchIsRejectedBeforeAnyAssignmentStarts() throws Exception {
         var valid = assignment(FIRST, 101, 4);
-        assertEquals(Retcode.RET_CAN_NOT_FIND_AVATAR_VALUE,
+        assertEquals(
+                Retcode.RET_CAN_NOT_FIND_AVATAR_VALUE,
                 request(List.of(valid, assignment(9999, 102, 4))).getRetcode());
-        assertEquals(Retcode.RET_DUPLICATE_AVATAR_VALUE,
-                request(List.of(valid, valid)).getRetcode());
-        assertEquals(Retcode.RET_FAIL_VALUE,
+        assertEquals(
+                Retcode.RET_DUPLICATE_AVATAR_VALUE, request(List.of(valid, valid)).getRetcode());
+        assertEquals(
+                Retcode.RET_FAIL_VALUE,
                 request(List.of(valid, assignment(SECOND, 999, 4))).getRetcode());
-        assertEquals(Retcode.RET_FAIL_VALUE,
+        assertEquals(
+                Retcode.RET_FAIL_VALUE,
                 request(List.of(valid, assignment(SECOND, 102, 0))).getRetcode());
         assertTrue(player.getExpeditionInfo().isEmpty());
         assertEquals(0, player.saves);
@@ -102,11 +106,18 @@ class AvatarExpeditionStartTest {
     private AvatarExpeditionStartRsp request(List<_AvatarExpeditionBasicInfo> assignments)
             throws Exception {
         sent.clear();
-        new HandlerAvatarExpeditionStartReq().handle(
-                session,
-                PacketHead.newBuilder().setClientSequenceId(42).build().toByteArray(),
-                AvatarExpeditionStartReq.newBuilder().addAllBasicInfoList(assignments).build().toByteArray());
-        assertEquals(List.of(PacketOpcodes.AvatarExpeditionStartRsp, PacketOpcodes.AvatarExpeditionDataNotify,
+        new HandlerAvatarExpeditionStartReq()
+                .handle(
+                        session,
+                        PacketHead.newBuilder().setClientSequenceId(42).build().toByteArray(),
+                        AvatarExpeditionStartReq.newBuilder()
+                                .addAllBasicInfoList(assignments)
+                                .build()
+                                .toByteArray());
+        assertEquals(
+                List.of(
+                        PacketOpcodes.AvatarExpeditionStartRsp,
+                        PacketOpcodes.AvatarExpeditionDataNotify,
                         PacketOpcodes.AvatarExpeditionAllDataRsp),
                 sent.stream().map(BasePacket::getOpcode).toList());
         var packet = sent.getFirst();
@@ -116,18 +127,22 @@ class AvatarExpeditionStartTest {
 
     private static _AvatarExpeditionBasicInfo assignment(long guid, int spot, int hours) {
         return _AvatarExpeditionBasicInfo.newBuilder()
-                .setAvatarGuid(guid).setExpId(spot).setHourTime(hours).build();
+                .setAvatarGuid(guid)
+                .setExpId(spot)
+                .setHourTime(hours)
+                .build();
     }
 
     private static class TestPlayer extends Player {
-        private final AvatarStorage avatars = new AvatarStorage(this) {
-            private final Avatar owned = new Avatar();
+        private final AvatarStorage avatars =
+                new AvatarStorage(this) {
+                    private final Avatar owned = new Avatar();
 
-            @Override
-            public Avatar getAvatarByGuid(long guid) {
-                return guid == FIRST || guid == SECOND || guid == THIRD ? owned : null;
-            }
-        };
+                    @Override
+                    public Avatar getAvatarByGuid(long guid) {
+                        return guid == FIRST || guid == SECOND || guid == THIRD ? owned : null;
+                    }
+                };
         private int saves;
 
         @Override

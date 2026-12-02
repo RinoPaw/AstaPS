@@ -6,8 +6,8 @@ import emu.grasscutter.ServerResourceFixture;
 import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.excels.ExpeditionData;
 import emu.grasscutter.data.excels.ItemData;
-import emu.grasscutter.data.excels.avatar.AvatarData;
 import emu.grasscutter.data.excels.avatar.AvatarCostumeData;
+import emu.grasscutter.data.excels.avatar.AvatarData;
 import emu.grasscutter.data.excels.avatar.AvatarFlycloakData;
 import emu.grasscutter.data.server.DropTableExcelConfigData;
 import emu.grasscutter.game.avatar.Avatar;
@@ -52,15 +52,25 @@ class EconomyRegressionTest {
         var spots = GameData.getExpeditionDataMap();
         var drops = GameData.getDropTableExcelConfigDataMap();
         var items = GameData.getItemDataMap();
-        var originalSpot = spots.put(101, JsonUtils.decode("""
-                {"ID":101,"timeRewardVec":[{"htime":4,"reward_drop_id":205010100}]}
-                """, ExpeditionData.class));
-        var originalDrop = drops.put(205010100, JsonUtils.decode("""
-                {"id":205010100,"randomType":1,"nodeType":1,"sourceType":31,"dropVec":[
-                  {"itemId":101001,"countRange":"4;5","weight":10000},
-                  {"itemId":101002,"countRange":"2;3","weight":10000}
-                ]}
-                """, DropTableExcelConfigData.class));
+        var originalSpot =
+                spots.put(
+                        101,
+                        JsonUtils.decode(
+                                """
+                                {"ID":101,"timeRewardVec":[{"htime":4,"reward_drop_id":205010100}]}
+                                """,
+                                ExpeditionData.class));
+        var originalDrop =
+                drops.put(
+                        205010100,
+                        JsonUtils.decode(
+                                """
+                                {"id":205010100,"randomType":1,"nodeType":1,"sourceType":31,"dropVec":[
+                                  {"itemId":101001,"countRange":"4;5","weight":10000},
+                                  {"itemId":101002,"countRange":"2;3","weight":10000}
+                                ]}
+                                """,
+                                DropTableExcelConfigData.class));
         var iron = items.put(101001, material(101001));
         var whiteIron = items.put(101002, material(101002));
         try {
@@ -71,7 +81,8 @@ class EconomyRegressionTest {
             var request = AvatarExpeditionGetRewardReq.newBuilder().setIsClaimAll(true).build();
             new HandlerAvatarExpeditionGetRewardReq().handle(session, null, request.toByteArray());
 
-            var result = AvatarExpeditionGetRewardRsp.parseFrom(player.packets.getFirst().getData());
+            var result =
+                    AvatarExpeditionGetRewardRsp.parseFrom(player.packets.getFirst().getData());
             assertEquals(Retcode.RET_SUCC_VALUE, result.getRetcode());
             assertEquals(1, result.getExpeditionRewardListCount());
             var rewards = result.getExpeditionRewardList(0).getItemListList();
@@ -111,11 +122,15 @@ class EconomyRegressionTest {
     @Test
     void incompatibleWeaponDoesNotReplaceTheAvatarsExistingWeapon() throws Exception {
         var player = new RecordingPlayer();
-        var definition = JsonUtils.decode(
-                "{\"id\":10000021,\"weaponType\":\"WEAPON_BOW\"}", AvatarData.class);
-        var avatar = new Avatar() {
-            { setAvatarData(definition); }
-        };
+        var definition =
+                JsonUtils.decode(
+                        "{\"id\":10000021,\"weaponType\":\"WEAPON_BOW\"}", AvatarData.class);
+        var avatar =
+                new Avatar() {
+                    {
+                        setAvatarData(definition);
+                    }
+                };
         var id = Avatar.class.getDeclaredField("avatarId");
         id.setAccessible(true);
         id.setInt(avatar, 10000021);
@@ -151,10 +166,13 @@ class EconomyRegressionTest {
             assertNull(system.useItem(player, 0, 4, 1, 0, false));
             assertEquals(2, gliderCard.getCount());
 
-            costumes.put(costumeId, JsonUtils.decode(
-                    "{\"skinId\":" + costumeId + "}", AvatarCostumeData.class));
-            gliders.put(gliderId, JsonUtils.decode(
-                    "{\"flycloakId\":" + gliderId + "}", AvatarFlycloakData.class));
+            costumes.put(
+                    costumeId,
+                    JsonUtils.decode("{\"skinId\":" + costumeId + "}", AvatarCostumeData.class));
+            gliders.put(
+                    gliderId,
+                    JsonUtils.decode(
+                            "{\"flycloakId\":" + gliderId + "}", AvatarFlycloakData.class));
 
             player.inventory.heldItem = costumeCard;
             assertSame(costumeCard, system.useItem(player, 0, 4, 1, 0, false));
@@ -172,29 +190,44 @@ class EconomyRegressionTest {
     }
 
     private static GameItem cosmeticItem(int itemId, int unlockId, String operation) {
-        var definition = JsonUtils.decode("""
-                {"id":%d,"itemType":"ITEM_MATERIAL","stackLimit":2,
-                 "itemUse":[{"useOp":"%s","useParam":["%d"]}]}
-                """.formatted(itemId, operation, unlockId), ItemData.class);
+        var definition =
+                JsonUtils.decode(
+                        """
+                        {"id":%d,"itemType":"ITEM_MATERIAL","stackLimit":2,
+                         "itemUse":[{"useOp":"%s","useParam":["%d"]}]}
+                        """
+                                .formatted(itemId, operation, unlockId),
+                        ItemData.class);
         definition.onLoad();
         return new GameItem(definition, 2);
     }
 
     private static ItemData material(int id) {
-        return JsonUtils.decode("""
+        return JsonUtils.decode(
+                """
                 {"id":%d,"itemType":"ITEM_MATERIAL","stackLimit":999}
-                """.formatted(id), ItemData.class);
+                """
+                        .formatted(id),
+                ItemData.class);
     }
 
     private static GameItem weapon(int id, String type) {
-        var data = JsonUtils.decode("""
-                {"id":%d,"itemType":"ITEM_WEAPON","weaponType":"%s"}
-                """.formatted(id, type), ItemData.class);
+        var data =
+                JsonUtils.decode(
+                        """
+                        {"id":%d,"itemType":"ITEM_WEAPON","weaponType":"%s"}
+                        """
+                                .formatted(id, type),
+                        ItemData.class);
         data.onLoad();
-        return new GameItem(data) { @Override public void save() {} };
+        return new GameItem(data) {
+            @Override
+            public void save() {}
+        };
     }
 
-    private static void setServerSystem(GameServer server, String name, Object value) throws Exception {
+    private static void setServerSystem(GameServer server, String name, Object value)
+            throws Exception {
         var field = GameServer.class.getDeclaredField(name);
         field.setAccessible(true);
         field.set(server, value);
@@ -213,15 +246,35 @@ class EconomyRegressionTest {
         GameSession session(GameServer server) {
             this.server = server;
             return new GameSession(server) {
-                @Override public Player getPlayer() { return RecordingPlayer.this; }
-                @Override public void send(BasePacket packet) { packets.add(packet); }
+                @Override
+                public Player getPlayer() {
+                    return RecordingPlayer.this;
+                }
+
+                @Override
+                public void send(BasePacket packet) {
+                    packets.add(packet);
+                }
             };
         }
 
-        @Override public GameServer getServer() { return server; }
-        @Override public Inventory getInventory() { return inventory; }
-        @Override public void sendPacket(BasePacket packet) { packets.add(packet); }
-        @Override public void save() {}
+        @Override
+        public GameServer getServer() {
+            return server;
+        }
+
+        @Override
+        public Inventory getInventory() {
+            return inventory;
+        }
+
+        @Override
+        public void sendPacket(BasePacket packet) {
+            packets.add(packet);
+        }
+
+        @Override
+        public void save() {}
     }
 
     private static class RecordingInventory extends Inventory {
@@ -245,14 +298,25 @@ class EconomyRegressionTest {
 
         @Override
         public InventoryAddResult addItems(
-                Collection<GameItem> items, ActionReason reason, InventoryAddPolicy policy,
-                BooleanSupplier authorize, Runnable confirmed) {
+                Collection<GameItem> items,
+                ActionReason reason,
+                InventoryAddPolicy policy,
+                BooleanSupplier authorize,
+                Runnable confirmed) {
             if (!authorize.getAsBoolean()) {
-                return InventoryAddResult.rejected(items, InventoryAddResult.Status.AUTHORIZATION_FAILED);
+                return InventoryAddResult.rejected(
+                        items, InventoryAddResult.Status.AUTHORIZATION_FAILED);
             }
             confirmed.run();
-            return new InventoryAddResult(items.stream().map(item -> new InventoryAddResult.Entry(
-                    item.getItemId(), item.getCount(), item.getCount(), InventoryAddResult.Status.ADDED)).toList());
+            return new InventoryAddResult(
+                    items.stream()
+                            .map(item ->
+                                    new InventoryAddResult.Entry(
+                                            item.getItemId(),
+                                            item.getCount(),
+                                            item.getCount(),
+                                            InventoryAddResult.Status.ADDED))
+                            .toList());
         }
     }
 }

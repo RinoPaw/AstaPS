@@ -19,8 +19,8 @@ import emu.grasscutter.net.packet.BasePacket;
 import emu.grasscutter.net.packet.PacketHandler;
 import emu.grasscutter.net.packet.PacketOpcodes;
 import emu.grasscutter.net.proto.TakePlayerLevelRewardRspOuterClass.TakePlayerLevelRewardRsp;
-import emu.grasscutter.server.game.GameSession;
 import emu.grasscutter.server.game.GameServerPacketHandler;
+import emu.grasscutter.server.game.GameSession;
 import java.io.ByteArrayOutputStream;
 import java.util.*;
 import org.junit.jupiter.api.*;
@@ -53,8 +53,8 @@ final class PlayerLevelRewardClaimTest {
                                             "{\"level\":" + level + ",\"rewardId\":991001}",
                                             PlayerLevelData.class));
         }
-        var primogem = new Gson().fromJson(
-                "{\"id\":201,\"itemType\":\"ITEM_VIRTUAL\"}", ItemData.class);
+        var primogem =
+                new Gson().fromJson("{\"id\":201,\"itemType\":\"ITEM_VIRTUAL\"}", ItemData.class);
         oldPrimogem = GameData.getItemDataMap().put(201, primogem);
         oldReward = GameData.getRewardDataMap().get(991001);
         var reward = new RewardData();
@@ -73,11 +73,10 @@ final class PlayerLevelRewardClaimTest {
 
     @AfterEach
     void restore() {
-        oldLevels.forEach(
-                (id, row) -> {
-                    if (row == null) GameData.getPlayerLevelDataMap().remove((int) id);
-                    else GameData.getPlayerLevelDataMap().put((int) id, row);
-                });
+        oldLevels.forEach((id, row) -> {
+            if (row == null) GameData.getPlayerLevelDataMap().remove((int) id);
+            else GameData.getPlayerLevelDataMap().put((int) id, row);
+        });
         if (oldPrimogem == null) GameData.getItemDataMap().remove(201);
         else GameData.getItemDataMap().put(201, oldPrimogem);
         if (oldReward == null) GameData.getRewardDataMap().remove(991001);
@@ -249,12 +248,18 @@ final class PlayerLevelRewardClaimTest {
         @Override
         public InventoryAddResult addItems(Collection<GameItem> items, ActionReason reason) {
             assertEquals(ActionReason.PlayerUpgradeReward, reason);
-            if (refuse) return InventoryAddResult.rejected(items, InventoryAddResult.Status.CAPACITY_FULL);
+            if (refuse)
+                return InventoryAddResult.rejected(items, InventoryAddResult.Status.CAPACITY_FULL);
             grants.add(List.copyOf(items));
-            return new InventoryAddResult(items.stream()
-                    .map(item -> new InventoryAddResult.Entry(item.getItemId(), item.getCount(),
-                            item.getCount(), InventoryAddResult.Status.ADDED))
-                    .toList());
+            return new InventoryAddResult(
+                    items.stream()
+                            .map(item ->
+                                    new InventoryAddResult.Entry(
+                                            item.getItemId(),
+                                            item.getCount(),
+                                            item.getCount(),
+                                            InventoryAddResult.Status.ADDED))
+                            .toList());
         }
     }
 

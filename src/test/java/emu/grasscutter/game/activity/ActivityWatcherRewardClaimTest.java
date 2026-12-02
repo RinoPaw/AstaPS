@@ -48,18 +48,30 @@ final class ActivityWatcherRewardClaimTest {
     @BeforeEach
     void setUp() {
         var gson = new Gson();
-        originalWatcher = GameData.getActivityWatcherDataMap().put(WATCHER, gson.fromJson(
-                "{id:15072001,rewardID:3043001,progress:1}", ActivityWatcherData.class));
-        originalReward = GameData.getRewardDataMap().put(REWARD, gson.fromJson(
-                """
-                {"rewardId":3043001,"rewardItemList":[{"itemId":201,"itemCount":60},
-                 {"itemId":202,"itemCount":20000},{"itemId":104003,"itemCount":3}]}
-                """, RewardData.class));
+        originalWatcher =
+                GameData.getActivityWatcherDataMap()
+                        .put(
+                                WATCHER,
+                                gson.fromJson(
+                                        "{id:15072001,rewardID:3043001,progress:1}",
+                                        ActivityWatcherData.class));
+        originalReward =
+                GameData.getRewardDataMap()
+                        .put(
+                                REWARD,
+                                gson.fromJson(
+                                        """
+                                        {"rewardId":3043001,"rewardItemList":[{"itemId":201,"itemCount":60},
+                                        {"itemId":202,"itemCount":20000},{"itemId":104003,"itemCount":3}]}
+                                        """,
+                                        RewardData.class));
         for (int id : EXPECTED.keySet()) {
             var type = id == 104003 ? "ITEM_MATERIAL" : "ITEM_VIRTUAL";
-            var item = gson.fromJson(
-                    "{id:%d,itemType:'%s',materialType:'MATERIAL_NONE',stackLimit:99999}".formatted(id, type),
-                    ItemData.class);
+            var item =
+                    gson.fromJson(
+                            "{id:%d,itemType:'%s',materialType:'MATERIAL_NONE',stackLimit:99999}"
+                                    .formatted(id, type),
+                            ItemData.class);
             originalItems.put(id, GameData.getItemDataMap().put(id, item));
         }
         player = new RecordingPlayer();
@@ -85,7 +97,8 @@ final class ActivityWatcherRewardClaimTest {
     @Test
     void refusesUnfinishedOrClosedWatcherAndHonorsOldTakenState() throws Exception {
         watcher.setTotalProgress(0); // An older record can be missing its required count.
-        assertEquals(Retcode.RET_ACTIVITY_WATCHER_REWARD_NOT_FINISHED.getNumber(), claim().getRetcode());
+        assertEquals(
+                Retcode.RET_ACTIVITY_WATCHER_REWARD_NOT_FINISHED.getNumber(), claim().getRetcode());
         watcher.setCurProgress(1);
         player.open = false;
         assertEquals(Retcode.RET_ACTIVITY_CLOSE.getNumber(), claim().getRetcode());
@@ -113,11 +126,16 @@ final class ActivityWatcherRewardClaimTest {
         assertEquals(EXPECTED, player.inventory.received);
         assertEquals(1, activity.saves);
         assertTrue(watcher.isTakenReward());
-        var notification = player.packets.stream()
-                .filter(packet -> packet.getOpcode() == PacketOpcodes.ActivityUpdateWatcherNotify)
-                .findFirst().orElseThrow();
-        assertTrue(ActivityUpdateWatcherNotify.parseFrom(notification.getData())
-                .getWatcherInfo().getIsTakenReward());
+        var notification =
+                player.packets.stream()
+                        .filter(packet ->
+                                packet.getOpcode() == PacketOpcodes.ActivityUpdateWatcherNotify)
+                        .findFirst()
+                        .orElseThrow();
+        assertTrue(
+                ActivityUpdateWatcherNotify.parseFrom(notification.getData())
+                        .getWatcherInfo()
+                        .getIsTakenReward());
         assertEquals(Retcode.RET_ACTIVITY_WATCHER_REWARD_TAKEN.getNumber(), claim().getRetcode());
         assertEquals(2, player.inventory.attempts);
     }
@@ -125,16 +143,23 @@ final class ActivityWatcherRewardClaimTest {
     @Test
     void anotherClaimCannotGrantWhileTheSameWatcherIsBeingPaid() throws Exception {
         watcher.setCurProgress(1);
-        player.inventory.duringGrant = () -> assertEquals(Retcode.RET_FAIL, activity.takeWatcherReward(WATCHER));
+        player.inventory.duringGrant =
+                () -> assertEquals(Retcode.RET_FAIL, activity.takeWatcherReward(WATCHER));
         assertEquals(Retcode.RET_SUCC.getNumber(), claim().getRetcode());
         assertEquals(1, player.inventory.attempts);
         assertEquals(EXPECTED, player.inventory.received);
     }
 
     private ActivityTakeWatcherRewardRsp claim() throws Exception {
-        new HandlerActivityTakeWatcherRewardReq().handle(session, new byte[0],
-                ActivityTakeWatcherRewardReq.newBuilder().setActivityId(ACTIVITY).setWatcherId(WATCHER)
-                        .build().toByteArray());
+        new HandlerActivityTakeWatcherRewardReq()
+                .handle(
+                        session,
+                        new byte[0],
+                        ActivityTakeWatcherRewardReq.newBuilder()
+                                .setActivityId(ACTIVITY)
+                                .setWatcherId(WATCHER)
+                                .build()
+                                .toByteArray());
         var packet = session.responses.getLast();
         assertEquals(PacketOpcodes.ActivityTakeWatcherRewardRsp, packet.getOpcode());
         return ActivityTakeWatcherRewardRsp.parseFrom(packet.getData());
@@ -157,12 +182,13 @@ final class ActivityWatcherRewardClaimTest {
         final List<BasePacket> packets = new ArrayList<>();
         final RecordingInventory inventory = new RecordingInventory(this);
         boolean open = true;
-        final ActivityManager activities = new ActivityManager(this) {
-            @Override
-            public boolean isActivityOpen(int id) {
-                return open && id == ACTIVITY;
-            }
-        };
+        final ActivityManager activities =
+                new ActivityManager(this) {
+                    @Override
+                    public boolean isActivityOpen(int id) {
+                        return open && id == ACTIVITY;
+                    }
+                };
 
         @Override
         public ActivityManager getActivityManager() {
@@ -195,12 +221,17 @@ final class ActivityWatcherRewardClaimTest {
             assertEquals(ActionReason.ActivityWatcher, reason);
             attempts++;
             duringGrant.run();
-            if (full) return InventoryAddResult.rejected(items, InventoryAddResult.Status.CAPACITY_FULL);
+            if (full)
+                return InventoryAddResult.rejected(items, InventoryAddResult.Status.CAPACITY_FULL);
             var result = new ArrayList<InventoryAddResult.Entry>();
             for (var item : items) {
                 received.merge(item.getItemId(), item.getCount(), Integer::sum);
-                result.add(new InventoryAddResult.Entry(
-                        item.getItemId(), item.getCount(), item.getCount(), InventoryAddResult.Status.ADDED));
+                result.add(
+                        new InventoryAddResult.Entry(
+                                item.getItemId(),
+                                item.getCount(),
+                                item.getCount(),
+                                InventoryAddResult.Status.ADDED));
             }
             return new InventoryAddResult(result);
         }

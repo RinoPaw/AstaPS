@@ -13,10 +13,11 @@ public class PacketAskAddFriendRsp extends BasePacket {
     public PacketAskAddFriendRsp(int targetUid, Retcode retcode) {
         super(PacketOpcodes.AskAddFriendRsp);
 
-        AskAddFriendRsp proto = AskAddFriendRsp.newBuilder()
-                .setTargetUid(targetUid)
-                .setRetcode(retcode.getNumber())
-                .build();
+        AskAddFriendRsp proto =
+                AskAddFriendRsp.newBuilder()
+                        .setTargetUid(targetUid)
+                        .setRetcode(retcode.getNumber())
+                        .build();
 
         this.setData(proto);
     }

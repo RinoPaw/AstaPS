@@ -24,7 +24,8 @@ public class HandlerHomeSceneInitFinishReq extends PacketHandler {
                         .sendPacket(
                                 new PacketOtherPlayerEnterOrLeaveHomeNotify(
                                         session.getPlayer(),
-                                        OtherPlayerEnterHomeNotifyOuterClass.OtherPlayerEnterHomeNotify.Reason.Reason_ENTER));
+                                        OtherPlayerEnterHomeNotifyOuterClass
+                                                .OtherPlayerEnterHomeNotify.Reason.Reason_ENTER));
             }
         }
 

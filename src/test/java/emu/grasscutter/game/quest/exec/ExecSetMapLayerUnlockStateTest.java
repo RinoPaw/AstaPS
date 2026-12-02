@@ -10,6 +10,7 @@ import emu.grasscutter.data.excels.quest.QuestData;
 import emu.grasscutter.data.excels.scene.MapLayerData;
 import emu.grasscutter.data.excels.scene.MapLayerGroupData;
 import emu.grasscutter.data.excels.scene.SceneData;
+import emu.grasscutter.database.MorphiaDocuments;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.player.PlayerProgress;
 import emu.grasscutter.game.quest.GameQuest;
@@ -50,7 +51,8 @@ final class ExecSetMapLayerUnlockStateTest {
         previousScene = GameData.getSceneDataMap().put(WORLD_SCENE, new SceneData());
         previousFirstLayer = GameData.getMapLayerDataMap().put(FIRST_LAYER, new MapLayerData());
         previousSecondLayer = GameData.getMapLayerDataMap().put(SECOND_LAYER, new MapLayerData());
-        previousGroup = GameData.getMapLayerGroupDataMap().put(FIRST_LAYER, new MapLayerGroupData());
+        previousGroup =
+                GameData.getMapLayerGroupDataMap().put(FIRST_LAYER, new MapLayerGroupData());
         player = new RecordingPlayer();
         var data =
                 JsonUtils.decode(
@@ -90,7 +92,8 @@ final class ExecSetMapLayerUnlockStateTest {
 
         dispatch(LAYERS + ";" + FIRST_LAYER, "0");
         assertEquals(
-                Set.of(FIRST_LAYER, SECOND_LAYER), player.getPlayerProgress().getLockedMapLayerIds());
+                Set.of(FIRST_LAYER, SECOND_LAYER),
+                player.getPlayerProgress().getLockedMapLayerIds());
         assertEquals(player.getPlayerProgress().getLockedMapLayerIds(), player.savedLocks);
         assertEquals(List.of("save", "send"), player.events);
         assertInstanceOf(PacketPlayerWorldSceneInfoListNotify.class, player.packets.getFirst());
@@ -130,24 +133,27 @@ final class ExecSetMapLayerUnlockStateTest {
         assertFalse(handler.execute(quest, action, LAYERS, "2"));
         assertFalse(handler.execute(quest, action, LAYERS));
         assertEquals(
-                Set.of(FIRST_LAYER, SECOND_LAYER), player.getPlayerProgress().getLockedMapLayerIds());
+                Set.of(FIRST_LAYER, SECOND_LAYER),
+                player.getPlayerProgress().getLockedMapLayerIds());
         assertEquals(List.of("save", "send"), player.events);
         assertEquals(1, player.packets.size());
     }
 
     @Test
+    @SuppressWarnings("removal") // Morphia 2.4+ deprecates Mapper.map in favour of config mapping.
     void morphiaPreservesLocksAndReadsOlderProgressWithoutThem() throws Exception {
         dispatch(LAYERS, "0");
         // Mapping a document is local and needs no MongoDB server.
         try (var client = MongoClients.create("mongodb://127.0.0.1:1")) {
-            var mapper = Morphia.createDatastore(client, "test").getMapper();
-            mapper.map(PlayerProgress.class);
-            var document = mapper.toDocument(player.getPlayerProgress());
-            var restored = mapper.fromDocument(PlayerProgress.class, document);
+            var datastore = Morphia.createDatastore(client, "test");
+            datastore.getMapper().map(PlayerProgress.class);
+            var document = MorphiaDocuments.toDocument(datastore, player.getPlayerProgress());
+            var restored = MorphiaDocuments.fromDocument(datastore, PlayerProgress.class, document);
             assertEquals(Set.of(FIRST_LAYER, SECOND_LAYER), restored.getLockedMapLayerIds());
 
             document.remove("lockedMapLayerIds");
-            var oldProgress = mapper.fromDocument(PlayerProgress.class, document);
+            var oldProgress =
+                    MorphiaDocuments.fromDocument(datastore, PlayerProgress.class, document);
             assertTrue(oldProgress.getLockedMapLayerIds().isEmpty());
         }
     }
@@ -163,13 +169,13 @@ final class ExecSetMapLayerUnlockStateTest {
         return JsonUtils.decode(
                 """
                 {"type":"QUEST_EXEC_SET_MAP_LAYER_UNLOCK_STATE","param":["%s","%s"]}
-                """.formatted(layers, state),
+                """
+                        .formatted(layers, state),
                 QuestData.QuestExecParam.class);
     }
 
     private static _MapLayerInfo mapLayers(BasePacket packet) throws Exception {
-        return PlayerWorldSceneInfoListNotify.parseFrom(packet.getData())
-                .getInfoListList().stream()
+        return PlayerWorldSceneInfoListNotify.parseFrom(packet.getData()).getInfoListList().stream()
                 .filter(scene -> scene.getSceneId() == WORLD_SCENE)
                 .findFirst()
                 .orElseThrow()

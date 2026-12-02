@@ -23,7 +23,9 @@ public class ContentEnterVehicle extends BaseContent {
         int[] target = condition.getParam();
         if (condition.getType() == QUEST_CONTENT_ENTER_FEATURE_TAG_VEHICLE
                 || condition.getType() == QUEST_CONTENT_LEAVE_FEATURE_TAG_VEHICLE) {
-            return target != null && target.length > 0 && target[0] > 0
+            return target != null
+                    && target.length > 0
+                    && target[0] > 0
                     && Arrays.stream(params).anyMatch(tag -> tag == target[0]);
         }
         return target != null

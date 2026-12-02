@@ -45,8 +45,10 @@ public class HandlerAvatarExpeditionCallBackReq extends PacketHandler {
         if (refreshed || recalled) {
             player.save();
         }
-        var rsp = new PacketAvatarExpeditionCallBackRsp(
-                player.getExpeditionInfo(), recalled ? Retcode.RET_SUCC_VALUE : Retcode.RET_FAIL_VALUE);
+        var rsp =
+                new PacketAvatarExpeditionCallBackRsp(
+                        player.getExpeditionInfo(),
+                        recalled ? Retcode.RET_SUCC_VALUE : Retcode.RET_FAIL_VALUE);
         if (clientSeq > 0) {
             rsp.buildHeader(clientSeq);
         }

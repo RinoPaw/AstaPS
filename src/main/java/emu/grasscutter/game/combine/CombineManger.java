@@ -15,9 +15,7 @@ import emu.grasscutter.net.proto.RetcodeOuterClass.Retcode;
 import emu.grasscutter.server.game.*;
 import emu.grasscutter.server.packet.send.*;
 import emu.grasscutter.utils.Utils;
-
 import it.unimi.dsi.fastutil.ints.*;
-
 import java.util.*;
 import java.util.stream.Collectors;
 
@@ -36,10 +34,9 @@ public class CombineManger extends BaseGameSystem {
     public static void initialize() {
         try {
             DataLoader.loadList("ReliquaryDecompose.json", ReliquaryDecomposeEntry.class)
-                    .forEach(
-                            entry -> {
-                                reliquaryDecomposeData.put(entry.getConfigId(), entry.getItems());
-                            });
+                    .forEach(entry -> {
+                        reliquaryDecomposeData.put(entry.getConfigId(), entry.getItems());
+                    });
             Grasscutter.getLogger()
                     .debug("Loaded {} reliquary decompose entries.", reliquaryDecomposeData.size());
         } catch (Exception ex) {
@@ -118,14 +115,15 @@ public class CombineManger extends BaseGameSystem {
                                                 .payItems(material, count, ActionReason.Combine),
                                 () -> {});
         if (!granted.allAccepted()) {
-            var reason = granted.entries().isEmpty()
-                    ? Retcode.RET_SVR_ERROR
-                    : switch (granted.entries().getFirst().status()) {
-                        case AUTHORIZATION_FAILED -> Retcode.RET_ITEM_COUNT_NOT_ENOUGH;
-                        case CAPACITY_FULL -> Retcode.RET_PACK_EXCEED_MAX_WEIGHT;
-                        case STACK_LIMIT -> Retcode.RET_ITEM_EXCEED_LIMIT;
-                        default -> Retcode.RET_SVR_ERROR;
-                    };
+            var reason =
+                    granted.entries().isEmpty()
+                            ? Retcode.RET_SVR_ERROR
+                            : switch (granted.entries().getFirst().status()) {
+                                case AUTHORIZATION_FAILED -> Retcode.RET_ITEM_COUNT_NOT_ENOUGH;
+                                case CAPACITY_FULL -> Retcode.RET_PACK_EXCEED_MAX_WEIGHT;
+                                case STACK_LIMIT -> Retcode.RET_ITEM_EXCEED_LIMIT;
+                                default -> Retcode.RET_SVR_ERROR;
+                            };
             player.sendPacket(new PacketCombineRsp(reason.getNumber()));
             return null;
         }
@@ -140,8 +138,7 @@ public class CombineManger extends BaseGameSystem {
 
         CombineResult result = new CombineResult();
         result.setMaterial(scaleItems(material, count));
-        result.setResult(
-                List.of(new ItemParamData(combineData.getResultItemId(), resultCount)));
+        result.setResult(List.of(new ItemParamData(combineData.getResultItemId(), resultCount)));
         result.setExtra(List.of());
         result.setBack(List.of());
 
@@ -164,14 +161,20 @@ public class CombineManger extends BaseGameSystem {
 
     public void decomposeReliquaries(Player player, int configId, int count, List<Long> input) {
         var granted = exchangeReliquaries(player, configId, count, input);
-        player.sendPacket(granted == null
-                ? new PacketReliquaryDecomposeRsp(Retcode.RET_RELIQUARY_DECOMPOSE_PARAM_ERROR)
-                : new PacketReliquaryDecomposeRsp(granted));
+        player.sendPacket(
+                granted == null
+                        ? new PacketReliquaryDecomposeRsp(
+                                Retcode.RET_RELIQUARY_DECOMPOSE_PARAM_ERROR)
+                        : new PacketReliquaryDecomposeRsp(granted));
     }
 
-    private List<Long> exchangeReliquaries(Player player, int configId, int count, List<Long> input) {
+    private List<Long> exchangeReliquaries(
+            Player player, int configId, int count, List<Long> input) {
         List<Integer> possibleDrops = reliquaryDecomposeData.get(configId);
-        if (possibleDrops == null || possibleDrops.isEmpty() || count <= 0 || input == null
+        if (possibleDrops == null
+                || possibleDrops.isEmpty()
+                || count <= 0
+                || input == null
                 || count > MAX_RELIQUARY_EXCHANGE_INPUTS / RELIQUARIES_PER_EXCHANGE
                 || input.size() != count * RELIQUARIES_PER_EXCHANGE
                 || new HashSet<>(input).size() != input.size()) {
@@ -184,10 +187,13 @@ public class CombineManger extends BaseGameSystem {
             for (Long guid : input) {
                 if (guid == null || guid == 0L) return null;
                 var item = inventory.getItemByGuid(guid);
-                if (item == null || item.getCount() != 1 || item.getItemData() == null
+                if (item == null
+                        || item.getCount() != 1
+                        || item.getItemData() == null
                         || item.getItemType() != ItemType.ITEM_RELIQUARY
                         || item.getItemData().getRankLevel() != RELIQUARY_EXCHANGE_RANK
-                        || !item.isDestroyable() || ReliquarySystem.pending(player, item)) {
+                        || !item.isDestroyable()
+                        || ReliquarySystem.pending(player, item)) {
                     return null;
                 }
                 consumed.add(item);
@@ -195,7 +201,8 @@ public class CombineManger extends BaseGameSystem {
 
             // Inputs free their own slots, so an inventory at capacity can still exchange them.
             var tab = inventory.getInventoryTab(ItemType.ITEM_RELIQUARY);
-            if (tab == null || (long) tab.getSize() - consumed.size() + count > tab.getMaxCapacity()) {
+            if (tab == null
+                    || (long) tab.getSize() - consumed.size() + count > tab.getMaxCapacity()) {
                 return null;
             }
 
@@ -203,8 +210,10 @@ public class CombineManger extends BaseGameSystem {
             for (int i = 0; i < count; i++) {
                 int id = Utils.drawRandomListElement(possibleDrops);
                 var data = GameData.getItemDataMap().get(id);
-                if (data == null || data.getItemType() != ItemType.ITEM_RELIQUARY
-                        || data.getRankLevel() != RELIQUARY_EXCHANGE_RANK || data.isUseOnGain()) {
+                if (data == null
+                        || data.getItemType() != ItemType.ITEM_RELIQUARY
+                        || data.getRankLevel() != RELIQUARY_EXCHANGE_RANK
+                        || data.isUseOnGain()) {
                     return null;
                 }
                 output.add(new GameItem(data));

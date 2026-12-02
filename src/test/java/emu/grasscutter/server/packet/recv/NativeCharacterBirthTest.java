@@ -150,7 +150,8 @@ final class NativeCharacterBirthTest {
         var avatar = session.player.avatars.getAvatarById(10000005);
         var bootstrap = bootstraps().get(session.player.getUid());
 
-        // The router already rejects born requests in ACTIVE; this also checks the handler directly.
+        // The router already rejects born requests in ACTIVE; this also checks the handler
+        // directly.
         handle(session, 10000007, "Repeated");
 
         assertEquals(1, session.player.avatars.getAvatarCount());
@@ -158,7 +159,9 @@ final class NativeCharacterBirthTest {
         assertNull(session.player.avatars.getAvatarById(10000007));
         assertEquals(10000005, session.player.getMainCharacterId());
         assertEquals(10000005, session.player.getHeadImage());
-        assertEquals(List.of(10000005), session.player.teams.getCurrentSinglePlayerTeamInfo().getAvatars());
+        assertEquals(
+                List.of(10000005),
+                session.player.teams.getCurrentSinglePlayerTeamInfo().getAvatars());
         assertEquals(1, session.player.avatarAdds);
         assertEquals(1, session.player.saves);
         assertEquals(1, session.player.mails.size());
@@ -181,9 +184,14 @@ final class NativeCharacterBirthTest {
         assertEquals(0, session.player.logins);
     }
 
-    private static void handle(RecordingSession session, int avatarId, String nickname) throws Exception {
-        var payload = SetPlayerBornDataReq.newBuilder()
-                .setAvatarId(avatarId).setNickName(nickname).build().toByteArray();
+    private static void handle(RecordingSession session, int avatarId, String nickname)
+            throws Exception {
+        var payload =
+                SetPlayerBornDataReq.newBuilder()
+                        .setAvatarId(avatarId)
+                        .setNickName(nickname)
+                        .build()
+                        .toByteArray();
         new HandlerSetPlayerBornDataReq().handle(session, new byte[0], payload);
     }
 
@@ -271,17 +279,60 @@ final class NativeCharacterBirthTest {
         private List<Integer> savedTeam;
         private List<Mail> mails;
 
-        @Override public int getUid() { return uid; }
-        @Override public AvatarStorage getAvatars() { return avatars; }
-        @Override public TeamManager getTeamManager() { return teams; }
-        @Override public String getNickname() { return nickname; }
-        @Override public void setNickname(String nickname) { this.nickname = nickname; }
-        @Override public int getMainCharacterId() { return traveler; }
-        @Override public void setMainCharacterId(int traveler) { this.traveler = traveler; }
-        @Override public int getHeadImage() { return headImage; }
-        @Override public void setHeadImage(int headImage) { this.headImage = headImage; }
-        @Override public void onLogin() { logins++; }
-        @Override public void sendMail(Mail mail) { mails.add(mail); }
+        @Override
+        public int getUid() {
+            return uid;
+        }
+
+        @Override
+        public AvatarStorage getAvatars() {
+            return avatars;
+        }
+
+        @Override
+        public TeamManager getTeamManager() {
+            return teams;
+        }
+
+        @Override
+        public String getNickname() {
+            return nickname;
+        }
+
+        @Override
+        public void setNickname(String nickname) {
+            this.nickname = nickname;
+        }
+
+        @Override
+        public int getMainCharacterId() {
+            return traveler;
+        }
+
+        @Override
+        public void setMainCharacterId(int traveler) {
+            this.traveler = traveler;
+        }
+
+        @Override
+        public int getHeadImage() {
+            return headImage;
+        }
+
+        @Override
+        public void setHeadImage(int headImage) {
+            this.headImage = headImage;
+        }
+
+        @Override
+        public void onLogin() {
+            logins++;
+        }
+
+        @Override
+        public void sendMail(Mail mail) {
+            mails.add(mail);
+        }
 
         @Override
         public void addAvatar(Avatar avatar, boolean addToCurrentTeam) {
@@ -304,9 +355,23 @@ final class NativeCharacterBirthTest {
         private List<BasePacket> packets;
         private int closes;
 
-        private RecordingSession() { super(null); }
-        @Override public Player getPlayer() { return player; }
-        @Override public void send(BasePacket packet) { packets.add(packet); }
-        @Override public void close() { closes++; }
+        private RecordingSession() {
+            super(null);
+        }
+
+        @Override
+        public Player getPlayer() {
+            return player;
+        }
+
+        @Override
+        public void send(BasePacket packet) {
+            packets.add(packet);
+        }
+
+        @Override
+        public void close() {
+            closes++;
+        }
     }
 }

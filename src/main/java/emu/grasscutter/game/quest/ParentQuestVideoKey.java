@@ -51,7 +51,8 @@ public record ParentQuestVideoKey(String key1, String key2) {
             var key = new ParentQuestVideoKey(readKey(row, "key1"), readKey(row, "key2"));
             var previous = result.putIfAbsent(id, key);
             if (previous != null && !previous.equals(key)) {
-                throw new IllegalArgumentException("Conflicting video-key records for a parent quest");
+                throw new IllegalArgumentException(
+                        "Conflicting video-key records for a parent quest");
             }
         }
         return Map.copyOf(result);

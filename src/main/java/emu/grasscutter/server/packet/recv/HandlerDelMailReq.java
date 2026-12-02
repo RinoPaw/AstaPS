@@ -10,25 +10,21 @@ import emu.grasscutter.server.game.GameSession;
 public class HandlerDelMailReq extends PacketHandler {
 
     @Override
-    public void handle(
-            GameSession session,
-            byte[] header,
-            byte[] payload)
-            throws Exception {
+    public void handle(GameSession session, byte[] header, byte[] payload) throws Exception {
 
-        DelMailReq req =
-                DelMailReq.parseFrom(payload);
+        DelMailReq req = DelMailReq.parseFrom(payload);
 
-        var player =
-                session.getPlayer();
+        var player = session.getPlayer();
 
-        var mailHandler =
-                player.getMailHandler();
+        var mailHandler = player.getMailHandler();
 
         synchronized (player) {
-            var indexes = req.getMailIdListList().stream()
-                    .distinct().map(mailHandler::toInternalMailIndex)
-                    .filter(index -> index >= 0).toList();
+            var indexes =
+                    req.getMailIdListList().stream()
+                            .distinct()
+                            .map(mailHandler::toInternalMailIndex)
+                            .filter(index -> index >= 0)
+                            .toList();
             mailHandler.deleteMail(indexes);
         }
     }

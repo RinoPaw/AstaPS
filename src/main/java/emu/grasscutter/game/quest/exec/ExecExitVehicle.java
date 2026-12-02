@@ -34,10 +34,11 @@ public final class ExecExitVehicle extends QuestExecHandler {
                     continue;
                 }
                 synchronized (vehicle) {
-                    var member = vehicle.getVehicleMembers().stream()
-                            .filter(rider -> rider.getUid() == player.getUid())
-                            .findFirst()
-                            .orElse(null);
+                    var member =
+                            vehicle.getVehicleMembers().stream()
+                                    .filter(rider -> rider.getUid() == player.getUid())
+                                    .findFirst()
+                                    .orElse(null);
                     if (member != null) {
                         NatsaurusVehicleHelper.dismount(player, vehicle, member);
                         return true;

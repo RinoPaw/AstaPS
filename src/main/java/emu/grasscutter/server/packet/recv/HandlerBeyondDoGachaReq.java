@@ -17,11 +17,10 @@ public final class HandlerBeyondDoGachaReq extends PacketHandler {
         int sequence = header == null ? 0 : PacketHead.parseFrom(header).getClientSequenceId();
         boolean known =
                 BeyondGachaCatalog.banners().stream()
-                        .anyMatch(
-                                banner ->
-                                        banner.getScheduleId() == request.getScheduleId()
-                                                && banner.getBeyondGachaType()
-                                                        == request.getBeyondGachaType());
+                        .anyMatch(banner ->
+                                banner.getScheduleId() == request.getScheduleId()
+                                        && banner.getBeyondGachaType()
+                                                == request.getBeyondGachaType());
         int error =
                 !known
                         ? Retcode.RET_BEYOND_GACHA_SCHEDULE_INVALID_VALUE

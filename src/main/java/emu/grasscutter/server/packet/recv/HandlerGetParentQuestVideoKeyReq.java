@@ -16,10 +16,11 @@ public final class HandlerGetParentQuestVideoKeyReq extends PacketHandler {
     public void handle(GameSession session, byte[] header, byte[] payload) throws Exception {
         var req = GetParentQuestVideoKeyReq.parseFrom(payload);
         if (!GameData.getParentQuestVideoKeys().containsKey(req.getParentQuestId())) {
-            Grasscutter.getLogger().debug(
-                    "No video-key metadata for parent quest {} in {}.",
-                    Integer.toUnsignedString(req.getParentQuestId()),
-                    ParentQuestVideoKey.FILE_NAME);
+            Grasscutter.getLogger()
+                    .debug(
+                            "No video-key metadata for parent quest {} in {}.",
+                            Integer.toUnsignedString(req.getParentQuestId()),
+                            ParentQuestVideoKey.FILE_NAME);
         }
         // Travel Log can request an archived quest absent from the player's active quest manager.
         session.send(new PacketGetParentQuestVideoKeyRsp(req.getParentQuestId()));

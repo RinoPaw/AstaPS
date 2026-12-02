@@ -1,9 +1,7 @@
 package emu.grasscutter.game.props;
 
 import com.google.gson.annotations.SerializedName;
-
 import it.unimi.dsi.fastutil.ints.*;
-
 import java.util.*;
 import java.util.stream.Stream;
 
@@ -26,11 +24,10 @@ public enum SceneType {
 
     static {
         Stream.of(values())
-                .forEach(
-                        e -> {
-                            map.put(e.getValue(), e);
-                            stringMap.put(e.name(), e);
-                        });
+                .forEach(e -> {
+                    map.put(e.getValue(), e);
+                    stringMap.put(e.name(), e);
+                });
         stringMap.put("SCENE_HALL_WORLD", SCENE_ROOM);
     }
 

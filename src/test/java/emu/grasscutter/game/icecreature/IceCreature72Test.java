@@ -3,7 +3,6 @@ package emu.grasscutter.game.icecreature;
 import static org.junit.jupiter.api.Assertions.*;
 
 import com.google.gson.JsonParser;
-
 import emu.grasscutter.config.ConfigContainer.GameOptions.IceCreatureOptions;
 import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.binout.config.ConfigEntityGadget;
@@ -15,12 +14,10 @@ import emu.grasscutter.game.props.SceneType;
 import emu.grasscutter.game.world.Position;
 import emu.grasscutter.game.world.TestWorld;
 import emu.grasscutter.net.proto.IceCreatureSetTypeGadgetReqOuterClass.IceCreatureSetTypeGadgetReq;
-
-import org.junit.jupiter.api.Test;
-
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
+import org.junit.jupiter.api.Test;
 
 final class IceCreature72Test {
     @Test
@@ -30,12 +27,10 @@ final class IceCreature72Test {
         IceCreatureResources.supplementGadgets(gadgets, configs);
         var previousGadgets = new HashMap<Integer, GadgetData>();
         var previousConfigs = new HashMap<String, ConfigEntityGadget>();
-        gadgets.forEach(
-                (id, data) ->
-                        previousGadgets.put(id, GameData.getGadgetDataMap().put((int) id, data)));
-        configs.forEach(
-                (name, data) ->
-                        previousConfigs.put(name, GameData.getGadgetConfigData().put(name, data)));
+        gadgets.forEach((id, data) ->
+                previousGadgets.put(id, GameData.getGadgetDataMap().put((int) id, data)));
+        configs.forEach((name, data) ->
+                previousConfigs.put(name, GameData.getGadgetConfigData().put(name, data)));
         var previousCombat = GameData.getConfigGlobalCombat();
         try {
             var player = new TestWorld.TestPlayer();
@@ -52,16 +47,14 @@ final class IceCreature72Test {
                         entity.getFightProperty(FightProperty.FIGHT_PROP_CUR_HP));
             }
         } finally {
-            previousGadgets.forEach(
-                    (id, data) -> {
-                        if (data == null) GameData.getGadgetDataMap().remove((int) id);
-                        else GameData.getGadgetDataMap().put((int) id, data);
-                    });
-            previousConfigs.forEach(
-                    (name, data) -> {
-                        if (data == null) GameData.getGadgetConfigData().remove(name);
-                        else GameData.getGadgetConfigData().put(name, data);
-                    });
+            previousGadgets.forEach((id, data) -> {
+                if (data == null) GameData.getGadgetDataMap().remove((int) id);
+                else GameData.getGadgetDataMap().put((int) id, data);
+            });
+            previousConfigs.forEach((name, data) -> {
+                if (data == null) GameData.getGadgetConfigData().remove(name);
+                else GameData.getGadgetConfigData().put(name, data);
+            });
             GameData.setConfigGlobalCombat(previousCombat);
         }
     }
@@ -73,14 +66,14 @@ final class IceCreature72Test {
                 JsonParser.parseString(
                         """
                         [{"id":6,"order":12,"INIAMHDFIDE":25,"gadgetIdList":[73154002]},
-                         {"id":7,"order":13,"INIAMHDFIDE":25,"gadgetIdList":[73151004]}]
+                        {"id":7,"order":13,"INIAMHDFIDE":25,"gadgetIdList":[73151004]}]
                         """));
         config.parseAreas(
                 JsonParser.parseString(
                         """
                         [{"areaId":55,"JLLJNEOBNGP":6,"maxNum":3},
-                         {"areaId":60,"JLLJNEOBNGP":6,"maxNum":5},
-                         {"areaId":60,"JLLJNEOBNGP":7,"maxNum":3}]
+                        {"areaId":60,"JLLJNEOBNGP":6,"maxNum":5},
+                        {"areaId":60,"JLLJNEOBNGP":7,"maxNum":3}]
                         """));
         config.parseSkins(JsonParser.parseString("[{\"gadgetId\":73174007,\"JLLJNEOBNGP\":20}]"));
         config.parseMisc(JsonParser.parseString("[{\"sceneIdList\":[3,51327,20382]}]"));
@@ -103,7 +96,7 @@ final class IceCreature72Test {
                 JsonParser.parseString(
                         """
                         [{"id":2,"order":1,"EIJNPJAALDL":20,"gadgetIdList":[73094010,73190019]},
-                         {"id":99,"gadgetIdList":[70000000]}]
+                        {"id":99,"gadgetIdList":[70000000]}]
                         """));
         IceCreatureResources.supplementConfig(config);
         IceCreatureResources.supplementConfig(config);
@@ -160,7 +153,7 @@ final class IceCreature72Test {
                 JsonParser.parseString(
                         """
                         [{"id":2,"order":1,"EIJNPJAALDL":20,"gadgetIdList":[73094010]},
-                         {"id":20,"order":8,"EIJNPJAALDL":50,"gadgetIdList":[73174002]}]
+                        {"id":20,"order":8,"EIJNPJAALDL":50,"gadgetIdList":[73174002]}]
                         """));
         IceCreatureResources.supplementConfig(config);
         for (int area = 55; area <= 61; area++) {

@@ -172,11 +172,12 @@ final class DomainEntryInitializationTest {
         List<Future<?>> barriers = new ArrayList<>(workers);
         try {
             for (int worker = 0; worker < workers; worker++) {
-                barriers.add(pool.submit(() -> {
-                    arrived.countDown();
-                    assertTrue(release.await(5, TimeUnit.SECONDS));
-                    return null;
-                }));
+                barriers.add(
+                        pool.submit(() -> {
+                            arrived.countDown();
+                            assertTrue(release.await(5, TimeUnit.SECONDS));
+                            return null;
+                        }));
             }
             assertTrue(arrived.await(5, TimeUnit.SECONDS));
         } finally {

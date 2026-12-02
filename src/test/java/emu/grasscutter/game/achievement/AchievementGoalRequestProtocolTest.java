@@ -3,24 +3,20 @@ package emu.grasscutter.game.achievement;
 import static org.junit.jupiter.api.Assertions.*;
 
 import com.google.protobuf.CodedOutputStream;
-
 import emu.grasscutter.ServerResourceFixture;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.net.packet.*;
 import emu.grasscutter.net.proto.TakeAchievementGoalRewardReqOuterClass.TakeAchievementGoalRewardReq;
 import emu.grasscutter.server.game.*;
 import emu.grasscutter.server.packet.recv.HandlerTakeAchievementGoalRewardReq;
-
+import java.io.ByteArrayOutputStream;
+import java.util.*;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.ValueSource;
-
 import sun.misc.Unsafe;
-
-import java.io.ByteArrayOutputStream;
-import java.util.*;
 
 /**
  * Synthetic category requests exercise real dispatch and full framing before the reward boundary.

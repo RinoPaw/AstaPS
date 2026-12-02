@@ -9,7 +9,8 @@ public class PacketActivityTakeWatcherRewardRsp extends BasePacket {
     public PacketActivityTakeWatcherRewardRsp(int activityId, int watcherId, Retcode retcode) {
         super(PacketOpcodes.ActivityTakeWatcherRewardRsp);
 
-        var proto = ActivityTakeWatcherRewardRspOuterClass.ActivityTakeWatcherRewardRsp.newBuilder();
+        var proto =
+                ActivityTakeWatcherRewardRspOuterClass.ActivityTakeWatcherRewardRsp.newBuilder();
 
         proto.setActivityId(activityId).setWatcherId(watcherId).setRetcode(retcode.getNumber());
 

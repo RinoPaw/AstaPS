@@ -15,7 +15,8 @@ public class ItemUseUnlockCookRecipe extends ItemUseInt {
 
     @Override
     public boolean useItem(UseItemParams params) {
-        return params.count == 1 && GameData.getCookRecipeDataMap().containsKey(this.i)
+        return params.count == 1
+                && GameData.getCookRecipeDataMap().containsKey(this.i)
                 && !params.player.getCookingManager().isRecipeUnlocked(this.i);
     }
 

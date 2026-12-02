@@ -1,7 +1,6 @@
 package emu.grasscutter.game.quest.enums;
 
 import it.unimi.dsi.fastutil.ints.*;
-
 import java.util.*;
 import java.util.stream.Stream;
 
@@ -117,11 +116,10 @@ public enum QuestContent implements QuestTrigger {
 
     static {
         Stream.of(values())
-                .forEach(
-                        e -> {
-                            if (e.getValue() >= 0) contentMap.put(e.getValue(), e);
-                            contentStringMap.put(e.name(), e);
-                        });
+                .forEach(e -> {
+                    if (e.getValue() >= 0) contentMap.put(e.getValue(), e);
+                    contentStringMap.put(e.name(), e);
+                });
     }
 
     public static QuestContent getContentTriggerByValue(int value) {

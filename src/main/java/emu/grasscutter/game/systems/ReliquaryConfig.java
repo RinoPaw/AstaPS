@@ -2,11 +2,9 @@ package emu.grasscutter.game.systems;
 
 import com.google.gson.*;
 import com.google.gson.reflect.TypeToken;
-
 import emu.grasscutter.data.GameData;
 import emu.grasscutter.game.inventory.EquipType;
 import emu.grasscutter.utils.FileUtils;
-
 import java.io.IOException;
 import java.nio.file.*;
 import java.util.*;

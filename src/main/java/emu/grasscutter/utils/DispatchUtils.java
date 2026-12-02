@@ -37,7 +37,11 @@ public interface DispatchUtils {
                     .getSessionTokenValidator()
                     .authenticate(
                             AuthenticationRequest.builder()
-                                    .tokenRequest(LoginTokenRequestJson.builder().uid(accountId).token(token).build())
+                                            .tokenRequest(
+                                                    LoginTokenRequestJson.builder()
+                                                            .uid(accountId)
+                                                            .token(token)
+                                                            .build())
                                     .build());
             case HYBRID, DISPATCH_ONLY -> {
                 // Fetch the account from the database.
@@ -280,7 +284,8 @@ public interface DispatchUtils {
                             .build();
                 }
             }
-            case HYBRID, GAME_ONLY -> switch (action) {
+            case HYBRID, GAME_ONLY ->
+                    switch (action) {
                 case GRANT_AVATAR -> HandbookActions.grantAvatar((GrantAvatar) data);
                 case GIVE_ITEM -> HandbookActions.giveItem((GiveItem) data);
                 case TELEPORT_TO -> HandbookActions.teleportTo((TeleportTo) data);

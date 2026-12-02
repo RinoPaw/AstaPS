@@ -39,14 +39,26 @@ class CookingCompoundRecoveryTest {
     @BeforeEach
     void installRecipe() {
         var gson = new Gson();
-        previousRecipe = GameData.getCompoundDataMap().put(RECIPE, gson.fromJson("""
-                {"id":991350,"groupID":1,"isDefaultUnlocked":true,"queueSize":99,"costTime":60,
-                 "inputVec":[{"id":100017,"count":1},{}],
-                 "outputVec":[{"id":991351,"count":1},{}]}
-                """, CompoundData.class));
-        previousProduct = GameData.getItemDataMap().put(PRODUCT, gson.fromJson("""
-                {"id":991351,"itemType":"ITEM_MATERIAL","stackLimit":999}
-                """, ItemData.class));
+        previousRecipe =
+                GameData.getCompoundDataMap()
+                        .put(
+                                RECIPE,
+                                gson.fromJson(
+                                        """
+                                        {"id":991350,"groupID":1,"isDefaultUnlocked":true,"queueSize":99,"costTime":60,
+                                        "inputVec":[{"id":100017,"count":1},{}],
+                                        "outputVec":[{"id":991351,"count":1},{}]}
+                                        """,
+                                        CompoundData.class));
+        previousProduct =
+                GameData.getItemDataMap()
+                        .put(
+                                PRODUCT,
+                                gson.fromJson(
+                                        """
+                                        {"id":991351,"itemType":"ITEM_MATERIAL","stackLimit":999}
+                                        """,
+                                        ItemData.class));
         CookingCompoundManager.initialize();
     }
 
@@ -104,18 +116,26 @@ class CookingCompoundRecoveryTest {
         assertEquals(2, player.inventory.productsReceived);
     }
 
-    private static int start(TestPlayer player, CookingCompoundManager manager, int count) throws Exception {
-        manager.handlePlayerCompoundMaterialReq(PlayerCompoundMaterialReq.newBuilder()
-                .setCompoundId(RECIPE).setCount(count).build());
+    private static int start(TestPlayer player, CookingCompoundManager manager, int count)
+            throws Exception {
+        manager.handlePlayerCompoundMaterialReq(
+                PlayerCompoundMaterialReq.newBuilder()
+                        .setCompoundId(RECIPE)
+                        .setCount(count)
+                        .build());
         return PlayerCompoundMaterialRsp.parseFrom(player.packets.getLast().getData()).getRetcode();
     }
 
     private static TakeCompoundOutputRsp claim(TestPlayer player, CookingCompoundManager manager)
             throws Exception {
         player.packets.clear();
-        manager.handleTakeCompoundOutputReq(TakeCompoundOutputReq.newBuilder().setCompoundId(RECIPE).build());
-        var reply = player.packets.stream().filter(p -> p.getOpcode() == PacketOpcodes.TakeCompoundOutputRsp)
-                .findFirst().orElseThrow();
+        manager.handleTakeCompoundOutputReq(
+                TakeCompoundOutputReq.newBuilder().setCompoundId(RECIPE).build());
+        var reply =
+                player.packets.stream()
+                        .filter(p -> p.getOpcode() == PacketOpcodes.TakeCompoundOutputRsp)
+                        .findFirst()
+                        .orElseThrow();
         return TakeCompoundOutputRsp.parseFrom(reply.getData());
     }
 
@@ -124,9 +144,20 @@ class CookingCompoundRecoveryTest {
         final List<BasePacket> packets = new ArrayList<>();
         int saves;
 
-        @Override public Inventory getInventory() { return inventory; }
-        @Override public void sendPacket(BasePacket packet) { packets.add(packet); }
-        @Override public void save() { saves++; }
+        @Override
+        public Inventory getInventory() {
+            return inventory;
+        }
+
+        @Override
+        public void sendPacket(BasePacket packet) {
+            packets.add(packet);
+        }
+
+        @Override
+        public void save() {
+            saves++;
+        }
     }
 
     private static class TestInventory extends Inventory {
@@ -134,7 +165,9 @@ class CookingCompoundRecoveryTest {
         int productsReceived;
         boolean refuseOutput;
 
-        TestInventory(Player owner) { super(owner); }
+        TestInventory(Player owner) {
+            super(owner);
+        }
 
         @Override
         public boolean payItems(Iterable<ItemParamData> items, int quantity) {
@@ -144,11 +177,18 @@ class CookingCompoundRecoveryTest {
 
         @Override
         public InventoryAddResult addItems(Collection<GameItem> items, ActionReason reason) {
-            if (refuseOutput) return InventoryAddResult.rejected(items, InventoryAddResult.Status.STACK_LIMIT);
+            if (refuseOutput)
+                return InventoryAddResult.rejected(items, InventoryAddResult.Status.STACK_LIMIT);
             productsReceived += items.stream().mapToInt(GameItem::getCount).sum();
-            return new InventoryAddResult(items.stream().map(item -> new InventoryAddResult.Entry(
-                    item.getItemId(), item.getCount(), item.getCount(), InventoryAddResult.Status.ADDED))
-                    .toList());
+            return new InventoryAddResult(
+                    items.stream()
+                            .map(item ->
+                                    new InventoryAddResult.Entry(
+                                            item.getItemId(),
+                                            item.getCount(),
+                                            item.getCount(),
+                                            InventoryAddResult.Status.ADDED))
+                            .toList());
         }
     }
 }

@@ -3,13 +3,11 @@ package emu.grasscutter.game.ability;
 import static org.junit.jupiter.api.Assertions.*;
 
 import com.google.gson.Gson;
-
 import emu.grasscutter.data.excels.ItemData;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.props.ItemUseAction.*;
 import emu.grasscutter.game.props.ItemUseOp;
 import emu.grasscutter.game.props.ItemUseTarget;
-
 import org.junit.jupiter.api.Test;
 
 final class PhlogistonPickupTest {
@@ -19,10 +17,10 @@ final class PhlogistonPickupTest {
             var data =
                     new Gson()
                             .fromJson(
-                                    """
+"""
 {"id":2030,"itemType":"ITEM_MATERIAL","materialType":"%s",
- "useTarget":"ITEM_USE_TARGET_CUR_TEAM",
- "itemUse":[{"useOp":"ITEM_USE_ADD_PHLOGISTON","useParam":["20"]}]}
+"useTarget":"ITEM_USE_TARGET_CUR_TEAM",
+"itemUse":[{"useOp":"ITEM_USE_ADD_PHLOGISTON","useParam":["20"]}]}
 """
                                             .formatted(materialType),
                                     ItemData.class);

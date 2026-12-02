@@ -19,18 +19,26 @@ public class HandlerQuestTransmitReq extends PacketHandler {
         var quest = player.getQuestManager().getQuestById(req.getQuestId());
         boolean result = false;
         if (quest != null && player.getWorld() != null) {
-            var point = findPoint(GameData.getTeleportDataMap().get(quest.getSubQuestId()), req.getPointId());
+            var point =
+                    findPoint(
+                            GameData.getTeleportDataMap().get(quest.getSubQuestId()),
+                            req.getPointId());
             if (point != null) {
                 var position = POINTS.resolve(point.getScene_id(), point.getPos());
-                result = position != null
-                        && player.getWorld().transferPlayerToScene(player, point.getScene_id(), position);
+                result =
+                        position != null
+                                && player.getWorld()
+                                        .transferPlayerToScene(
+                                                player, point.getScene_id(), position);
             }
         }
         session.send(new PacketQuestTransmitRsp(result, req));
     }
 
     private static TeleportData.TransmitPoint findPoint(TeleportData data, int pointId) {
-        if (data == null || data.getTransmit_points() == null || data.getTransmit_points().isEmpty()) {
+        if (data == null
+                || data.getTransmit_points() == null
+                || data.getTransmit_points().isEmpty()) {
             return null;
         }
         if (pointId == 0) return data.getTransmit_points().getFirst();

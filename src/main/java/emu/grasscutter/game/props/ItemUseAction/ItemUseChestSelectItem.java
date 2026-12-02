@@ -6,8 +6,10 @@ public class ItemUseChestSelectItem extends ItemUseSelectItems {
     private final int[] optionItemCounts;
 
     public ItemUseChestSelectItem(String[] useParam) {
-        String[] options = useParam == null || useParam.length == 0 || useParam[0] == null
-                ? new String[0] : useParam[0].split(",", -1);
+        String[] options =
+                useParam == null || useParam.length == 0 || useParam[0] == null
+                        ? new String[0]
+                        : useParam[0].split(",", -1);
         this.optionItemIds = new int[options.length];
         this.optionItemCounts = new int[options.length];
         for (int i = 0; i < options.length; i++) {
@@ -29,8 +31,7 @@ public class ItemUseChestSelectItem extends ItemUseSelectItems {
 
     @Override
     protected int getItemCount(int index) {
-        if (index < 0 || index >= optionItemCounts.length)
-            return INVALID;
+        if (index < 0 || index >= optionItemCounts.length) return INVALID;
         return this.optionItemCounts[index];
     }
 }

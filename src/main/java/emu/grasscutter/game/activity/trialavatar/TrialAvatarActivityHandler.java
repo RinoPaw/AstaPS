@@ -51,7 +51,8 @@ public class TrialAvatarActivityHandler extends ActivityHandler {
 
         watcher.setActivityHandler(this);
         getWatchersMap()
-                .computeIfAbsent(WatcherTriggerType.TRIGGER_FINISH_CHALLENGE, k -> new ArrayList<>());
+                .computeIfAbsent(
+                        WatcherTriggerType.TRIGGER_FINISH_CHALLENGE, k -> new ArrayList<>());
         getWatchersMap().get(WatcherTriggerType.TRIGGER_FINISH_CHALLENGE).add(watcher);
     }
 
@@ -75,14 +76,15 @@ public class TrialAvatarActivityHandler extends ActivityHandler {
     }
 
     public boolean enterTrialDungeon(Player player, int trialAvatarIndexId, int enterPointId) {
-        // TODO, not sure if this will cause problem in MP, since we are entering trial activity dungeon
+        // TODO, not sure if this will cause problem in MP, since we are entering trial activity
+        // dungeon
         player.sendPacket(
                 new PacketScenePlayerLocationNotify(player.getScene())); // official does send this
 
-        if (!player
-                .getServer()
+        if (!player.getServer()
                 .getDungeonSystem()
-                .enterDungeon(player, enterPointId, getTrialActivityDungeonId(trialAvatarIndexId), true))
+                .enterDungeon(
+                        player, enterPointId, getTrialActivityDungeonId(trialAvatarIndexId), true))
             return false;
 
         setSelectedTrialAvatarIndex(trialAvatarIndexId);
@@ -115,9 +117,9 @@ public class TrialAvatarActivityHandler extends ActivityHandler {
 
     public boolean getReward(Player player, int trialAvatarIndexId) {
         val playerActivityData =
-                player
-                        .getActivityManager()
-                        .getPlayerActivityDataByActivityType(ActivityType.NEW_ACTIVITY_TRIAL_AVATAR);
+                player.getActivityManager()
+                        .getPlayerActivityDataByActivityType(
+                                ActivityType.NEW_ACTIVITY_TRIAL_AVATAR);
 
         if (playerActivityData.isEmpty()) {
             return false;
@@ -127,7 +129,9 @@ public class TrialAvatarActivityHandler extends ActivityHandler {
         synchronized (activity) {
             var trialData = getTrialAvatarPlayerData(activity);
             var rewardInfo = trialData.getRewardInfo(trialAvatarIndexId);
-            if (rewardInfo == null || !rewardInfo.isPassedDungeon() || rewardInfo.isReceivedReward()) {
+            if (rewardInfo == null
+                    || !rewardInfo.isPassedDungeon()
+                    || rewardInfo.isReceivedReward()) {
                 return false;
             }
             RewardData reward = GameData.getRewardDataMap().get(rewardInfo.getRewardId());
@@ -136,13 +140,17 @@ public class TrialAvatarActivityHandler extends ActivityHandler {
             List<GameItem> items = new ArrayList<>();
             try {
                 for (var item : reward.getRewardItemList()) {
-                    items.addAll(InventoryGrantBuilder.create(
-                            GameData.getItemDataMap().get(item.getId()), item.getCount(), 1));
+                    items.addAll(
+                            InventoryGrantBuilder.create(
+                                    GameData.getItemDataMap().get(item.getId()),
+                                    item.getCount(),
+                                    1));
                 }
             } catch (IllegalArgumentException invalidReward) {
                 return false;
             }
-            if (!player.getInventory().addItems(items, ActionReason.TrialAvatarActivityFirstPassReward)
+            if (!player.getInventory()
+                    .addItems(items, ActionReason.TrialAvatarActivityFirstPassReward)
                     .allAccepted()) {
                 return false;
             }
@@ -166,6 +174,8 @@ public class TrialAvatarActivityHandler extends ActivityHandler {
         Player player = Grasscutter.getGameServer().getPlayerByUid(playerActivityData.getUid());
         player.sendPacket(
                 new PacketActivityInfoNotify(
-                        toProto(playerActivityData, player.getActivityManager().getConditionExecutor())));
+                        toProto(
+                                playerActivityData,
+                                player.getActivityManager().getConditionExecutor())));
     }
 }

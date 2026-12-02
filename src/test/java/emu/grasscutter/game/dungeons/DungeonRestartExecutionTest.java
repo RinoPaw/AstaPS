@@ -3,7 +3,6 @@ package emu.grasscutter.game.dungeons;
 import static org.junit.jupiter.api.Assertions.*;
 
 import com.google.gson.Gson;
-
 import emu.grasscutter.ServerResourceFixture;
 import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.excels.dungeon.DungeonData;
@@ -18,14 +17,11 @@ import emu.grasscutter.net.packet.PacketHandler;
 import emu.grasscutter.net.proto.DungeonRestartRspOuterClass.DungeonRestartRsp;
 import emu.grasscutter.scripts.ScriptLoader;
 import emu.grasscutter.server.game.*;
-
-import org.junit.jupiter.api.*;
-import org.junit.jupiter.api.extension.ExtendWith;
-
-import sun.misc.Unsafe;
-
 import java.lang.reflect.Field;
 import java.util.*;
+import org.junit.jupiter.api.*;
+import org.junit.jupiter.api.extension.ExtendWith;
+import sun.misc.Unsafe;
 
 @ExtendWith(ServerResourceFixture.class)
 final class DungeonRestartExecutionTest {

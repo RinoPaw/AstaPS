@@ -30,9 +30,12 @@ public class HandlerSelectWorktopOptionReq extends PacketHandler {
                 return;
             }
 
-            if (gadget.getContent() instanceof emu.grasscutter.game.entity.gadget.GadgetLiyueJadeMaterials jade) {
-                retcode = jade.openCage(player, req.getOptionId())
-                        ? Retcode.RET_SUCC : Retcode.RET_WORKTOP_OPTION_NOT_EXIST;
+            if (gadget.getContent()
+                    instanceof emu.grasscutter.game.entity.gadget.GadgetLiyueJadeMaterials jade) {
+                retcode =
+                        jade.openCage(player, req.getOptionId())
+                                ? Retcode.RET_SUCC
+                                : Retcode.RET_WORKTOP_OPTION_NOT_EXIST;
                 return;
             }
             if (!(gadget.getContent() instanceof GadgetWorktop worktop)
@@ -50,41 +53,49 @@ public class HandlerSelectWorktopOptionReq extends PacketHandler {
 
             // Ley-line encounters dispatch their original EVENT_SELECT_OPTION once.
             // Do not also deliver the legacy EVENT_SELECT_OPTION trigger.
-            boolean notifyLua = !(scene.getBlossomManager() != null
-                    && scene.getBlossomManager().isAuthoredWorktop(
-                            gadget.getGroupId(), gadget.getGadgetId())
-                    && req.getOptionId() == 187);
+            boolean notifyLua =
+                    !(scene.getBlossomManager() != null
+                            && scene.getBlossomManager()
+                                    .isAuthoredWorktop(gadget.getGroupId(), gadget.getGadgetId())
+                            && req.getOptionId() == 187);
             scene.selectWorktopOptionWith(req);
             if (notifyLua) {
-                scene.getScriptManager().callEvent(
-                        new ScriptArgs(entity.getGroupId(), EventType.EVENT_SELECT_OPTION,
-                                entity.getConfigId(), req.getOptionId()));
+                scene.getScriptManager()
+                        .callEvent(
+                                new ScriptArgs(
+                                        entity.getGroupId(),
+                                        EventType.EVENT_SELECT_OPTION,
+                                        entity.getConfigId(),
+                                        req.getOptionId()));
             }
-            session
-                    .getPlayer()
+            session.getPlayer()
                     .getQuestManager()
                     .queueEvent(
-                            QuestContent.QUEST_CONTENT_WORKTOP_SELECT, entity.getConfigId(), req.getOptionId());
+                            QuestContent.QUEST_CONTENT_WORKTOP_SELECT,
+                            entity.getConfigId(),
+                            req.getOptionId());
 
             MissingDomainFallbackManager.handleSelectWorktopOption(
                     session.getPlayer().getScene(), entity, req.getOptionId());
 
-            // Secret-realm entrance: the option enters the domain. This is the private-server F fallback;
+            // Secret-realm entrance: the option enters the domain. This is the private-server F
+            // fallback;
             // officially it goes through the activity page EnterReq.
             if (entity instanceof EntityGadget leyGadget
                     && emu.grasscutter.game.activity.leylinechallenge.LeyLineChallengeGroupLoader
                             .isEntranceGadget(leyGadget)
                     && req.getOptionId()
-                            == emu.grasscutter.game.activity.leylinechallenge.LeyLineChallengeGroupLoader
-                                    .ENTER_OPTION_ID) {
+                            == emu.grasscutter.game.activity.leylinechallenge
+                                    .LeyLineChallengeGroupLoader.ENTER_OPTION_ID) {
                 emu.grasscutter.game.activity.leylinechallenge.LeyLineChallengeEnterFlow.enter(
                         session.getPlayer(), 1, true);
             }
             retcode = Retcode.RET_SUCC;
         } finally {
             // Always send packet
-            session.send(new PacketSelectWorktopOptionRsp(
-                    req.getGadgetEntityId(), req.getOptionId(), retcode));
+            session.send(
+                    new PacketSelectWorktopOptionRsp(
+                            req.getGadgetEntityId(), req.getOptionId(), retcode));
         }
     }
 }

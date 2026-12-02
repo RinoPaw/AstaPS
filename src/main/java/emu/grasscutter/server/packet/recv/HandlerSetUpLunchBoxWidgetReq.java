@@ -18,11 +18,16 @@ public class HandlerSetUpLunchBoxWidgetReq extends PacketHandler {
         var player = session.getPlayer();
         synchronized (player) {
             var proposed = req.getLunchBoxData().getSlotMaterialMapMap();
-            if (!req.hasLunchBoxData() || proposed.entrySet().stream()
-                    .anyMatch(entry -> entry.getKey() < 0 || !isFoodOrEmpty(entry.getValue()))) {
-                var current = LunchBoxData.newBuilder()
-                        .putAllSlotMaterialMap(player.getLunchBoxSlots()).build();
-                session.send(new PacketSetUpLunchBoxWidgetRsp(current, Retcode.RET_ITEM_NOT_USABLE));
+            if (!req.hasLunchBoxData()
+                    || proposed.entrySet().stream()
+                            .anyMatch(entry ->
+                                    entry.getKey() < 0 || !isFoodOrEmpty(entry.getValue()))) {
+                var current =
+                        LunchBoxData.newBuilder()
+                                .putAllSlotMaterialMap(player.getLunchBoxSlots())
+                                .build();
+                session.send(
+                        new PacketSetUpLunchBoxWidgetRsp(current, Retcode.RET_ITEM_NOT_USABLE));
                 return;
             }
 

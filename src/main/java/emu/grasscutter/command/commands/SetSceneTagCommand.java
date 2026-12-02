@@ -103,8 +103,7 @@ public final class SetSceneTagCommand implements CommandHandler {
         @Override
         public Integer call() {
             var allData = sceneTagData.values();
-            allData.forEach(
-                    sceneTag -> {
+            allData.forEach(sceneTag -> {
                         targetPlayer
                                 .getSceneTags()
                                 .computeIfAbsent(sceneTag.getSceneId(), k -> new HashSet<>());
@@ -114,8 +113,7 @@ public final class SetSceneTagCommand implements CommandHandler {
             allData.stream()
                     .filter(SceneTagData::isDefaultValid)
                     .filter(sceneTag -> sceneTag.getSceneId() == 3)
-                    .forEach(
-                            sceneTag ->
+                    .forEach(sceneTag ->
                                     targetPlayer
                                             .getSceneTags()
                                             .get(sceneTag.getSceneId())
@@ -140,12 +138,14 @@ public final class SetSceneTagCommand implements CommandHandler {
             targetPlayer.getSceneTags().clear();
             sceneTagData.values().stream()
                     .filter(SceneTagData::isDefaultValid)
-                    .forEach(
-                            sceneTag -> {
+                    .forEach(sceneTag -> {
                                 targetPlayer
                                         .getSceneTags()
                                         .computeIfAbsent(sceneTag.getSceneId(), k -> new HashSet<>());
-                                targetPlayer.getSceneTags().get(sceneTag.getSceneId()).add(sceneTag.getId());
+                        targetPlayer
+                                .getSceneTags()
+                                .get(sceneTag.getSceneId())
+                                .add(sceneTag.getId());
                             });
             setSceneTags(targetPlayer);
             CommandOutput.sendMessage(targetPlayer, "Scene tags reset to defaults.");
@@ -185,13 +185,14 @@ public final class SetSceneTagCommand implements CommandHandler {
                             .append(active.size())
                             .append(" active):\n");
 
-            var activeList = sceneTags.stream().filter(tag -> active.contains(tag.getId())).toList();
-            var inactiveList = sceneTags.stream().filter(tag -> !active.contains(tag.getId())).toList();
+            var activeList =
+                    sceneTags.stream().filter(tag -> active.contains(tag.getId())).toList();
+            var inactiveList =
+                    sceneTags.stream().filter(tag -> !active.contains(tag.getId())).toList();
 
             if (!activeList.isEmpty()) {
                 message.append("  [ACTIVE]\n");
-                activeList.forEach(
-                        tag ->
+                activeList.forEach(tag ->
                                 message.append("    ")
                                         .append(tag.getId())
                                         .append("  ")
@@ -200,8 +201,7 @@ public final class SetSceneTagCommand implements CommandHandler {
             }
             if (!inactiveList.isEmpty()) {
                 message.append("  [INACTIVE - use /tag add <id> to enable]\n");
-                inactiveList.forEach(
-                        tag ->
+                inactiveList.forEach(tag ->
                                 message.append("    ")
                                         .append(tag.getId())
                                         .append("  ")

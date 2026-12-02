@@ -17,7 +17,12 @@ final class SceneTimeAxis {
     private int nextMarker;
     private long elapsedTicks;
 
-    SceneTimeAxis(SceneScriptManager handle, int groupId, String identifier, int[] offsets, boolean loop) {
+    SceneTimeAxis(
+            SceneScriptManager handle,
+            int groupId,
+            String identifier,
+            int[] offsets,
+            boolean loop) {
         this.handle = handle;
         this.groupId = groupId;
         this.identifier = identifier;
@@ -41,7 +46,8 @@ final class SceneTimeAxis {
     boolean tick() {
         elapsedTicks++;
         while (nextMarker < markerTicks.length && markerTicks[nextMarker] <= elapsedTicks) {
-            handle.callEvent(new ScriptArgs(groupId, EventType.EVENT_TIME_AXIS_PASS, ++nextMarker)
+            handle.callEvent(
+                    new ScriptArgs(groupId, EventType.EVENT_TIME_AXIS_PASS, ++nextMarker)
                     .setEventSource(identifier));
         }
         if (nextMarker < markerTicks.length) return false;

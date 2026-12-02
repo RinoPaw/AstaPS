@@ -31,15 +31,14 @@ public final class ItemGiveRecord {
         } else {
             givingData
                     .getGivingGroupIds()
-                    .forEach(
-                            groupId -> {
-                                var groupData = GameData.getGivingGroupDataMap().get((int) groupId);
-                                if (groupData == null) return;
+                    .forEach(groupId -> {
+                        var groupData = GameData.getGivingGroupDataMap().get((int) groupId);
+                        if (groupData == null) return;
 
-                                // Add all items in the group.
-                                groupData.getItemIds().forEach(itemId -> givenItems.put(itemId, 0));
-                                builder.groupId(groupId);
-                            });
+                        // Add all items in the group.
+                        groupData.getItemIds().forEach(itemId -> givenItems.put(itemId, 0));
+                        builder.groupId(groupId);
+                    });
         }
 
         return builder.givenItems(givenItems).build();

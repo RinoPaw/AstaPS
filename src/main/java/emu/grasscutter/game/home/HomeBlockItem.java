@@ -31,7 +31,9 @@ public class HomeBlockItem {
                 .deployFurnitureList(
                         homeBlock.getFurnitures() == null
                                 ? List.of()
-                                : homeBlock.getFurnitures().stream().map(HomeFurnitureItem::parseFrom).toList())
+                                : homeBlock.getFurnitures().stream()
+                                        .map(HomeFurnitureItem::parseFrom)
+                                        .toList())
                 .persistentFurnitureList(
                         homeBlock.getPersistentFurnitures() == null
                                 ? List.of()

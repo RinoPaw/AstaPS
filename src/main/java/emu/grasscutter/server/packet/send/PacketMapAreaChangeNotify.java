@@ -11,7 +11,10 @@ public class PacketMapAreaChangeNotify extends BasePacket {
         this.setData(
                 MapAreaChangeNotify.newBuilder()
                         .addMapAreaInfoList(
-                                MapAreaInfo.newBuilder().setMapAreaId(mapAreaId).setIsOpen(open).build())
+                                MapAreaInfo.newBuilder()
+                                        .setMapAreaId(mapAreaId)
+                                        .setIsOpen(open)
+                                        .build())
                         .build());
     }
 }

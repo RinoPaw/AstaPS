@@ -1,7 +1,6 @@
 package emu.grasscutter.game.systems;
 
 import dev.morphia.annotations.Entity;
-
 import emu.grasscutter.Grasscutter;
 import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.excels.ItemData;
@@ -18,7 +17,6 @@ import emu.grasscutter.net.proto.RetcodeOuterClass.Retcode;
 import emu.grasscutter.server.packet.send.*;
 import emu.grasscutter.utils.FileUtils;
 import emu.grasscutter.utils.objects.WeightedList;
-
 import java.nio.file.Files;
 import java.util.*;
 import java.util.concurrent.ConcurrentHashMap;
@@ -171,10 +169,9 @@ public final class ArtifactTransmuterSystem {
                         count >= 0 && count <= c.value(OFFERING, 4) - st.extractedThisCycle);
                 var payment =
                         costs.entrySet().stream()
-                                .map(
-                                        e ->
-                                                new emu.grasscutter.data.common.ItemParamData(
-                                                        e.getKey(), e.getValue()))
+                                .map(e ->
+                                        new emu.grasscutter.data.common.ItemParamData(
+                                                e.getKey(), e.getValue()))
                                 .toList();
                 java.util.function.BooleanSupplier consume =
                         () -> {
@@ -485,9 +482,10 @@ public final class ArtifactTransmuterSystem {
     }
 
     /**
-     * Classic open-world 5-star families encode the initial affix count in the ones digit (71520..71524).
-     * Some server resource dumps wrongly flatten excel {@code appendPropNum} to 4 for every row -
-     * client still uses the real digit, so trust id%10 for classic 501+main depot pieces.
+     * Classic open-world 5-star families encode the initial affix count in the ones digit
+     * (71520..71524). Some server resource dumps wrongly flatten excel {@code appendPropNum} to 4
+     * for every row - client still uses the real digit, so trust id%10 for classic 501+main depot
+     * pieces.
      */
     static int effectiveAppendPropNum(ItemData data) {
         if (data == null) {
@@ -530,7 +528,11 @@ public final class ArtifactTransmuterSystem {
     }
 
     private static boolean isClassicMainDepot(int depotId) {
-        return depotId == 1000 || depotId == 2000 || depotId == 3000 || depotId == 4000 || depotId == 5000;
+        return depotId == 1000
+                || depotId == 2000
+                || depotId == 3000
+                || depotId == 4000
+                || depotId == 5000;
     }
 
     /** Classic 5-star main-prop depots by EquipType value. */

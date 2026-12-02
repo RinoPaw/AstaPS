@@ -6,7 +6,6 @@ import static emu.grasscutter.scripts.constants.EventType.EVENT_UNLOCK_TRANS_POI
 import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.binout.ScenePointEntry;
 import emu.grasscutter.data.excels.OpenStateData;
-import emu.grasscutter.data.excels.OpenStateData.OpenStateCondType;
 import emu.grasscutter.game.props.ActionReason;
 import emu.grasscutter.game.quest.enums.*;
 import emu.grasscutter.net.proto.RetcodeOuterClass.Retcode;
@@ -43,21 +42,22 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
             java.util.Map.of(2010001, 35802, 35001, 31101);
 
     /**
-     * OPEN_STATE_LIMIT_REGION_GLOBAL waits on unreleased test quest 99902, so the server owns it, as
-     * LunaGC does; without it the 7.0 world region never opens past the starter boundary.
+     * OPEN_STATE_LIMIT_REGION_GLOBAL waits on unreleased test quest 99902, so the server owns it,
+     * as LunaGC does; without it the 7.0 world region never opens past the starter boundary.
      */
     static final int OPEN_STATE_LIMIT_REGION_GLOBAL = 48;
 
     public static final Set<Integer> IGNORED_OPEN_STATES =
             Set.of(
-                    1404 // OPEN_STATE_MENGDE_INFUSEDCRYSTAL, causes quest 'Mine Craft' to be given to the
+                    1404 // OPEN_STATE_MENGDE_INFUSEDCRYSTAL, causes quest 'Mine Craft' to be given
+                    // to the
                     // player at the start of the game.
                     // This should be removed when city reputation is implemented.
                     );
 
     /**
-     * Login fallback states, only for genuine resource defaults plus the Paimon menu needed
-     * for chat. Quest-, level- and region-gated features use the runtime condition checker.
+     * Login fallback states, only for genuine resource defaults plus the Paimon menu needed for
+     * chat. Quest-, level- and region-gated features use the runtime condition checker.
      */
     public static final Set<Integer> DEFAULT_OPEN_STATES =
             GameData.getOpenStateList().stream()
@@ -68,26 +68,27 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
                     .collect(Collectors.toSet());
 
     static boolean isDefaultOpenState(OpenStateData state) {
-        return (state.isDefaultState() && !state.isAllowClientOpen())
-                || state.getId() == 1;
+        return (state.isDefaultState() && !state.isAllowClientOpen()) || state.getId() == 1;
     }
 
     /**
-     * Automatic progression needs real server-owned conditions or a genuine default.
-     * An absent/unknown condition must not unlock a non-default feature at login.
+     * Automatic progression needs real server-owned conditions or a genuine default. An
+     * absent/unknown condition must not unlock a non-default feature at login.
      */
     static boolean isAutomaticOpenStateCandidate(OpenStateData state) {
         return !state.isAllowClientOpen()
                 && (state.isDefaultState()
                         || (state.getCond() != null
-                                && state.getCond().stream().anyMatch(c -> c.getCondType() != null)));
+                                && state.getCond().stream()
+                                        .anyMatch(c -> c.getCondType() != null)));
     }
 
     public PlayerProgressManager(Player player) {
         super(player);
     }
 
-    record TransPointUnlockTransition(boolean changed, boolean newlyUnlocked, boolean wasForceLocked) {}
+    record TransPointUnlockTransition(
+            boolean changed, boolean newlyUnlocked, boolean wasForceLocked) {}
 
     /** Only a confirmed payout (including an intentional zero payout) clears pending state. */
     static boolean settlePendingTransPointReward(
@@ -113,7 +114,8 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
      * Handler for player login.
      **********/
     public void onPlayerLogin() {
-        // Try unlocking open states on player login. This handles accounts where unlock conditions were
+        // Try unlocking open states on player login. This handles accounts where unlock conditions
+        // were
         // already met before certain open state unlocks were implemented.
         this.tryUnlockOpenStates(false);
         if (this.getOpenState(OPEN_STATE_LIMIT_REGION_GLOBAL) == 0) {
@@ -155,7 +157,8 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
         // Send notify after optional mass unlock so the login snapshot is complete.
         player.getSession().send(new PacketOpenStateUpdateNotify(this.player));
 
-        // Offerings such as the Sacred Sakura: send PlayerOfferingDataNotify on login, otherwise the
+        // Offerings such as the Sacred Sakura: send PlayerOfferingDataNotify on login, otherwise
+        // the
         // client never shows the F prompt.
         try {
             emu.grasscutter.game.entity.gadget.OfferingHelper.onPlayerLogin(this.player);
@@ -197,7 +200,8 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
     }
 
     private void setOpenState(int openState, int value, boolean sendNotify) {
-        int previousValue = this.player.getOpenStates().getOrDefault(openState, -1 /* non-existent */);
+        int previousValue =
+                this.player.getOpenStates().getOrDefault(openState, -1 /* non-existent */);
 
         if (value != previousValue) {
             this.player.getOpenStates().put(openState, value);
@@ -256,9 +260,11 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
                 case OPEN_STATE_COND_PARENT_QUEST -> {
                     // check main quest id for quest finished met requirements
                     // TODO not sure if its having or finished quest
-                    var mainQuest = this.player.getQuestManager().getMainQuestById(condition.getParam());
+                    var mainQuest =
+                            this.player.getQuestManager().getMainQuestById(condition.getParam());
                     if (mainQuest == null
-                            || mainQuest.getState() != ParentQuestState.PARENT_QUEST_STATE_FINISHED) {
+                            || mainQuest.getState()
+                                    != ParentQuestState.PARENT_QUEST_STATE_FINISHED) {
                         return false;
                     }
                 }
@@ -359,11 +365,8 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
     }
 
     /**
-     * [v32] 把头像表里“需要任务/道具/角色才能解锁”的条目，在客户端侧全部伪造为已满足，
-     * 让头像选择界面不再画锁：
-     *  - BY_PARENT_QUEST -> forgeQuest(questId, 0, 3=FINISHED)
-     *  - BY_ITEM        -> 直接发放对应道具
-     *  - BY_AVATAR      -> 跳过
+     * [v32] 把头像表里“需要任务/道具/角色才能解锁”的条目，在客户端侧全部伪造为已满足， 让头像选择界面不再画锁： - BY_PARENT_QUEST ->
+     * forgeQuest(questId, 0, 3=FINISHED) - BY_ITEM -> 直接发放对应道具 - BY_AVATAR -> 跳过
      */
     public void forgeProfilePictureUnlocks() {
         try {
@@ -406,36 +409,48 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
             if (!quests.isEmpty()) {
                 int[] ids = new int[quests.size()];
                 for (int i = 0; i < ids.length; i++) ids[i] = quests.get(i);
-                this.player.sendPacket(new emu.grasscutter.server.packet.send.PacketFinishedParentQuestUpdateNotify(ids));
+                this.player.sendPacket(
+                        new emu.grasscutter.server.packet.send
+                                .PacketFinishedParentQuestUpdateNotify(ids));
             }
             try {
-                this.player.sendPacket(new emu.grasscutter.server.packet.send.PacketProfilePictureUnlockNotify(this.player));
+                this.player.sendPacket(
+                        new emu.grasscutter.server.packet.send.PacketProfilePictureUnlockNotify(
+                                this.player));
             } catch (Throwable t) {
-                emu.grasscutter.Grasscutter.getLogger().warn("MIAO unlockNotify fail: {}", t.toString());
+                emu.grasscutter.Grasscutter.getLogger()
+                        .warn("MIAO unlockNotify fail: {}", t.toString());
             }
             emu.grasscutter.Grasscutter.getLogger()
-                    .debug("MIAO forgeProfilePicture parentQuests={} items={} avatars={}", quests.size(), items, avatars);
+                    .debug(
+                            "MIAO forgeProfilePicture parentQuests={} items={} avatars={}",
+                            quests.size(),
+                            items,
+                            avatars);
         } catch (Throwable t) {
-            emu.grasscutter.Grasscutter.getLogger().warn("MIAO forgeProfilePicture fail: {}", t.toString());
+            emu.grasscutter.Grasscutter.getLogger()
+                    .warn("MIAO forgeProfilePicture fail: {}", t.toString());
         }
     }
 
     /** Refresh post-activation interactions without modifying quest or area progression. */
     public void refreshStatueGoddessInteractions(int sceneId, int pointId) {
         var entry = GameData.getScenePointEntryById(sceneId, pointId);
-        if (entry == null || entry.getPointData() == null
-                || !emu.grasscutter.game.managers.StatueTalkQuests.isStatuePoint(entry.getPointData())
+        if (entry == null
+                || entry.getPointData() == null
+                || !emu.grasscutter.game.managers.StatueTalkQuests.isStatuePoint(
+                        entry.getPointData())
                 || !this.player.getUnlockedScenePoints(sceneId).contains(pointId)
                 || this.player.isScenePointForceLocked(sceneId, pointId)) return;
         this.refreshStatueGoddessNpc(sceneId, pointId);
     }
 
     /**
-     * Load goddess NPC suite once per visit (F tip). Always unload on exit - leaving suites
-     * loaded is what made Fontaine ambient/SFX intermittent after visiting a statue.
+     * Load goddess NPC suite once per visit (F tip). Always unload on exit - leaving suites loaded
+     * is what made Fontaine ambient/SFX intermittent after visiting a statue.
      *
-     * <p>Nod-Krai City 7 (1515-1517) has no SceneNpcBorn for 790x - spawn an invisible goddess
-     * NPC entity at the statue as fallback.
+     * <p>Nod-Krai City 7 (1515-1517) has no SceneNpcBorn for 790x - spawn an invisible goddess NPC
+     * entity at the statue as fallback.
      */
     public void refreshStatueGoddessNpc(int sceneId, int pointId) {
         var spe = GameData.getScenePointEntryById(sceneId, pointId);
@@ -484,7 +499,8 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
                                 suite);
                 // Natlan Pyro is quest-gated in the CLIENT talk tree ("cannot resonate with Pyro").
                 // Spawn a Talk-style Worktop resonate that skips the gate without force-finishing
-                // the Archon quest - players keep the related quest receivable, no GM command needed.
+                // the Archon quest - players keep the related quest receivable, no GM command
+                // needed.
                 this.maybeSpawnQuestBypassResonateProxy(sceneId, pointId, pd, statuePos);
                 return;
             }
@@ -495,8 +511,8 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
 
     /**
      * For nations whose statue Talk blocks element resonate behind a quest (Natlan Pyro), spawn a
-     * small Worktop ring with option {@code 1159} "resonate with the statue" so normal players can switch without
-     * {@code /se} and without {@code forcefinish}.
+     * small Worktop ring with option {@code 1159} "resonate with the statue" so normal players can
+     * switch without {@code /se} and without {@code forcefinish}.
      */
     private void maybeSpawnQuestBypassResonateProxy(
             int sceneId,
@@ -555,8 +571,7 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
             if (gadget.getContent()
                     instanceof emu.grasscutter.game.entity.gadget.GadgetWorktop worktop) {
                 worktop.addWorktopOptions(new int[] {1159}); // resonate with the statue
-                worktop.setOnSelectWorktopOptionEvent(
-                        (ctx, option) -> {
+                worktop.setOnSelectWorktopOptionEvent((ctx, option) -> {
                             try {
                                 this.handleStatueResonate(areaId);
                             } catch (Throwable t) {
@@ -585,7 +600,9 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
                         areaId);
     }
 
-    /** Synthetic group id for spawned goddess NPCs (avoids colliding with real 133xxxxxx groups). */
+    /**
+     * Synthetic group id for spawned goddess NPCs (avoids colliding with real 133xxxxxx groups).
+     */
     private static int syntheticGoddessGroupId(int pointId) {
         return 910_000_000 + pointId;
     }
@@ -657,8 +674,7 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
                 // 1159 = resonate with the statue (Talk) - Traveler element resonate
                 // Do NOT use 1/2 (open door / unlock wind field gear icons).
                 worktop.addWorktopOptions(new int[] {10010001, 1159});
-                worktop.setOnSelectWorktopOptionEvent(
-                        (ctx, option) -> {
+                worktop.setOnSelectWorktopOptionEvent((ctx, option) -> {
                             try {
                                 this.handleStatueProxyOption(areaId, sceneId, option);
                             } catch (Throwable t) {
@@ -691,8 +707,9 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
     }
 
     /**
-     * Statue Worktop proxy (Nod-Krai / Snezhnaya). Uses client OptionExcel ids so the F-menu
-     * shows Talk-style labels instead of the gear "open door / unlock wind field" ones:
+     * Statue Worktop proxy (Nod-Krai / Snezhnaya). Uses client OptionExcel ids so the F-menu shows
+     * Talk-style labels instead of the gear "open door / unlock wind field" ones:
+     *
      * <ul>
      *   <li>{@code 10010001} touch - heal + offer (plus auto-resonate if the Traveler is on-field)
      *   <li>{@code 1159} resonate with the statue - Traveler element resonate only
@@ -711,7 +728,9 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
         int beforeHpSum = 0;
         for (var avatar : this.player.getTeamManager().getActiveTeam()) {
             beforeHpSum +=
-                    (int) avatar.getFightProperty(emu.grasscutter.game.props.FightProperty.FIGHT_PROP_CUR_HP);
+                    (int)
+                            avatar.getFightProperty(
+                                    emu.grasscutter.game.props.FightProperty.FIGHT_PROP_CUR_HP);
         }
         sots.refillSpringVolume();
         for (var avatar : this.player.getTeamManager().getActiveTeam()) {
@@ -720,7 +739,9 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
         int afterHpSum = 0;
         for (var avatar : this.player.getTeamManager().getActiveTeam()) {
             afterHpSum +=
-                    (int) avatar.getFightProperty(emu.grasscutter.game.props.FightProperty.FIGHT_PROP_CUR_HP);
+                    (int)
+                            avatar.getFightProperty(
+                                    emu.grasscutter.game.props.FightProperty.FIGHT_PROP_CUR_HP);
         }
 
         if (areaId <= 0) {
@@ -731,7 +752,9 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
         var city = sots.getCityByAreaId(areaId);
         if (city == null) {
             this.player.dropMessage(
-                    "Statue proxy: healed (area=" + areaId + " has no city binding, cannot offer).");
+                    "Statue proxy: healed (area="
+                            + areaId
+                            + " has no city binding, cannot offer).");
             this.handleStatueResonate(areaId);
             return;
         }
@@ -764,7 +787,8 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
 
         int have = costItemId > 0 ? this.player.getInventory().getItemCountById(costItemId) : 0;
         if (costItemId <= 0) {
-            this.player.dropMessage("Statue proxy: healed (" + cityName + " is max level or has no next level).");
+            this.player.dropMessage(
+                    "Statue proxy: healed (" + cityName + " is max level or has no next level).");
         } else if (have <= 0) {
             this.player.dropMessage(
                     "Statue proxy: healed. "
@@ -796,7 +820,8 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
     private void handleStatueResonate(int areaId) {
         var element = this.resolveStatueElement(areaId);
         if (element == null || element.getDepotIndex() <= 0) {
-            this.player.dropMessage("Statue resonance: this area has no resonatable element configured.");
+            this.player.dropMessage(
+                    "Statue resonance: this area has no resonatable element configured.");
             return;
         }
 
@@ -831,9 +856,13 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
             if (this.player.getMainCharacterElement() == element
                     || (avatar.getSkillDepot() != null
                             && avatar.getSkillDepot().getElementType() == element)) {
-                this.player.dropMessage("Statue resonance: the Traveler is already " + elemName + ".");
+                this.player.dropMessage(
+                        "Statue resonance: the Traveler is already " + elemName + ".");
             } else {
-                this.player.dropMessage("Statue resonance: cannot switch to " + elemName + " (missing skill depot?).");
+                this.player.dropMessage(
+                        "Statue resonance: cannot switch to "
+                                + elemName
+                                + " (missing skill depot?).");
             }
             return;
         }
@@ -842,12 +871,14 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
         this.player.save();
         // No quest force-finish - Archon quests stay receivable.
         this.player.dropMessage(
-                "Statue resonance: the Traveler switched to " + elemName + " (no quest progress consumed).");
+                "Statue resonance: the Traveler switched to "
+                        + elemName
+                        + " (no quest progress consumed).");
     }
 
     /**
-     * Prefer WorldAreaConfig element for the statue area; fall back to city defaults when the
-     * area row is missing (e.g. some Snezhnaya sub-areas).
+     * Prefer WorldAreaConfig element for the statue area; fall back to city defaults when the area
+     * row is missing (e.g. some Snezhnaya sub-areas).
      */
     private emu.grasscutter.game.props.ElementType resolveStatueElement(int areaId) {
         if (areaId > 0) {
@@ -869,7 +900,9 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
             case 4 -> emu.grasscutter.game.props.ElementType.Grass;
             case 5 -> emu.grasscutter.game.props.ElementType.Water;
             case 6 -> emu.grasscutter.game.props.ElementType.Fire;
-            case 7, 8 -> emu.grasscutter.game.props.ElementType.Ice; // Nod-Krai / Snezhnaya, per the current table
+            case 7, 8 ->
+                    emu.grasscutter.game.props.ElementType
+                            .Ice; // Nod-Krai / Snezhnaya, per the current table
             default -> null;
         };
     }
@@ -884,7 +917,8 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
 
         int npcId = spe.getPointData().getNpcId();
         if (npcId <= 0) {
-            npcId = emu.grasscutter.game.managers.StatueTalkQuests.npcForArea(
+            npcId =
+                    emu.grasscutter.game.managers.StatueTalkQuests.npcForArea(
                     spe.getPointData().getAreaId());
         }
         var statuePos =
@@ -997,8 +1031,7 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
         boolean newlyUnlocked = transition.newlyUnlocked();
 
         var pointData = scenePointEntry.getPointData();
-        if (!isStatue
-                && emu.grasscutter.game.managers.StatueTalkQuests.isStatuePoint(pointData)) {
+        if (!isStatue && emu.grasscutter.game.managers.StatueTalkQuests.isStatuePoint(pointData)) {
             isStatue = true;
         }
 
@@ -1006,8 +1039,13 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
         // for permanent progress. Domain rewards begin on client activation.
         boolean pendingReward = false;
         if (newlyUnlocked) {
-            var kind = emu.grasscutter.game.reward.TransPointRewardEligibility.kindOf(pointData, isStatue);
-            if (kind != null && kind != emu.grasscutter.game.reward.TransPointRewardEligibility.Kind.DOMAIN) {
+            var kind =
+                    emu.grasscutter.game.reward.TransPointRewardEligibility.kindOf(
+                            pointData, isStatue);
+            if (kind != null
+                    && kind
+                            != emu.grasscutter.game.reward.TransPointRewardEligibility.Kind
+                                    .DOMAIN) {
                 this.player.getPendingTransPointRewards(sceneId).add(pointId);
                 freezeTransPointReward(sceneId, pointId, kind);
                 pendingReward = true;
@@ -1077,31 +1115,46 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
             var entry = GameData.getScenePointEntryById(sceneId, pointId);
             if (entry == null) return false;
             var pointData = entry.getPointData();
-            var kind = emu.grasscutter.game.reward.TransPointRewardEligibility.kindOf(
+            var kind =
+                    emu.grasscutter.game.reward.TransPointRewardEligibility.kindOf(
                     pointData,
-                    emu.grasscutter.game.managers.StatueTalkQuests.isStatuePoint(pointData));
+                            emu.grasscutter.game.managers.StatueTalkQuests.isStatuePoint(
+                                    pointData));
             if (kind == null) return false;
 
             try {
-                boolean settled = settlePendingTransPointReward(
-                        pending, pointId, () -> grantTransPointReward(sceneId, pointId, kind));
+                boolean settled =
+                        settlePendingTransPointReward(
+                                pending,
+                                pointId,
+                                () -> grantTransPointReward(sceneId, pointId, kind));
                 if (!settled) {
-                    emu.grasscutter.Grasscutter.getLogger().warn(
+                    emu.grasscutter.Grasscutter.getLogger()
+                            .warn(
                             "Scene-point reward remains pending uid={} scene={} point={} kind={}",
-                            player.getUid(), sceneId, pointId, kind);
+                                    player.getUid(),
+                                    sceneId,
+                                    pointId,
+                                    kind);
                     return false;
                 }
                 if (kind == emu.grasscutter.game.reward.TransPointRewardEligibility.Kind.DOMAIN) {
                     player.getRewardedDungeonEntries(sceneId).add(pointId);
                 }
-                player.getTransPointRewardSnapshots().remove(transPointSnapshotKey(sceneId, pointId));
+                player.getTransPointRewardSnapshots()
+                        .remove(transPointSnapshotKey(sceneId, pointId));
                 player.save();
                 return true;
             } catch (RuntimeException error) {
                 // Ambiguous journal or inventory failures must not trigger blind replay.
-                emu.grasscutter.Grasscutter.getLogger().error(
+                emu.grasscutter.Grasscutter.getLogger()
+                        .error(
                         "Scene-point reward needs attention uid={} scene={} point={} kind={}",
-                        player.getUid(), sceneId, pointId, kind, error);
+                                player.getUid(),
+                                sceneId,
+                                pointId,
+                                kind,
+                                error);
                 return false;
             }
         }
@@ -1121,24 +1174,39 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
     }
 
     /** A successful first roll is immutable across config reloads and admission retries. */
-    private void freezeTransPointReward(int sceneId, int pointId,
+    private void freezeTransPointReward(
+            int sceneId,
+            int pointId,
             emu.grasscutter.game.reward.TransPointRewardEligibility.Kind kind) {
         String id = transPointSnapshotKey(sceneId, pointId);
         var frozen = player.getTransPointRewardSnapshots();
         if (frozen.containsKey(id)) return;
         try {
-            freezeRewardSnapshot(frozen, id, () ->
-                    emu.grasscutter.game.reward.RewardConfiguration.current().roll(
-                            "transpoint", java.util.Map.of(
-                                    "type", kind.name().toLowerCase(java.util.Locale.ROOT),
-                                    "scene", sceneId, "point", pointId),
+            freezeRewardSnapshot(
+                    frozen,
+                    id,
+                    () ->
+                            emu.grasscutter.game.reward.RewardConfiguration.current()
+                                    .roll(
+                                            "transpoint",
+                                            java.util.Map.of(
+                                                    "type",
+                                                    kind.name().toLowerCase(java.util.Locale.ROOT),
+                                                    "scene",
+                                                    sceneId,
+                                                    "point",
+                                                    pointId),
                             java.util.concurrent.ThreadLocalRandom.current()));
         } catch (RuntimeException error) {
             // Keep progress and pending entitlement. A roll cannot be frozen until
             // the configuration works; retries must not invent a payout.
-            emu.grasscutter.Grasscutter.getLogger().error(
+            emu.grasscutter.Grasscutter.getLogger()
+                    .error(
                     "Cannot freeze scene-point reward uid={} scene={} point={}",
-                    player.getUid(), sceneId, pointId, error);
+                            player.getUid(),
+                            sceneId,
+                            pointId,
+                            error);
         }
     }
 
@@ -1148,44 +1216,65 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
             emu.grasscutter.game.reward.TransPointRewardEligibility.Kind kind) {
         // The settled receipt is authoritative, including after a LootCSS edit.
         var journal = new emu.grasscutter.database.RewardGrantJournal();
-        var key = new emu.grasscutter.database.RewardGrantJournal.Key(
+        var key =
+                new emu.grasscutter.database.RewardGrantJournal.Key(
                 emu.grasscutter.database.RewardGrantJournal.Source.TRANSPOINT,
-                player.getUid(), "point." + sceneId + "." + pointId);
+                        player.getUid(),
+                        "point." + sceneId + "." + pointId);
         if (journal.completed(key)) return true;
         freezeTransPointReward(sceneId, pointId, kind);
-        var reward = player.getTransPointRewardSnapshots().get(transPointSnapshotKey(sceneId, pointId));
+        var reward =
+                player.getTransPointRewardSnapshots().get(transPointSnapshotKey(sceneId, pointId));
         if (reward == null) return false;
-        var items = reward.entrySet().stream()
+        var items =
+                reward.entrySet().stream()
                 .filter(entry -> entry.getValue() > 0)
-                .map(entry -> new emu.grasscutter.game.inventory.GameItem(
+                        .map(entry ->
+                                new emu.grasscutter.game.inventory.GameItem(
                         entry.getKey(), entry.getValue()))
                 .toList();
         // Even a zero-payout activation receives a durable receipt, so changing
         // LootCSS later cannot pay this event retroactively.
 
-        var snapshot = items.stream().map(item -> new emu.grasscutter.database.RewardGrantJournal.Reward(
-                item.getItemId(), item.getCount(), item.getLevel())).toList();
+        var snapshot =
+                items.stream()
+                        .map(item ->
+                                new emu.grasscutter.database.RewardGrantJournal.Reward(
+                                        item.getItemId(), item.getCount(), item.getLevel()))
+                        .toList();
         return emu.grasscutter.game.reward.RewardClaimFlow.grant(
-                emu.grasscutter.game.reward.RewardClaimFlow.receipt(journal, key, snapshot, java.util.List.of()),
+                emu.grasscutter.game.reward.RewardClaimFlow.receipt(
+                        journal, key, snapshot, java.util.List.of()),
                 new emu.grasscutter.game.reward.RewardClaimFlow.Delivery() {
-                    public boolean admit(java.util.function.BooleanSupplier authorize, Runnable confirmed) {
+                    public boolean admit(
+                            java.util.function.BooleanSupplier authorize, Runnable confirmed) {
                         if (items.isEmpty()) {
                             if (!authorize.getAsBoolean()) return false;
                             confirmed.run();
                             return true;
                         }
-                        return player.getInventory().addItems(items, ActionReason.UnlockPointReward,
-                                emu.grasscutter.game.inventory.InventoryAddPolicy.ALL_OR_NOTHING,
-                                authorize, confirmed).allAccepted();
+                        return player.getInventory()
+                                .addItems(
+                                        items,
+                                        ActionReason.UnlockPointReward,
+                                        emu.grasscutter.game.inventory.InventoryAddPolicy
+                                                .ALL_OR_NOTHING,
+                                        authorize,
+                                        confirmed)
+                                .allAccepted();
                     }
+
                     public void publish() {}
-                }, () -> true, () -> {}, () -> {});
+                },
+                () -> true,
+                () -> {},
+                () -> {});
     }
 
     /**
      * Claim a dungeon entrance's first activation reward on UnlockTransPointReq.
-     * DomainHandbookHelper may already have opened the map point for UI navigation;
-     * that synthetic unlock must never consume this independent activation receipt.
+     * DomainHandbookHelper may already have opened the map point for UI navigation; that synthetic
+     * unlock must never consume this independent activation receipt.
      */
     public boolean rewardDomainActivation(int sceneId, int pointId) {
         var entry = GameData.getScenePointEntryById(sceneId, pointId);
@@ -1201,7 +1290,9 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
             // Activation is recorded independently. A later login can retry an
             // unpaid claim; ambiguous receipts remain blocked by RewardGrantJournal.
             if (this.player.getPendingTransPointRewards(sceneId).add(pointId)) {
-                freezeTransPointReward(sceneId, pointId,
+                freezeTransPointReward(
+                        sceneId,
+                        pointId,
                         emu.grasscutter.game.reward.TransPointRewardEligibility.Kind.DOMAIN);
                 this.player.save();
             }
@@ -1216,8 +1307,8 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
 
         // A quest may request area 1 before statue (3,7) is activated.
         // Preserve quest progress but do not reveal the area on the client yet.
-        if (emu.grasscutter.server.packet.send.SceneAreaVisibility
-                .forPlayer(this.player, sceneId).contains(areaId)) {
+        if (emu.grasscutter.server.packet.send.SceneAreaVisibility.forPlayer(this.player, sceneId)
+                .contains(areaId)) {
             this.player.sendPacket(new PacketSceneAreaUnlockNotify(sceneId, areaId));
         }
         try {
@@ -1231,8 +1322,8 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
     }
 
     /**
-     * Unlock a world area and its hierarchy so statue fog matches the official "one statue gives one
-     * region" behaviour (LEVEL_1 parent + LEVEL_2 children).
+     * Unlock a world area and its hierarchy so statue fog matches the official "one statue gives
+     * one region" behaviour (LEVEL_1 parent + LEVEL_2 children).
      */
     public void unlockSceneAreaHierarchy(int sceneId, int areaId) {
         if (areaId <= 0) return;
@@ -1262,8 +1353,8 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
         // A different statue's region hierarchy can contain area 1. Do not
         // announce it until its own point (3,7) is active.
         notifyAreas.retainAll(
-                emu.grasscutter.server.packet.send.SceneAreaVisibility
-                        .forPlayer(this.player, sceneId));
+                emu.grasscutter.server.packet.send.SceneAreaVisibility.forPlayer(
+                        this.player, sceneId));
         if (!notifyAreas.isEmpty()) {
             this.player.sendPacket(new PacketSceneAreaUnlockNotify(sceneId, notifyAreas));
             this.player.save();
@@ -1319,9 +1410,11 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
         areas.clear();
         areas.addAll(justified);
         this.player.save();
-        this.player.sendPacket(new PacketSceneAreaUnlockNotify(
-                sceneId, emu.grasscutter.server.packet.send.SceneAreaVisibility
-                        .forPlayer(this.player, sceneId)));
+        this.player.sendPacket(
+                new PacketSceneAreaUnlockNotify(
+                        sceneId,
+                        emu.grasscutter.server.packet.send.SceneAreaVisibility.forPlayer(
+                                this.player, sceneId)));
         emu.grasscutter.Grasscutter.getLogger()
                 .debug(
                         "Synced scene areas from points uid={} scene={} areas={}",
@@ -1336,8 +1429,7 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
         var currentPlayerCostumes = player.getCostumeList();
         GameData.getAvatarReplaceCostumeDataMap()
                 .keySet()
-                .forEach(
-                        costumeId -> {
+                .forEach(costumeId -> {
                             if (GameData.getAvatarCostumeDataMap().get(costumeId) == null
                                     || currentPlayerCostumes.contains(costumeId)) {
                                 return;
@@ -1350,8 +1442,7 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
     public void addQuestProgress(int id, int count) {
         var newCount = player.getPlayerProgress().addToCurrentProgress(String.valueOf(id), count);
         player.save();
-        player
-                .getQuestManager()
+        player.getQuestManager()
                 .queueEvent(QuestContent.QUEST_CONTENT_ADD_QUEST_PROGRESS, id, newCount);
     }
 
@@ -1359,13 +1450,31 @@ public final class PlayerProgressManager extends BasePlayerDataManager {
     public void addItemObtainedHistory(int id, int count) {
         var newCount = player.getPlayerProgress().addToItemHistory(id, count);
         player.save();
-        player.getQuestManager().queueEvent(QuestCond.QUEST_COND_HISTORY_GOT_ANY_ITEM, id, newCount);
+        queueItemHistoryEvent(id, newCount);
+    }
+
+    /**
+     * Update the obtained-item history without writing the player. Bulk granters call this for every
+     * item and persist the whole grant with the single save they already perform.
+     */
+    public void recordItemObtainedHistory(int id, int count) {
+        var newCount = player.getPlayerProgress().addToItemHistory(id, count);
+        queueItemHistoryEvent(id, newCount);
+    }
+
+    private void queueItemHistoryEvent(int id, int newCount) {
+        player.getQuestManager()
+                .queueEvent(QuestCond.QUEST_COND_HISTORY_GOT_ANY_ITEM, id, newCount);
     }
 
     public boolean setMapLayerUnlockState(Set<Integer> layerIds, boolean unlocked) {
-        if (layerIds == null || layerIds.isEmpty()
-                || layerIds.stream().anyMatch(
-                        id -> id == null || id <= 0 || !GameData.getMapLayerDataMap().containsKey(id))) {
+        if (layerIds == null
+                || layerIds.isEmpty()
+                || layerIds.stream()
+                        .anyMatch(id ->
+                                id == null
+                                        || id <= 0
+                                        || !GameData.getMapLayerDataMap().containsKey(id))) {
             return false;
         }
         synchronized (this.player) {

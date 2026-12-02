@@ -12,14 +12,11 @@ import emu.grasscutter.game.world.TestWorld;
 import emu.grasscutter.net.packet.BasePacket;
 import emu.grasscutter.net.proto.ServerGlobalValueChangeNotifyOuterClass.ServerGlobalValueChangeNotify;
 import emu.grasscutter.utils.Utils;
-
-import org.junit.jupiter.api.Test;
-
-import picocli.CommandLine;
-
 import java.util.ArrayList;
 import java.util.List;
 import java.util.concurrent.atomic.AtomicInteger;
+import org.junit.jupiter.api.Test;
+import picocli.CommandLine;
 
 final class KresnikCommandTest {
     private static final AtomicInteger NEXT_UID = new AtomicInteger(990100);

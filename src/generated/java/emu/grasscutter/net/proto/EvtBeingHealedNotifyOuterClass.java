@@ -31,16 +31,24 @@ public final class EvtBeingHealedNotifyOuterClass extends com.google.protobuf.Ge
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string GOKLCPHOLGL = 20000;</code>
-     * @return The gOKLCPHOLGL.
+     * <pre>
+     * 7.2 KAGHFCGJBBN.DFJPMBFADFG; the sole string is the authored heal tag.
+     * </pre>
+     *
+     * <code>string heal_tag = 2;</code>
+     * @return The healTag.
      */
-    java.lang.String getGOKLCPHOLGL();
+    java.lang.String getHealTag();
     /**
-     * <code>string GOKLCPHOLGL = 20000;</code>
-     * @return The bytes for gOKLCPHOLGL.
+     * <pre>
+     * 7.2 KAGHFCGJBBN.DFJPMBFADFG; the sole string is the authored heal tag.
+     * </pre>
+     *
+     * <code>string heal_tag = 2;</code>
+     * @return The bytes for healTag.
      */
     com.google.protobuf.ByteString
-        getGOKLCPHOLGLBytes();
+        getHealTagBytes();
 
     /**
      * <code>uint32 target_id = 8;</code>
@@ -61,10 +69,10 @@ public final class EvtBeingHealedNotifyOuterClass extends com.google.protobuf.Ge
     float getRealHealAmount();
 
     /**
-     * <code>bool CMCCNKMGKHG = 20002;</code>
-     * @return The cMCCNKMGKHG.
+     * <code>bool is_mute = 13;</code>
+     * @return The isMute.
      */
-    boolean getCMCCNKMGKHG();
+    boolean getIsMute();
 
     /**
      * <code>float heal_amount = 20003;</code>
@@ -94,7 +102,7 @@ public final class EvtBeingHealedNotifyOuterClass extends com.google.protobuf.Ge
       super(builder);
     }
     private EvtBeingHealedNotify() {
-      gOKLCPHOLGL_ = "";
+      healTag_ = "";
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -115,39 +123,47 @@ public final class EvtBeingHealedNotifyOuterClass extends com.google.protobuf.Ge
               emu.grasscutter.net.proto.EvtBeingHealedNotifyOuterClass.EvtBeingHealedNotify.class, emu.grasscutter.net.proto.EvtBeingHealedNotifyOuterClass.EvtBeingHealedNotify.Builder.class);
     }
 
-    public static final int GOKLCPHOLGL_FIELD_NUMBER = 20000;
+    public static final int HEAL_TAG_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object gOKLCPHOLGL_ = "";
+    private volatile java.lang.Object healTag_ = "";
     /**
-     * <code>string GOKLCPHOLGL = 20000;</code>
-     * @return The gOKLCPHOLGL.
+     * <pre>
+     * 7.2 KAGHFCGJBBN.DFJPMBFADFG; the sole string is the authored heal tag.
+     * </pre>
+     *
+     * <code>string heal_tag = 2;</code>
+     * @return The healTag.
      */
     @java.lang.Override
-    public java.lang.String getGOKLCPHOLGL() {
-      java.lang.Object ref = gOKLCPHOLGL_;
+    public java.lang.String getHealTag() {
+      java.lang.Object ref = healTag_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        gOKLCPHOLGL_ = s;
+        healTag_ = s;
         return s;
       }
     }
     /**
-     * <code>string GOKLCPHOLGL = 20000;</code>
-     * @return The bytes for gOKLCPHOLGL.
+     * <pre>
+     * 7.2 KAGHFCGJBBN.DFJPMBFADFG; the sole string is the authored heal tag.
+     * </pre>
+     *
+     * <code>string heal_tag = 2;</code>
+     * @return The bytes for healTag.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getGOKLCPHOLGLBytes() {
-      java.lang.Object ref = gOKLCPHOLGL_;
+        getHealTagBytes() {
+      java.lang.Object ref = healTag_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        gOKLCPHOLGL_ = b;
+        healTag_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -187,15 +203,15 @@ public final class EvtBeingHealedNotifyOuterClass extends com.google.protobuf.Ge
       return realHealAmount_;
     }
 
-    public static final int CMCCNKMGKHG_FIELD_NUMBER = 20002;
-    private boolean cMCCNKMGKHG_ = false;
+    public static final int IS_MUTE_FIELD_NUMBER = 13;
+    private boolean isMute_ = false;
     /**
-     * <code>bool CMCCNKMGKHG = 20002;</code>
-     * @return The cMCCNKMGKHG.
+     * <code>bool is_mute = 13;</code>
+     * @return The isMute.
      */
     @java.lang.Override
-    public boolean getCMCCNKMGKHG() {
-      return cMCCNKMGKHG_;
+    public boolean getIsMute() {
+      return isMute_;
     }
 
     public static final int HEAL_AMOUNT_FIELD_NUMBER = 20003;
@@ -223,20 +239,20 @@ public final class EvtBeingHealedNotifyOuterClass extends com.google.protobuf.Ge
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(healTag_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 2, healTag_);
+      }
       if (sourceId_ != 0) {
         output.writeUInt32(4, sourceId_);
       }
       if (targetId_ != 0) {
         output.writeUInt32(8, targetId_);
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(gOKLCPHOLGL_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 20000, gOKLCPHOLGL_);
+      if (isMute_ != false) {
+        output.writeBool(13, isMute_);
       }
       if (java.lang.Float.floatToRawIntBits(realHealAmount_) != 0) {
         output.writeFloat(20001, realHealAmount_);
-      }
-      if (cMCCNKMGKHG_ != false) {
-        output.writeBool(20002, cMCCNKMGKHG_);
       }
       if (java.lang.Float.floatToRawIntBits(healAmount_) != 0) {
         output.writeFloat(20003, healAmount_);
@@ -245,6 +261,9 @@ public final class EvtBeingHealedNotifyOuterClass extends com.google.protobuf.Ge
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(healTag_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(2, healTag_);
+      }
       if (sourceId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(4, sourceId_);
@@ -253,16 +272,13 @@ public final class EvtBeingHealedNotifyOuterClass extends com.google.protobuf.Ge
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(8, targetId_);
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(gOKLCPHOLGL_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(20000, gOKLCPHOLGL_);
+      if (isMute_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(13, isMute_);
       }
       if (java.lang.Float.floatToRawIntBits(realHealAmount_) != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeFloatSize(20001, realHealAmount_);
-      }
-      if (cMCCNKMGKHG_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20002, cMCCNKMGKHG_);
       }
       if (java.lang.Float.floatToRawIntBits(healAmount_) != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -292,8 +308,8 @@ public final class EvtBeingHealedNotifyOuterClass extends com.google.protobuf.Ge
       }
       emu.grasscutter.net.proto.EvtBeingHealedNotifyOuterClass.EvtBeingHealedNotify other = (emu.grasscutter.net.proto.EvtBeingHealedNotifyOuterClass.EvtBeingHealedNotify) obj;
 
-      if (!getGOKLCPHOLGL()
-          .equals(other.getGOKLCPHOLGL())) return false;
+      if (!getHealTag()
+          .equals(other.getHealTag())) return false;
       if (getTargetId()
           != other.getTargetId()) return false;
       if (getSourceId()
@@ -301,8 +317,8 @@ public final class EvtBeingHealedNotifyOuterClass extends com.google.protobuf.Ge
       if (java.lang.Float.floatToIntBits(getRealHealAmount())
           != java.lang.Float.floatToIntBits(
               other.getRealHealAmount())) return false;
-      if (getCMCCNKMGKHG()
-          != other.getCMCCNKMGKHG()) return false;
+      if (getIsMute()
+          != other.getIsMute()) return false;
       if (java.lang.Float.floatToIntBits(getHealAmount())
           != java.lang.Float.floatToIntBits(
               other.getHealAmount())) return false;
@@ -317,8 +333,8 @@ public final class EvtBeingHealedNotifyOuterClass extends com.google.protobuf.Ge
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + GOKLCPHOLGL_FIELD_NUMBER;
-      hash = (53 * hash) + getGOKLCPHOLGL().hashCode();
+      hash = (37 * hash) + HEAL_TAG_FIELD_NUMBER;
+      hash = (53 * hash) + getHealTag().hashCode();
       hash = (37 * hash) + TARGET_ID_FIELD_NUMBER;
       hash = (53 * hash) + getTargetId();
       hash = (37 * hash) + SOURCE_ID_FIELD_NUMBER;
@@ -326,9 +342,9 @@ public final class EvtBeingHealedNotifyOuterClass extends com.google.protobuf.Ge
       hash = (37 * hash) + REAL_HEAL_AMOUNT_FIELD_NUMBER;
       hash = (53 * hash) + java.lang.Float.floatToIntBits(
           getRealHealAmount());
-      hash = (37 * hash) + CMCCNKMGKHG_FIELD_NUMBER;
+      hash = (37 * hash) + IS_MUTE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getCMCCNKMGKHG());
+          getIsMute());
       hash = (37 * hash) + HEAL_AMOUNT_FIELD_NUMBER;
       hash = (53 * hash) + java.lang.Float.floatToIntBits(
           getHealAmount());
@@ -463,11 +479,11 @@ public final class EvtBeingHealedNotifyOuterClass extends com.google.protobuf.Ge
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        gOKLCPHOLGL_ = "";
+        healTag_ = "";
         targetId_ = 0;
         sourceId_ = 0;
         realHealAmount_ = 0F;
-        cMCCNKMGKHG_ = false;
+        isMute_ = false;
         healAmount_ = 0F;
         return this;
       }
@@ -503,7 +519,7 @@ public final class EvtBeingHealedNotifyOuterClass extends com.google.protobuf.Ge
       private void buildPartial0(emu.grasscutter.net.proto.EvtBeingHealedNotifyOuterClass.EvtBeingHealedNotify result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.gOKLCPHOLGL_ = gOKLCPHOLGL_;
+          result.healTag_ = healTag_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.targetId_ = targetId_;
@@ -515,7 +531,7 @@ public final class EvtBeingHealedNotifyOuterClass extends com.google.protobuf.Ge
           result.realHealAmount_ = realHealAmount_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.cMCCNKMGKHG_ = cMCCNKMGKHG_;
+          result.isMute_ = isMute_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
           result.healAmount_ = healAmount_;
@@ -534,8 +550,8 @@ public final class EvtBeingHealedNotifyOuterClass extends com.google.protobuf.Ge
 
       public Builder mergeFrom(emu.grasscutter.net.proto.EvtBeingHealedNotifyOuterClass.EvtBeingHealedNotify other) {
         if (other == emu.grasscutter.net.proto.EvtBeingHealedNotifyOuterClass.EvtBeingHealedNotify.getDefaultInstance()) return this;
-        if (!other.getGOKLCPHOLGL().isEmpty()) {
-          gOKLCPHOLGL_ = other.gOKLCPHOLGL_;
+        if (!other.getHealTag().isEmpty()) {
+          healTag_ = other.healTag_;
           bitField0_ |= 0x00000001;
           onChanged();
         }
@@ -548,8 +564,8 @@ public final class EvtBeingHealedNotifyOuterClass extends com.google.protobuf.Ge
         if (java.lang.Float.floatToRawIntBits(other.getRealHealAmount()) != 0) {
           setRealHealAmount(other.getRealHealAmount());
         }
-        if (other.getCMCCNKMGKHG() != false) {
-          setCMCCNKMGKHG(other.getCMCCNKMGKHG());
+        if (other.getIsMute() != false) {
+          setIsMute(other.getIsMute());
         }
         if (java.lang.Float.floatToRawIntBits(other.getHealAmount()) != 0) {
           setHealAmount(other.getHealAmount());
@@ -578,6 +594,11 @@ public final class EvtBeingHealedNotifyOuterClass extends com.google.protobuf.Ge
               case 0:
                 done = true;
                 break;
+              case 18: {
+                healTag_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 18
               case 32: {
                 sourceId_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
@@ -588,21 +609,16 @@ public final class EvtBeingHealedNotifyOuterClass extends com.google.protobuf.Ge
                 bitField0_ |= 0x00000002;
                 break;
               } // case 64
-              case 160002: {
-                gOKLCPHOLGL_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000001;
+              case 104: {
+                isMute_ = input.readBool();
+                bitField0_ |= 0x00000010;
                 break;
-              } // case 160002
+              } // case 104
               case 160013: {
                 realHealAmount_ = input.readFloat();
                 bitField0_ |= 0x00000008;
                 break;
               } // case 160013
-              case 160016: {
-                cMCCNKMGKHG_ = input.readBool();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 160016
               case 160029: {
                 healAmount_ = input.readFloat();
                 bitField0_ |= 0x00000020;
@@ -625,73 +641,93 @@ public final class EvtBeingHealedNotifyOuterClass extends com.google.protobuf.Ge
       }
       private int bitField0_;
 
-      private java.lang.Object gOKLCPHOLGL_ = "";
+      private java.lang.Object healTag_ = "";
       /**
-       * <code>string GOKLCPHOLGL = 20000;</code>
-       * @return The gOKLCPHOLGL.
+       * <pre>
+       * 7.2 KAGHFCGJBBN.DFJPMBFADFG; the sole string is the authored heal tag.
+       * </pre>
+       *
+       * <code>string heal_tag = 2;</code>
+       * @return The healTag.
        */
-      public java.lang.String getGOKLCPHOLGL() {
-        java.lang.Object ref = gOKLCPHOLGL_;
+      public java.lang.String getHealTag() {
+        java.lang.Object ref = healTag_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          gOKLCPHOLGL_ = s;
+          healTag_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
         }
       }
       /**
-       * <code>string GOKLCPHOLGL = 20000;</code>
-       * @return The bytes for gOKLCPHOLGL.
+       * <pre>
+       * 7.2 KAGHFCGJBBN.DFJPMBFADFG; the sole string is the authored heal tag.
+       * </pre>
+       *
+       * <code>string heal_tag = 2;</code>
+       * @return The bytes for healTag.
        */
       public com.google.protobuf.ByteString
-          getGOKLCPHOLGLBytes() {
-        java.lang.Object ref = gOKLCPHOLGL_;
+          getHealTagBytes() {
+        java.lang.Object ref = healTag_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          gOKLCPHOLGL_ = b;
+          healTag_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
         }
       }
       /**
-       * <code>string GOKLCPHOLGL = 20000;</code>
-       * @param value The gOKLCPHOLGL to set.
+       * <pre>
+       * 7.2 KAGHFCGJBBN.DFJPMBFADFG; the sole string is the authored heal tag.
+       * </pre>
+       *
+       * <code>string heal_tag = 2;</code>
+       * @param value The healTag to set.
        * @return This builder for chaining.
        */
-      public Builder setGOKLCPHOLGL(
+      public Builder setHealTag(
           java.lang.String value) {
         java.util.Objects.requireNonNull(value);
-        gOKLCPHOLGL_ = value;
+        healTag_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>string GOKLCPHOLGL = 20000;</code>
+       * <pre>
+       * 7.2 KAGHFCGJBBN.DFJPMBFADFG; the sole string is the authored heal tag.
+       * </pre>
+       *
+       * <code>string heal_tag = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearGOKLCPHOLGL() {
-        gOKLCPHOLGL_ = getDefaultInstance().getGOKLCPHOLGL();
+      public Builder clearHealTag() {
+        healTag_ = getDefaultInstance().getHealTag();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
       /**
-       * <code>string GOKLCPHOLGL = 20000;</code>
-       * @param value The bytes for gOKLCPHOLGL to set.
+       * <pre>
+       * 7.2 KAGHFCGJBBN.DFJPMBFADFG; the sole string is the authored heal tag.
+       * </pre>
+       *
+       * <code>string heal_tag = 2;</code>
+       * @param value The bytes for healTag to set.
        * @return This builder for chaining.
        */
-      public Builder setGOKLCPHOLGLBytes(
+      public Builder setHealTagBytes(
           com.google.protobuf.ByteString value) {
         java.util.Objects.requireNonNull(value);
         checkByteStringIsUtf8(value);
-        gOKLCPHOLGL_ = value;
+        healTag_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
@@ -793,34 +829,34 @@ public final class EvtBeingHealedNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
 
-      private boolean cMCCNKMGKHG_ ;
+      private boolean isMute_ ;
       /**
-       * <code>bool CMCCNKMGKHG = 20002;</code>
-       * @return The cMCCNKMGKHG.
+       * <code>bool is_mute = 13;</code>
+       * @return The isMute.
        */
       @java.lang.Override
-      public boolean getCMCCNKMGKHG() {
-        return cMCCNKMGKHG_;
+      public boolean getIsMute() {
+        return isMute_;
       }
       /**
-       * <code>bool CMCCNKMGKHG = 20002;</code>
-       * @param value The cMCCNKMGKHG to set.
+       * <code>bool is_mute = 13;</code>
+       * @param value The isMute to set.
        * @return This builder for chaining.
        */
-      public Builder setCMCCNKMGKHG(boolean value) {
+      public Builder setIsMute(boolean value) {
 
-        cMCCNKMGKHG_ = value;
+        isMute_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>bool CMCCNKMGKHG = 20002;</code>
+       * <code>bool is_mute = 13;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCMCCNKMGKHG() {
+      public Builder clearIsMute() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        cMCCNKMGKHG_ = false;
+        isMute_ = false;
         onChanged();
         return this;
       }
@@ -922,12 +958,12 @@ public final class EvtBeingHealedNotifyOuterClass extends com.google.protobuf.Ge
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\032EvtBeingHealedNotify.proto\"\235\001\n\024EvtBein" +
-      "gHealedNotify\022\025\n\013GOKLCPHOLGL\030\240\234\001 \001(\t\022\021\n\t" +
-      "target_id\030\010 \001(\r\022\021\n\tsource_id\030\004 \001(\r\022\032\n\020re" +
-      "al_heal_amount\030\241\234\001 \001(\002\022\025\n\013CMCCNKMGKHG\030\242\234" +
-      "\001 \001(\010\022\025\n\013heal_amount\030\243\234\001 \001(\002B\033\n\031emu.gras" +
-      "scutter.net.protob\006proto3"
+      "\n\032EvtBeingHealedNotify.proto\"\222\001\n\024EvtBein" +
+      "gHealedNotify\022\020\n\010heal_tag\030\002 \001(\t\022\021\n\ttarge" +
+      "t_id\030\010 \001(\r\022\021\n\tsource_id\030\004 \001(\r\022\032\n\020real_he" +
+      "al_amount\030\241\234\001 \001(\002\022\017\n\007is_mute\030\r \001(\010\022\025\n\013he" +
+      "al_amount\030\243\234\001 \001(\002B\033\n\031emu.grasscutter.net" +
+      ".protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -938,7 +974,7 @@ public final class EvtBeingHealedNotifyOuterClass extends com.google.protobuf.Ge
     internal_static_EvtBeingHealedNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_EvtBeingHealedNotify_descriptor,
-        new java.lang.String[] { "GOKLCPHOLGL", "TargetId", "SourceId", "RealHealAmount", "CMCCNKMGKHG", "HealAmount", });
+        new java.lang.String[] { "HealTag", "TargetId", "SourceId", "RealHealAmount", "IsMute", "HealAmount", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

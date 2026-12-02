@@ -36,18 +36,20 @@ final class SelectableChestUseTest {
 
     @BeforeEach
     void setUp() {
-        player = new Player() {
-            @Override
-            public void sendPacket(BasePacket packet) {}
+        player =
+                new Player() {
+                    @Override
+                    public void sendPacket(BasePacket packet) {}
 
-            @Override
-            public void save() {}
-        };
+                    @Override
+                    public void save() {}
+                };
         player.setUid(991891);
         system = new InventorySystem(null);
         var reward = new RewardData();
         reward.rewardId = REWARD;
-        reward.rewardItemList = List.of(new ItemParamData(ITEM_ONE, 2), new ItemParamData(ITEM_TWO, 1));
+        reward.rewardItemList =
+                List.of(new ItemParamData(ITEM_ONE, 2), new ItemParamData(ITEM_TWO, 1));
         previousReward = GameData.getRewardDataMap().put(REWARD, reward);
     }
 
@@ -65,9 +67,13 @@ final class SelectableChestUseTest {
     void rewardIdResolvesToTheWholeRewardAndFullInventoryKeepsTheChest() {
         var first = stock(ITEM_ONE, 1, null);
         var second = stock(ITEM_TWO, 10, null);
-        var chest = stock(REWARD_CHEST, 2,
-                "{useOp:'ITEM_USE_GRANT_SELECT_REWARD',useParam:['750000,750001,750002']}");
-        assertEquals(ItemUseOp.ITEM_USE_GRANT_SELECT_REWARD,
+        var chest =
+                stock(
+                        REWARD_CHEST,
+                        2,
+                        "{useOp:'ITEM_USE_GRANT_SELECT_REWARD',useParam:['750000,750001,750002']}");
+        assertEquals(
+                ItemUseOp.ITEM_USE_GRANT_SELECT_REWARD,
                 chest.getItemData().getItemUseActions().getFirst().getItemUseOp());
 
         assertNull(use(chest, 1, 1));
@@ -86,8 +92,11 @@ final class SelectableChestUseTest {
     @Test
     void countedMaterialChestRejectsStaleChoicesAndKeepsLaterOptionIndices() {
         var target = stock(ITEM_TWO, 1, null);
-        var chest = stock(MATERIAL_CHEST, 2,
-                "{useOp:'ITEM_USE_CHEST_SELECT_ITEM',useParam:['104112,104122:3']}");
+        var chest =
+                stock(
+                        MATERIAL_CHEST,
+                        2,
+                        "{useOp:'ITEM_USE_CHEST_SELECT_ITEM',useParam:['104112,104122:3']}");
 
         assertNull(use(chest, 1, 0));
         assertNull(use(chest, 1, 1));
@@ -105,16 +114,18 @@ final class SelectableChestUseTest {
     }
 
     private GameItem stock(int id, int count, String action) {
-        var data = GSON.fromJson(
-                "{id:%d,itemType:'ITEM_MATERIAL',stackLimit:10%s}".formatted(id,
-                        action == null ? "" : ",itemUse:[" + action + "]"),
-                ItemData.class);
+        var data =
+                GSON.fromJson(
+                        "{id:%d,itemType:'ITEM_MATERIAL',stackLimit:10%s}"
+                                .formatted(id, action == null ? "" : ",itemUse:[" + action + "]"),
+                        ItemData.class);
         data.onLoad();
         previousItems.put(id, GameData.getItemDataMap().put(id, data));
-        var item = new GameItem(data, count) {
-            @Override
-            public void save() {}
-        };
+        var item =
+                new GameItem(data, count) {
+                    @Override
+                    public void save() {}
+                };
         item.setOwner(player);
         player.getInventory().getItems().put(item.getGuid(), item);
         player.getInventory().getInventoryTab(ItemType.ITEM_MATERIAL).onAddItem(item);

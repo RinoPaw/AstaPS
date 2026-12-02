@@ -12,7 +12,8 @@ public class PacketGetDungeonEntryExploreConditionRsp extends BasePacket {
         super(PacketOpcodes.GetDungeonEntryExploreConditionRsp);
         var proto = GetDungeonEntryExploreConditionRsp.newBuilder().setRetcode(retcode.getNumber());
         if (reason != null) {
-            proto.setDungeonEntryCond(DungeonEntryCond.newBuilder().setCondReason(reason).setParam1(parameter));
+            proto.setDungeonEntryCond(
+                    DungeonEntryCond.newBuilder().setCondReason(reason).setParam1(parameter));
         }
         this.setData(proto);
     }

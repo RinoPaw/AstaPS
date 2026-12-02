@@ -17,10 +17,22 @@ allprojects { currentProject ->
         def generatorSourceDir = currentProject.layout.projectDirectory.dir('tools/protocol/java')
         protocolTools.java.srcDir(generatorSourceDir.asFile)
 
-        def protocVersion = '4.36.2'
+        // build.gradle owns the single protobuf-java pin. protoc and the runtime are
+        // released together, so deriving the compiler version from the declared runtime
+        // keeps them in lockstep without a second version literal to maintain here.
+        def protobufVersion = currentProject.configurations
+                .getByName('implementation')
+                .dependencies
+                .find { it.group == 'com.google.protobuf' && it.name == 'protobuf-java' }
+                ?.version
+        if (!protobufVersion) {
+            throw new GradleException(
+                    'No com.google.protobuf:protobuf-java dependency in build.gradle; ' +
+                            'it is the source of the protoc version.')
+        }
         currentProject.dependencies.add(
                 protocolTools.implementationConfigurationName,
-                "com.google.protobuf:protobuf-java:${protocVersion}")
+                "com.google.protobuf:protobuf-java:${protobufVersion}")
 
         def osName = System.getProperty('os.name').toLowerCase(Locale.ROOT)
         def archName = System.getProperty('os.arch').toLowerCase(Locale.ROOT)
@@ -51,7 +63,7 @@ allprojects { currentProject ->
         protocCompiler.canBeResolved = true
         currentProject.dependencies.add(
                 protocCompiler.name,
-                "com.google.protobuf:protoc:${protocVersion}:${protocClassifier}@exe")
+                "com.google.protobuf:protoc:${protobufVersion}:${protocClassifier}@exe")
 
         def protoSourceDir = currentProject.layout.projectDirectory.dir('src/main/proto')
         def generatedProtocolJava = currentProject.layout.projectDirectory.dir('src/generated/java')
@@ -61,7 +73,7 @@ allprojects { currentProject ->
         currentProject.tasks.register('generateProtocolJava', JavaExec) { task ->
             task.group = 'protocol'
             task.description =
-                    "Regenerate src/generated/java from src/main/proto with protoc ${protocVersion}."
+                    "Regenerate src/generated/java from src/main/proto with protoc ${protobufVersion}."
             task.dependsOn(currentProject.tasks.named(protocolTools.compileJavaTaskName))
             task.classpath = protocolTools.runtimeClasspath
             task.mainClass.set('emu.grasscutter.tools.protocol.ProtocolJavaGenerator')
@@ -96,7 +108,7 @@ allprojects { currentProject ->
         protocolSources.java.srcDir(generatedProtocolJava)
         currentProject.dependencies.add(
                 protocolSources.implementationConfigurationName,
-                "com.google.protobuf:protobuf-java:${protocVersion}")
+                "com.google.protobuf:protobuf-java:${protobufVersion}")
 
         // Gradle tracks protocolSources.output as a build dependency, so main and test
         // compilation wait for the generated protocol classes automatically.

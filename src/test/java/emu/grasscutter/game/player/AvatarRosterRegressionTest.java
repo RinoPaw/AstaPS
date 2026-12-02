@@ -95,21 +95,33 @@ class AvatarRosterRegressionTest {
         var player = new RecordingPlayer();
         var amber = player.addOwned(AMBER);
         amber.setLevel(20);
-        var promote = GSON.fromJson(
-                "{\"avatarPromoteId\":7891,\"promoteLevel\":0,\"unlockMaxLevel\":20}", AvatarPromoteData.class);
+        var promote =
+                GSON.fromJson(
+                        "{\"avatarPromoteId\":7891,\"promoteLevel\":0,\"unlockMaxLevel\":20}",
+                        AvatarPromoteData.class);
         var map = GameData.getAvatarPromoteDataMap();
         var previous = map.put(promote.getId(), promote);
-        var book = GSON.fromJson(
-                "{\"id\":104001,\"itemType\":\"ITEM_MATERIAL\",\"materialType\":\"MATERIAL_EXP_FRUIT\"}", ItemData.class);
-        set(ItemData.class, book, "itemUseActions", List.of(new ItemUseAddExp(new String[]{"1000"})));
+        var book =
+                GSON.fromJson(
+                        "{\"id\":104001,\"itemType\":\"ITEM_MATERIAL\",\"materialType\":\"MATERIAL_EXP_FRUIT\"}",
+                        ItemData.class);
+        set(
+                ItemData.class,
+                book,
+                "itemUseActions",
+                List.of(new ItemUseAddExp(new String[] {"1000"})));
         var books = GameData.getItemDataMap();
         var previousBook = books.put(book.getId(), book);
         try {
-            new InventorySystem(null).upgradeAvatar(player, amber.getGuid(),
-                    List.of(ItemParam.newBuilder().setItemId(104001).setCount(1).build()));
+            new InventorySystem(null)
+                    .upgradeAvatar(
+                            player,
+                            amber.getGuid(),
+                            List.of(ItemParam.newBuilder().setItemId(104001).setCount(1).build()));
             assertEquals(0, player.inventory.payments);
             assertEquals(20, amber.getLevel());
-            assertEquals(Retcode.RET_AVATAR_LIMIT_LEVEL_ERROR_VALUE,
+            assertEquals(
+                    Retcode.RET_AVATAR_LIMIT_LEVEL_ERROR_VALUE,
                     AvatarUpgradeRsp.parseFrom(player.packets.getLast().getData()).getRetcode());
         } finally {
             if (previous == null) map.remove(promote.getId());
@@ -127,7 +139,8 @@ class AvatarRosterRegressionTest {
         int glider = 140002;
         player.getFlyCloakList().add(glider);
         var requested = List.of(amber.getGuid(), kaeya.getGuid());
-        assertNotEquals(0, wearGlider(player, List.of(amber.getGuid(), 123456789L), glider).getRetcode());
+        assertNotEquals(
+                0, wearGlider(player, List.of(amber.getGuid(), 123456789L), glider).getRetcode());
         assertNotEquals(glider, amber.getFlyCloak());
         assertNotEquals(glider, kaeya.getFlyCloak());
         assertEquals(requested, wearGlider(player, requested, glider).getAvatarGuidListList());
@@ -135,19 +148,26 @@ class AvatarRosterRegressionTest {
         assertEquals(glider, kaeya.getFlyCloak());
     }
 
-    private static AvatarWearFlycloakRsp wearGlider(RecordingPlayer player, List<Long> guids, int id)
-            throws Exception {
-        var session = new GameSession(null) {
-            @Override public Player getPlayer() { return player; }
-        };
-        var request = AvatarWearFlycloakReq.newBuilder().addAllAvatarGuidList(guids).setFlycloakId(id);
-        new HandlerAvatarWearFlycloakReq().handle(session, new byte[0], request.build().toByteArray());
+    private static AvatarWearFlycloakRsp wearGlider(
+            RecordingPlayer player, List<Long> guids, int id) throws Exception {
+        var session =
+                new GameSession(null) {
+                    @Override
+                    public Player getPlayer() {
+                        return player;
+                    }
+                };
+        var request =
+                AvatarWearFlycloakReq.newBuilder().addAllAvatarGuidList(guids).setFlycloakId(id);
+        new HandlerAvatarWearFlycloakReq()
+                .handle(session, new byte[0], request.build().toByteArray());
         var packet = player.packets.getLast();
         assertEquals(PacketOpcodes.AvatarWearFlycloakRsp, packet.getOpcode());
         return AvatarWearFlycloakRsp.parseFrom(packet.getData());
     }
 
-    private static void set(Class<?> type, Object target, String field, Object value) throws Exception {
+    private static void set(Class<?> type, Object target, String field, Object value)
+            throws Exception {
         var declared = type.getDeclaredField(field);
         declared.setAccessible(true);
         declared.set(target, value);
@@ -157,12 +177,16 @@ class AvatarRosterRegressionTest {
         final TeamManager team = new TeamManager(this);
         final ArrayList<BasePacket> packets = new ArrayList<>();
         final CountingInventory inventory = new CountingInventory(this);
-        final AvatarStorage avatars = new AvatarStorage(this) {
-            @Override public Avatar getAvatarByGuid(long id) {
-                return getAvatars().values().stream().filter(avatar -> avatar.getGuid() == id)
-                        .findFirst().orElse(null);
-            }
-        };
+        final AvatarStorage avatars =
+                new AvatarStorage(this) {
+                    @Override
+                    public Avatar getAvatarByGuid(long id) {
+                        return getAvatars().values().stream()
+                                .filter(avatar -> avatar.getGuid() == id)
+                                .findFirst()
+                                .orElse(null);
+                    }
+                };
 
         RecordingAvatar addOwned(int id) throws Exception {
             var avatar = new RecordingAvatar(id, this);
@@ -170,26 +194,52 @@ class AvatarRosterRegressionTest {
             return avatar;
         }
 
-        @Override public TeamManager getTeamManager() { return team; }
-        @Override public AvatarStorage getAvatars() { return avatars; }
-        @Override public Inventory getInventory() { return inventory; }
-        @Override public void sendPacket(BasePacket packet) { packets.add(packet); }
-        @Override public void save() {}
+        @Override
+        public TeamManager getTeamManager() {
+            return team;
+        }
+
+        @Override
+        public AvatarStorage getAvatars() {
+            return avatars;
+        }
+
+        @Override
+        public Inventory getInventory() {
+            return inventory;
+        }
+
+        @Override
+        public void sendPacket(BasePacket packet) {
+            packets.add(packet);
+        }
+
+        @Override
+        public void save() {}
     }
 
     private static final class RecordingAvatar extends Avatar {
         RecordingAvatar(int id, Player player) throws Exception {
             set(Avatar.class, this, "avatarId", id);
-            setAvatarData(GSON.fromJson("{\"id\":" + id + ",\"avatarPromoteId\":7891}", AvatarData.class));
+            setAvatarData(
+                    GSON.fromJson(
+                            "{\"id\":" + id + ",\"avatarPromoteId\":7891}", AvatarData.class));
             setOwner(player);
         }
-        @Override public void save() {}
+
+        @Override
+        public void save() {}
     }
 
     private static final class CountingInventory extends Inventory {
         int payments;
-        CountingInventory(Player player) { super(player); }
-        @Override public boolean payItems(Iterable<ItemParamData> cost) {
+
+        CountingInventory(Player player) {
+            super(player);
+        }
+
+        @Override
+        public boolean payItems(Iterable<ItemParamData> cost) {
             payments++;
             return false;
         }

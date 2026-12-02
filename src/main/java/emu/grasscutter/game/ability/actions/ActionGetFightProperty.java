@@ -12,11 +12,15 @@ import it.unimi.dsi.fastutil.objects.Object2FloatOpenHashMap;
 public final class ActionGetFightProperty extends AbilityActionHandler {
     @Override
     public boolean execute(
-        Ability ability, AbilityModifierAction action, ByteString abilityData, GameEntity target) {
+            Ability ability,
+            AbilityModifierAction action,
+            ByteString abilityData,
+            GameEntity target) {
 
         var owner = ability.getOwner();
         var resolvedTarget = resolveTarget(ability, target != null ? target : owner, action.target);
-        if (resolvedTarget == null || action.globalValueKey == null || action.fightProp == null) return false;
+        if (resolvedTarget == null || action.globalValueKey == null || action.fightProp == null)
+            return false;
         var source = action.target == null && owner != null ? owner : resolvedTarget;
         var properties = new Object2FloatOpenHashMap<String>();
 

@@ -43,12 +43,16 @@ public class PlayerProgress {
 
     /** Adventurer Handbook (Investigation/preparation) targetId -> progress. */
     private Map<Integer, Integer> investigationTargetProgress;
+
     /** Adventurer Handbook targetId -> state (2=complete, 3=reward taken). */
     private Map<Integer, Integer> investigationTargetState;
+
     /** Adventurer Handbook chapterId -> state (3=reward taken). */
     private Map<Integer, Integer> investigationChapterState;
+
     /** Cumulative chest opens counted for handbook tasks. */
     @Setter private int handbookChestOpenCount;
+
     /** rankLevel -> historical obtain count for handbook relic tasks. */
     private Map<Integer, Integer> handbookReliquaryHistoryCount;
 
@@ -156,7 +160,10 @@ public class PlayerProgress {
         }
 
         Grasscutter.getLogger()
-                .debug("Dungeon {} has been marked complete for {}.", dungeonId, this.getPlayer().getUid());
+                .debug(
+                        "Dungeon {} has been marked complete for {}.",
+                        dungeonId,
+                        this.getPlayer().getUid());
     }
 
     public DungeonExitPoint getQuestDungeonExit(int dungeonId) {
@@ -171,7 +178,8 @@ public class PlayerProgress {
             return false;
         }
 
-        var updated = exits == null ? new HashMap<Integer, DungeonExitPoint>() : new HashMap<>(exits);
+        var updated =
+                exits == null ? new HashMap<Integer, DungeonExitPoint>() : new HashMap<>(exits);
         updated.put(dungeonId, new DungeonExitPoint(sceneId, pointId));
         this.questDungeonExits = updated;
         return true;
@@ -194,7 +202,7 @@ public class PlayerProgress {
     }
 
     public int addToItemHistory(int itemId, int count) {
-        val itemEntry = itemHistory.computeIfAbsent(itemId, (key) -> new ItemEntry(itemId));
+        val itemEntry = itemHistory.computeIfAbsent(itemId, key -> new ItemEntry(itemId));
         return itemEntry.addToObtainedCount(count);
     }
 

@@ -90,7 +90,8 @@ public class ArtifactShop {
     public void install(Int2ObjectMap<List<ShopInfo>> shopData) {
         var options = Grasscutter.getConfig().server.game.gameOptions.artifactShop;
         this.goods.clear();
-        shopData.values().forEach(list -> list.removeIf(sold -> sold.getGoodsId() >= GOODS_ID_BASE));
+        shopData.values()
+                .forEach(list -> list.removeIf(sold -> sold.getGoodsId() >= GOODS_ID_BASE));
         if (!options.enabled) return;
 
         var pieces = catalog();
@@ -113,7 +114,9 @@ public class ArtifactShop {
         return this.goods.get(goodsId);
     }
 
-    /** Rolls a piece the way a domain drop would, then levels it and applies the configured bias. */
+    /**
+     * Rolls a piece the way a domain drop would, then levels it and applies the configured bias.
+     */
     public GameItem roll(ItemData piece) {
         var options = Grasscutter.getConfig().server.game.gameOptions.artifactShop;
         var item = new GameItem(piece);
@@ -221,7 +224,8 @@ public class ArtifactShop {
                     FIGHT_PROP_WIND_ADD_HURT,
                     FIGHT_PROP_ROCK_ADD_HURT,
                     FIGHT_PROP_ICE_ADD_HURT,
-                    FIGHT_PROP_PHYSICAL_ADD_HURT -> options.damageWeight;
+                    FIGHT_PROP_PHYSICAL_ADD_HURT ->
+                    options.damageWeight;
             default -> 1;
         };
     }

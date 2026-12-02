@@ -138,13 +138,13 @@ public class Account {
 
     public String generateSessionKey() {
         this.sessionKey = Utils.bytesToHex(Crypto.createSessionKey(32));
-        this.save();
+        this.saveSync();
         return this.sessionKey;
     }
 
     public String generateV2SessionKey() {
         this.sessionKey = "v2_" + Utils.bytesToHex(Crypto.createSessionKey(32));
-        this.save();
+        this.saveSync();
         return this.sessionKey;
     }
     
@@ -308,12 +308,17 @@ public class Account {
     // TODO make unique
     public String generateLoginToken() {
         this.token = Utils.bytesToHex(Crypto.createSessionKey(32));
-        this.save();
+        this.saveSync();
         return this.token;
     }
 
     public void save() {
         DatabaseHelper.saveAccount(this);
+    }
+
+    /** Persists credentials before they are returned to the client. */
+    private void saveSync() {
+        DatabaseHelper.saveAccountSync(this);
     }
 
     @PreLoad

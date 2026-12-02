@@ -3,19 +3,16 @@ package emu.grasscutter.game.dailytask;
 import static org.junit.jupiter.api.Assertions.*;
 
 import com.google.gson.Gson;
-
 import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.binout.ScriptSceneData;
 import emu.grasscutter.data.excels.DailyTaskData;
 import emu.grasscutter.game.world.SceneDummyPoints;
-
-import org.junit.jupiter.api.Test;
-import org.junit.jupiter.api.extension.ExtendWith;
-
 import java.io.StringReader;
 import java.nio.file.Path;
 import java.util.HashMap;
 import java.util.Map;
+import org.junit.jupiter.api.Test;
+import org.junit.jupiter.api.extension.ExtendWith;
 
 @ExtendWith(emu.grasscutter.ServerResourceFixture.class)
 class DailyTaskCentersTest {
@@ -54,7 +51,7 @@ class DailyTaskCentersTest {
                     SceneDummyPoints.read(
                             new StringReader(
                                     "dummy_points = { Event_10100V2 = { pos = { x = 10, y = 20, z ="
-                                        + " 30 } } }"));
+                                            + " 30 } } }"));
             var row =
                     JSON.fromJson(
                             """

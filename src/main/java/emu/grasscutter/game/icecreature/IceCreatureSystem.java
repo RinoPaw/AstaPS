@@ -1,9 +1,7 @@
 package emu.grasscutter.game.icecreature;
 
 import com.google.protobuf.InvalidProtocolBufferException;
-
 import emu.grasscutter.Grasscutter;
-import emu.grasscutter.config.Configuration;
 import emu.grasscutter.game.entity.EntityGadget;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.player.SnezhnayaFrigid;
@@ -34,7 +32,6 @@ import emu.grasscutter.server.packet.send.PacketIceCreature;
 import emu.grasscutter.server.packet.send.PacketLifeStateChangeNotify;
 import emu.grasscutter.server.packet.send.PacketSceneEntityDisappearNotify;
 import emu.grasscutter.utils.Utils;
-
 import java.util.ArrayList;
 import java.util.List;
 
@@ -64,39 +61,60 @@ public final class IceCreatureSystem {
         sendData(player);
     }
 
-    private static void build(Player player, IceCreatureBuildReq req, IceCreatureBuildRsp.Builder rsp) {
+    private static void build(
+            Player player, IceCreatureBuildReq req, IceCreatureBuildRsp.Builder rsp) {
         var config = IceCreatureConfig.get();
         Scene scene = player.getScene();
         int type = config.typeOf(req.getGadgetId());
-        log("build request gadget {} type {} pos {} replace {} values {}",
-                req.getGadgetId(), type, req.getPos(), req.getReplaceGuidListList(),
+        log(
+                "build request gadget {} type {} pos {} replace {} values {}",
+                req.getGadgetId(),
+                type,
+                req.getPos(),
+                req.getReplaceGuidListList(),
                 req.getGlobalValueListList().stream()
-                        .map(v -> (v.getKey().hasStr() ? v.getKey().getStr() : String.valueOf(v.getKey().getHash()))
-                                + "=" + v.getFloatValue())
+                        .map(v ->
+                                (v.getKey().hasStr()
+                                                ? v.getKey().getStr()
+                                                : String.valueOf(v.getKey().getHash()))
+                                        + "="
+                                        + v.getFloatValue())
                         .toList());
         if (scene == null || type == 0 || !config.isBuildScene(scene.getId())) {
-            log("refused build of gadget {} in scene {}: not an Ice Creature or not a build scene",
-                    req.getGadgetId(), scene == null ? 0 : scene.getId());
+            log(
+                    "refused build of gadget {} in scene {}: not an Ice Creature or not a build scene",
+                    req.getGadgetId(),
+                    scene == null ? 0 : scene.getId());
             rsp.setRetcode(FAIL);
             return;
         }
 
         var records = player.getIceCreatures();
-        // The client names creatures it wants replaced when a limit would otherwise refuse this one.
+        // The client names creatures it wants replaced when a limit would otherwise refuse this
+        // one.
         if (req.getReplaceGuidListCount() > 0) {
-            removeRecords(player, records.stream().filter(r -> req.getReplaceGuidListList().contains(r.getGuid())).toList());
+            removeRecords(
+                    player,
+                    records.stream()
+                            .filter(r -> req.getReplaceGuidListList().contains(r.getGuid()))
+                            .toList());
         }
 
         var pos = new Position(req.getPos());
         int area = WorldAreaIndex.forScene(scene.getId()).level1AreaAt(pos.getX(), pos.getZ());
         if (config.isBuildArea(area)) {
             int max = config.maxInArea(area, type);
-            long built = records.stream()
-                    .filter(r -> r.getSceneId() == scene.getId() && r.getAreaId() == area && r.getType() == type)
-                    .count();
+            long built =
+                    records.stream()
+                            .filter(r ->
+                                    r.getSceneId() == scene.getId()
+                                            && r.getAreaId() == area
+                                            && r.getType() == type)
+                            .count();
             if (built >= max) {
                 log("refused build of type {} in area {}: {} of {} built", type, area, built, max);
-                rsp.setRetcode(FAIL).setLimitType(IceCreatureLimitType.ICE_CREATURE_LIMIT_TYPE_AREA_LIMIT);
+                rsp.setRetcode(FAIL)
+                        .setLimitType(IceCreatureLimitType.ICE_CREATURE_LIMIT_TYPE_AREA_LIMIT);
                 return;
             }
         }
@@ -105,7 +123,8 @@ public final class IceCreatureSystem {
         float left = materialLeft(player);
         if (cost > left) {
             log("refused build of type {}: costs {}, {} material left", type, cost, left);
-            rsp.setRetcode(FAIL).setLimitType(IceCreatureLimitType.ICE_CREATURE_LIMIT_TYPE_COST_LIMIT);
+            rsp.setRetcode(FAIL)
+                    .setLimitType(IceCreatureLimitType.ICE_CREATURE_LIMIT_TYPE_COST_LIMIT);
             return;
         }
 
@@ -122,26 +141,36 @@ public final class IceCreatureSystem {
         record.setCost(cost);
         record.setFlag(req.getUnk11());
         if (req.hasBuildDetail()) record.setBuildDetail(req.getBuildDetail().toByteArray());
-        for (var value : req.getGlobalValueListList()) record.getGlobalValues().add(value.toByteArray());
+        for (var value : req.getGlobalValueListList())
+            record.getGlobalValues().add(value.toByteArray());
 
         spawn(scene, record);
         records.add(record);
         SnezhnayaFrigid.sendBuildMaterial(player);
-        log("built type {} gadget {} guid {} entity {} in area {} for {} material",
-                type, record.getGadgetId(), record.getGuid(), record.getEntityId(), area, cost);
+        log(
+                "built type {} gadget {} guid {} entity {} in area {} for {} material",
+                type,
+                record.getGadgetId(),
+                record.getGuid(),
+                record.getEntityId(),
+                area,
+                cost);
         rsp.setRetcode(OK).setIceCreatureGadgetInfo(info(player, record));
     }
 
     public static void onRemove(Player player, IceCreatureGadgetRemoveReq req) {
         int retcode;
         synchronized (player) {
-            var doomed = player.getIceCreatures().stream()
-                    .filter(r -> r.getEntityId() != 0 && req.getEntityIdListList().contains(r.getEntityId()))
-                    .toList();
+            var doomed =
+                    player.getIceCreatures().stream()
+                            .filter(r ->
+                                    r.getEntityId() != 0
+                                            && req.getEntityIdListList().contains(r.getEntityId()))
+                            .toList();
             retcode = doomed.isEmpty() ? FAIL : OK;
             log(
                     "remove request entities {} scene {} flag {}: matched {} of {} standing"
-                        + " creatures {}",
+                            + " creatures {}",
                     req.getEntityIdListList(),
                     req.getSceneId(),
                     req.getUnk15(),
@@ -156,7 +185,10 @@ public final class IceCreatureSystem {
         player.sendPacket(
                 new PacketIceCreature(
                         PacketOpcodes.IceCreatureGadgetRemoveRsp,
-                        IceCreatureGadgetRemoveRsp.newBuilder().setRetcode(retcode).setEntityId(entityId).build()));
+                        IceCreatureGadgetRemoveRsp.newBuilder()
+                                .setRetcode(retcode)
+                                .setEntityId(entityId)
+                                .build()));
         sendData(player);
     }
 
@@ -201,9 +233,14 @@ public final class IceCreatureSystem {
             }
         }
         if (notify.getIceCreatureGadgetInfoListCount() == 0) return;
-        log("restored {} creatures in scene {} for {}",
-                notify.getIceCreatureGadgetInfoListCount(), scene.getId(), player.getUid());
-        player.sendPacket(new PacketIceCreature(PacketOpcodes.IceCreatureAllGadgetInfoNotify, notify.build()));
+        log(
+                "restored {} creatures in scene {} for {}",
+                notify.getIceCreatureGadgetInfoListCount(),
+                scene.getId(),
+                player.getUid());
+        player.sendPacket(
+                new PacketIceCreature(
+                        PacketOpcodes.IceCreatureAllGadgetInfoNotify, notify.build()));
     }
 
     /**
@@ -211,7 +248,10 @@ public final class IceCreatureSystem {
      * separately by onEnterSceneDone and the build response. Every wheel type is unlocked here.
      */
     public static void sendData(Player player) {
-        player.sendPacket(new PacketIceCreature(PacketOpcodes.IceCreatureDataNotify, data(player, IceCreatureConfig.get())));
+        player.sendPacket(
+                new PacketIceCreature(
+                        PacketOpcodes.IceCreatureDataNotify,
+                        data(player, IceCreatureConfig.get())));
     }
 
     static IceCreatureDataNotify data(Player player, IceCreatureConfig config) {
@@ -221,20 +261,15 @@ public final class IceCreatureSystem {
             var chosen = player.getIceCreatureTypeGadgets();
             var replacements = player.getIceCreatureAutoReplace();
             config.getBuildableGadgetsByType()
-                    .forEach(
-                            (type, gadgets) -> {
-                                unlocked.addAll(gadgets);
-                                int look = chosen.getOrDefault(type, gadgets.get(0));
-                                notify.addTypeGadgetList(
-                                        IceCreatureTypeGadget.newBuilder()
-                                                .setType(type)
-                                                .setGadgetId(
-                                                        gadgets.contains(look)
-                                                                ? look
-                                                                : gadgets.get(0))
-                                                .setAutoReplaceValue(
-                                                        replacements.getOrDefault(type, 0)));
-                            });
+                    .forEach((type, gadgets) -> {
+                        unlocked.addAll(gadgets);
+                        int look = chosen.getOrDefault(type, gadgets.get(0));
+                        notify.addTypeGadgetList(
+                                IceCreatureTypeGadget.newBuilder()
+                                        .setType(type)
+                                        .setGadgetId(gadgets.contains(look) ? look : gadgets.get(0))
+                                        .setAutoReplaceValue(replacements.getOrDefault(type, 0)));
+                    });
         }
         return notify.addAllUnlockedGadgetIdList(unlocked).build();
     }
@@ -341,12 +376,20 @@ public final class IceCreatureSystem {
                 // played.
                 scene.broadcastPacket(new PacketLifeStateChangeNotify(gadget, LifeState.LIFE_DEAD));
                 scene.removeEntity(gadget, VisionType.VisionType_VISION_DIE);
-                int ticks = (int) Math.ceil(dieSeconds(gadget) * 1000d
-                        / Math.max(1, Grasscutter.getConfig().server.game.tickRateMs));
-                scene.getScheduler().scheduleDelayedTask(
-                        () -> scene.broadcastPacket(
-                                new PacketSceneEntityDisappearNotify(gadget, VisionType.VisionType_VISION_REMOVE)),
-                        Math.max(1, ticks));
+                int ticks =
+                        (int)
+                                Math.ceil(
+                                        dieSeconds(gadget)
+                                                * 1000d
+                                                / Math.max(1, Grasscutter.getConfig().server.game.tickRateMs));
+                scene.getScheduler()
+                        .scheduleDelayedTask(
+                                () ->
+                                        scene.broadcastPacket(
+                                                new PacketSceneEntityDisappearNotify(
+                                                        gadget,
+                                                        VisionType.VisionType_VISION_REMOVE)),
+                                Math.max(1, ticks));
             } else if (entity != null) {
                 scene.removeEntity(entity, VisionType.VisionType_VISION_REMOVE);
             }
@@ -390,9 +433,9 @@ public final class IceCreatureSystem {
     }
 
     /**
-     * A GUID never handed out before. Taking the next one after the standing creatures reused a removed
-     * creature's GUID once all were gone, and the client still tied that GUID to the removed gadget.
-     * The clock keeps it moving forward across removals and restarts.
+     * A GUID never handed out before. Taking the next one after the standing creatures reused a
+     * removed creature's GUID once all were gone, and the client still tied that GUID to the
+     * removed gadget. The clock keeps it moving forward across removals and restarts.
      */
     static long nextGuid(int uid, List<IceCreatureRecord> records, long nowSeconds) {
         long low = GUID_BASE + (nowSeconds & 0x3FFFFFFFL);
@@ -401,7 +444,8 @@ public final class IceCreatureSystem {
     }
 
     private static long nextGuid(Player player) {
-        return nextGuid(player.getUid(), player.getIceCreatures(), System.currentTimeMillis() / 1000);
+        return nextGuid(
+                player.getUid(), player.getIceCreatures(), System.currentTimeMillis() / 1000);
     }
 
     private static void log(String format, Object... args) {

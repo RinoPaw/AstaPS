@@ -9,8 +9,11 @@ public class PacketAvatarSkillUpgradeRsp extends BasePacket {
 
     public PacketAvatarSkillUpgradeRsp(long guid, int skillId, Retcode reason) {
         super(PacketOpcodes.AvatarSkillUpgradeRsp);
-        this.setData(AvatarSkillUpgradeRsp.newBuilder()
-                .setAvatarGuid(guid).setAvatarSkillId(skillId).setRetcode(reason.getNumber()));
+        this.setData(
+                AvatarSkillUpgradeRsp.newBuilder()
+                        .setAvatarGuid(guid)
+                        .setAvatarSkillId(skillId)
+                        .setRetcode(reason.getNumber()));
     }
 
     public PacketAvatarSkillUpgradeRsp(Avatar avatar, int skillId, int oldLevel, int newLevel) {

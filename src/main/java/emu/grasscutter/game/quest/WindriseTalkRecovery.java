@@ -13,18 +13,24 @@ final class WindriseTalkRecovery {
     private WindriseTalkRecovery() {}
 
     static int completedTalk(GameMainQuest parent) {
-        if (parent == null || parent.getParentQuestId() != 311 || parent.isFinished()
+        if (parent == null
+                || parent.getParentQuestId() != 311
+                || parent.isFinished()
                 || parent.getTalks() == null) return 0;
         var quest = parent.getChildQuestById(31101);
         if (quest == null || quest.getState() != QuestState.QUEST_STATE_UNFINISHED) return 0;
         var data = quest.getQuestData();
-        if (data == null || data.getFinishCondComb() != LogicType.LOGIC_OR
-                || data.getFinishCond() == null || data.getFinishCond().size() != 2) return 0;
+        if (data == null
+                || data.getFinishCondComb() != LogicType.LOGIC_OR
+                || data.getFinishCond() == null
+                || data.getFinishCond().size() != 2) return 0;
 
         var authored = new HashSet<Integer>();
         for (var condition : data.getFinishCond()) {
-            if (condition == null || condition.getType() != QuestContent.QUEST_CONTENT_COMPLETE_TALK
-                    || condition.getParam() == null || condition.getParam().length == 0) return 0;
+            if (condition == null
+                    || condition.getType() != QuestContent.QUEST_CONTENT_COMPLETE_TALK
+                    || condition.getParam() == null
+                    || condition.getParam().length == 0) return 0;
             authored.add(condition.getParam()[0]);
         }
         if (!authored.equals(TALK_IDS)) return 0;

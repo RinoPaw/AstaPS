@@ -3,11 +3,11 @@ package emu.grasscutter.game.entity;
 import static org.junit.jupiter.api.Assertions.*;
 
 import emu.grasscutter.ServerResourceFixture;
-import emu.grasscutter.data.binout.config.ConfigEntityGadget;
-import emu.grasscutter.data.excels.quest.QuestData;
 import emu.grasscutter.data.GameData;
+import emu.grasscutter.data.binout.config.ConfigEntityGadget;
 import emu.grasscutter.data.excels.FeatureTagGroupData;
 import emu.grasscutter.data.excels.avatar.VehicleData;
+import emu.grasscutter.data.excels.quest.QuestData;
 import emu.grasscutter.game.avatar.Avatar;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.player.TeamManager;
@@ -31,12 +31,10 @@ import emu.grasscutter.server.game.GameSession;
 import emu.grasscutter.server.packet.recv.HandlerVehicleInteractReq;
 import emu.grasscutter.server.packet.send.PacketVehicleInteractRsp;
 import emu.grasscutter.utils.JsonUtils;
-
-import org.junit.jupiter.api.Test;
-import org.junit.jupiter.api.extension.ExtendWith;
-
 import java.util.*;
 import java.util.concurrent.TimeUnit;
+import org.junit.jupiter.api.Test;
+import org.junit.jupiter.api.extension.ExtendWith;
 
 @ExtendWith(ServerResourceFixture.class)
 final class VehicleQuestEventsTest {
@@ -121,7 +119,9 @@ final class VehicleQuestEventsTest {
         assertSame(vehicle, scene.getEntities().get(vehicle.getId()));
         assertEquals(List.of(QuestContent.QUEST_CONTENT_ENTER_VEHICLE), owner.quests.types());
         assertEquals(
-                List.of(QuestContent.QUEST_CONTENT_ENTER_VEHICLE, QuestContent.QUEST_CONTENT_LEAVE_VEHICLE),
+                List.of(
+                        QuestContent.QUEST_CONTENT_ENTER_VEHICLE,
+                        QuestContent.QUEST_CONTENT_LEAVE_VEHICLE),
                 guest.quests.types());
         assertEquals(List.of(45007002, 45007002), guest.quests.firstParams());
         assertTrue(owner.vehiclePackets.isEmpty());
@@ -129,7 +129,9 @@ final class VehicleQuestEventsTest {
         var packet = VehicleInteractRsp.parseFrom(guest.vehiclePackets.getFirst().getData());
         assertEquals(vehicle.getId(), packet.getEntityId());
         assertEquals(guestMember, packet.getMember());
-        assertEquals(VehicleInteractType.VehicleInteractType_VEHICLE_INTERACT_OUT, packet.getInteractType());
+        assertEquals(
+                VehicleInteractType.VehicleInteractType_VEHICLE_INTERACT_OUT,
+                packet.getInteractType());
     }
 
     @Test
@@ -163,7 +165,10 @@ final class VehicleQuestEventsTest {
     }
 
     private static GameQuest questOwnedBy(Player player) {
-        var data = JsonUtils.decode("{\"subId\":701220,\"mainId\":7012,\"finishCond\":[],\"failCond\":[]}", QuestData.class);
+        var data =
+                JsonUtils.decode(
+                        "{\"subId\":701220,\"mainId\":7012,\"finishCond\":[],\"failCond\":[]}",
+                        QuestData.class);
         return new GameQuest(null, data) {
             @Override
             public Player getOwner() {
@@ -185,10 +190,12 @@ final class VehicleQuestEventsTest {
 
     @Test
     void nativeQucusaurTagReportsBoardingAndDismountingThroughQuestEvents() {
-        var nativeVehicle = JsonUtils.decode(
-                "{ID:45003041,featureTagGroupID:30000014}", VehicleData.class);
-        var nativeGroup = JsonUtils.decode(
-                "{groupID:30000014,tagIDs:[30010,30014,30102,30103,0]}", FeatureTagGroupData.class);
+        var nativeVehicle =
+                JsonUtils.decode("{ID:45003041,featureTagGroupID:30000014}", VehicleData.class);
+        var nativeGroup =
+                JsonUtils.decode(
+                        "{groupID:30000014,tagIDs:[30010,30014,30102,30103,0]}",
+                        FeatureTagGroupData.class);
         var vehicles = GameData.getVehicleDataMap();
         var tags = GameData.getFeatureTagGroupDataMap();
         assertSame(tags, GameData.getMapByResourceDef(FeatureTagGroupData.class));
@@ -197,7 +204,8 @@ final class VehicleQuestEventsTest {
         try {
             var owner = new TestPlayer(42);
             var scene = new TestWorld.TestScene(TestWorld.create(owner), 3, SceneType.SCENE_WORLD);
-            var vehicle = new EntityVehicle(scene, owner, 45003041, 0, new Position(), new Position());
+            var vehicle =
+                    new EntityVehicle(scene, owner, 45003041, 0, new Position(), new Position());
             assertTrue(vehicle.updateMember(member(42, 7), true));
             assertFalse(vehicle.updateMember(member(42, 7), true));
             assertTrue(vehicle.updateMember(member(42, 7), false));
@@ -213,10 +221,12 @@ final class VehicleQuestEventsTest {
             var condition = new QuestData.QuestContentCondition();
             condition.setType(QuestContent.QUEST_CONTENT_ENTER_FEATURE_TAG_VEHICLE);
             condition.setParam(new int[] {30014, 0}); // Native objective 1501915.
-            var handlers = new it.unimi.dsi.fastutil.ints.Int2ObjectOpenHashMap<
-                    emu.grasscutter.game.quest.content.BaseContent>();
-            new QuestSystem(null).registerHandler(
-                    handlers, emu.grasscutter.game.quest.content.ContentEnterVehicle.class);
+            var handlers =
+                    new it.unimi.dsi.fastutil.ints.Int2ObjectOpenHashMap<
+                            emu.grasscutter.game.quest.content.BaseContent>();
+            new QuestSystem(null)
+                    .registerHandler(
+                            handlers, emu.grasscutter.game.quest.content.ContentEnterVehicle.class);
             var handler = handlers.get(condition.getType().getValue());
             assertTrue(handler.execute(null, condition, "", nativeGroup.getTagIds()));
             assertFalse(handler.execute(null, condition, "", 45003041));
@@ -256,14 +266,20 @@ final class VehicleQuestEventsTest {
         var board = VehicleInteractType.VehicleInteractType_VEHICLE_INTERACT_IN;
         var exit = VehicleInteractType.VehicleInteractType_VEHICLE_INTERACT_OUT;
 
-        assertEquals(Retcode.RET_GADGET_NOT_VEHICLE_VALUE, interact(session, 12345, board).getRetcode());
+        assertEquals(
+                Retcode.RET_GADGET_NOT_VEHICLE_VALUE, interact(session, 12345, board).getRetcode());
         assertEquals(-1, owner.getStaminaManager().getVehicleId());
         assertEquals(0, interact(session, first.getId(), board).getRetcode());
-        long staminaPackets = session.packets.stream()
-                .filter(packet -> packet.getOpcode() == PacketOpcodes.VehicleStaminaNotify).count();
+        long staminaPackets =
+                session.packets.stream()
+                        .filter(packet -> packet.getOpcode() == PacketOpcodes.VehicleStaminaNotify)
+                        .count();
         assertEquals(0, interact(session, first.getId(), board).getRetcode());
-        assertEquals(staminaPackets, session.packets.stream()
-                .filter(packet -> packet.getOpcode() == PacketOpcodes.VehicleStaminaNotify).count());
+        assertEquals(
+                staminaPackets,
+                session.packets.stream()
+                        .filter(packet -> packet.getOpcode() == PacketOpcodes.VehicleStaminaNotify)
+                        .count());
 
         assertEquals(0, interact(session, second.getId(), board).getRetcode());
         assertEquals(0, interact(session, first.getId(), exit).getRetcode());
@@ -279,16 +295,20 @@ final class VehicleQuestEventsTest {
         var session = new RecordingSession(owner);
         owner.setSession(session);
         var boat = makeBoat(scene, owner);
-        interact(session, boat.getId(), VehicleInteractType.VehicleInteractType_VEHICLE_INTERACT_IN);
+        interact(
+                session, boat.getId(), VehicleInteractType.VehicleInteractType_VEHICLE_INTERACT_IN);
         scene.getPlayers().add(owner);
         assertEquals(boat.getId(), owner.getStaminaManager().getVehicleId());
 
         boat.onDeath(0);
         assertEquals(-1, owner.getStaminaManager().getVehicleId());
         assertTrue(boat.getVehicleMembers().isEmpty());
-        assertEquals(List.of(QuestContent.QUEST_CONTENT_ENTER_VEHICLE,
-                QuestContent.QUEST_CONTENT_DESTROY_GADGET,
-                QuestContent.QUEST_CONTENT_LEAVE_VEHICLE), owner.quests.types());
+        assertEquals(
+                List.of(
+                        QuestContent.QUEST_CONTENT_ENTER_VEHICLE,
+                        QuestContent.QUEST_CONTENT_DESTROY_GADGET,
+                        QuestContent.QUEST_CONTENT_LEAVE_VEHICLE),
+                owner.quests.types());
     }
 
     private static EntityVehicle makeBoat(Scene scene, TestPlayer owner) {
@@ -297,9 +317,10 @@ final class VehicleQuestEventsTest {
         return boat;
     }
 
-    private static VehicleInteractRsp interact(RecordingSession session, int entityId,
-                                                VehicleInteractType type) throws Exception {
-        var request = VehicleInteractReq.newBuilder().setEntityId(entityId).setInteractType(type).build();
+    private static VehicleInteractRsp interact(
+            RecordingSession session, int entityId, VehicleInteractType type) throws Exception {
+        var request =
+                VehicleInteractReq.newBuilder().setEntityId(entityId).setInteractType(type).build();
         new HandlerVehicleInteractReq().handle(session, new byte[0], request.toByteArray());
         return VehicleInteractRsp.parseFrom(session.packets.getLast().getData());
     }
@@ -307,9 +328,21 @@ final class VehicleQuestEventsTest {
     private static final class RecordingSession extends GameSession {
         final Player player;
         final List<BasePacket> packets = new ArrayList<>();
-        RecordingSession(Player player) { super(null); this.player = player; }
-        @Override public Player getPlayer() { return player; }
-        @Override public void send(BasePacket packet) { packets.add(packet); }
+
+        RecordingSession(Player player) {
+            super(null);
+            this.player = player;
+        }
+
+        @Override
+        public Player getPlayer() {
+            return player;
+        }
+
+        @Override
+        public void send(BasePacket packet) {
+            packets.add(packet);
+        }
     }
 
     private static final class TestPlayer extends Player {
@@ -326,7 +359,10 @@ final class VehicleQuestEventsTest {
             return quests.manager();
         }
 
-        @Override public TeamManager getTeamManager() { return team; }
+        @Override
+        public TeamManager getTeamManager() {
+            return team;
+        }
 
         @Override
         public void sendPacket(BasePacket packet) {

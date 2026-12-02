@@ -4,10 +4,8 @@ import static org.junit.jupiter.api.Assertions.*;
 
 import com.google.gson.Gson;
 import com.mongodb.client.MongoClients;
-
 import dev.morphia.Morphia;
 import dev.morphia.mapping.MapperOptions;
-
 import emu.grasscutter.ServerResourceFixture;
 import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.binout.MainQuestData;
@@ -15,6 +13,7 @@ import emu.grasscutter.data.binout.config.ConfigGlobalCombat;
 import emu.grasscutter.data.excels.ItemData;
 import emu.grasscutter.data.excels.RewardData;
 import emu.grasscutter.data.excels.quest.QuestData;
+import emu.grasscutter.database.MorphiaDocuments;
 import emu.grasscutter.game.activity.ActivityManager;
 import emu.grasscutter.game.inventory.*;
 import emu.grasscutter.game.player.Player;
@@ -28,19 +27,16 @@ import emu.grasscutter.game.world.TestWorld;
 import emu.grasscutter.net.packet.BasePacket;
 import emu.grasscutter.scripts.ScriptLoader;
 import emu.grasscutter.server.game.GameSession;
-
 import it.unimi.dsi.fastutil.ints.Int2ObjectOpenHashMap;
-
+import java.lang.reflect.Field;
+import java.util.*;
+import java.util.concurrent.*;
+import java.util.function.BooleanSupplier;
 import org.bson.Document;
 import org.junit.jupiter.api.*;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.ValueSource;
-
-import java.lang.reflect.Field;
-import java.util.*;
-import java.util.concurrent.*;
-import java.util.function.BooleanSupplier;
 
 @ExtendWith(ServerResourceFixture.class)
 final class ParentQuestRewardTest {
@@ -102,16 +98,14 @@ final class ParentQuestRewardTest {
         else GameData.getMainQuestDataMap().put(MAIN, oldMain);
         if (oldSub == null) GameData.getQuestDataMap().remove(SUB);
         else GameData.getQuestDataMap().put(SUB, oldSub);
-        oldItems.forEach(
-                (id, row) -> {
-                    if (row == null) GameData.getItemDataMap().remove(id);
-                    else GameData.getItemDataMap().put(id, row);
-                });
-        oldRewards.forEach(
-                (id, row) -> {
-                    if (row == null) GameData.getRewardDataMap().remove(id);
-                    else GameData.getRewardDataMap().put(id, row);
-                });
+        oldItems.forEach((id, row) -> {
+            if (row == null) GameData.getItemDataMap().remove(id);
+            else GameData.getItemDataMap().put(id, row);
+        });
+        oldRewards.forEach((id, row) -> {
+            if (row == null) GameData.getRewardDataMap().remove(id);
+            else GameData.getRewardDataMap().put(id, row);
+        });
     }
 
     @Test
@@ -281,6 +275,7 @@ final class ParentQuestRewardTest {
     }
 
     @Test
+    @SuppressWarnings("removal") // Morphia 2.4+ deprecates Mapper.map in favour of config mapping.
     void pendingRewardAndLegacyClaimStateSurviveBsonRoundTrip() throws Exception {
         var saved = new GameMainQuest(player, MAIN);
         field("isFinished").setBoolean(saved, true);
@@ -295,14 +290,14 @@ final class ParentQuestRewardTest {
                             MapperOptions.builder().storeEmpties(true).storeNulls(false).build());
             var mapper = store.getMapper();
             mapper.map(GameMainQuest.class);
-            Document document = mapper.toDocument(saved);
+            Document document = MorphiaDocuments.toDocument(store, saved);
             assertEquals(Boolean.FALSE, document.getBoolean("completionRewardGranted"));
-            var restored = mapper.fromDocument(GameMainQuest.class, document);
+            var restored = MorphiaDocuments.fromDocument(store, GameMainQuest.class, document);
             assertEquals(Boolean.FALSE, restored.getCompletionRewardGranted());
             assertEquals(1, restored.getRewardIndex());
             assertEquals(SECOND, field("completionRewardId").get(restored));
             document.remove("completionRewardGranted");
-            var legacy = mapper.fromDocument(GameMainQuest.class, document);
+            var legacy = MorphiaDocuments.fromDocument(store, GameMainQuest.class, document);
             assertNull(legacy.getCompletionRewardGranted());
         }
     }
@@ -472,13 +467,12 @@ final class ParentQuestRewardTest {
             for (var item : items) grants.merge(item.getItemId(), item.getCount(), Integer::sum);
             return new InventoryAddResult(
                     items.stream()
-                            .map(
-                                    item ->
-                                            new InventoryAddResult.Entry(
-                                                    item.getItemId(),
-                                                    item.getCount(),
-                                                    item.getCount(),
-                                                    InventoryAddResult.Status.ADDED))
+                            .map(item ->
+                                    new InventoryAddResult.Entry(
+                                            item.getItemId(),
+                                            item.getCount(),
+                                            item.getCount(),
+                                            InventoryAddResult.Status.ADDED))
                             .toList());
         }
     }

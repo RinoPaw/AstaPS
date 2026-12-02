@@ -20,20 +20,30 @@ public class HandlerVehicleInteractReq extends PacketHandler {
         var entity = scene == null ? null : scene.getEntityById(req.getEntityId());
         var type = req.getInteractType();
         if (!(entity instanceof EntityVehicle vehicle) || !vehicle.isAlive()) {
-            session.send(new PacketVehicleInteractRsp(req.getEntityId(), type, Retcode.RET_GADGET_NOT_VEHICLE));
+            session.send(
+                    new PacketVehicleInteractRsp(
+                            req.getEntityId(), type, Retcode.RET_GADGET_NOT_VEHICLE));
             return;
         }
         synchronized (vehicle) {
-            boolean riding = vehicle.getVehicleMembers().stream().anyMatch(member -> member.getUid() == player.getUid());
+            boolean riding =
+                    vehicle.getVehicleMembers().stream()
+                            .anyMatch(member -> member.getUid() == player.getUid());
             if (type == VehicleInteractType.VehicleInteractType_VEHICLE_INTERACT_IN
-                    || (riding && type == VehicleInteractType.VehicleInteractType_VEHICLE_INTERACT_OUT)) {
-                if (!riding || type == VehicleInteractType.VehicleInteractType_VEHICLE_INTERACT_OUT) {
-                    player.getStaminaManager().handleVehicleInteractReq(session, vehicle.getId(), type);
+                    || (riding
+                            && type
+                                    == VehicleInteractType
+                                            .VehicleInteractType_VEHICLE_INTERACT_OUT)) {
+                if (!riding
+                        || type == VehicleInteractType.VehicleInteractType_VEHICLE_INTERACT_OUT) {
+                    player.getStaminaManager()
+                            .handleVehicleInteractReq(session, vehicle.getId(), type);
                 }
                 session.send(new PacketVehicleInteractRsp(player, vehicle.getId(), type));
                 return;
             }
         }
-        session.send(new PacketVehicleInteractRsp(req.getEntityId(), type, Retcode.RET_NOT_IN_VEHICLE));
+        session.send(
+                new PacketVehicleInteractRsp(req.getEntityId(), type, Retcode.RET_NOT_IN_VEHICLE));
     }
 }

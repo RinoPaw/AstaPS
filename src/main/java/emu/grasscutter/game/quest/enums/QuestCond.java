@@ -101,11 +101,10 @@ public enum QuestCond implements QuestTrigger {
 
     static {
         Stream.of(values())
-                .forEach(
-                        e -> {
-                            contentMap.put(e.getValue(), e);
-                            contentStringMap.put(e.name(), e);
-                        });
+                .forEach(e -> {
+                    contentMap.put(e.getValue(), e);
+                    contentStringMap.put(e.name(), e);
+                });
     }
 
     public static QuestCond getContentTriggerByValue(int value) {

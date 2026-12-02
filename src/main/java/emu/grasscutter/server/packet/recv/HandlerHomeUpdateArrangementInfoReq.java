@@ -13,7 +13,8 @@ public class HandlerHomeUpdateArrangementInfoReq extends PacketHandler {
     @Override
     public void handle(GameSession session, byte[] header, byte[] payload) throws Exception {
         var req =
-                HomeUpdateArrangementInfoReqOuterClass.HomeUpdateArrangementInfoReq.parseFrom(payload);
+                HomeUpdateArrangementInfoReqOuterClass.HomeUpdateArrangementInfoReq.parseFrom(
+                        payload);
 
         var homeScene =
                 session.getPlayer().getHome().getHomeSceneItem(session.getPlayer().getSceneId());
@@ -27,7 +28,8 @@ public class HandlerHomeUpdateArrangementInfoReq extends PacketHandler {
         session.getPlayer().getCurHomeWorld().getModuleManager().onUpdateArrangement();
         session.send(new PacketHomeAvatarRewardEventNotify(session.getPlayer()));
         session.send(
-                new PacketHomeBasicInfoNotify(session.getPlayer(), session.getPlayer().isInEditMode()));
+                new PacketHomeBasicInfoNotify(
+                        session.getPlayer(), session.getPlayer().isInEditMode()));
         session.send(new PacketHomeAvatarTalkFinishInfoNotify(session.getPlayer()));
         session.send(new PacketHomeAvatarSummonAllEventNotify(session.getPlayer()));
         session.send(new PacketHomeMarkPointNotify(session.getPlayer()));

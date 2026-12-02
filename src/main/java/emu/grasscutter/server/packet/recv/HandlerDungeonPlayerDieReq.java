@@ -19,11 +19,15 @@ public class HandlerDungeonPlayerDieReq extends PacketHandler {
 
         var scene = player.getScene();
         var dungeon = scene != null ? scene.getDungeonManager() : null;
-        boolean result = scene != null && scene.getSceneType() == SceneType.SCENE_DUNGEON
-                && dungeon != null
-                && (req.getDungeonId() == 0 || req.getDungeonId() == dungeon.getDungeonData().getId())
-                && scene.respawnPlayer(player);
+        boolean result =
+                scene != null
+                        && scene.getSceneType() == SceneType.SCENE_DUNGEON
+                        && dungeon != null
+                        && (req.getDungeonId() == 0
+                                || req.getDungeonId() == dungeon.getDungeonData().getId())
+                        && scene.respawnPlayer(player);
 
-        player.sendPacket(new PacketDungeonPlayerDieRsp(result ? Retcode.RET_SUCC : Retcode.RET_FAIL));
+        player.sendPacket(
+                new PacketDungeonPlayerDieRsp(result ? Retcode.RET_SUCC : Retcode.RET_FAIL));
     }
 }

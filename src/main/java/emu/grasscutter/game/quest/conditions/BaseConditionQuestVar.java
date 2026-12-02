@@ -36,10 +36,7 @@ public abstract class BaseConditionQuestVar extends BaseCondition {
         }
         if (!mainQuest.hasQuestVarSlot(index)) {
             Grasscutter.getLogger()
-                    .error(
-                            "questVar out of bounds for {} index {}",
-                            questData.getSubId(),
-                            index);
+                    .error("questVar out of bounds for {} index {}", questData.getSubId(), index);
             return -2;
         }
         return mainQuest.getQuestVar(index);

@@ -17,11 +17,16 @@ public class HandlerPersonalSceneJumpReq extends PacketHandler {
         var player = session.getPlayer();
         var prevSceneId = player.getSceneId();
         int pointId = req.getPointId();
-        var entry = pointId > 0 && pointId <= 0xffff
-                ? GameData.getScenePointEntryById(prevSceneId, pointId) : null;
+        var entry =
+                pointId > 0 && pointId <= 0xffff
+                        ? GameData.getScenePointEntryById(prevSceneId, pointId)
+                        : null;
         var point = entry == null ? null : entry.getPointData();
-        if (point == null || !"PersonalSceneJumpPoint".equals(point.getType())
-                || point.getTranPos() == null || point.getTranSceneId() <= 0 || player.getWorld() == null) {
+        if (point == null
+                || !"PersonalSceneJumpPoint".equals(point.getType())
+                || point.getTranPos() == null
+                || point.getTranSceneId() <= 0
+                || player.getWorld() == null) {
             session.send(new PacketPersonalSceneJumpRsp(Retcode.RET_ENTER_SCENE_FAIL));
             return;
         }

@@ -6,12 +6,12 @@ import emu.grasscutter.game.player.Player;
  * LeyLineChallenge entry flow.
  *
  * <p>Placeholder that pairs with {@link LeyLineChallengeGroupLoader}. The only caller is the
- * worktop-option fallback in {@code SelectWorktopOptionReq}, which is itself gated on
- * {@link LeyLineChallengeGroupLoader#isEntranceGadget} - unreachable while that answers
- * {@code false}, so this never runs today.
+ * worktop-option fallback in {@code SelectWorktopOptionReq}, which is itself gated on {@link
+ * LeyLineChallengeGroupLoader#isEntranceGadget} - unreachable while that answers {@code false}, so
+ * this never runs today.
  *
- * <p>A real implementation has to pick the dungeon for the difficulty and hand the player to
- * {@code DungeonManager}, which needs the activity's dungeon table first.
+ * <p>A real implementation has to pick the dungeon for the difficulty and hand the player to {@code
+ * DungeonManager}, which needs the activity's dungeon table first.
  */
 public final class LeyLineChallengeEnterFlow {
 

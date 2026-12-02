@@ -22,8 +22,8 @@ import java.util.Map;
 /**
  * Serves the same figures the periodic status log prints.
  *
- * <p>Shares runtime and pool figures with the periodic log, and additionally checks JVM lock
- * cycles and completed ticks so an idle but stalled game server is not reported as healthy.
+ * <p>Shares runtime and pool figures with the periodic log, and additionally checks JVM lock cycles
+ * and completed ticks so an idle but stalled game server is not reported as healthy.
  */
 public final class ServerStatusHandler {
     private ServerStatusHandler() {}
@@ -59,8 +59,12 @@ public final class ServerStatusHandler {
                     "lastCompletedAtMillis",
                     hasGameServer ? gameServer.getLastTickCompletedAtMillis() : 0L);
             tick.put("ageMillis", tickAge);
-            tick.put("lastDurationMillis", hasGameServer ? gameServer.getLastTickDurationMillis() : -1L);
-            tick.put("maxDurationMillis", hasGameServer ? gameServer.getMaxTickDurationMillis() : -1L);
+            tick.put(
+                    "lastDurationMillis",
+                    hasGameServer ? gameServer.getLastTickDurationMillis() : -1L);
+            tick.put(
+                    "maxDurationMillis",
+                    hasGameServer ? gameServer.getMaxTickDurationMillis() : -1L);
 
             var game = new LinkedHashMap<String, Object>();
             game.put("players", onlinePlayers());
@@ -147,7 +151,8 @@ public final class ServerStatusHandler {
         response.put("bottleneck", "GAME_TICK_STALLED");
         response.put("diagnosis", "No game tick has completed within the liveness threshold.");
         response.put("diagnosisCode", "GAME_TICK_STALLED");
-        response.put("suggestion", "Capture a thread dump and inspect the game tick and logic queue.");
+        response.put(
+                "suggestion", "Capture a thread dump and inspect the game tick and logic queue.");
     }
 
     static void applyDeadlockHealth(Map<String, Object> response, JvmDeadlockSnapshot deadlock) {
@@ -156,7 +161,8 @@ public final class ServerStatusHandler {
             response.put("bottleneck", "JVM_DEADLOCK");
             response.put("diagnosis", "JVM lock cycle detected; game processing may be stalled.");
             response.put("diagnosisCode", "JVM_DEADLOCK");
-            response.put("suggestion", "Capture a thread dump and correct the conflicting lock order.");
+            response.put(
+                    "suggestion", "Capture a thread dump and correct the conflicting lock order.");
         } else if (deadlock.status() == JvmDeadlockSnapshot.Status.UNKNOWN
                 && (ThreadPoolHealth.NORMAL.name().equals(response.get("health"))
                         || ThreadPoolHealth.BUSY.name().equals(response.get("health")))) {
@@ -164,7 +170,8 @@ public final class ServerStatusHandler {
             response.put("bottleneck", "JVM_DEADLOCK_CHECK");
             response.put("diagnosis", "JVM deadlock detection is incomplete or unavailable.");
             response.put("diagnosisCode", "JVM_DEADLOCK_CHECK");
-            response.put("suggestion", "Check the JVM monitoring capability and inspect a thread dump.");
+            response.put(
+                    "suggestion", "Check the JVM monitoring capability and inspect a thread dump.");
         }
     }
 
@@ -180,8 +187,7 @@ public final class ServerStatusHandler {
 
     private static List<Map<String, Object>> poolsJson(List<ThreadPoolSnapshot> pools) {
         return pools.stream()
-                .map(
-                        pool -> {
+                .map(pool -> {
                             var entry = new LinkedHashMap<String, Object>();
                             entry.put("name", pool.name());
                             entry.put("type", pool.type().name());

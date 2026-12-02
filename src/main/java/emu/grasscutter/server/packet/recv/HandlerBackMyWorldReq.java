@@ -22,6 +22,7 @@ public class HandlerBackMyWorldReq extends PacketHandler {
         } else if (world != null && world.isMultiplayer()) {
             result = session.getServer().getMultiplayerSystem().leaveCoop(player);
         }
-        session.send(new PacketBackMyWorldRsp(result ? 0 : RetcodeOuterClass.Retcode.RET_FAIL_VALUE));
+        session.send(
+                new PacketBackMyWorldRsp(result ? 0 : RetcodeOuterClass.Retcode.RET_FAIL_VALUE));
     }
 }

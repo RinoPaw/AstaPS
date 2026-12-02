@@ -14,7 +14,6 @@ import emu.grasscutter.net.proto.PLAMDHLIDCCOuterClass.PLAMDHLIDCC;
 import emu.grasscutter.server.packet.send.PacketBeyondHallTemplatesNotify;
 import emu.grasscutter.server.packet.send.PacketBeyondHallUnlockNotify;
 import emu.grasscutter.server.packet.send.PacketBeyondInventoryDataNotify;
-
 import java.util.Map;
 import java.util.TreeMap;
 
@@ -52,9 +51,9 @@ public final class BeyondInventorySystem {
                 rejected += (long) amount - addition;
             }
             newUnlocks = uniqueCount(state) - before;
-            player.save();
         }
-        // The ordinary Beyond selection chest still belongs to the normal inventory.
+        // The ordinary Beyond selection chest still belongs to the normal inventory. History
+        // updates are recorded in memory and persisted by the single save below, not once per item.
         for (int id : catalog.ordinaryMaterials()) {
             var data = GameData.getItemDataMap().get(id);
             if (data == null) {
@@ -64,11 +63,13 @@ public final class BeyondInventorySystem {
             int count = Math.min(amount, Math.max(0, data.getStackLimit()));
             if (count > 0
                     && player.getInventory()
-                            .addItem(new GameItem(data, count), ActionReason.SubfieldDrop)) {
+                            .addItemWithoutSavingHistory(
+                                    new GameItem(data, count), ActionReason.SubfieldDrop)) {
                 stored += count;
                 rejected += (long) amount - count;
             } else rejected += amount;
         }
+        player.save();
         player.sendPacket(new PacketBeyondInventoryDataNotify(player));
         player.sendPacket(new PacketBeyondHallTemplatesNotify());
         player.sendPacket(new PacketBeyondHallUnlockNotify());
@@ -160,52 +161,43 @@ public final class BeyondInventorySystem {
                         .getPieceInfoList()
                         .forEach(piece -> costumes.putIfAbsent(piece.getCostumeId(), 0));
             }
-            costumes.forEach(
-                    (id, time) ->
-                            data.addGGLPFPHKDLF(
-                                    BeyondOwnedCostumeInfo.newBuilder()
-                                            .setCostumeId(id)
-                                            .setObtainTime(time)));
+            costumes.forEach((id, time) ->
+                    data.addGGLPFPHKDLF(
+                            BeyondOwnedCostumeInfo.newBuilder()
+                                    .setCostumeId(id)
+                                    .setObtainTime(time)));
             sorted(state.getSuits())
-                    .forEach(
-                            (id, time) ->
-                                    data.addHFEGJAEDANM(
-                                            BMMLJLLBLFA
-                                                    .newBuilder()
-                                                    .setEEBNPDMBDPF(id)
-                                                    .setObtainTime(time)));
+                    .forEach((id, time) ->
+                            data.addHFEGJAEDANM(
+                                    BMMLJLLBLFA
+                                            .newBuilder()
+                                            .setEEBNPDMBDPF(id)
+                                            .setObtainTime(time)));
             sorted(state.getDrawings())
-                    .forEach(
-                            (id, time) ->
-                                    data.addDEJPKKGFBIB(
-                                            BDCGCFADGKB
-                                                    .newBuilder()
-                                                    .setKBIAOLBOADB(id)
-                                                    .setObtainTime(time)));
+                    .forEach((id, time) ->
+                            data.addDEJPKKGFBIB(
+                                    BDCGCFADGKB
+                                            .newBuilder()
+                                            .setKBIAOLBOADB(id)
+                                            .setObtainTime(time)));
             sorted(state.getPoses())
-                    .forEach(
-                            (id, time) ->
-                                    data.addAHKINKOGLJN(
-                                            BHPINMNMLDI
-                                                    .newBuilder()
-                                                    .setPoseId(id)
-                                                    .setObtainTime(time)));
+                    .forEach((id, time) ->
+                            data.addAHKINKOGLJN(
+                                    BHPINMNMLDI.newBuilder().setPoseId(id).setObtainTime(time)));
             sorted(state.getEmojis())
-                    .forEach(
-                            (id, time) ->
-                                    data.addMMBNDNKGEDD(
-                                            KPIHCLPPNAP
-                                                    .newBuilder()
-                                                    .setBGLLMEOJFOO(id)
-                                                    .setObtainTime(time)));
+                    .forEach((id, time) ->
+                            data.addMMBNDNKGEDD(
+                                    KPIHCLPPNAP
+                                            .newBuilder()
+                                            .setBGLLMEOJFOO(id)
+                                            .setObtainTime(time)));
             sorted(state.getTransferEffects())
-                    .forEach(
-                            (id, time) ->
-                                    data.addLAINGBDDAIG(
-                                            GMHCCPBEBGB
-                                                    .newBuilder()
-                                                    .setBIMBAFAEBNC(id)
-                                                    .setObtainTime(time)));
+                    .forEach((id, time) ->
+                            data.addLAINGBDDAIG(
+                                    GMHCCPBEBGB
+                                            .newBuilder()
+                                            .setBIMBAFAEBNC(id)
+                                            .setObtainTime(time)));
             return data.build();
         }
     }

@@ -90,8 +90,8 @@ final class BirthdayMailDailyResetTest {
             assertEquals(gift.itemId, mail.itemList.get(index).itemId);
             assertEquals(gift.count, mail.itemList.get(index).itemCount);
         }
-        assertEquals(Grasscutter.getConfig().server.game.gameOptions.birthdayMail.expireDays * 86400L,
-                mail.expireTime - mail.sendTime, 1L);
+        assertEquals(
+                Grasscutter.getConfig().server.game.gameOptions.birthdayMail.expireDays * 86400L, mail.expireTime - mail.sendTime, 1L);
         assertEquals(today.getYear(), player.getLastBirthdayMailYear());
         assertEquals(1, player.saves);
         assertEquals(previousReset, player.mail.resetAtSend);
@@ -123,7 +123,8 @@ final class BirthdayMailDailyResetTest {
         assertTrue(player.mail.messages.isEmpty());
         assertEquals(0, player.battlePass.dailyResets);
 
-        // Simulate the previous reset belonging to the preceding date without reconstructing Player.
+        // Simulate the previous reset belonging to the preceding date without reconstructing
+        // Player.
         player.setLastDailyReset(resetStart(today.minusDays(1)));
         doDailyReset(player);
 
@@ -199,7 +200,8 @@ final class BirthdayMailDailyResetTest {
     }
 
     private RecordingPlayer playerWithBirthday(LocalDate birthday) throws Exception {
-        // Keep the real reset/mail code, but bypass resource-backed Player construction and DB writes.
+        // Keep the real reset/mail code, but bypass resource-backed Player construction and DB
+        // writes.
         var player = allocate(RecordingPlayer.class);
         player.birthday = new PlayerBirthday(birthday.getDayOfMonth(), birthday.getMonthValue());
         player.mail = new RecordingMailHandler(player);

@@ -49,25 +49,36 @@ class FurnitureMakeTakeTest {
     @BeforeEach
     void setup() {
         var gson = new Gson();
-        var make = gson.fromJson(
-                "{configID:%d,furnitureItemID:%d,count:2,exp:30}".formatted(MAKE, FURNITURE),
-                FurnitureMakeConfigData.class);
+        var make =
+                gson.fromJson(
+                        "{configID:%d,furnitureItemID:%d,count:2,exp:30}"
+                                .formatted(MAKE, FURNITURE),
+                        FurnitureMakeConfigData.class);
         previousMake = GameData.getFurnitureMakeConfigDataMap().put(MAKE, make);
-        previousFurniture = GameData.getItemDataMap().put(FURNITURE, gson.fromJson(
-                "{id:%d,itemType:'ITEM_FURNITURE',stackLimit:99}".formatted(FURNITURE),
-                ItemData.class));
-        previousExp = GameData.getItemDataMap().put(TRUST_EXP,
-                gson.fromJson("{id:121,itemType:'ITEM_VIRTUAL'}", ItemData.class));
+        previousFurniture =
+                GameData.getItemDataMap()
+                        .put(
+                                FURNITURE,
+                                gson.fromJson(
+                                        "{id:%d,itemType:'ITEM_FURNITURE',stackLimit:99}"
+                                                .formatted(FURNITURE),
+                                        ItemData.class));
+        previousExp =
+                GameData.getItemDataMap()
+                        .put(
+                                TRUST_EXP,
+                                gson.fromJson("{id:121,itemType:'ITEM_VIRTUAL'}", ItemData.class));
 
         player = new RecordingPlayer();
         slot = FurnitureMakeSlotItem.of().index(INDEX).makeId(MAKE).durTime(60).build();
         player.home.getFurnitureMakeSlotItemList().add(slot);
-        session = new GameSession(null) {
-            @Override
-            public void send(BasePacket packet) {
-                packets.add(packet);
-            }
-        };
+        session =
+                new GameSession(null) {
+                    @Override
+                    public void send(BasePacket packet) {
+                        packets.add(packet);
+                    }
+                };
         session.setPlayer(player);
     }
 
@@ -119,11 +130,22 @@ class FurnitureMakeTakeTest {
 
     private TakeFurnitureMakeRsp take() throws Exception {
         packets.clear();
-        new HandlerTakeFurnitureMakeReq().handle(session, new byte[0], TakeFurnitureMakeReq.newBuilder()
-                .setIndex(INDEX).setMakeId(MAKE).setIsFastFinish(true).build().toByteArray());
-        return TakeFurnitureMakeRsp.parseFrom(packets.stream()
-                .filter(packet -> packet.getOpcode() == PacketOpcodes.TakeFurnitureMakeRsp)
-                .findFirst().orElseThrow().getData());
+        new HandlerTakeFurnitureMakeReq()
+                .handle(
+                        session,
+                        new byte[0],
+                        TakeFurnitureMakeReq.newBuilder()
+                                .setIndex(INDEX)
+                                .setMakeId(MAKE)
+                                .setIsFastFinish(true)
+                                .build()
+                                .toByteArray());
+        return TakeFurnitureMakeRsp.parseFrom(
+                packets.stream()
+                        .filter(packet -> packet.getOpcode() == PacketOpcodes.TakeFurnitureMakeRsp)
+                        .findFirst()
+                        .orElseThrow()
+                        .getData());
     }
 
     private static final class RecordingPlayer extends Player {
@@ -145,7 +167,23 @@ class FurnitureMakeTakeTest {
         private int saves;
 
         private RecordingHome() {
-            super(null, 0, null, 1, 0, 0, 0, 0, 0, new ArrayList<>(), null, null, null, 0, null, null);
+            super(
+                    null,
+                    0,
+                    null,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    new ArrayList<>(),
+                    null,
+                    null,
+                    null,
+                    0,
+                    null,
+                    null);
         }
 
         @Override
@@ -173,20 +211,33 @@ class FurnitureMakeTakeTest {
         }
 
         @Override
-        public synchronized InventoryAddResult addItems(Collection<GameItem> rewards, ActionReason reason,
-                InventoryAddPolicy policy, BooleanSupplier authorize, Runnable confirmed) {
+        public synchronized InventoryAddResult addItems(
+                Collection<GameItem> rewards,
+                ActionReason reason,
+                InventoryAddPolicy policy,
+                BooleanSupplier authorize,
+                Runnable confirmed) {
             assertEquals(ActionReason.FurnitureMakeTake, reason);
             assertEquals(InventoryAddPolicy.ALL_OR_NOTHING, policy);
-            if (blocked) return InventoryAddResult.rejected(rewards, InventoryAddResult.Status.CAPACITY_FULL);
+            if (blocked)
+                return InventoryAddResult.rejected(
+                        rewards, InventoryAddResult.Status.CAPACITY_FULL);
             if (!authorize.getAsBoolean()) {
-                return InventoryAddResult.rejected(rewards, InventoryAddResult.Status.AUTHORIZATION_FAILED);
+                return InventoryAddResult.rejected(
+                        rewards, InventoryAddResult.Status.AUTHORIZATION_FAILED);
             }
             confirmed.run();
-            return new InventoryAddResult(rewards.stream().map(item -> {
-                received.merge(item.getItemId(), item.getCount(), Integer::sum);
-                return new InventoryAddResult.Entry(item.getItemId(), item.getCount(), item.getCount(),
-                        InventoryAddResult.Status.ADDED);
-            }).toList());
+            return new InventoryAddResult(
+                    rewards.stream()
+                            .map(item -> {
+                                received.merge(item.getItemId(), item.getCount(), Integer::sum);
+                                return new InventoryAddResult.Entry(
+                                        item.getItemId(),
+                                        item.getCount(),
+                                        item.getCount(),
+                                        InventoryAddResult.Status.ADDED);
+                            })
+                            .toList());
         }
     }
 }

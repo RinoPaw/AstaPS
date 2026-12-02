@@ -12,17 +12,21 @@ public class HandlerActivityTakeWatcherRewardReq extends PacketHandler {
     @Override
     public void handle(GameSession session, byte[] header, byte[] payload) throws Exception {
         var req =
-                ActivityTakeWatcherRewardReqOuterClass.ActivityTakeWatcherRewardReq.parseFrom(payload);
+                ActivityTakeWatcherRewardReqOuterClass.ActivityTakeWatcherRewardReq.parseFrom(
+                        payload);
 
         var activityManager = session.getPlayer().getActivityManager();
-        var activity = activityManager == null
-                ? null
-                : activityManager.getPlayerActivityDataMap().get(req.getActivityId());
-        Retcode retcode = activity == null || !activityManager.isActivityOpen(req.getActivityId())
-                ? Retcode.RET_ACTIVITY_CLOSE
-                : activity.takeWatcherReward(req.getWatcherId());
+        var activity =
+                activityManager == null
+                        ? null
+                        : activityManager.getPlayerActivityDataMap().get(req.getActivityId());
+        Retcode retcode =
+                activity == null || !activityManager.isActivityOpen(req.getActivityId())
+                        ? Retcode.RET_ACTIVITY_CLOSE
+                        : activity.takeWatcherReward(req.getWatcherId());
 
-        session.send(new PacketActivityTakeWatcherRewardRsp(
-                req.getActivityId(), req.getWatcherId(), retcode));
+        session.send(
+                new PacketActivityTakeWatcherRewardRsp(
+                        req.getActivityId(), req.getWatcherId(), retcode));
     }
 }

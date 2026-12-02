@@ -1,7 +1,6 @@
 package emu.grasscutter.game.dailytask;
 
 import com.google.gson.Gson;
-
 import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.binout.ScriptSceneData;
 import emu.grasscutter.data.excels.DailyTaskData;
@@ -18,13 +17,10 @@ import emu.grasscutter.game.world.*;
 import emu.grasscutter.net.packet.BasePacket;
 import emu.grasscutter.scripts.SceneScriptManager;
 import emu.grasscutter.scripts.data.*;
-
 import it.unimi.dsi.fastutil.ints.*;
-
-import sun.misc.Unsafe;
-
 import java.util.*;
 import java.util.concurrent.Future;
+import sun.misc.Unsafe;
 
 /** Real manager and scene lifecycle with in-memory entity, persistence and transport boundaries. */
 @org.junit.jupiter.api.extension.ExtendWith(emu.grasscutter.ServerResourceFixture.class)
@@ -575,8 +571,11 @@ public final class DailyTaskGroupLifecycleTest {
         owner.inventory = alloc(RInventory.class);
         owner.saves = 0;
         manager.saves = 0;
-        GameData.getItemDataMap().put(
-                201, gson.fromJson("{\"id\":201,\"itemType\":\"ITEM_VIRTUAL\"}", ItemData.class));
+        GameData.getItemDataMap()
+                .put(
+                        201,
+                        gson.fromJson(
+                                "{\"id\":201,\"itemType\":\"ITEM_VIRTUAL\"}", ItemData.class));
         GameData.getRewardPreviewDataMap()
                 .put(
                         991001,
@@ -992,10 +991,15 @@ public final class DailyTaskGroupLifecycleTest {
         public InventoryAddResult addItems(Collection<GameItem> items, ActionReason reason) {
             receipts++;
             for (var i : items) count += i.getCount();
-            return new InventoryAddResult(items.stream()
-                    .map(i -> new InventoryAddResult.Entry(
-                            i.getItemId(), i.getCount(), i.getCount(), InventoryAddResult.Status.ADDED))
-                    .toList());
+            return new InventoryAddResult(
+                    items.stream()
+                            .map(i ->
+                                    new InventoryAddResult.Entry(
+                                            i.getItemId(),
+                                            i.getCount(),
+                                            i.getCount(),
+                                            InventoryAddResult.Status.ADDED))
+                            .toList());
         }
     }
 

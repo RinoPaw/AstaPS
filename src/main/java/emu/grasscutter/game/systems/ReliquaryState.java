@@ -1,9 +1,7 @@
 package emu.grasscutter.game.systems;
 
 import com.google.gson.annotations.SerializedName;
-
 import dev.morphia.annotations.Entity;
-
 import emu.grasscutter.net.proto.DKBOEFJCLBPOuterClass.DKBOEFJCLBP;
 import emu.grasscutter.net.proto.GKEDIBFPBOPOuterClass.GKEDIBFPBOP;
 import emu.grasscutter.net.proto.ReliquaryLockAppendPropFilterOuterClass.ReliquaryLockAppendPropFilter;
@@ -11,7 +9,6 @@ import emu.grasscutter.net.proto.ReliquaryLockMainPropFilterOuterClass.Reliquary
 import emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme;
 import emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomData;
 import emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair;
-
 import java.util.*;
 
 /** 只保存实际条件，协议对象不直接写入存档。 */
@@ -190,10 +187,8 @@ public final class ReliquaryState {
                             .addAllReliquarySetIdList(sets)
                             .addAllMainPropTypeList(main)
                             .addAllAppendPropTypeList(append);
-            mainBySlot.forEach(
-                    (key, value) ->
-                            p.addMainPropTypeMap(
-                                    Uint32Pair.newBuilder().setKey(key).setValue(value)));
+            mainBySlot.forEach((key, value) ->
+                    p.addMainPropTypeMap(Uint32Pair.newBuilder().setKey(key).setValue(value)));
             return p.build();
         }
     }

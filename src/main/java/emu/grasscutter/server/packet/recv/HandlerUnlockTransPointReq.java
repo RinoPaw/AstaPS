@@ -16,7 +16,8 @@ public class HandlerUnlockTransPointReq extends PacketHandler {
         var player = session.getPlayer();
         synchronized (player) {
             // 客户端交互不能解除任务锁点；任务解锁仍走进度管理器。
-            if (entry == null || player.isScenePointForceLocked(req.getSceneId(), req.getPointId())
+            if (entry == null
+                    || player.isScenePointForceLocked(req.getSceneId(), req.getPointId())
                     || player.isScenePointHidden(req.getSceneId(), req.getPointId())) {
                 session.send(new PacketUnlockTransPointRsp(Retcode.RET_POINT_NOT_UNLOCKED));
                 return;
@@ -29,21 +30,26 @@ public class HandlerUnlockTransPointReq extends PacketHandler {
             if (isStatue) return;
 
             boolean unlocked =
-                    session
-                            .getPlayer()
+                    session.getPlayer()
                             .getProgressManager()
                             .unlockTransPoint(req.getSceneId(), req.getPointId(), isStatue);
             // Domain entrance activation uses an independent persisted receipt because
             // the handbook can pre-unlock its map point without a player interaction.
             boolean rewarded;
             try {
-                rewarded = session.getPlayer().getProgressManager()
-                        .rewardDomainActivation(req.getSceneId(), req.getPointId());
+                rewarded =
+                        session.getPlayer()
+                                .getProgressManager()
+                                .rewardDomainActivation(req.getSceneId(), req.getPointId());
             } catch (RuntimeException error) {
                 // A reward database/configuration error must not suppress the point response.
-                emu.grasscutter.Grasscutter.getLogger().error(
-                        "Domain activation reward failed uid={} scene={} point={}",
-                        session.getPlayer().getUid(), req.getSceneId(), req.getPointId(), error);
+                emu.grasscutter.Grasscutter.getLogger()
+                        .error(
+                                "Domain activation reward failed uid={} scene={} point={}",
+                                session.getPlayer().getUid(),
+                                req.getSceneId(),
+                                req.getPointId(),
+                                error);
                 rewarded = false;
             }
             emu.grasscutter.Grasscutter.getLogger()
@@ -57,7 +63,8 @@ public class HandlerUnlockTransPointReq extends PacketHandler {
                             rewarded);
 
             // ScenePointUnlockNotify updates the waypoint itself, but the client keeps the starter
-            // "Press F to interact with a teleport waypoint" guide up until the request is answered.
+            // "Press F to interact with a teleport waypoint" guide up until the request is
+            // answered.
             session.send(new PacketUnlockTransPointRsp(Retcode.RET_SUCC));
         }
     }

@@ -8,7 +8,6 @@ import emu.grasscutter.game.world.Position;
 import emu.grasscutter.game.world.WorldAreaIndex;
 import emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry;
 import emu.grasscutter.server.packet.send.PacketServerGlobalValueChangeNotify;
-
 import java.util.List;
 import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;

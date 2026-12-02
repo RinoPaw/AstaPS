@@ -43,19 +43,21 @@ class MailAttachmentClaimTest {
     void setup() {
         var gson = new Gson();
         for (int id : List.of(MATERIAL, BLOCKED)) {
-            var data = gson.fromJson(
-                    "{id:%d,itemType:'ITEM_MATERIAL',materialType:'MATERIAL_NONE',stackLimit:99}"
-                            .formatted(id),
-                    ItemData.class);
+            var data =
+                    gson.fromJson(
+                            "{id:%d,itemType:'ITEM_MATERIAL',materialType:'MATERIAL_NONE',stackLimit:99}"
+                                    .formatted(id),
+                            ItemData.class);
             previous.put(id, GameData.getItemDataMap().put(id, data));
         }
         player = new RecordingPlayer();
-        session = new GameSession(null) {
-            @Override
-            public void send(BasePacket packet) {
-                packets.add(packet);
-            }
-        };
+        session =
+                new GameSession(null) {
+                    @Override
+                    public void send(BasePacket packet) {
+                        packets.add(packet);
+                    }
+                };
         session.setPlayer(player);
     }
 
@@ -79,12 +81,16 @@ class MailAttachmentClaimTest {
         assertFalse(mail.isAttachmentGot);
         assertEquals(0, player.savedMail);
         assertTrue(player.inventory.stock.isEmpty());
-        assertFalse(packets.stream().anyMatch(packet -> packet.getOpcode() == PacketOpcodes.MailChangeNotify));
+        assertFalse(
+                packets.stream()
+                        .anyMatch(packet -> packet.getOpcode() == PacketOpcodes.MailChangeNotify));
 
         player.inventory.blocked = 0;
         var success = claim(List.of(1, 1));
         assertEquals(List.of(1), success.getMailIdListList());
-        assertEquals(List.of(2, 3), success.getItemListList().stream().map(EquipParam::getItemNum).toList());
+        assertEquals(
+                List.of(2, 3),
+                success.getItemListList().stream().map(EquipParam::getItemNum).toList());
         assertEquals(Map.of(MATERIAL, 2, BLOCKED, 3), player.inventory.stock);
         assertTrue(mail.isAttachmentGot);
         assertEquals(1, player.savedMail);
@@ -103,7 +109,9 @@ class MailAttachmentClaimTest {
         var reply = claim(List.of(1, 2));
         assertEquals(0, reply.getRetcode());
         assertEquals(List.of(2), reply.getMailIdListList());
-        assertEquals(List.of(MATERIAL), reply.getItemListList().stream().map(EquipParam::getItemId).toList());
+        assertEquals(
+                List.of(MATERIAL),
+                reply.getItemListList().stream().map(EquipParam::getItemId).toList());
         assertEquals(Map.of(MATERIAL, 2), player.inventory.stock);
         assertFalse(first.isAttachmentGot);
         assertTrue(second.isAttachmentGot);
@@ -119,11 +127,17 @@ class MailAttachmentClaimTest {
 
     private GetMailItemRsp claim(List<Integer> ids) throws Exception {
         packets.clear();
-        new HandlerGetMailItemReq().handle(session, new byte[0],
-                GetMailItemReq.newBuilder().addAllMailIdList(ids).build().toByteArray());
-        return GetMailItemRsp.parseFrom(packets.stream()
-                .filter(packet -> packet.getOpcode() == PacketOpcodes.GetMailItemRsp)
-                .findFirst().orElseThrow().getData());
+        new HandlerGetMailItemReq()
+                .handle(
+                        session,
+                        new byte[0],
+                        GetMailItemReq.newBuilder().addAllMailIdList(ids).build().toByteArray());
+        return GetMailItemRsp.parseFrom(
+                packets.stream()
+                        .filter(packet -> packet.getOpcode() == PacketOpcodes.GetMailItemRsp)
+                        .findFirst()
+                        .orElseThrow()
+                        .getData());
     }
 
     private static final class RecordingPlayer extends Player {
@@ -159,13 +173,20 @@ class MailAttachmentClaimTest {
         public InventoryAddResult addItems(Collection<GameItem> attachments, ActionReason reason) {
             assertEquals(ActionReason.MailAttachment, reason);
             if (attachments.stream().anyMatch(item -> item.getItemId() == blocked)) {
-                return InventoryAddResult.rejected(attachments, InventoryAddResult.Status.CAPACITY_FULL);
+                return InventoryAddResult.rejected(
+                        attachments, InventoryAddResult.Status.CAPACITY_FULL);
             }
-            return new InventoryAddResult(attachments.stream().map(item -> {
-                stock.merge(item.getItemId(), item.getCount(), Integer::sum);
-                return new InventoryAddResult.Entry(item.getItemId(), item.getCount(), item.getCount(),
-                        InventoryAddResult.Status.ADDED);
-            }).toList());
+            return new InventoryAddResult(
+                    attachments.stream()
+                            .map(item -> {
+                                stock.merge(item.getItemId(), item.getCount(), Integer::sum);
+                                return new InventoryAddResult.Entry(
+                                        item.getItemId(),
+                                        item.getCount(),
+                                        item.getCount(),
+                                        InventoryAddResult.Status.ADDED);
+                            })
+                            .toList());
         }
     }
 }

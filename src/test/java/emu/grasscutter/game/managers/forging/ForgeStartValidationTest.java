@@ -71,12 +71,15 @@ class ForgeStartValidationTest {
     }
 
     private void register(boolean defaultShow) {
-        var recipe = new Gson().fromJson(
-                """
-                {"id":981001,"queueNum":5,"forgePoint":3,"playerLevel":10,
-                 "forgeTime":120,"materialItems":[{"id":101001,"count":2}],"isDefaultShow":%s}
-                """.formatted(defaultShow),
-                ForgeData.class);
+        var recipe =
+                new Gson()
+                        .fromJson(
+                                """
+                                {"id":981001,"queueNum":5,"forgePoint":3,"playerLevel":10,
+                                "forgeTime":120,"materialItems":[{"id":101001,"count":2}],"isDefaultShow":%s}
+                                """
+                                        .formatted(defaultShow),
+                                ForgeData.class);
         GameData.getForgeDataMap().put(RECIPE, recipe);
     }
 

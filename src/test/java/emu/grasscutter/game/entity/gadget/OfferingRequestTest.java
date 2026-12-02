@@ -3,7 +3,6 @@ package emu.grasscutter.game.entity.gadget;
 import static org.junit.jupiter.api.Assertions.*;
 
 import com.google.gson.*;
-
 import emu.grasscutter.ServerResourceFixture;
 import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.excels.ItemData;
@@ -27,16 +26,14 @@ import emu.grasscutter.scripts.ScriptLoader;
 import emu.grasscutter.scripts.constants.EventType;
 import emu.grasscutter.scripts.data.ScriptArgs;
 import emu.grasscutter.server.game.*;
-
-import org.junit.jupiter.api.*;
-import org.junit.jupiter.api.extension.ExtendWith;
-import org.junit.jupiter.params.ParameterizedTest;
-import org.junit.jupiter.params.provider.ValueSource;
-
 import java.lang.reflect.Field;
 import java.nio.file.*;
 import java.util.*;
 import java.util.concurrent.*;
+import org.junit.jupiter.api.*;
+import org.junit.jupiter.api.extension.ExtendWith;
+import org.junit.jupiter.params.ParameterizedTest;
+import org.junit.jupiter.params.provider.ValueSource;
 
 @ExtendWith(ServerResourceFixture.class)
 final class OfferingRequestTest {
@@ -257,10 +254,8 @@ final class OfferingRequestTest {
         assertEquals(31_000, player.getProperty(PlayerProperty.PROP_CUR_PERSIST_TPS_STAMINA));
         var snapshot =
                 player.sent.stream()
-                        .filter(
-                                packet ->
-                                        packet.getOpcode()
-                                                == PacketOpcodes.PlayerOfferingDataNotify)
+                        .filter(packet ->
+                                packet.getOpcode() == PacketOpcodes.PlayerOfferingDataNotify)
                         .reduce((first, last) -> last)
                         .orElseThrow();
         var offering =
@@ -292,8 +287,8 @@ final class OfferingRequestTest {
     void tpsStaminaAndGadgetChainUpgradeTogetherAfterAllActionsPass() throws Exception {
         config(
                 "[{offeringId:19,level:1,consumeItemConfigVec:[{id:304,count:3}],"
-                    + "condVec:[{actionType:'OFFERING_ACTION_IMPROVE_TPS_STAMINA',param:'40'},"
-                    + "{actionType:'OFFERING_ACTION_SET_GADGET_CHAIN_LEVEL',param:'100011,2'}]}]");
+                        + "condVec:[{actionType:'OFFERING_ACTION_IMPROVE_TPS_STAMINA',param:'40'},"
+                        + "{actionType:'OFFERING_ACTION_SET_GADGET_CHAIN_LEVEL',param:'100011,2'}]}]");
         chains("[]");
         player.setProperty(PlayerProperty.PROP_MAX_TPS_STAMINA, 20_000, false);
         assertNotEquals(0, offer("1813").getRetcode());
@@ -493,13 +488,13 @@ final class OfferingRequestTest {
     void missingGadgetChainConfigAndMalformedArgumentsAreRejectedBeforePayment() throws Exception {
         config(
                 "[{offeringId:2,level:1,consumeItemConfigVec:[{id:304,count:25}],"
-                    + "condVec:[{actionType:'OFFERING_ACTION_SET_GADGET_CHAIN_LEVEL',param:'100002,2'}]}]");
+                        + "condVec:[{actionType:'OFFERING_ACTION_SET_GADGET_CHAIN_LEVEL',param:'100002,2'}]}]");
         chains("[]");
         assertNotEquals(0, offer("1802").getRetcode());
         assertEquals(0, player.inventory.payments);
         config(
                 "[{offeringId:2,level:1,consumeItemConfigVec:[{id:304,count:25}],"
-                    + "condVec:[{actionType:'OFFERING_ACTION_SET_QUEST_GLOBAL_VAR',param:'7603901'}]}]");
+                        + "condVec:[{actionType:'OFFERING_ACTION_SET_QUEST_GLOBAL_VAR',param:'7603901'}]}]");
         assertNotEquals(0, offer("1802").getRetcode());
         assertEquals(0, player.inventory.payments);
     }
@@ -542,7 +537,7 @@ final class OfferingRequestTest {
     void sceneEntryUsesTheHostsGadgetChainInsteadOfTheVisitors() throws Exception {
         config(
                 "[{offeringId:2,level:3,consumeItemConfigVec:[{id:304,count:25}],"
-                    + "condVec:[{actionType:'OFFERING_ACTION_SET_GADGET_CHAIN_LEVEL',param:'100002,2'}]}]");
+                        + "condVec:[{actionType:'OFFERING_ACTION_SET_GADGET_CHAIN_LEVEL',param:'100002,2'}]}]");
         chains("[{chainId:100002,initLevel:1,maxLevel:15}]");
         OfferingHelper.setLevel(player, 2, 3);
         var world = TestWorld.create(player);
@@ -587,20 +582,18 @@ final class OfferingRequestTest {
             player.setScene(scene);
             config(
                     "[{offeringId:6,level:1,isAutoTakeReward:true,consumeItemConfigVec:[{id:304,count:25}],"
-                        + "condVec:[{actionType:'OFFERING_ACTION_NOTIFY_GROUP',param:'133317140'}]},"
-                        + "{offeringId:6,level:2,isAutoTakeReward:true,consumeItemConfigVec:[{id:304,count:25}],"
-                        + "condVec:[{actionType:'OFFERING_ACTION_NOTIFY_GROUP',param:'133317140'}]}]");
+                            + "condVec:[{actionType:'OFFERING_ACTION_NOTIFY_GROUP',param:'133317140'}]},"
+                            + "{offeringId:6,level:2,isAutoTakeReward:true,consumeItemConfigVec:[{id:304,count:25}],"
+                            + "condVec:[{actionType:'OFFERING_ACTION_NOTIFY_GROUP',param:'133317140'}]}]");
             var reply = offer("1806");
             assertEquals(0, reply.getRetcode());
             assertEquals(List.of(1, 2), events.stream().map(event -> event.param2).toList());
             assertTrue(
                     events.stream()
-                            .allMatch(
-                                    event ->
-                                            event.param1 == 6
-                                                    && event.group_id == 133317140
-                                                    && event.type
-                                                            == EventType.EVENT_OFFERING_LEVELUP));
+                            .allMatch(event ->
+                                    event.param1 == 6
+                                            && event.group_id == 133317140
+                                            && event.type == EventType.EVENT_OFFERING_LEVELUP));
             assertEquals(List.of(1, 2), reply.getOfferingData().getTakenLevelRewardListList());
             assertTrue(player.inventory.grants.isEmpty());
         } finally {
@@ -779,13 +772,12 @@ final class OfferingRequestTest {
             grants.addAll(items);
             return new InventoryAddResult(
                     items.stream()
-                            .map(
-                                    item ->
-                                            new InventoryAddResult.Entry(
-                                                    item.getItemId(),
-                                                    item.getCount(),
-                                                    item.getCount(),
-                                                    InventoryAddResult.Status.ADDED))
+                            .map(item ->
+                                    new InventoryAddResult.Entry(
+                                            item.getItemId(),
+                                            item.getCount(),
+                                            item.getCount(),
+                                            InventoryAddResult.Status.ADDED))
                             .toList());
         }
     }

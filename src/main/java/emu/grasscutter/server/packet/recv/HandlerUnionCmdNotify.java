@@ -2,7 +2,6 @@ package emu.grasscutter.server.packet.recv;
 
 
 import emu.grasscutter.Grasscutter;
-import emu.grasscutter.Grasscutter.ServerDebugMode;
 import emu.grasscutter.game.systems.ReliquaryDustSystem;
 import emu.grasscutter.net.packet.*;
 import emu.grasscutter.net.proto.UnionCmdNotifyOuterClass.UnionCmdNotify;
@@ -57,10 +56,10 @@ public class HandlerUnionCmdNotify extends PacketHandler {
         HandlerCombatInvocationsNotify.applyQueuedAttacks(session.getPlayer());
     }
 
-    private static void handleBatch(GameSession session, byte[] header, UnionCmdNotify req) throws Exception {
+    private static void handleBatch(GameSession session, byte[] header, UnionCmdNotify req)
+            throws Exception {
         for (UnionCmd cmd : req.getCmdListList()) {
-            session
-                    .getServer()
+            session.getServer()
                     .getPacketHandler()
                     .handle(session, cmd.getMessageId(), header, cmd.getBody().toByteArray());
         }

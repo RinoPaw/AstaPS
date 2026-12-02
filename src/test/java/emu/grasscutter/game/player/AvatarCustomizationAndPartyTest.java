@@ -38,9 +38,13 @@ class AvatarCustomizationAndPartyTest {
         var player = new RecordingPlayer();
         var amber = player.addAvatar(AMBER, 101);
         amber.setCostume(200200);
-        var costume = new Gson().fromJson("""
-                {"skinId":200201,"characterId":10000002}
-                """, AvatarCostumeData.class);
+        var costume =
+                new Gson()
+                        .fromJson(
+                                """
+                                {"skinId":200201,"characterId":10000002}
+                                """,
+                                AvatarCostumeData.class);
         var map = GameData.getAvatarCostumeDataMap();
         var old = map.put(costume.getId(), costume);
         player.getCostumeList().add(costume.getId());
@@ -49,7 +53,8 @@ class AvatarCustomizationAndPartyTest {
             assertEquals(200200, amber.getCostume());
             assertEquals(0, amber.saves);
         } finally {
-            if (old == null) map.remove(costume.getId()); else map.put(costume.getId(), old);
+            if (old == null) map.remove(costume.getId());
+            else map.put(costume.getId(), old);
         }
     }
 
@@ -60,14 +65,21 @@ class AvatarCustomizationAndPartyTest {
         int skinId = 380001;
         player.getWeaponSkinList().add(skinId);
         var handler = new HandlerAvatarChangeWeaponSkinReq();
-        var request = _AvatarChangeWeaponSkinReq.newBuilder()
-                .setWeaponSkinId(skinId).addAllAvatarGuidList(List.of(amber.getGuid(), 111L)).build();
+        var request =
+                _AvatarChangeWeaponSkinReq.newBuilder()
+                        .setWeaponSkinId(skinId)
+                        .addAllAvatarGuidList(List.of(amber.getGuid(), 111L))
+                        .build();
 
         handler.handle(session(player), new byte[0], request.toByteArray());
 
         assertEquals(1, player.packets.size());
-        assertEquals(PacketOpcodes._AvatarChangeWeaponSkinRsp, player.packets.getFirst().getOpcode());
-        assertNotEquals(0, _AvatarChangeWeaponSkinRsp.parseFrom(player.packets.getFirst().getData()).getRetcode());
+        assertEquals(
+                PacketOpcodes._AvatarChangeWeaponSkinRsp, player.packets.getFirst().getOpcode());
+        assertNotEquals(
+                0,
+                _AvatarChangeWeaponSkinRsp.parseFrom(player.packets.getFirst().getData())
+                        .getRetcode());
         assertEquals(0, amber.getWeaponSkinId());
         assertEquals(0, amber.saves);
 
@@ -91,8 +103,11 @@ class AvatarCustomizationAndPartyTest {
         int effect = 215001;
         player.getTraceEffectList().add(effect);
         var handler = new HandlerAvatarChangeTraceEffectReq();
-        var request = _AvatarChangeTraceEffectReq.newBuilder()
-                .setAvatarGuid(amber.getGuid()).setTraceEffectId(effect).build();
+        var request =
+                _AvatarChangeTraceEffectReq.newBuilder()
+                        .setAvatarGuid(amber.getGuid())
+                        .setTraceEffectId(effect)
+                        .build();
 
         handler.handle(session(player), new byte[0], request.toByteArray());
         assertEquals(1, player.packets.size());
@@ -104,11 +119,15 @@ class AvatarCustomizationAndPartyTest {
 
         handler.handle(session(player), new byte[0], request.toByteArray());
         assertEquals(1, amber.saves);
-        handler.handle(session(player), new byte[0], request.toBuilder()
-                .setAvatarGuid(991350L).build().toByteArray());
+        handler.handle(
+                session(player),
+                new byte[0],
+                request.toBuilder().setAvatarGuid(991350L).build().toByteArray());
         assertEquals(3, player.packets.size());
-        assertNotEquals(0, _AvatarChangeTraceEffectRsp.parseFrom(
-                player.packets.getLast().getData()).getRetcode());
+        assertNotEquals(
+                0,
+                _AvatarChangeTraceEffectRsp.parseFrom(player.packets.getLast().getData())
+                        .getRetcode());
     }
 
     @Test
@@ -121,7 +140,8 @@ class AvatarCustomizationAndPartyTest {
         var guids = LongStream.rangeClosed(1, player.team.getMaxTeamSize() + 1L).boxed().toList();
         var request = ChangeMpTeamAvatarReq.newBuilder().addAllAvatarGuidList(guids).build();
 
-        new HandlerChangeMpTeamAvatarReq().handle(session(player), new byte[0], request.toByteArray());
+        new HandlerChangeMpTeamAvatarReq()
+                .handle(session(player), new byte[0], request.toByteArray());
 
         assertEquals(List.of(AMBER), player.team.getMpTeam().getAvatars());
         assertEquals(1, player.packets.size());
@@ -132,8 +152,15 @@ class AvatarCustomizationAndPartyTest {
 
     private static GameSession session(RecordingPlayer player) {
         return new GameSession(null) {
-            @Override public Player getPlayer() { return player; }
-            @Override public void send(BasePacket packet) { player.sendPacket(packet); }
+            @Override
+            public Player getPlayer() {
+                return player;
+            }
+
+            @Override
+            public void send(BasePacket packet) {
+                player.sendPacket(packet);
+            }
         };
     }
 
@@ -152,11 +179,16 @@ class AvatarCustomizationAndPartyTest {
     private static final class RecordingPlayer extends Player {
         final ArrayList<BasePacket> packets = new ArrayList<>();
         final TeamManager team = new TeamManager(this);
-        final AvatarStorage avatars = new AvatarStorage(this) {
-            @Override public Avatar getAvatarByGuid(long guid) {
-                return getAvatars().values().stream().filter(a -> guid == a.getGuid()).findFirst().orElse(null);
-            }
-        };
+        final AvatarStorage avatars =
+                new AvatarStorage(this) {
+                    @Override
+                    public Avatar getAvatarByGuid(long guid) {
+                        return getAvatars().values().stream()
+                                .filter(a -> guid == a.getGuid())
+                                .findFirst()
+                                .orElse(null);
+                    }
+                };
 
         RecordingAvatar addAvatar(int id, long guid) throws Exception {
             var avatar = new RecordingAvatar();
@@ -166,21 +198,51 @@ class AvatarCustomizationAndPartyTest {
             return avatar;
         }
 
-        @Override public AvatarStorage getAvatars() { return avatars; }
-        @Override public TeamManager getTeamManager() { return team; }
-        @Override public void sendPacket(BasePacket packet) { packets.add(packet); }
+        @Override
+        public AvatarStorage getAvatars() {
+            return avatars;
+        }
+
+        @Override
+        public TeamManager getTeamManager() {
+            return team;
+        }
+
+        @Override
+        public void sendPacket(BasePacket packet) {
+            packets.add(packet);
+        }
     }
 
     private static final class RecordingAvatar extends Avatar {
         int saves;
-        @Override public void save() { saves++; }
+
+        @Override
+        public void save() {
+            saves++;
+        }
     }
 
     private static final class PartyWorld extends World {
         Player host;
-        private PartyWorld() { super((Player) null); }
-        @Override public Player getHost() { return host; }
-        @Override public boolean isMultiplayer() { return true; }
-        @Override public int getPlayerCount() { return 3; }
+
+        private PartyWorld() {
+            super((Player) null);
+        }
+
+        @Override
+        public Player getHost() {
+            return host;
+        }
+
+        @Override
+        public boolean isMultiplayer() {
+            return true;
+        }
+
+        @Override
+        public int getPlayerCount() {
+            return 3;
+        }
     }
 }

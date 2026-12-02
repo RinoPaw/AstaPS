@@ -12,15 +12,16 @@ final class DailyTaskWaveGenerationTest {
     @Test
     void delayedRecoveryCannotUseANewBoardThatRerolledTheSameTask() throws Exception {
         var gson = new Gson();
-        var manager = gson.fromJson(
-                """
-                {"generationSerial":6,"dailyTasks":[
-                  {"taskId":10102,"finishProgress":8,"progress":4}]}
-                """, DailyTaskManager.class);
+        var manager =
+                gson.fromJson(
+                        """
+                        {"generationSerial":6,"dailyTasks":[
+                          {"taskId":10102,"finishProgress":8,"progress":4}]}
+                        """,
+                        DailyTaskManager.class);
         var original = manager.getDailyTask(10102);
         assertTrue(manager.isCurrentWaveRecoveryTask(original, 6));
-        var newTask = gson.fromJson(
-                "{taskId:10102,finishProgress:8,progress:4}", DailyTask.class);
+        var newTask = gson.fromJson("{taskId:10102,finishProgress:8,progress:4}", DailyTask.class);
         manager.getDailyTasks().set(0, newTask);
         var generation = DailyTaskManager.class.getDeclaredField("generationSerial");
         generation.setAccessible(true);

@@ -26,10 +26,13 @@ final class NativeQuestFollowupTest {
     void extendedQuestSlotUsesExistingValuesAndCanFinishAnAuthoredObjective() {
         var player = new RecordingPlayer();
         var parent = parent(player, 16019);
-        var stage = quest(parent, """
-                {"subId":1601936,"mainId":16019,"finishCond":[
-                  {"type":"QUEST_CONTENT_QUEST_VAR_EQUAL","param":[10,1]}],"failCond":[]}
-                """);
+        var stage =
+                quest(
+                        parent,
+                        """
+                        {"subId":1601936,"mainId":16019,"finishCond":[
+                          {"type":"QUEST_CONTENT_QUEST_VAR_EQUAL","param":[10,1]}],"failCond":[]}
+                        """);
         var predicate = stage.getQuestData().getFinishCond().getFirst();
         parent.setQuestVar(1, 2);
         assertEquals(5, parent.getQuestVars().length);
@@ -53,18 +56,22 @@ final class NativeQuestFollowupTest {
         manager.onSceneReady(3);
         manager.onSceneReady(1025);
         manager.onSceneReady(3);
-        assertEquals(List.of(QUEST_CONTENT_LEAVE_SCENE, QUEST_CONTENT_LEAVE_SCENE), recorder.types());
+        assertEquals(
+                List.of(QUEST_CONTENT_LEAVE_SCENE, QUEST_CONTENT_LEAVE_SCENE), recorder.types());
         assertEquals(List.of(3, 1025), recorder.firstParams());
     }
 
     @Test
     void windriseRecoveryRequiresOneOfTheExistingNativeTalkReceipts() {
         var parent = parent(new RecordingPlayer(), 311);
-        var windrise = quest(parent, """
-                {"subId":31101,"mainId":311,"finishCondComb":"LOGIC_OR","finishCond":[
-                  {"type":"QUEST_CONTENT_COMPLETE_TALK","param":[30902,0]},
-                  {"type":"QUEST_CONTENT_COMPLETE_TALK","param":[30904,0]}],"failCond":[]}
-                """);
+        var windrise =
+                quest(
+                        parent,
+                        """
+                        {"subId":31101,"mainId":311,"finishCondComb":"LOGIC_OR","finishCond":[
+                          {"type":"QUEST_CONTENT_COMPLETE_TALK","param":[30902,0]},
+                          {"type":"QUEST_CONTENT_COMPLETE_TALK","param":[30904,0]}],"failCond":[]}
+                        """);
         parent.getChildQuests().put(31101, windrise);
         windrise.setState(QUEST_STATE_UNFINISHED);
         parent.getTalks().put(30903, new TalkData(30903, ""));
@@ -79,12 +86,15 @@ final class NativeQuestFollowupTest {
     void rewindClearsTheAuthoredCounterInAdditionToTheSubQuestId() {
         var player = new RecordingPlayer();
         var parent = parent(player, 3029);
-        var stage = quest(parent, """
-                {"subId":302922,"mainId":3029,"finishCond":[
-                  {"type":"QUEST_CONTENT_FINISH_PLOT","param":[302922,0]},
-                  {"type":"QUEST_CONTENT_ADD_QUEST_PROGRESS","param":[30292201,0],"count":1}],
-                  "failCond":[]}
-                """);
+        var stage =
+                quest(
+                        parent,
+                        """
+                        {"subId":302922,"mainId":3029,"finishCond":[
+                          {"type":"QUEST_CONTENT_FINISH_PLOT","param":[302922,0]},
+                          {"type":"QUEST_CONTENT_ADD_QUEST_PROGRESS","param":[30292201,0],"count":1}],
+                          "failCond":[]}
+                        """);
         stage.setState(QUEST_STATE_UNFINISHED);
         var progress = player.getPlayerProgress();
         progress.addToCurrentProgress("30292201", 1);
@@ -103,9 +113,12 @@ final class NativeQuestFollowupTest {
         var world = TestWorld.create(player);
         world.getPlayers().clear();
         var parent = parent(player, 10101);
-        var stage = quest(parent, """
-                {"subId":1010111,"mainId":10101,"finishCond":[],"failCond":[]}
-                """);
+        var stage =
+                quest(
+                        parent,
+                        """
+                        {"subId":1010111,"mainId":10101,"finishCond":[],"failCond":[]}
+                        """);
         var action = new ExecSetGameTimeLocked();
 
         assertTrue(action.execute(stage, null, "1"));

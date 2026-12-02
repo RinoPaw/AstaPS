@@ -1,12 +1,10 @@
 package emu.grasscutter.server.packet.recv;
 
 import com.google.protobuf.CodedInputStream;
-
 import emu.grasscutter.net.packet.*;
 import emu.grasscutter.net.proto.TakeAchievementRewardReqOuterClass.TakeAchievementRewardReq;
 import emu.grasscutter.server.game.GameSession;
 import emu.grasscutter.server.packet.send.PacketTakeAchievementRewardRsp;
-
 import java.io.IOException;
 import java.util.ArrayList;
 import java.util.HashSet;
@@ -31,7 +29,8 @@ public class HandlerTakeAchievementRewardReq extends PacketHandler {
         var achievements = player.getAchievements();
         synchronized (achievements) {
             // Reject an invalid batch before entering the existing guarded reward boundary.
-            if (ids.stream().anyMatch(id -> achievements.isInvalid(id) || !achievements.isRewardLeft(id))) {
+            if (ids.stream()
+                    .anyMatch(id -> achievements.isInvalid(id) || !achievements.isRewardLeft(id))) {
                 session.send(new PacketTakeAchievementRewardRsp());
                 return;
             }
@@ -67,7 +66,8 @@ public class HandlerTakeAchievementRewardReq extends PacketHandler {
         return ids;
     }
 
-    private static void addId(List<Integer> ids, HashSet<Integer> unique, int id) throws IOException {
+    private static void addId(List<Integer> ids, HashSet<Integer> unique, int id)
+            throws IOException {
         if (id <= 0 || ids.size() >= 64 || !unique.add(id))
             throw new IOException("Invalid or duplicate achievement ID");
         ids.add(id);

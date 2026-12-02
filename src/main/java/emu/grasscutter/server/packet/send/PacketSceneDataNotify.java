@@ -13,9 +13,11 @@ public class PacketSceneDataNotify extends BasePacket {
         var owner = host != null ? host : player;
         // The native handler replaces this scene's active tags. An empty list here clears
         // the tags already supplied by PlayerWorldSceneInfoListNotify during scene init.
-        this.setData(SceneDataNotify.newBuilder()
-                .setSceneId(sceneId)
-                .addAllSceneTagIdList(owner.getSceneTags().getOrDefault(sceneId, java.util.Set.of()))
-                .build());
+        this.setData(
+                SceneDataNotify.newBuilder()
+                        .setSceneId(sceneId)
+                        .addAllSceneTagIdList(
+                                owner.getSceneTags().getOrDefault(sceneId, java.util.Set.of()))
+                        .build());
     }
 }

@@ -9,7 +9,10 @@ import emu.grasscutter.game.quest.*;
 public class ContentFinishDungeon extends BaseContent {
     @Override
     public boolean execute(
-            GameQuest quest, QuestData.QuestContentCondition condition, String paramStr, int... params) {
+            GameQuest quest,
+            QuestData.QuestContentCondition condition,
+            String paramStr,
+            int... params) {
         var expected = condition.getParam();
         if (expected == null || expected.length == 0 || expected[0] <= 0) return false;
         int dungeonId = expected[0];

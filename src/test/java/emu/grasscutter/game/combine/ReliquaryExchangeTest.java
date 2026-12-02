@@ -43,8 +43,7 @@ final class ReliquaryExchangeTest {
         field.setAccessible(true);
         drops = (Int2ObjectMap<List<Integer>>) field.get(null);
         previousDrop = drops.put(CONFIG, List.of(RESULT));
-        previousResult = GameData.getItemDataMap().put(
-                RESULT, relicData(RESULT, 5));
+        previousResult = GameData.getItemDataMap().put(RESULT, relicData(RESULT, 5));
         player = new TestPlayer();
         player.setUid(991873);
     }
@@ -72,16 +71,21 @@ final class ReliquaryExchangeTest {
         second.setEquipCharacter(0);
         second.setItemData(relicData(second.getItemId(), 4));
         assertRefused(ids);
-        second.setItemData(GSON.fromJson(
-                "{id:%d,itemType:'ITEM_MATERIAL',rankLevel:5}".formatted(second.getItemId()),
-                ItemData.class));
+        second.setItemData(
+                GSON.fromJson(
+                        "{id:%d,itemType:'ITEM_MATERIAL',rankLevel:5}"
+                                .formatted(second.getItemId()),
+                        ItemData.class));
         assertRefused(ids);
     }
 
     @Test
     void validExchangeWorksAtCapacityAndARepeatedRequestDoesNotConsumeAgain() throws Exception {
-        var ids = List.of(stock(991874, 5).getGuid(), stock(991875, 5).getGuid(),
-                stock(991876, 5).getGuid());
+        var ids =
+                List.of(
+                        stock(991874, 5).getGuid(),
+                        stock(991875, 5).getGuid(),
+                        stock(991876, 5).getGuid());
         var response = exchange(ids);
         assertEquals(0, response.getRetcode());
         assertEquals(1, response.getGuidListCount());
@@ -93,8 +97,11 @@ final class ReliquaryExchangeTest {
 
     @Test
     void missingOutputDefinitionPreservesIngredients() throws Exception {
-        var ids = List.of(stock(991874, 5).getGuid(), stock(991875, 5).getGuid(),
-                stock(991876, 5).getGuid());
+        var ids =
+                List.of(
+                        stock(991874, 5).getGuid(),
+                        stock(991875, 5).getGuid(),
+                        stock(991876, 5).getGuid());
         GameData.getItemDataMap().remove(RESULT);
         assertRefused(ids);
     }
@@ -106,10 +113,11 @@ final class ReliquaryExchangeTest {
     }
 
     private GameItem stock(int id, int rank) {
-        var item = new GameItem(relicData(id, rank)) {
-            @Override
-            public void save() {}
-        };
+        var item =
+                new GameItem(relicData(id, rank)) {
+                    @Override
+                    public void save() {}
+                };
         player.inventory.store(item);
         return item;
     }
@@ -165,9 +173,15 @@ final class ReliquaryExchangeTest {
                 return InventoryAddResult.rejected(items, InventoryAddResult.Status.CAPACITY_FULL);
             }
             items.forEach(this::store);
-            return new InventoryAddResult(items.stream().map(item ->
-                    new InventoryAddResult.Entry(item.getItemId(), item.getCount(),
-                            item.getCount(), InventoryAddResult.Status.ADDED)).toList());
+            return new InventoryAddResult(
+                    items.stream()
+                            .map(item ->
+                                    new InventoryAddResult.Entry(
+                                            item.getItemId(),
+                                            item.getCount(),
+                                            item.getCount(),
+                                            InventoryAddResult.Status.ADDED))
+                            .toList());
         }
     }
 }

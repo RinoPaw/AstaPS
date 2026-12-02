@@ -33,16 +33,24 @@ public final class ProtoFieldNumberOverrides {
             sourceName = sourceName.substring(0, sourceName.length() - ".proto".length());
         }
         String className = PROTO_PACKAGE + sourceName + "OuterClass";
-        var fileDescriptor = FILE_DESCRIPTOR_CACHE.computeIfAbsent(className, ignored -> {
-            try {
-                Class<?> outerClass = Class.forName(className);
-                var loadedDescriptor = (Descriptors.FileDescriptor)
-                        outerClass.getMethod("getDescriptor").invoke(null);
-                return Optional.of(loadedDescriptor);
-            } catch (ReflectiveOperationException exception) {
-                return Optional.empty();
-            }
-        }).orElse(null);
+        var fileDescriptor =
+                FILE_DESCRIPTOR_CACHE
+                        .computeIfAbsent(
+                                className,
+                                ignored -> {
+                                    try {
+                                        Class<?> outerClass = Class.forName(className);
+                                        var loadedDescriptor =
+                                                (Descriptors.FileDescriptor)
+                                                        outerClass
+                                                                .getMethod("getDescriptor")
+                                                                .invoke(null);
+                                        return Optional.of(loadedDescriptor);
+                                    } catch (ReflectiveOperationException exception) {
+                                        return Optional.empty();
+                                    }
+                                })
+                        .orElse(null);
         if (fileDescriptor == null) return null;
 
         String[] path = typePath.split("\\.");
@@ -57,20 +65,24 @@ public final class ProtoFieldNumberOverrides {
             Descriptors.Descriptor message, String fieldName, int newNumber) {
         var field = message.findFieldByName(fieldName);
         if (field == null) {
-            throw new IllegalArgumentException("No field named " + fieldName + " in " + message.getName() + ".");
+            throw new IllegalArgumentException(
+                    "No field named " + fieldName + " in " + message.getName() + ".");
         }
-        if (newNumber < 1 || newNumber > MAX_FIELD_NUMBER
+        if (newNumber < 1
+                || newNumber > MAX_FIELD_NUMBER
                 || (newNumber >= 19000 && newNumber <= 19999)) {
-            throw new IllegalArgumentException("Field number must be in 1..536870911, excluding 19000..19999.");
+            throw new IllegalArgumentException(
+                    "Field number must be in 1..536870911, excluding 19000..19999.");
         }
         for (var range : message.toProto().getReservedRangeList()) {
             if (newNumber >= range.getStart() && newNumber < range.getEnd()) {
-                throw new IllegalArgumentException("Field number " + newNumber + " is reserved by "
-                        + message.getName() + ".");
+                throw new IllegalArgumentException(
+                        "Field number " + newNumber + " is reserved by " + message.getName() + ".");
             }
         }
         if (field.getType() == Descriptors.FieldDescriptor.Type.GROUP) {
-            throw new IllegalArgumentException("Runtime field-number overrides do not support protobuf groups.");
+            throw new IllegalArgumentException(
+                    "Runtime field-number overrides do not support protobuf groups.");
         }
         if (newNumber == field.getNumber()) {
             clearFieldNumber(message, fieldName);
@@ -79,8 +91,12 @@ public final class ProtoFieldNumberOverrides {
 
         var conflictingField = message.findFieldByNumber(newNumber);
         if (conflictingField != null) {
-            throw new IllegalArgumentException("Field number " + newNumber + " is already used by "
-                    + conflictingField.getName() + ".");
+            throw new IllegalArgumentException(
+                    "Field number "
+                            + newNumber
+                            + " is already used by "
+                            + conflictingField.getName()
+                            + ".");
         }
 
         String messageName = message.getFullName();
@@ -88,8 +104,12 @@ public final class ProtoFieldNumberOverrides {
             if (entry.getKey().messageName.equals(messageName)
                     && entry.getValue().newNumber == newNumber
                     && !entry.getKey().fieldName.equals(fieldName)) {
-                throw new IllegalArgumentException("Field number " + newNumber
-                        + " is already assigned to " + entry.getKey().fieldName + ".");
+                throw new IllegalArgumentException(
+                        "Field number "
+                                + newNumber
+                                + " is already assigned to "
+                                + entry.getKey().fieldName
+                                + ".");
             }
         }
 
@@ -98,7 +118,8 @@ public final class ProtoFieldNumberOverrides {
         overrides = Map.copyOf(updated);
     }
 
-    public static synchronized boolean clearFieldNumber(Descriptors.Descriptor message, String fieldName) {
+    public static synchronized boolean clearFieldNumber(
+            Descriptors.Descriptor message, String fieldName) {
         var key = new FieldKey(message.getFullName(), fieldName);
         if (!overrides.containsKey(key)) return false;
         var updated = new HashMap<>(overrides);
@@ -110,9 +131,14 @@ public final class ProtoFieldNumberOverrides {
     public static List<String> listFieldNumbers() {
         return overrides.entrySet().stream()
                 .sorted(Map.Entry.comparingByKey())
-                .map(entry -> entry.getValue().field.getContainingType().getFullName() + "."
-                        + entry.getValue().field.getName() + ": "
-                        + entry.getValue().field.getNumber() + " -> " + entry.getValue().newNumber)
+                .map(entry ->
+                        entry.getValue().field.getContainingType().getFullName()
+                                + "."
+                                + entry.getValue().field.getName()
+                                + ": "
+                                + entry.getValue().field.getNumber()
+                                + " -> "
+                                + entry.getValue().newNumber)
                 .toList();
     }
 
@@ -125,7 +151,8 @@ public final class ProtoFieldNumberOverrides {
     }
 
     /** Rewrites on-wire fields back to generated field numbers for schema-based logging. */
-    public static byte[] toGeneratedFieldNumbers(int opcode, PacketHandler handler, byte[] payload) {
+    public static byte[] toGeneratedFieldNumbers(
+            int opcode, PacketHandler handler, byte[] payload) {
         return rewrite(payload, rootDescriptor(opcode, handler), true);
     }
 
@@ -137,9 +164,13 @@ public final class ProtoFieldNumberOverrides {
         return findMessageDescriptor(messageName);
     }
 
-    private static byte[] rewrite(byte[] payload, Descriptors.Descriptor descriptor, boolean incoming) {
+    private static byte[] rewrite(
+            byte[] payload, Descriptors.Descriptor descriptor, boolean incoming) {
         Map<FieldKey, FieldOverride> currentOverrides = overrides;
-        if (payload == null || payload.length == 0 || descriptor == null || currentOverrides.isEmpty()
+        if (payload == null
+                || payload.length == 0
+                || descriptor == null
+                || currentOverrides.isEmpty()
                 || !containsOverride(descriptor, currentOverrides, new HashSet<>())) {
             return payload;
         }
@@ -148,16 +179,22 @@ public final class ProtoFieldNumberOverrides {
         try {
             return rewriteMessage(payload, descriptor, incoming, indexes, 0).data;
         } catch (InvalidWireFormatException exception) {
-            Grasscutter.getLogger().warn("Could not apply protobuf field-number overrides to {}: {}",
-                    descriptor.getName(), exception.getMessage());
+            Grasscutter.getLogger()
+                    .warn(
+                            "Could not apply protobuf field-number overrides to {}: {}",
+                            descriptor.getName(),
+                            exception.getMessage());
             return payload;
         }
     }
 
-    private static boolean containsOverride(Descriptors.Descriptor descriptor,
-            Map<FieldKey, FieldOverride> currentOverrides, Set<String> visited) {
+    private static boolean containsOverride(
+            Descriptors.Descriptor descriptor,
+            Map<FieldKey, FieldOverride> currentOverrides,
+            Set<String> visited) {
         String messageName = descriptor.getFullName();
-        if (currentOverrides.keySet().stream().anyMatch(key -> key.messageName.equals(messageName))) {
+        if (currentOverrides.keySet().stream()
+                .anyMatch(key -> key.messageName.equals(messageName))) {
             return true;
         }
         if (!visited.add(messageName)) return false;
@@ -171,8 +208,12 @@ public final class ProtoFieldNumberOverrides {
         return false;
     }
 
-    private static RewriteResult rewriteMessage(byte[] data, Descriptors.Descriptor descriptor,
-            boolean incoming, OverrideIndexes indexes, int depth) {
+    private static RewriteResult rewriteMessage(
+            byte[] data,
+            Descriptors.Descriptor descriptor,
+            boolean incoming,
+            OverrideIndexes indexes,
+            int depth) {
         if (depth >= MAX_RECURSION_DEPTH) return new RewriteResult(data, false);
 
         var output = new ByteArrayOutputStream(data.length);
@@ -220,12 +261,18 @@ public final class ProtoFieldNumberOverrides {
                     }
                     int nestedEnd = nestedStart + (int) length.value;
                     if (field != null
-                            && field.getJavaType() == Descriptors.FieldDescriptor.JavaType.MESSAGE) {
+                            && field.getJavaType()
+                                    == Descriptors.FieldDescriptor.JavaType.MESSAGE) {
                         byte[] nestedData = new byte[(int) length.value];
                         System.arraycopy(data, nestedStart, nestedData, 0, nestedData.length);
                         try {
-                            nested = rewriteMessage(nestedData, field.getMessageType(), incoming,
-                                    indexes, depth + 1);
+                            nested =
+                                    rewriteMessage(
+                                            nestedData,
+                                            field.getMessageType(),
+                                            incoming,
+                                            indexes,
+                                            depth + 1);
                         } catch (InvalidWireFormatException ignored) {
                             nested = null;
                         }
@@ -344,8 +391,9 @@ public final class ProtoFieldNumberOverrides {
         private static OverrideIndexes create(Map<FieldKey, FieldOverride> overrides) {
             var byMessage = new HashMap<String, MessageIndexes>();
             for (var entry : overrides.entrySet()) {
-                var indexes = byMessage.computeIfAbsent(entry.getKey().messageName,
-                        ignored -> new MessageIndexes());
+                var indexes =
+                        byMessage.computeIfAbsent(
+                                entry.getKey().messageName, ignored -> new MessageIndexes());
                 indexes.byOldNumber.put(entry.getValue().field.getNumber(), entry.getValue());
                 indexes.byNewNumber.put(entry.getValue().newNumber, entry.getValue());
             }

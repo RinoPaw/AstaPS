@@ -11,8 +11,10 @@ import emu.grasscutter.utils.Utils;
 
 public class ResinManager extends BasePlayerManager {
     public static final int MAX_RESIN_BUYING_COUNT = 15;
+
     /** Official client UI hardcodes a daily max of 6; clamp notify so the button stays usable. */
     public static final int CLIENT_RESIN_BUY_CAP = 6;
+
     public static final int AMOUNT_TO_ADD = 60;
     public static final int[] HCOIN_NUM_TO_BUY_RESIN =
             new int[] {50, 100, 100, 150, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200};
@@ -61,9 +63,11 @@ public class ResinManager extends BasePlayerManager {
                 battlePass.triggerMission(WatcherTriggerType.TRIGGER_COST_MATERIAL, 106, spent);
             }
         } catch (RuntimeException e) {
-            emu.grasscutter.Grasscutter.getLogger().warn(
-                    "Resin payment succeeded but battle-pass bookkeeping failed uid={}",
-                    player.getUid(), e);
+            emu.grasscutter.Grasscutter.getLogger()
+                    .warn(
+                            "Resin payment succeeded but battle-pass bookkeeping failed uid={}",
+                            player.getUid(),
+                            e);
         }
 
         return true;
@@ -144,7 +148,8 @@ public class ResinManager extends BasePlayerManager {
             this.player.setNextResinRefresh(0);
         } else {
             int nextRecharge =
-                    this.player.getNextResinRefresh() + resinChange * Grasscutter.getConfig().server.game.gameOptions.resinOptions.rechargeTime;
+                    this.player.getNextResinRefresh()
+                            + resinChange * Grasscutter.getConfig().server.game.gameOptions.resinOptions.rechargeTime;
             this.player.setNextResinRefresh(nextRecharge);
         }
 
@@ -158,7 +163,8 @@ public class ResinManager extends BasePlayerManager {
     public synchronized void onPlayerLogin() {
         // If resin usage is disabled, set resin to cap.
         if (!Grasscutter.getConfig().server.game.gameOptions.resinOptions.resinUsage) {
-            this.player.setProperty(PlayerProperty.PROP_PLAYER_RESIN, Grasscutter.getConfig().server.game.gameOptions.resinOptions.cap);
+            this.player.setProperty(
+                    PlayerProperty.PROP_PLAYER_RESIN, Grasscutter.getConfig().server.game.gameOptions.resinOptions.cap);
             this.player.setNextResinRefresh(0);
         }
 
@@ -167,7 +173,8 @@ public class ResinManager extends BasePlayerManager {
         int currentResin = this.player.getProperty(PlayerProperty.PROP_PLAYER_RESIN);
         int currentTime = Utils.getCurrentSeconds();
 
-        if (currentResin < Grasscutter.getConfig().server.game.gameOptions.resinOptions.cap && this.player.getNextResinRefresh() == 0) {
+        if (currentResin < Grasscutter.getConfig().server.game.gameOptions.resinOptions.cap
+                && this.player.getNextResinRefresh() == 0) {
             this.player.setNextResinRefresh(currentTime + Grasscutter.getConfig().server.game.gameOptions.resinOptions.rechargeTime);
         } else if (currentResin >= Grasscutter.getConfig().server.game.gameOptions.resinOptions.cap) {
             this.player.setNextResinRefresh(0);
@@ -209,14 +216,15 @@ public class ResinManager extends BasePlayerManager {
         this.player.setProperty(PlayerProperty.PROP_PLAYER_WAIT_SUB_HCOIN, 0);
         this.addResin(AMOUNT_TO_ADD);
         this.player.sendPacket(
-                new PacketItemAddHintNotify(new GameItem(106, AMOUNT_TO_ADD), ActionReason.BuyResin));
+                new PacketItemAddHintNotify(
+                        new GameItem(106, AMOUNT_TO_ADD), ActionReason.BuyResin));
 
         return 0;
     }
 
     /**
-     * Domain / ley-line primogem claim — same price ladder and daily count as BuyResin.
-     * Does not grant +60 resin; only pays primogems and increments {@code resinBuyCount}.
+     * Domain / ley-line primogem claim — same price ladder and daily count as BuyResin. Does not
+     * grant +60 resin; only pays primogems and increments {@code resinBuyCount}.
      */
     public synchronized boolean payHcoinRewardClaim() {
         if (!Grasscutter.getConfig().server.game.gameOptions.resinOptions.resinUsage) {

@@ -18,20 +18,18 @@ public class PacketCreateVehicleRsp extends BasePacket {
         // Eject vehicle members and Kill previous vehicles if there are any
         List<GameEntity> previousVehicles =
                 player.getScene().getEntities().values().stream()
-                        .filter(
-                                entity ->
-                                        entity instanceof EntityVehicle
-                                                && ((EntityVehicle) entity).getGadgetId() == vehicleId
-                                                && ((EntityVehicle) entity).getOwner().equals(player))
+                        .filter(entity ->
+                                entity instanceof EntityVehicle
+                                        && ((EntityVehicle) entity).getGadgetId() == vehicleId
+                                        && ((EntityVehicle) entity).getOwner().equals(player))
                         .toList();
 
         previousVehicles.stream()
-                .forEach(
-                        entity -> {
-                            var vehicle = (EntityVehicle) entity;
-                            if (!NatsaurusVehicleHelper.isNatsaurusMount(vehicle)) vehicle.ejectMembers();
-                            player.getScene().killEntity(entity, 0);
-                        });
+                .forEach(entity -> {
+                    var vehicle = (EntityVehicle) entity;
+                    if (!NatsaurusVehicleHelper.isNatsaurusMount(vehicle)) vehicle.ejectMembers();
+                    player.getScene().killEntity(entity, 0);
+                });
 
         EntityVehicle vehicle =
                 new EntityVehicle(player.getScene(), player, vehicleId, pointId, pos, rot);

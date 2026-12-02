@@ -38,8 +38,13 @@ class BattlePassGameplayTest {
             var player = new RecordingPlayer();
             var pass = player.getBattlePassManager();
 
-            var data = BattlePassAllDataNotify.parseFrom(new PacketBattlePassAllDataNotify(player).getData());
-            var visible = data.getMissionListList().stream().map(mission -> mission.getMissionId()).toList();
+            var data =
+                    BattlePassAllDataNotify.parseFrom(
+                            new PacketBattlePassAllDataNotify(player).getData());
+            var visible =
+                    data.getMissionListList().stream()
+                            .map(mission -> mission.getMissionId())
+                            .toList();
             assertTrue(visible.contains(40011));
             assertFalse(visible.contains(49998));
 
@@ -68,7 +73,8 @@ class BattlePassGameplayTest {
         assertEquals(cap - 100, pass.getCyclePoints());
         pass.addPointsDirectly(500, true);
         assertEquals(cap, pass.getCyclePoints());
-        assertEquals(cap + 1200,
+        assertEquals(
+                cap + 1200,
                 pass.getLevel() * GameConstants.BATTLE_PASS_POINT_PER_LEVEL + pass.getPoint());
     }
 
@@ -81,24 +87,30 @@ class BattlePassGameplayTest {
         assertEquals(mondayReset - 1, before.getEndTime());
         assertEquals(mondayReset, after.getBeginTime());
         assertEquals(mondayReset + 7 * 24 * 3600 - 1, after.getEndTime());
-        assertEquals(SafeBattlePassSchedule.END_TIME,
+        assertEquals(
+                SafeBattlePassSchedule.END_TIME,
                 SafeBattlePassSchedule.build(null, SafeBattlePassSchedule.END_TIME + 1L)
-                        .getCurCycle().getEndTime());
+                        .getCurCycle()
+                        .getEndTime());
     }
 
     @Test
     void commissionCompletionCountsOnceEvenIfRepeated() {
         var player = new RecordingPlayer();
-        var commissions = new DailyTaskManager() {
+        var commissions =
+                new DailyTaskManager() {
             @Override
-            public boolean hasCurrentBoard() { return true; }
+                    public boolean hasCurrentBoard() {
+                        return true;
+                    }
 
             @Override
             public void save() {}
         };
         commissions.setPlayer(player);
-        commissions.getDailyTasks().add(JsonUtils.decode(
-                "{\"taskId\":10102,\"finishProgress\":3}", DailyTask.class));
+        commissions
+                .getDailyTasks()
+                .add(JsonUtils.decode("{\"taskId\":10102,\"finishProgress\":3}", DailyTask.class));
 
         assertTrue(commissions.finishDailyTask(10102));
         assertFalse(commissions.finishDailyTask(10102));
@@ -111,10 +123,13 @@ class BattlePassGameplayTest {
         var options = Grasscutter.getConfig().server.game.gameOptions.resinOptions;
         boolean previous = options.resinUsage;
         var definitions = GameData.getBattlePassMissionDataMap();
-        var resin = JsonUtils.decode("""
+        var resin =
+                JsonUtils.decode(
+                        """
                 {"id":72004,"addPoint":225,"progress":150,
                  "triggerConfig":{"triggerType":"TRIGGER_CONSUME_RESIN","paramList":["","","",""]}}
-                """, BattlePassMissionData.class);
+                        """,
+                        BattlePassMissionData.class);
         resin.onLoad();
         var original = definitions.put(resin.getId(), resin);
         var player = new RecordingPlayer();
@@ -130,7 +145,8 @@ class BattlePassGameplayTest {
             options.resinUsage = false;
             assertTrue(player.getResinManager().useResin(20));
             assertEquals(List.of(new Trigger(TRIGGER_COST_MATERIAL, 106, 20)), player.triggers);
-            assertEquals(20, player.getBattlePassManager().loadMissionById(resin.getId()).getProgress());
+            assertEquals(
+                    20, player.getBattlePassManager().loadMissionById(resin.getId()).getProgress());
         } finally {
             options.resinUsage = previous;
             if (original == null) definitions.remove(resin.getId());
@@ -139,11 +155,15 @@ class BattlePassGameplayTest {
     }
 
     private static BattlePassMissionData seasonMission(int id, int scheduleId) {
-        var mission = JsonUtils.decode("""
+        var mission =
+                JsonUtils.decode(
+                        """
                 {"id":%d,"scheduleId":%d,"addPoint":1200,"progress":50,
                  "refreshType":"BATTLE_PASS_MISSION_REFRESH_SCHEDULE",
                  "triggerConfig":{"triggerType":"TRIGGER_GACHA_NUM","paramList":["","","",""]}}
-                """.formatted(id, scheduleId), BattlePassMissionData.class);
+                        """
+                                .formatted(id, scheduleId),
+                        BattlePassMissionData.class);
         mission.onLoad();
         return mission;
     }
@@ -153,7 +173,8 @@ class BattlePassGameplayTest {
     private static final class RecordingPlayer extends Player {
         final List<Trigger> triggers = new ArrayList<>();
         BattlePassSystem missionSystem;
-        private final BattlePassManager pass = new BattlePassManager(this) {
+        private final BattlePassManager pass =
+                new BattlePassManager(this) {
             @Override
             public void triggerMission(WatcherTriggerType type) {
                 triggerMission(type, 0, 1);
@@ -162,7 +183,9 @@ class BattlePassGameplayTest {
             @Override
             public void triggerMission(WatcherTriggerType type, int param, int progress) {
                 triggers.add(new Trigger(type, param, progress));
-                if (missionSystem != null) missionSystem.triggerMission(RecordingPlayer.this, type, param, progress);
+                        if (missionSystem != null)
+                            missionSystem.triggerMission(
+                                    RecordingPlayer.this, type, param, progress);
             }
 
             @Override

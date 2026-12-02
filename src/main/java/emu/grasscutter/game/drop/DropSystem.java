@@ -41,7 +41,8 @@ public final class DropSystem extends BaseGameSystem {
             }
         } catch (Exception ignored) {
             Grasscutter.getLogger()
-                    .error("Unable to load chest drop data. Please place ChestDrop.json in data folder.");
+                    .error(
+                            "Unable to load chest drop data. Please place ChestDrop.json in data folder.");
         }
 
         try {
@@ -54,7 +55,8 @@ public final class DropSystem extends BaseGameSystem {
             }
         } catch (Exception ignored) {
             Grasscutter.getLogger()
-                    .error("Unable to load monster drop data. Please place MonsterDrop.json in data folder.");
+                    .error(
+                            "Unable to load monster drop data. Please place MonsterDrop.json in data folder.");
         }
     }
 
@@ -75,16 +77,17 @@ public final class DropSystem extends BaseGameSystem {
     }
 
     /**
-     * Weekly Boss sources live in native ChestDrop (sourceType 35), not in the
-     * DungeonExcel statueDrop column. Return candidate native roots for the
-     * dungeon enemy level; the caller must independently verify boss identity.
+     * Weekly Boss sources live in native ChestDrop (sourceType 35), not in the DungeonExcel
+     * statueDrop column. Return candidate native roots for the dungeon enemy level; the caller must
+     * independently verify boss identity.
      */
     public Map<String, Integer> weeklyBossRewardRoots(int level) {
         if (level <= 0) return Map.of();
         var roots = new java.util.TreeMap<String, Integer>();
         chestReward.forEach((tag, entries) -> {
-            if (entries.stream().noneMatch(entry ->
-                    entry instanceof ChestDropData chest && chest.getSourceType() == 35)) {
+            if (entries.stream()
+                    .noneMatch(entry ->
+                            entry instanceof ChestDropData chest && chest.getSourceType() == 35)) {
                 return;
             }
             int root = queryDropData(tag, level, chestReward);
@@ -95,7 +98,8 @@ public final class DropSystem extends BaseGameSystem {
 
     /** Use native roots only when they contain at least one positive-weight entry. */
     public boolean hasUsableDungeonRewardRoot(int dropId) {
-        return dropId > 0 && dropTable.containsKey(dropId)
+        return dropId > 0
+                && dropTable.containsKey(dropId)
                 && !isEmptyDropTable(dropTable.get(dropId));
     }
 
@@ -110,14 +114,20 @@ public final class DropSystem extends BaseGameSystem {
     public List<GameItem> rollNativeExpeditionReward(int dropId) {
         var table = GameData.getDropTableExcelConfigDataMap().get(dropId);
         // The original expedition schedules reference source 31 independent terminal drops.
-        if (table == null || table.getSourceType() != 31 || table.getNodeType() != 1
-                || table.getRandomType() != 1 || table.getDropVec() == null) {
+        if (table == null
+                || table.getSourceType() != 31
+                || table.getNodeType() != 1
+                || table.getRandomType() != 1
+                || table.getDropVec() == null) {
             return List.of();
         }
         var items = new ArrayList<GameItem>();
         for (var entry : table.getDropVec()) {
-            if (entry == null || entry.getItemId() <= 0 || entry.getWeight() < 0
-                    || entry.getWeight() > 10_000 || entry.getCountRange() == null
+            if (entry == null
+                    || entry.getItemId() <= 0
+                    || entry.getWeight() < 0
+                    || entry.getWeight() > 10_000
+                    || entry.getCountRange() == null
                     || !GameData.getItemDataMap().containsKey(entry.getItemId())) {
                 return List.of();
             }
@@ -221,7 +231,9 @@ public final class DropSystem extends BaseGameSystem {
         }
 
         // Empty/missing script table → killDrop, then EnvAnimalGather (crabs/lizards…).
-        if (dropId == 0 || !dropTable.containsKey(dropId) || isEmptyDropTable(dropTable.get(dropId))) {
+        if (dropId == 0
+                || !dropTable.containsKey(dropId)
+                || isEmptyDropTable(dropTable.get(dropId))) {
             if (killDropUsable) {
                 dropId = killDropId;
             } else {
@@ -250,8 +262,8 @@ public final class DropSystem extends BaseGameSystem {
     }
 
     /**
-     * Apply a DropTableExcel row. Empty stub tables (null/empty/zero-weight dropVec) return false so
-     * callers can fall back to killDropId / EnvAnimal gather / legacy Drop.json.
+     * Apply a DropTableExcel row. Empty stub tables (null/empty/zero-weight dropVec) return false
+     * so callers can fall back to killDropId / EnvAnimal gather / legacy Drop.json.
      */
     private boolean applyMonsterDropTable(int dropId, EntityMonster monster) {
         if (dropId <= 0 || !dropTable.containsKey(dropId)) {
@@ -307,7 +319,8 @@ public final class DropSystem extends BaseGameSystem {
                 && gatherData.getGatherItem().getCount() > 0) {
             items.add(
                     new GameItem(
-                            gatherData.getGatherItem().getId(), gatherData.getGatherItem().getCount()));
+                            gatherData.getGatherItem().getId(),
+                            gatherData.getGatherItem().getCount()));
         }
         if (items.isEmpty()) {
             return false;
@@ -335,7 +348,8 @@ public final class DropSystem extends BaseGameSystem {
                 if (hasQuestItemDrop(id, visited)) return true;
             } else {
                 var item = GameData.getItemDataMap().get(id);
-                if (item != null && item.getMaterialType() == MaterialType.MATERIAL_QUEST) return true;
+                if (item != null && item.getMaterialType() == MaterialType.MATERIAL_QUEST)
+                    return true;
             }
         }
         return false;
@@ -344,12 +358,16 @@ public final class DropSystem extends BaseGameSystem {
     /** Native rewards for non-chest interactables, without delivering before claim admission. */
     public record NativeInteractDrop(List<GameItem> items, boolean fallToGround) {}
 
-    public NativeInteractDrop rollNativeInteractDrop(emu.grasscutter.scripts.data.SceneGadget meta) {
+    public NativeInteractDrop rollNativeInteractDrop(
+            emu.grasscutter.scripts.data.SceneGadget meta) {
         if (meta == null) throw new IllegalArgumentException("Missing native interact metadata");
-        int dropId = meta.chest_drop_id > 0 ? meta.chest_drop_id
-                : queryDropData(meta.drop_tag, Math.max(1, meta.level), chestReward);
+        int dropId =
+                meta.chest_drop_id > 0
+                        ? meta.chest_drop_id
+                        : queryDropData(meta.drop_tag, Math.max(1, meta.level), chestReward);
         var table = dropTable.get(dropId);
-        if (table == null) throw new IllegalStateException("Missing native interact drop: " + dropId);
+        if (table == null)
+            throw new IllegalStateException("Missing native interact drop: " + dropId);
         var items = new ArrayList<GameItem>();
         processDrop(table, Math.max(1, meta.drop_count), items);
         return new NativeInteractDrop(List.copyOf(items), table.isFallToGround());
@@ -362,11 +380,14 @@ public final class DropSystem extends BaseGameSystem {
         processDrop(dropData, dropCount, items);
         if (items.isEmpty()) {
             Grasscutter.getLogger()
-                    .info("Chest drop {} rolled nothing (native table has {} entries)",
-                            chestDropId, dropData.getDropVec().size());
+                    .info(
+                            "Chest drop {} rolled nothing (native table has {} entries)",
+                            chestDropId,
+                            dropData.getDropVec().size());
         }
         if (dropData.isFallToGround()) {
-            dropItems(items, ActionReason.OpenChest, bornFrom, bornFrom.getWorld().getHost(), false);
+            dropItems(
+                    items, ActionReason.OpenChest, bornFrom, bornFrom.getWorld().getHost(), false);
         } else {
             bornFrom.getWorld().getHost().getInventory().addItems(items, ActionReason.OpenChest);
         }
@@ -380,17 +401,19 @@ public final class DropSystem extends BaseGameSystem {
     }
 
     /**
-     * Return native boss drops without granting, rewriting artifacts, or using preview data.
-     * The caller authorizes resin and inventory as one admission operation.
+     * Return native boss drops without granting, rewriting artifacts, or using preview data. The
+     * caller authorizes resin and inventory as one admission operation.
      */
     public List<GameItem> rollBossChestDrop(String dropTag, int worldLevel) {
-        if (dropTag == null || dropTag.isBlank()
-                || worldLevel < 0 || worldLevel >= bossLevel.length) {
+        if (dropTag == null
+                || dropTag.isBlank()
+                || worldLevel < 0
+                || worldLevel >= bossLevel.length) {
             throw new IllegalArgumentException(
                     "Unidentified boss tag/world level: " + dropTag + "/" + worldLevel);
         }
-        var configured = RewardConfiguration.current().rollWorldBoss(
-                dropTag, bossLevel[worldLevel], rand);
+        var configured =
+                RewardConfiguration.current().rollWorldBoss(dropTag, bossLevel[worldLevel], rand);
         if (configured != null) {
             List<GameItem> items = new ArrayList<>();
             configured.forEach((id, amount) -> {
@@ -398,16 +421,19 @@ public final class DropSystem extends BaseGameSystem {
             });
             if (items.isEmpty()) {
                 throw new IllegalStateException(
-                        "Empty configured world boss rewards: " + dropTag
-                                + " WL" + worldLevel);
+                        "Empty configured world boss rewards: " + dropTag + " WL" + worldLevel);
             }
             return items;
         }
         int dropId = queryDropData(dropTag, bossLevel[worldLevel], chestReward);
         if (dropId <= 0 || !dropTable.containsKey(dropId)) {
             throw new IllegalStateException(
-                    "Missing native boss drop table: " + dropTag
-                            + " WL" + worldLevel + " root=" + dropId);
+                    "Missing native boss drop table: "
+                            + dropTag
+                            + " WL"
+                            + worldLevel
+                            + " root="
+                            + dropId);
         }
         var dropData = dropTable.get(dropId);
         if (isEmptyDropTable(dropData)) {
@@ -424,8 +450,8 @@ public final class DropSystem extends BaseGameSystem {
     }
 
     /**
-     * Equipment constructors represent one instance, even when passed count > 1.
-     * Expand each roll before constructing it, rather than merging distinct equipment.
+     * Equipment constructors represent one instance, even when passed count > 1. Expand each roll
+     * before constructing it, rather than merging distinct equipment.
      */
     static void appendNativeDrop(int id, int amount, List<GameItem> items) {
         var data = GameData.getItemDataMap().get(id);
@@ -542,15 +568,18 @@ public final class DropSystem extends BaseGameSystem {
         if (share) {
             for (var p : player.getScene().getPlayers()) {
                 p.getInventory().addItem(item, reason);
-                p.sendPacket(new PacketDropHintNotify(item.getItemId(), player.getPosition().toProto()));
+                p.sendPacket(
+                        new PacketDropHintNotify(item.getItemId(), player.getPosition().toProto()));
             }
         } else {
             player.getInventory().addItem(item, reason);
-            player.sendPacket(new PacketDropHintNotify(item.getItemId(), player.getPosition().toProto()));
+            player.sendPacket(
+                    new PacketDropHintNotify(item.getItemId(), player.getPosition().toProto()));
         }
     }
 
-    private void giveItems(List<GameItem> items, ActionReason reason, Player player, boolean share) {
+    private void giveItems(
+            List<GameItem> items, ActionReason reason, Player player, boolean share) {
         // don't know whether we need PacketDropHintNotify.
         if (share) {
             for (var p : player.getScene().getPlayers()) {

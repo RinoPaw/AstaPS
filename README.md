@@ -127,6 +127,12 @@ available options, or `--version` to print the build without starting the server
 See [startup options](docs/startup-options.md). The old single-hyphen startup
 switches have been removed.
 
+New configurations enable quests by default. For an existing installation with an empty quest log,
+check `server.game.gameOptions.questing.enabled` and `server.game.enableScriptInBigWorld` in
+`config.json`; both must be `true`. Docker uses `docker_volumes/astaps-run/config.json`.
+Explicitly disabled settings are preserved on upgrade. Keep `questing.triggerAllOnLogin` at
+`false` unless you want the bulk quest-acceptance sweep when logging in. Restart after editing.
+
 ## Commands
 
 In-game commands use `/`; the server console omits it. Use `help` to list commands, or `help <command> [subcommand...]` for syntax and aliases. The console supports Tab completion; invalid arguments show the matching syntax.

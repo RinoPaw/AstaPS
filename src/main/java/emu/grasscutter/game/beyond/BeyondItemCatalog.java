@@ -3,10 +3,8 @@ package emu.grasscutter.game.beyond;
 import com.google.gson.JsonArray;
 import com.google.gson.JsonObject;
 import com.google.gson.JsonParser;
-
 import emu.grasscutter.Grasscutter;
 import emu.grasscutter.utils.FileUtils;
-
 import java.io.IOException;
 import java.nio.file.Files;
 import java.util.*;
@@ -119,13 +117,10 @@ public final class BeyondItemCatalog {
                 var row = value.getAsJsonObject();
                 boolean beyond =
                         row.entrySet().stream()
-                                .anyMatch(
-                                        e ->
-                                                e.getValue().isJsonPrimitive()
-                                                        && "MATERIAL_SYS_TYPE_BEYOND"
-                                                                .equals(
-                                                                        e.getValue()
-                                                                                .getAsString()));
+                                .anyMatch(e ->
+                                        e.getValue().isJsonPrimitive()
+                                                && "MATERIAL_SYS_TYPE_BEYOND"
+                                                        .equals(e.getValue().getAsString()));
                 String materialType =
                         row.has("materialType") ? row.get("materialType").getAsString() : "";
                 if (!beyond && !materialType.startsWith("MATERIAL_BEYOND_")) continue;

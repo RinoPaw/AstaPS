@@ -9,8 +9,10 @@ import java.util.ArrayList;
 
 public class ItemUseGrantSelectReward extends ItemUseSelectItems {
     public ItemUseGrantSelectReward(String[] useParam) {
-        String[] options = useParam == null || useParam.length == 0 || useParam[0] == null
-                ? new String[0] : useParam[0].split(",", -1);
+        String[] options =
+                useParam == null || useParam.length == 0 || useParam[0] == null
+                        ? new String[0]
+                        : useParam[0].split(",", -1);
         this.optionItemIds = new int[options.length];
         for (int i = 0; i < options.length; i++) {
             try {
@@ -37,15 +39,17 @@ public class ItemUseGrantSelectReward extends ItemUseSelectItems {
         var output = new ArrayList<GameItem>();
         try {
             for (var item : reward.getAllRewardItems()) {
-                output.addAll(InventoryGrantBuilder.create(
-                        GameData.getItemDataMap().get(item.getId()),
-                        Math.multiplyExact(item.getCount(), params.count), 1));
+                output.addAll(
+                        InventoryGrantBuilder.create(
+                                GameData.getItemDataMap().get(item.getId()),
+                                Math.multiplyExact(item.getCount(), params.count),
+                                1));
             }
         } catch (IllegalArgumentException | ArithmeticException invalidReward) {
             return false;
         }
         // A refused batch leaves the chest available to use again.
-        return !output.isEmpty() && params.player.getInventory()
-                .addItems(output, ActionReason.Shop).allAccepted();
+        return !output.isEmpty()
+                && params.player.getInventory().addItems(output, ActionReason.Shop).allAccepted();
     }
 }

@@ -35,7 +35,6 @@ public class KillMonsterTimeIncTrigger extends ChallengeTrigger {
         }
         challenge.setTimeLimit(challenge.getTimeLimit() + increment);
         scene.broadcastPacket(
-                new PacketChallengeDataNotify(
-                        challenge, 2, timeLeft + increment + sceneTime));
+                new PacketChallengeDataNotify(challenge, 2, timeLeft + increment + sceneTime));
     }
 }

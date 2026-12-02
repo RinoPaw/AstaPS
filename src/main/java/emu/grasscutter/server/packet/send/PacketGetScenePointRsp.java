@@ -66,11 +66,10 @@ public class PacketGetScenePointRsp extends BasePacket {
                 player.getForceLockedScenePoints(sceneId).stream().sorted().toList());
         synchronized (player) {
             new java.util.TreeMap<>(player.getScenePointVisibility(sceneId))
-                    .forEach(
-                            (pointId, visible) -> {
-                                if (visible) p.addUnhidePointList(pointId);
-                                else p.addHidePointList(pointId);
-                            });
+                    .forEach((pointId, visible) -> {
+                        if (visible) p.addUnhidePointList(pointId);
+                        else p.addHidePointList(pointId);
+                    });
         }
 
         // Scene-point and scene-area snapshots must agree about visible map regions.

@@ -3,7 +3,6 @@ package emu.grasscutter.game.achievement;
 import static org.junit.jupiter.api.Assertions.*;
 
 import com.google.protobuf.CodedOutputStream;
-
 import emu.grasscutter.ServerResourceFixture;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.net.packet.BasePacket;
@@ -17,17 +16,14 @@ import emu.grasscutter.server.game.GameServerPacketHandler;
 import emu.grasscutter.server.game.GameSession;
 import emu.grasscutter.server.packet.recv.HandlerTakeAchievementRewardReq;
 import emu.grasscutter.server.packet.send.PacketTakeAchievementRewardRsp;
-
+import java.io.ByteArrayOutputStream;
+import java.util.*;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.ValueSource;
-
 import sun.misc.Unsafe;
-
-import java.io.ByteArrayOutputStream;
-import java.util.*;
 
 /** Real request routing and packet builders, with no inventory or database mutations. */
 @ExtendWith(ServerResourceFixture.class)
@@ -139,7 +135,8 @@ final class AchievementClaimProtocolTest {
         handle("6203f98005");
         assertEquals(1, achievements.calls);
         assertEquals(1, session.sent.size());
-        assertEquals(Retcode.RET_REWARD_HAS_TAKEN_VALUE,
+        assertEquals(
+                Retcode.RET_REWARD_HAS_TAKEN_VALUE,
                 TakeAchievementRewardRsp.parseFrom(session.sent.get(0).getData()).getRetcode());
     }
 
@@ -165,7 +162,8 @@ final class AchievementClaimProtocolTest {
     }
 
     private void handle(String hex) throws Exception {
-        new HandlerTakeAchievementRewardReq().handle(session, new byte[0], HexFormat.of().parseHex(hex));
+        new HandlerTakeAchievementRewardReq()
+                .handle(session, new byte[0], HexFormat.of().parseHex(hex));
     }
 
     private void assertRejected() {
@@ -193,10 +191,23 @@ final class AchievementClaimProtocolTest {
         List<Integer> claimed;
         boolean eligible = true;
         int calls;
-        RecordingAchievements() { super(null, 1, null, new HashMap<>(), 0, new ArrayList<>()); }
-        @Override public boolean isInvalid(int id) { return invalid.contains(id); }
-        @Override public boolean isRewardLeft(int id) { return eligible; }
-        @Override public synchronized void takeReward(List<Integer> ids) {
+
+        RecordingAchievements() {
+            super(null, 1, null, new HashMap<>(), 0, new ArrayList<>());
+        }
+
+        @Override
+        public boolean isInvalid(int id) {
+            return invalid.contains(id);
+        }
+
+        @Override
+        public boolean isRewardLeft(int id) {
+            return eligible;
+        }
+
+        @Override
+        public synchronized void takeReward(List<Integer> ids) {
             claimed = List.copyOf(ids);
             eligible = false;
             calls++;
@@ -205,14 +216,30 @@ final class AchievementClaimProtocolTest {
 
     private static final class RecordingPlayer extends Player {
         RecordingAchievements achievements;
-        @Override public Achievements getAchievements() { return achievements; }
+
+        @Override
+        public Achievements getAchievements() {
+            return achievements;
+        }
     }
 
     private static final class CaptureSession extends GameSession {
         final List<BasePacket> sent = new ArrayList<>();
         Player player;
-        CaptureSession() { super(null); setState(SessionState.ACTIVE); }
-        @Override public Player getPlayer() { return player; }
-        @Override public void send(BasePacket packet) { sent.add(packet); }
+
+        CaptureSession() {
+            super(null);
+            setState(SessionState.ACTIVE);
+        }
+
+        @Override
+        public Player getPlayer() {
+            return player;
+        }
+
+        @Override
+        public void send(BasePacket packet) {
+            sent.add(packet);
+        }
     }
 }

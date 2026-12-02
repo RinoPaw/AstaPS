@@ -5,8 +5,8 @@ import emu.grasscutter.game.inventory.GameItem;
 import emu.grasscutter.game.props.ActionReason;
 import emu.grasscutter.net.packet.*;
 import emu.grasscutter.net.proto.AvatarExpeditionGetRewardReqOuterClass.AvatarExpeditionGetRewardReq;
-import emu.grasscutter.net.proto.PacketHeadOuterClass.PacketHead;
 import emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo;
+import emu.grasscutter.net.proto.PacketHeadOuterClass.PacketHead;
 import emu.grasscutter.net.proto.RetcodeOuterClass.Retcode;
 import emu.grasscutter.server.game.GameSession;
 import emu.grasscutter.server.packet.send.*;
@@ -61,7 +61,9 @@ public class HandlerAvatarExpeditionGetRewardReq extends PacketHandler {
                 var rolled = ExpeditionHelper.rollRewards(player, expInfo);
                 if (rolled.isEmpty()) continue;
                 items = rolled.get();
-            } catch (IllegalArgumentException | IllegalStateException | ArithmeticException invalidData) {
+            } catch (IllegalArgumentException
+                    | IllegalStateException
+                    | ArithmeticException invalidData) {
                 continue;
             }
             if (items.isEmpty()) continue;
@@ -84,7 +86,9 @@ public class HandlerAvatarExpeditionGetRewardReq extends PacketHandler {
         }
 
         if (changed) player.save();
-        var rsp = new PacketAvatarExpeditionGetRewardRsp(player.getExpeditionInfo(), rewardInfos, result);
+        var rsp =
+                new PacketAvatarExpeditionGetRewardRsp(
+                        player.getExpeditionInfo(), rewardInfos, result);
         if (clientSeq > 0) {
             rsp.buildHeader(clientSeq);
         }

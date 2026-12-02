@@ -16,7 +16,8 @@ public class HandlerSceneEntityDrownReq extends PacketHandler {
 
         GameEntity entity = session.getPlayer().getScene().getEntityById(req.getEntityId());
 
-        if (entity == null || !(entity instanceof EntityMonster || entity instanceof EntityAvatar)) {
+        if (entity == null
+                || !(entity instanceof EntityMonster || entity instanceof EntityAvatar)) {
             return;
         }
 
@@ -24,8 +25,7 @@ public class HandlerSceneEntityDrownReq extends PacketHandler {
 
         // TODO: make a list somewhere of all entities to remove per tick rather than one by one
         session.getPlayer().getScene().killEntity(entity, 0);
-        session
-                .getPlayer()
+        session.getPlayer()
                 .getScene()
                 .broadcastPacket(new PacketSceneEntityDrownRsp(req.getEntityId()));
     }

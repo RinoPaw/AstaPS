@@ -15,9 +15,7 @@ import emu.grasscutter.net.packet.*;
 import emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair;
 import emu.grasscutter.server.game.*;
 import emu.grasscutter.server.packet.send.PacketDungeonEntryInfoRsp;
-
 import it.unimi.dsi.fastutil.ints.*;
-
 import java.util.Collection;
 import java.util.LinkedHashMap;
 import java.util.List;
@@ -66,8 +64,10 @@ public final class DungeonSystem extends BaseGameSystem {
      * @param pointId The dungeon point ID.
      */
     public void sendEntryInfoFor(Player player, int pointId, int sceneId) {
-        sendEntryInfoFor(player,
-                List.of(Uint32Pair.newBuilder().setKey(sceneId).setValue(pointId).build()), false);
+        sendEntryInfoFor(
+                player,
+                List.of(Uint32Pair.newBuilder().setKey(sceneId).setValue(pointId).build()),
+                false);
     }
 
     public void sendEntryInfoFor(
@@ -125,13 +125,16 @@ public final class DungeonSystem extends BaseGameSystem {
         }
         synchronized (scene) {
             var currentRun = scene.getDungeonManager();
-            boolean joinsExistingRun = currentRun != null
-                    && currentRun.getDungeonData().getId() == dungeonId
-                    && scene.getPlayerCount() > 1;
+            boolean joinsExistingRun =
+                    currentRun != null
+                            && currentRun.getDungeonData().getId() == dungeonId
+                            && scene.getPlayerCount() > 1;
             if (savePrevious && !joinsExistingRun) {
                 if (origin != null) {
-                    scene.setPrevScene(origin.getSceneType() == SceneType.SCENE_WORLD
-                            ? origin.getId() : origin.getPrevScene());
+                    scene.setPrevScene(
+                            origin.getSceneType() == SceneType.SCENE_WORLD
+                                    ? origin.getId()
+                                    : origin.getPrevScene());
                 }
                 scene.setPrevScenePoint(pointId);
             }
@@ -183,8 +186,10 @@ public final class DungeonSystem extends BaseGameSystem {
         return true;
     }
 
-    public static boolean setQuestDungeonExit(Player player, int dungeonId, int sceneId, int pointId) {
-        if (dungeonId <= 0 || !GameData.getDungeonDataMap().containsKey(dungeonId)
+    public static boolean setQuestDungeonExit(
+            Player player, int dungeonId, int sceneId, int pointId) {
+        if (dungeonId <= 0
+                || !GameData.getDungeonDataMap().containsKey(dungeonId)
                 || resolveQuestDungeonExit(sceneId, pointId) == null) {
             return false;
         }
@@ -206,8 +211,10 @@ public final class DungeonSystem extends BaseGameSystem {
         if (!"DungeonExit".equals(point.getType())) return null;
 
         var position = point.getTranPos();
-        if (position == null || !Float.isFinite(position.getX())
-                || !Float.isFinite(position.getY()) || !Float.isFinite(position.getZ())) {
+        if (position == null
+                || !Float.isFinite(position.getX())
+                || !Float.isFinite(position.getY())
+                || !Float.isFinite(position.getZ())) {
             return null;
         }
         return entry;
@@ -234,18 +241,22 @@ public final class DungeonSystem extends BaseGameSystem {
 
         if (towerDungeon) {
             prevScene = TowerAbyssFix.resolveExitScene(player, prevScene);
-            prevPos = TowerAbyssFix.resolveExitPosition(player, prevScene, scene.getPrevScenePoint());
+            prevPos =
+                    TowerAbyssFix.resolveExitPosition(player, prevScene, scene.getPrevScenePoint());
             player.getRotation().set(TowerAbyssFix.resolveExitRotation(player));
         }
 
         if (dungeonData != null) {
             if (!towerDungeon) {
-                var target = scene.getHost() == player
-                        ? player.getPlayerProgress().getQuestDungeonExit(dungeonData.getId())
-                        : null;
-                var entry = target == null
-                        ? null
-                        : resolveQuestDungeonExit(target.getSceneId(), target.getPointId());
+                var target =
+                        scene.getHost() == player
+                                ? player.getPlayerProgress()
+                                        .getQuestDungeonExit(dungeonData.getId())
+                                : null;
+                var entry =
+                        target == null
+                                ? null
+                                : resolveQuestDungeonExit(target.getSceneId(), target.getPointId());
                 if (entry != null) {
                     prevScene = entry.getSceneId();
                 } else {
@@ -258,7 +269,8 @@ public final class DungeonSystem extends BaseGameSystem {
             if (!dungeonManager.isEnded() && !dungeonManager.isFinishedSuccessfully()) {
                 if (guestLeavingSharedRun) {
                     player.getQuestManager()
-                            .queueEvent(QuestContent.QUEST_CONTENT_FAIL_DUNGEON, dungeonData.getId());
+                            .queueEvent(
+                                    QuestContent.QUEST_CONTENT_FAIL_DUNGEON, dungeonData.getId());
                 } else {
                     dungeonManager.quitDungeon();
                 }
@@ -285,9 +297,11 @@ public final class DungeonSystem extends BaseGameSystem {
             player.getTowerManager().clearAbyssResume();
             player.getTowerManager().clearLevelEntityConfigs();
             // Finishing a floor advances CurLevelRecord to the next floor; without clearing it the
-            // abyss UI thinks a run is still active and blocks reward claiming with the "continue challenge?" prompt.
+            // abyss UI thinks a run is still active and blocks reward claiming with the "continue
+            // challenge?" prompt.
             player.sendPacket(
-                    emu.grasscutter.server.packet.send.PacketTowerCurLevelRecordChangeNotify.empty());
+                    emu.grasscutter.server.packet.send.PacketTowerCurLevelRecordChangeNotify
+                            .empty());
         }
         player.getTowerManager().clearEntry();
         if (dungeonManager != null && !guestLeavingSharedRun) {

@@ -10,6 +10,7 @@ import emu.grasscutter.data.binout.ScenePointEntry;
 import emu.grasscutter.data.common.PointData;
 import emu.grasscutter.data.excels.dungeon.DungeonData;
 import emu.grasscutter.data.excels.quest.QuestData;
+import emu.grasscutter.database.MorphiaDocuments;
 import emu.grasscutter.game.avatar.Avatar;
 import emu.grasscutter.game.dungeons.dungeon_results.BaseDungeonResult;
 import emu.grasscutter.game.entity.EntityAvatar;
@@ -54,12 +55,16 @@ final class QuestDungeonExitTest {
     @BeforeEach
     void setup() {
         for (int scene : new int[] {ORIGIN, DESTINATION}) {
-            GameData.getSceneDataMap().put(scene, TestWorld.sceneData(scene, SceneType.SCENE_WORLD));
+            GameData.getSceneDataMap()
+                    .put(scene, TestWorld.sceneData(scene, SceneType.SCENE_WORLD));
         }
         for (int dungeon : new int[] {DUNGEON, OTHER_DUNGEON}) {
-            GameData.getDungeonDataMap().put(
-                    dungeon,
-                    JsonUtils.decode("{id:%d,sceneId:%d}".formatted(dungeon, DUNGEON_SCENE), DungeonData.class));
+            GameData.getDungeonDataMap()
+                    .put(
+                            dungeon,
+                            JsonUtils.decode(
+                                    "{id:%d,sceneId:%d}".formatted(dungeon, DUNGEON_SCENE),
+                                    DungeonData.class));
         }
         putPoint(ORIGIN, ENTRY, "DungeonEntry", 10);
         putPoint(DESTINATION, EXIT, "DungeonExit", 20);
@@ -84,7 +89,8 @@ final class QuestDungeonExitTest {
     }
 
     @Test
-    void finishActionBeforeEntryAndLaterReplacementChooseTheConfiguredWorldPositions() throws Exception {
+    void finishActionBeforeEntryAndLaterReplacementChooseTheConfiguredWorldPositions()
+            throws Exception {
         assertNull(player.getScene());
         triggerAction(player, DUNGEON, DESTINATION, EXIT);
         triggerAction(player, DUNGEON, DESTINATION, EXIT);
@@ -123,7 +129,8 @@ final class QuestDungeonExitTest {
         assertFalse(handler.execute(quest, null, "" + DUNGEON, "" + DESTINATION));
         assertFalse(DungeonSystem.setQuestDungeonExit(player, DUNGEON, ORIGIN, ENTRY));
         assertFalse(DungeonSystem.setQuestDungeonExit(player, DUNGEON, DESTINATION, 65536 + EXIT));
-        assertFalse(DungeonSystem.setQuestDungeonExit(player, Integer.MAX_VALUE, DESTINATION, EXIT));
+        assertFalse(
+                DungeonSystem.setQuestDungeonExit(player, Integer.MAX_VALUE, DESTINATION, EXIT));
         assertEquals(EXIT, player.getPlayerProgress().getQuestDungeonExit(DUNGEON).getPointId());
         assertEquals(1, player.saves);
 
@@ -133,35 +140,41 @@ final class QuestDungeonExitTest {
     }
 
     @Test
+    @SuppressWarnings("removal") // Morphia 2.4+ deprecates Mapper.map in favour of config mapping.
     void morphiaRoundTripsTheExitAndReadsOlderProgressWithoutIt() {
         // The mapper encodes and decodes documents locally.
         try (var client = MongoClients.create("mongodb://127.0.0.1:1")) {
-            var mapper = Morphia.createDatastore(client, "test").getMapper();
-            mapper.map(PlayerProgress.class, PlayerProgress.DungeonExitPoint.class);
+            var datastore = Morphia.createDatastore(client, "test");
+            datastore.getMapper().map(PlayerProgress.class, PlayerProgress.DungeonExitPoint.class);
             triggerAction(player, DUNGEON, DESTINATION, EXIT);
-            var document = mapper.toDocument(player.getPlayerProgress());
-            var restored = mapper.fromDocument(PlayerProgress.class, document);
+            var document = MorphiaDocuments.toDocument(datastore, player.getPlayerProgress());
+            var restored = MorphiaDocuments.fromDocument(datastore, PlayerProgress.class, document);
             assertEquals(DESTINATION, restored.getQuestDungeonExit(DUNGEON).getSceneId());
             assertEquals(EXIT, restored.getQuestDungeonExit(DUNGEON).getPointId());
 
             document.remove("questDungeonExits");
-            var oldProgress = mapper.fromDocument(PlayerProgress.class, document);
+            var oldProgress =
+                    MorphiaDocuments.fromDocument(datastore, PlayerProgress.class, document);
             assertNull(oldProgress.getQuestDungeonExit(DUNGEON));
             assertTrue(oldProgress.setQuestDungeonExit(DUNGEON, DESTINATION, NEXT_EXIT));
         }
     }
 
     private void triggerAction(Player who, int dungeon, int scene, int point) {
-        var action = JsonUtils.decode(
-                """
-                {"type":"QUEST_EXEC_MODIFY_DUNGEON_EXIT_POINT","param":["%d","%d","%d"]}
-                """.formatted(dungeon, scene, point), QuestData.QuestExecParam.class);
+        var action =
+                JsonUtils.decode(
+                        """
+                        {"type":"QUEST_EXEC_MODIFY_DUNGEON_EXIT_POINT","param":["%d","%d","%d"]}
+                        """
+                                .formatted(dungeon, scene, point),
+                        QuestData.QuestExecParam.class);
         assertEquals(QuestExec.QUEST_EXEC_MODIFY_DUNGEON_EXIT_POINT, action.getType());
         quests.triggerExec(questFor(who), action, action.getParam());
     }
 
     private static GameQuest questFor(Player owner) {
-        var data = JsonUtils.decode("{subId:1,mainId:1,finishCond:[],failCond:[]}", QuestData.class);
+        var data =
+                JsonUtils.decode("{subId:1,mainId:1,finishCond:[],failCond:[]}", QuestData.class);
         return new GameQuest(null, data) {
             @Override
             public Player getOwner() {
@@ -198,8 +211,10 @@ final class QuestDungeonExitTest {
     }
 
     private static void putPoint(int scene, int id, String type, int x) {
-        var point = JsonUtils.decode(
-                "{id:%d,$type:'%s',tranPos:{x:%d,y:11,z:12}}".formatted(id, type, x), PointData.class);
+        var point =
+                JsonUtils.decode(
+                        "{id:%d,$type:'%s',tranPos:{x:%d,y:11,z:12}}".formatted(id, type, x),
+                        PointData.class);
         GameData.getScenePointEntryMap().put((scene << 16) + id, new ScenePointEntry(scene, point));
     }
 

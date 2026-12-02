@@ -28,8 +28,8 @@ import emu.grasscutter.net.proto.TakeDailyTaskScoreRewardReq._TakeDailyTaskScore
 import emu.grasscutter.net.proto.TakeDailyTaskScoreRewardRsp._TakeDailyTaskScoreRewardRsp;
 import emu.grasscutter.server.game.GameServer;
 import emu.grasscutter.server.game.GameSession;
-import emu.grasscutter.utils.Utils;
 import emu.grasscutter.utils.GameDay;
+import emu.grasscutter.utils.Utils;
 import java.util.ArrayList;
 import java.util.Collection;
 import java.util.List;
@@ -48,18 +48,21 @@ class TimedRewardClaimsTest {
 
     @BeforeEach
     void setUp() {
-        var item = GSON.fromJson(
-                """
-                {"id":981051,"itemType":"ITEM_MATERIAL","materialType":"MATERIAL_EXCHANGE","stackLimit":999}
-                """, ItemData.class);
+        var item =
+                GSON.fromJson(
+                        """
+                        {"id":981051,"itemType":"ITEM_MATERIAL","materialType":"MATERIAL_EXCHANGE","stackLimit":999}
+                        """,
+                        ItemData.class);
         GameData.getItemDataMap().put(ITEM, item);
         player = new TestPlayer();
-        session = new GameSession(null) {
-            @Override
-            public void send(BasePacket packet) {
-                sent.add(packet);
-            }
-        };
+        session =
+                new GameSession(null) {
+                    @Override
+                    public void send(BasePacket packet) {
+                        sent.add(packet);
+                    }
+                };
         session.setPlayer(player);
     }
 
@@ -79,10 +82,15 @@ class TimedRewardClaimsTest {
         var system = new ExpeditionSystem(player.server);
         expeditionField.set(player.server, system);
         system.getExpeditionRewardDataList().clear();
-        system.getExpeditionRewardDataList().put(101, List.of(GSON.fromJson(
-                """
-                {"hourTime":4,"expeditionRewardData":[{"itemId":981051,"minCount":2,"maxCount":2}]}
-                """, ExpeditionRewardDataList.class)));
+        system.getExpeditionRewardDataList()
+                .put(
+                        101,
+                        List.of(
+                                GSON.fromJson(
+                                        """
+                                        {"hourTime":4,"expeditionRewardData":[{"itemId":981051,"minCount":2,"maxCount":2}]}
+                                        """,
+                                        ExpeditionRewardDataList.class)));
         player.addExpeditionInfo(11, 101, 4, Utils.getCurrentSeconds() - 16_000);
         player.addExpeditionInfo(22, 999, 4, Utils.getCurrentSeconds() - 16_000);
 
@@ -96,15 +104,18 @@ class TimedRewardClaimsTest {
         player.inventory.accept = true;
         var paid = claimExpeditions();
         assertEquals(Retcode.RET_SUCC_VALUE, paid.getRetcode());
-        assertTrue(paid.getExpeditionRewardListList().stream()
-                .anyMatch(reward -> reward.getBasicInfo().getAvatarGuid() == 11
-                        && reward.getItemListCount() == 1));
+        assertTrue(
+                paid.getExpeditionRewardListList().stream()
+                        .anyMatch(reward ->
+                                reward.getBasicInfo().getAvatarGuid() == 11
+                                        && reward.getItemListCount() == 1));
         assertEquals(6, player.inventory.delivered);
         assertNull(player.getExpeditionInfo(11));
         // Missing payout data must not erase a completed assignment.
         assertEquals(2, player.getExpeditionInfo(22).getState());
         assertEquals(1, paid.getExpeditionRewardListCount());
-        assertEquals(Retcode.RET_AVATAR_EXPEDITION_NO_AVATAR_CAN_TAKE_REWARD_VALUE,
+        assertEquals(
+                Retcode.RET_AVATAR_EXPEDITION_NO_AVATAR_CAN_TAKE_REWARD_VALUE,
                 claimExpeditions().getRetcode());
         assertEquals(6, player.inventory.delivered);
     }
@@ -115,7 +126,8 @@ class TimedRewardClaimsTest {
         player.addExpeditionInfo(11, 101, 4, now - 16_000);
         player.addExpeditionInfo(22, 102, 4, now);
         var request = AvatarExpeditionCallBackReq.newBuilder().addAvatarGuid(11).addAvatarGuid(22);
-        new HandlerAvatarExpeditionCallBackReq().handle(session, null, request.build().toByteArray());
+        new HandlerAvatarExpeditionCallBackReq()
+                .handle(session, null, request.build().toByteArray());
         var response = AvatarExpeditionCallBackRsp.parseFrom(sent.getFirst().getData());
         assertEquals(Retcode.RET_SUCC_VALUE, response.getRetcode());
         assertEquals(1, response.getExpeditionInfoMapCount());
@@ -126,10 +138,14 @@ class TimedRewardClaimsTest {
 
     @Test
     void dailyCommissionBonusRetriesAndAcknowledgesAnAlreadyPaidClaim() throws Exception {
-        GameData.getRewardPreviewDataMap().put(SCORE_REWARD, GSON.fromJson(
-                """
-                {"id":981052,"previewItemsArray":[{"id":107004,"count":0},{"id":981051,"count":2}]}
-                """, RewardPreviewData.class));
+        GameData.getRewardPreviewDataMap()
+                .put(
+                        SCORE_REWARD,
+                        GSON.fromJson(
+                                """
+                                {"id":981052,"previewItemsArray":[{"id":107004,"count":0},{"id":981051,"count":2}]}
+                                """,
+                                RewardPreviewData.class));
         for (int i = 0; i < 4; i++) {
             player.daily.getDailyTasks().add(GSON.fromJson("{\"finished\":true}", DailyTask.class));
         }
@@ -156,17 +172,25 @@ class TimedRewardClaimsTest {
 
     private AvatarExpeditionGetRewardRsp claimExpeditions() throws Exception {
         sent.clear();
-        new HandlerAvatarExpeditionGetRewardReq().handle(
-                session, null,
-                AvatarExpeditionGetRewardReq.newBuilder().setIsClaimAll(true).build().toByteArray());
+        new HandlerAvatarExpeditionGetRewardReq()
+                .handle(
+                        session,
+                        null,
+                        AvatarExpeditionGetRewardReq.newBuilder()
+                                .setIsClaimAll(true)
+                                .build()
+                                .toByteArray());
         assertEquals(PacketOpcodes.AvatarExpeditionGetRewardRsp, sent.getFirst().getOpcode());
         return AvatarExpeditionGetRewardRsp.parseFrom(sent.getFirst().getData());
     }
 
     private _TakeDailyTaskScoreRewardRsp claimDailyBonus() throws Exception {
         sent.clear();
-        new HandlerTakeDailyTaskScoreRewardReq().handle(
-                session, null, _TakeDailyTaskScoreRewardReq.getDefaultInstance().toByteArray());
+        new HandlerTakeDailyTaskScoreRewardReq()
+                .handle(
+                        session,
+                        null,
+                        _TakeDailyTaskScoreRewardReq.getDefaultInstance().toByteArray());
         assertEquals(PacketOpcodes.TakeDailyTaskScoreRewardRsp, sent.getFirst().getOpcode());
         return _TakeDailyTaskScoreRewardRsp.parseFrom(sent.getFirst().getData());
     }
@@ -174,18 +198,19 @@ class TimedRewardClaimsTest {
     private static class TestPlayer extends Player {
         GameServer server;
         final TestInventory inventory = new TestInventory(this);
-        final DailyTaskManager daily = new DailyTaskManager(this) {
-            @Override
-            public int getScoreRewardId() {
-                return SCORE_REWARD;
-            }
+        final DailyTaskManager daily =
+                new DailyTaskManager(this) {
+                    @Override
+                    public int getScoreRewardId() {
+                        return SCORE_REWARD;
+                    }
 
-            @Override
-            public void save() {}
+                    @Override
+                    public void save() {}
 
-            @Override
-            public void syncAll() {}
-        };
+                    @Override
+                    public void syncAll() {}
+                };
 
         @Override
         public GameServer getServer() {
@@ -223,10 +248,15 @@ class TimedRewardClaimsTest {
         public InventoryAddResult addItems(Collection<GameItem> items, ActionReason reason) {
             if (!accept) return InventoryAddResult.rejected(items, Status.CAPACITY_FULL);
             delivered += items.stream().mapToInt(GameItem::getCount).sum();
-            return new InventoryAddResult(items.stream()
-                    .map(item -> new InventoryAddResult.Entry(
-                            item.getItemId(), item.getCount(), item.getCount(), Status.ADDED))
-                    .toList());
+            return new InventoryAddResult(
+                    items.stream()
+                            .map(item ->
+                                    new InventoryAddResult.Entry(
+                                            item.getItemId(),
+                                            item.getCount(),
+                                            item.getCount(),
+                                            Status.ADDED))
+                            .toList());
         }
     }
 }

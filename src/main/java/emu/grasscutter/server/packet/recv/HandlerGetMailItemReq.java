@@ -11,25 +11,21 @@ import emu.grasscutter.server.packet.send.PacketGetMailItemRsp;
 public class HandlerGetMailItemReq extends PacketHandler {
 
     @Override
-    public void handle(
-            GameSession session,
-            byte[] header,
-            byte[] payload)
-            throws Exception {
+    public void handle(GameSession session, byte[] header, byte[] payload) throws Exception {
 
-        GetMailItemReq req =
-                GetMailItemReq.parseFrom(payload);
+        GetMailItemReq req = GetMailItemReq.parseFrom(payload);
 
-        var player =
-                session.getPlayer();
+        var player = session.getPlayer();
 
-        var mailHandler =
-                player.getMailHandler();
+        var mailHandler = player.getMailHandler();
 
         synchronized (player) {
-            var indexes = req.getMailIdListList().stream()
-                    .distinct().map(mailHandler::toInternalMailIndex)
-                    .filter(index -> index >= 0).toList();
+            var indexes =
+                    req.getMailIdListList().stream()
+                            .distinct()
+                            .map(mailHandler::toInternalMailIndex)
+                            .filter(index -> index >= 0)
+                            .toList();
             session.send(new PacketGetMailItemRsp(player, indexes));
         }
     }

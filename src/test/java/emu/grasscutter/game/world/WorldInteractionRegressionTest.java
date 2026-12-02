@@ -48,8 +48,8 @@ import emu.grasscutter.net.proto.SceneTransToPointReqOuterClass.SceneTransToPoin
 import emu.grasscutter.net.proto.SceneTransToPointRspOuterClass.SceneTransToPointRsp;
 import emu.grasscutter.net.proto.SelectWorktopOptionReqOuterClass.SelectWorktopOptionReq;
 import emu.grasscutter.net.proto.SelectWorktopOptionRspOuterClass.SelectWorktopOptionRsp;
-import emu.grasscutter.server.game.GameSession;
 import emu.grasscutter.server.game.GameServer;
+import emu.grasscutter.server.game.GameSession;
 import emu.grasscutter.server.packet.recv.HandlerBackMyWorldReq;
 import emu.grasscutter.server.packet.recv.HandlerGetDungeonEntryExploreConditionReq;
 import emu.grasscutter.server.packet.recv.HandlerPersonalSceneJumpReq;
@@ -57,8 +57,8 @@ import emu.grasscutter.server.packet.recv.HandlerSceneTransToPointReq;
 import emu.grasscutter.server.packet.recv.HandlerSelectWorktopOptionReq;
 import emu.grasscutter.utils.JsonUtils;
 import java.util.*;
-import java.util.concurrent.atomic.AtomicInteger;
 import java.util.concurrent.TimeUnit;
+import java.util.concurrent.atomic.AtomicInteger;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.Test;
 
@@ -72,7 +72,8 @@ final class WorldInteractionRegressionTest {
     private final List<Runnable> restore = new ArrayList<>();
     private final RecordingPlayer host = new RecordingPlayer();
     private final TestWorld world = TestWorld.create(host);
-    private final TestWorld.TestScene scene = new TestWorld.TestScene(world, SCENE, SceneType.SCENE_WORLD);
+    private final TestWorld.TestScene scene =
+            new TestWorld.TestScene(world, SCENE, SceneType.SCENE_WORLD);
 
     @AfterEach
     void restoreFixtures() {
@@ -114,11 +115,20 @@ final class WorldInteractionRegressionTest {
 
     @Test
     void failedPersonalPortalLeavesItsOriginIntactAndAlwaysAnswersTheRequest() throws Exception {
-        var portal = JsonUtils.decode("""
-                {id:9,$type:'PersonalSceneJumpPoint',tranSceneId:9872,tranPos:{x:10,y:20,z:30}}
-                """, PointData.class);
-        replace(GameData.getScenePointEntryMap(), (SCENE << 16) + 9, new ScenePointEntry(SCENE, portal));
-        replace(GameData.getSceneDataMap(), DESTINATION, TestWorld.sceneData(DESTINATION, SceneType.SCENE_WORLD));
+        var portal =
+                JsonUtils.decode(
+                        """
+                        {id:9,$type:'PersonalSceneJumpPoint',tranSceneId:9872,tranPos:{x:10,y:20,z:30}}
+                        """,
+                        PointData.class);
+        replace(
+                GameData.getScenePointEntryMap(),
+                (SCENE << 16) + 9,
+                new ScenePointEntry(SCENE, portal));
+        replace(
+                GameData.getSceneDataMap(),
+                DESTINATION,
+                TestWorld.sceneData(DESTINATION, SceneType.SCENE_WORLD));
         host.setScene(scene);
         host.setSceneId(SCENE);
         scene.setPrevScene(80);
@@ -156,12 +166,16 @@ final class WorldInteractionRegressionTest {
         scene.getEntities().put(gadget.getId(), gadget);
         host.setScene(scene);
         var session = new RecordingSession(host);
-        var request = SelectWorktopOptionReq.newBuilder()
-                .setGadgetEntityId(gadget.getId()).setOptionId(11).build();
+        var request =
+                SelectWorktopOptionReq.newBuilder()
+                        .setGadgetEntityId(gadget.getId())
+                        .setOptionId(11)
+                        .build();
         var handler = new HandlerSelectWorktopOptionReq();
 
         handler.handle(session, new byte[0], request.toByteArray());
-        assertEquals(Retcode.RET_WORKTOP_OPTION_NOT_EXIST_VALUE,
+        assertEquals(
+                Retcode.RET_WORKTOP_OPTION_NOT_EXIST_VALUE,
                 SelectWorktopOptionRsp.parseFrom(session.last.getData()).getRetcode());
         assertEquals(0, invoked.get());
         assertTrue(host.quests.types().isEmpty());
@@ -182,9 +196,11 @@ final class WorldInteractionRegressionTest {
         var underground = mark(SCENE, 5, "cave", 40);
         var otherScene = mark(DESTINATION, 0, "island", 40);
         host.getMapMarks().put("x40z30", new MapMark(legacy));
-        assertEquals(0, changeMark(session, Operation.Operation_ADD, underground, null).getRetcode());
+        assertEquals(
+                0, changeMark(session, Operation.Operation_ADD, underground, null).getRetcode());
         var added = changeMark(session, Operation.Operation_ADD, otherScene, null);
-        assertEquals(Set.of(legacy, underground, otherScene), new HashSet<>(added.getMarkListList()));
+        assertEquals(
+                Set.of(legacy, underground, otherScene), new HashSet<>(added.getMarkListList()));
 
         var deleted = changeMark(session, Operation.Operation_DEL, legacy, null);
         assertEquals(Set.of(underground, otherScene), new HashSet<>(deleted.getMarkListList()));
@@ -199,13 +215,21 @@ final class WorldInteractionRegressionTest {
         changeMark(session, Operation.Operation_ADD, first, null);
         changeMark(session, Operation.Operation_ADD, second, null);
 
-        var conflicting = changeMark(session, Operation.Operation_MOD,
-                mark(SCENE, 3, "would overwrite second", 20), first);
+        var conflicting =
+                changeMark(
+                        session,
+                        Operation.Operation_MOD,
+                        mark(SCENE, 3, "would overwrite second", 20),
+                        first);
         assertEquals(Retcode.RET_MARK_ALREADY_EXISTS_VALUE, conflicting.getRetcode());
         assertEquals(Set.of(first, second), new HashSet<>(conflicting.getMarkListList()));
 
-        var stale = changeMark(session, Operation.Operation_MOD,
-                mark(SCENE, 3, "unwanted new mark", 30), mark(SCENE, 3, "already removed", 35));
+        var stale =
+                changeMark(
+                        session,
+                        Operation.Operation_MOD,
+                        mark(SCENE, 3, "unwanted new mark", 30),
+                        mark(SCENE, 3, "already removed", 35));
         assertEquals(Retcode.RET_MARK_NOT_EXISTS_VALUE, stale.getRetcode());
         assertEquals(Set.of(first, second), new HashSet<>(stale.getMarkListList()));
 
@@ -218,11 +242,20 @@ final class WorldInteractionRegressionTest {
     @Test
     void waypointTransferUsesItsPositionWhenTheSlipCheckpointHasAZeroDestination()
             throws Exception {
-        var point = JsonUtils.decode("""
-                {id:19,$type:'DungeonSlipRevivePoint',tranPos:{x:0,y:0,z:0},pos:{x:10,y:20,z:30}}
-                """, PointData.class);
-        replace(GameData.getScenePointEntryMap(), (SCENE << 16) + 19, new ScenePointEntry(SCENE, point));
-        replace(GameData.getSceneDataMap(), SCENE, TestWorld.sceneData(SCENE, SceneType.SCENE_DUNGEON));
+        var point =
+                JsonUtils.decode(
+                        """
+                        {id:19,$type:'DungeonSlipRevivePoint',tranPos:{x:0,y:0,z:0},pos:{x:10,y:20,z:30}}
+                        """,
+                        PointData.class);
+        replace(
+                GameData.getScenePointEntryMap(),
+                (SCENE << 16) + 19,
+                new ScenePointEntry(SCENE, point));
+        replace(
+                GameData.getSceneDataMap(),
+                SCENE,
+                TestWorld.sceneData(SCENE, SceneType.SCENE_DUNGEON));
         host.setSceneId(SCENE);
         host.getUnlockedScenePoints(SCENE).add(19);
         world.transferResult = true;
@@ -239,28 +272,48 @@ final class WorldInteractionRegressionTest {
         int pointId = 9;
         int questId = 991746;
         int parentId = 991747;
-        var entry = JsonUtils.decode("""
-                {id:%d,sceneId:%d,dungeonEntryId:%d,condComb:'LOGIC_OR',NCPHMNJMPKB:[
-                  {type:'DUNGEON_ENTRY_CONDITION_LEVEL',param1:10},
-                  {type:'DUNGEON_ENTRY_CONDITION_QUEST',param1:%d}]}
-                """.formatted(entryId, SCENE, pointId, questId), DungeonEntryData.class);
+        var entry =
+                JsonUtils.decode(
+                        """
+                        {id:%d,sceneId:%d,dungeonEntryId:%d,condComb:'LOGIC_OR',NCPHMNJMPKB:[
+                          {type:'DUNGEON_ENTRY_CONDITION_LEVEL',param1:10},
+                          {type:'DUNGEON_ENTRY_CONDITION_QUEST',param1:%d}]}
+                        """
+                                .formatted(entryId, SCENE, pointId, questId),
+                        DungeonEntryData.class);
         replace(GameData.getDungeonEntryDataMap(), entryId, entry);
-        replace(GameData.getQuestDataMap(), questId,
-                JsonUtils.decode("{subId:%d,mainId:%d}".formatted(questId, parentId), QuestData.class));
+        replace(
+                GameData.getQuestDataMap(),
+                questId,
+                JsonUtils.decode(
+                        "{subId:%d,mainId:%d}".formatted(questId, parentId), QuestData.class));
         var completedQuest = new GameQuest();
         completedQuest.setState(QuestState.QUEST_STATE_UNFINISHED);
-        host.getQuestManager().getMainQuests().put(parentId, new GameMainQuest() {
-            @Override public Map<Integer, GameQuest> getChildQuests() { return Map.of(questId, completedQuest); }
-        });
+        host.getQuestManager()
+                .getMainQuests()
+                .put(
+                        parentId,
+                        new GameMainQuest() {
+                            @Override
+                            public Map<Integer, GameQuest> getChildQuests() {
+                                return Map.of(questId, completedQuest);
+                            }
+                        });
 
         host.level = 9;
         var session = new RecordingSession(host);
         var handler = new HandlerGetDungeonEntryExploreConditionReq();
-        var req = GetDungeonEntryExploreConditionReq.newBuilder().setSceneId(SCENE)
-                .setDungeonEntryConfigId(entryId).setDungeonEntryScenePointId(pointId);
+        var req =
+                GetDungeonEntryExploreConditionReq.newBuilder()
+                        .setSceneId(SCENE)
+                        .setDungeonEntryConfigId(entryId)
+                        .setDungeonEntryScenePointId(pointId);
         handler.handle(session, new byte[0], req.build().toByteArray());
-        assertEquals(10, GetDungeonEntryExploreConditionRsp.parseFrom(session.last.getData())
-                .getDungeonEntryCond().getParam1());
+        assertEquals(
+                10,
+                GetDungeonEntryExploreConditionRsp.parseFrom(session.last.getData())
+                        .getDungeonEntryCond()
+                        .getParam1());
 
         completedQuest.setState(QuestState.QUEST_STATE_FINISHED);
         handler.handle(session, new byte[0], req.build().toByteArray());
@@ -271,22 +324,33 @@ final class WorldInteractionRegressionTest {
         handler.handle(session, new byte[0], req.build().toByteArray());
         assertEquals(PacketOpcodes.DungeonEntryToBeExploreNotify, session.last.getOpcode());
 
-        handler.handle(session, new byte[0], req.setDungeonEntryScenePointId(777).build().toByteArray());
-        assertNotEquals(0, GetDungeonEntryExploreConditionRsp.parseFrom(session.last.getData()).getRetcode());
+        handler.handle(
+                session, new byte[0], req.setDungeonEntryScenePointId(777).build().toByteArray());
+        assertNotEquals(
+                0,
+                GetDungeonEntryExploreConditionRsp.parseFrom(session.last.getData()).getRetcode());
     }
 
     @Test
     void onlyMonstersAdvanceTheDungeonKillCount() {
         var dungeon = new Scene(world, TestWorld.sceneData(DESTINATION, SceneType.SCENE_DUNGEON));
-        replace(GameData.getGadgetDataMap(), GADGET_ID,
+        replace(
+                GameData.getGadgetDataMap(),
+                GADGET_ID,
                 JsonUtils.decode("{id:%d,type:'Gadget'}".formatted(GADGET_ID), GadgetData.class));
-        var crate = new EntityGadget(dungeon, GADGET_ID, new Position()) {
-            @Override public void onDeath(int killerId) {}
-        };
-        var data = JsonUtils.decode("{id:991748,hpBase:100,affix:[],propGrowCurves:[]}", MonsterData.class);
-        var monster = new EntityMonster(dungeon, data, new Position(), new Position(), 1) {
-            @Override public void onDeath(int killerId) {}
-        };
+        var crate =
+                new EntityGadget(dungeon, GADGET_ID, new Position()) {
+                    @Override
+                    public void onDeath(int killerId) {}
+                };
+        var data =
+                JsonUtils.decode(
+                        "{id:991748,hpBase:100,affix:[],propGrowCurves:[]}", MonsterData.class);
+        var monster =
+                new EntityMonster(dungeon, data, new Position(), new Position(), 1) {
+                    @Override
+                    public void onDeath(int killerId) {}
+                };
         dungeon.getEntities().put(crate.getId(), crate);
         dungeon.getEntities().put(monster.getId(), monster);
         dungeon.killEntity(crate);
@@ -297,53 +361,74 @@ final class WorldInteractionRegressionTest {
 
     @Test
     void repeatingAQueuedDungeonExitRunsOnlyTheNewestTransfer() throws Exception {
-        replace(GameData.getSceneDataMap(), SCENE, TestWorld.sceneData(SCENE, SceneType.SCENE_WORLD));
+        replace(
+                GameData.getSceneDataMap(),
+                SCENE,
+                TestWorld.sceneData(SCENE, SceneType.SCENE_WORLD));
         host.setSceneId(SCENE);
         world.transferResult = true;
-        var superseded = world.queueTransferPlayerToScene(host, SCENE, new Position(10, 0, 0), 1500);
+        var superseded =
+                world.queueTransferPlayerToScene(host, SCENE, new Position(10, 0, 0), 1500);
         var latest = world.queueTransferPlayerToScene(host, SCENE, new Position(20, 0, 0), 0);
         latest.get(5, TimeUnit.SECONDS);
         assertTrue(superseded.isCancelled());
         assertNull(host.getQueuedTeleport());
-        assertEquals(List.of(20f), world.transfers.stream().map(p -> p.getTeleportTo().getX()).toList());
+        assertEquals(
+                List.of(20f), world.transfers.stream().map(p -> p.getTeleportTo().getX()).toList());
     }
 
     @Test
     void backMyWorldFromTheTeapotUsesTheHomeExitDespiteMultiplayerMode() throws Exception {
         var server = TestPlayers.server();
-        var homeOwner = new Player() {
-            private final GameHome home = GameHome.create(991755);
-            @Override public GameHome getHome() { return home; }
-        };
+        var homeOwner =
+                new Player() {
+                    private final GameHome home = GameHome.create(991755);
+
+                    @Override
+                    public GameHome getHome() {
+                        return home;
+                    }
+                };
         var home = new HomeWorld(server, homeOwner);
         host.setWorld(home);
         host.setPrevScene(2202);
         var returnScene = new AtomicInteger();
         var field = GameServer.class.getDeclaredField("homeWorldMPSystem");
         field.setAccessible(true);
-        field.set(server, new HomeWorldMPSystem(server) {
-            @Override
-            public boolean leaveCoop(Player player, int sceneId) {
-                assertSame(host, player);
-                returnScene.set(sceneId);
-                return true;
-            }
-        });
-        var session = new RecordingSession(host) {
-            @Override public GameServer getServer() { return server; }
-        };
+        field.set(
+                server,
+                new HomeWorldMPSystem(server) {
+                    @Override
+                    public boolean leaveCoop(Player player, int sceneId) {
+                        assertSame(host, player);
+                        returnScene.set(sceneId);
+                        return true;
+                    }
+                });
+        var session =
+                new RecordingSession(host) {
+                    @Override
+                    public GameServer getServer() {
+                        return server;
+                    }
+                };
         new HandlerBackMyWorldReq().handle(session, new byte[0], new byte[0]);
         assertEquals(0, BackMyWorldRsp.parseFrom(session.last.getData()).getRetcode());
         assertEquals(3, returnScene.get());
     }
 
     private static MapMarkPoint mark(int sceneId, int layer, String name, int x) {
-        return MapMarkPoint.newBuilder().setSceneId(sceneId).setMapLayerId(layer).setName(name)
-                .setPos(new Position(x, 0, 30).toProto()).build();
+        return MapMarkPoint.newBuilder()
+                .setSceneId(sceneId)
+                .setMapLayerId(layer)
+                .setName(name)
+                .setPos(new Position(x, 0, 30).toProto())
+                .build();
     }
 
-    private MarkMapRsp changeMark(RecordingSession session, Operation operation,
-                                  MapMarkPoint mark, MapMarkPoint old) throws Exception {
+    private MarkMapRsp changeMark(
+            RecordingSession session, Operation operation, MapMarkPoint mark, MapMarkPoint old)
+            throws Exception {
         var req = MarkMapReq.newBuilder().setOp(operation).setMark(mark);
         if (old != null) req.setOld(old);
         host.getMapMarksManager().handleMapMarkReq(req.build());
@@ -351,11 +436,20 @@ final class WorldInteractionRegressionTest {
     }
 
     private EntityGadget plant(boolean hostOnly) {
-        replace(GameData.getGatherDataMap(), POINT_TYPE, JsonUtils.decode("""
-                {pointType:%d,gadgetId:%d,itemId:%d,isForbidGuest:%s}
-                """.formatted(POINT_TYPE, GADGET_ID, ITEM, hostOnly), GatherData.class));
-        replace(GameData.getItemDataMap(), ITEM,
-                JsonUtils.decode("{id:%d,itemType:'ITEM_MATERIAL'}".formatted(ITEM), ItemData.class));
+        replace(
+                GameData.getGatherDataMap(),
+                POINT_TYPE,
+                JsonUtils.decode(
+                        """
+                        {pointType:%d,gadgetId:%d,itemId:%d,isForbidGuest:%s}
+                        """
+                                .formatted(POINT_TYPE, GADGET_ID, ITEM, hostOnly),
+                        GatherData.class));
+        replace(
+                GameData.getItemDataMap(),
+                ITEM,
+                JsonUtils.decode(
+                        "{id:%d,itemType:'ITEM_MATERIAL'}".formatted(ITEM), ItemData.class));
         var gadget = gadget();
         gadget.setPointType(POINT_TYPE);
         gadget.replaceContent(new GadgetGatherObject(gadget));
@@ -363,8 +457,11 @@ final class WorldInteractionRegressionTest {
     }
 
     private EntityGadget gadget() {
-        replace(GameData.getGadgetDataMap(), GADGET_ID,
-                JsonUtils.decode("{id:%d,type:'GatherObject'}".formatted(GADGET_ID), GadgetData.class));
+        replace(
+                GameData.getGadgetDataMap(),
+                GADGET_ID,
+                JsonUtils.decode(
+                        "{id:%d,type:'GatherObject'}".formatted(GADGET_ID), GadgetData.class));
         return new EntityGadget(scene, GADGET_ID, new Position());
     }
 
@@ -376,8 +473,9 @@ final class WorldInteractionRegressionTest {
         });
     }
 
-    private static PersonalSceneJumpRsp jump(RecordingSession session, HandlerPersonalSceneJumpReq handler,
-                                             int pointId) throws Exception {
+    private static PersonalSceneJumpRsp jump(
+            RecordingSession session, HandlerPersonalSceneJumpReq handler, int pointId)
+            throws Exception {
         var req = PersonalSceneJumpReq.newBuilder().setPointId(pointId).build();
         handler.handle(session, new byte[0], req.toByteArray());
         return PersonalSceneJumpRsp.parseFrom(session.last.getData());
@@ -387,18 +485,28 @@ final class WorldInteractionRegressionTest {
         final QuestEventRecorder quests = new QuestEventRecorder(this);
         boolean refuseHarvest;
         int received;
-        private final Inventory inventory = new Inventory(this) {
-            @Override
-            public boolean addItem(GameItem item, ActionReason reason) {
-                if (refuseHarvest) return false;
-                received += item.getCount();
-                return true;
-            }
-        };
+        private final Inventory inventory =
+                new Inventory(this) {
+                    @Override
+                    public boolean addItem(GameItem item, ActionReason reason) {
+                        if (refuseHarvest) return false;
+                        received += item.getCount();
+                        return true;
+                    }
+                };
 
-        @Override public Inventory getInventory() { return inventory; }
-        @Override public QuestManager getQuestManager() { return quests.manager(); }
-        @Override public void save() {}
+        @Override
+        public Inventory getInventory() {
+            return inventory;
+        }
+
+        @Override
+        public QuestManager getQuestManager() {
+            return quests.manager();
+        }
+
+        @Override
+        public void save() {}
     }
 
     private static class RecordingSession extends GameSession {
@@ -410,7 +518,14 @@ final class WorldInteractionRegressionTest {
             this.player = player;
         }
 
-        @Override public Player getPlayer() { return player; }
-        @Override public void send(BasePacket packet) { last = packet; }
+        @Override
+        public Player getPlayer() {
+            return player;
+        }
+
+        @Override
+        public void send(BasePacket packet) {
+            last = packet;
+        }
     }
 }

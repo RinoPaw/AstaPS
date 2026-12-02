@@ -2,7 +2,6 @@ package emu.grasscutter.scripts;
 
 import static emu.grasscutter.scripts.constants.EventType.EVENT_TIMER_EVENT;
 import static emu.grasscutter.scripts.constants.EventType.EVENT_TIME_AXIS_PASS;
-
 import static org.junit.jupiter.api.Assertions.*;
 
 import emu.grasscutter.Grasscutter;
@@ -18,16 +17,14 @@ import emu.grasscutter.game.world.TestWorld.TestScene;
 import emu.grasscutter.scripts.constants.EventType;
 import emu.grasscutter.scripts.data.*;
 import emu.grasscutter.server.event.player.PlayerTeleportEvent.TeleportType;
-
-import org.junit.jupiter.api.*;
-import org.junit.jupiter.api.extension.ExtendWith;
-import org.luaj.vm2.LuaTable;
-import org.luaj.vm2.LuaValue;
-
 import java.util.*;
 import java.util.concurrent.CompletableFuture;
 import java.util.concurrent.Future;
 import java.util.concurrent.atomic.AtomicInteger;
+import org.junit.jupiter.api.*;
+import org.junit.jupiter.api.extension.ExtendWith;
+import org.luaj.vm2.LuaTable;
+import org.luaj.vm2.LuaValue;
 
 @ExtendWith(ServerResourceFixture.class)
 final class SceneScriptLifecycleTest {
@@ -215,9 +212,13 @@ final class SceneScriptLifecycleTest {
         var lib = new ScriptLib();
         lib.setSceneScriptManager(scene.getScriptManager());
         try {
-            assertFalse(lib.IsPlayerAllAvatarDie(host.getUid()), "unspawned living reserve still counts");
+            assertFalse(
+                    lib.IsPlayerAllAvatarDie(host.getUid()),
+                    "unspawned living reserve still counts");
             host.getTeamManager().getActiveTeam().remove(reserve);
-            assertTrue(lib.IsPlayerAllAvatarDie(host.getUid()), "another player's health is irrelevant");
+            assertTrue(
+                    lib.IsPlayerAllAvatarDie(host.getUid()),
+                    "another player's health is irrelevant");
             assertFalse(lib.IsPlayerAllAvatarDie(guest.getUid()));
         } finally {
             lib.removeSceneScriptManager();
@@ -239,7 +240,10 @@ final class SceneScriptLifecycleTest {
             assertEquals(List.of(1), events.stream().map(ScriptArgs::getParam1).toList());
             tick(axisTicks(3) - axisTicks(1));
             assertEquals(List.of(1, 2), events.stream().map(ScriptArgs::getParam1).toList());
-            assertTrue(events.stream().allMatch(event -> event.type == EVENT_TIME_AXIS_PASS
+            assertTrue(
+                    events.stream()
+                            .allMatch(event ->
+                                    event.type == EVENT_TIME_AXIS_PASS
                     && "levelCountDown".equals(event.getEventSource())));
             tick(axisTicks(3));
             assertEquals(2, events.size());
@@ -265,7 +269,8 @@ final class SceneScriptLifecycleTest {
             lib.setCurrentGroup(second);
             assertEquals(0, lib.InitTimeAxis("sandworm_alert_axis", new int[] {1}, true));
             tick(axisTicks(1));
-            assertEquals(List.of(7, 8), events.stream().map(ScriptArgs::getGroupId).sorted().toList());
+            assertEquals(
+                    List.of(7, 8), events.stream().map(ScriptArgs::getGroupId).sorted().toList());
             events.clear();
 
             lib.setCurrentGroup(first);

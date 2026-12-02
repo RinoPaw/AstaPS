@@ -1,19 +1,16 @@
 package emu.grasscutter.config;
 
+import static emu.grasscutter.Grasscutter.*;
+
 import ch.qos.logback.classic.Level;
 import com.google.gson.JsonObject;
 import com.google.gson.annotations.SerializedName;
 import emu.grasscutter.Grasscutter;
 import emu.grasscutter.utils.*;
+import java.util.*;
 import lombok.NoArgsConstructor;
 
-import java.util.*;
-
-import static emu.grasscutter.Grasscutter.*;
-
-/**
- * *when your JVM fails*
- */
+/** *when your JVM fails* */
 public class ConfigContainer {
     /*
      * Configuration changes:
@@ -62,23 +59,22 @@ public class ConfigContainer {
         return merged;
     }
 
-    /**
-     * Attempts to update the server's existing configuration.
-     */
+    /** Attempts to update the server's existing configuration. */
     public static void updateConfig() {
         try { // Check if the server is using a legacy config.
-            var configObject = JsonUtils.loadToClass(Grasscutter.configFile.toPath(), JsonObject.class);
+            var configObject =
+                    JsonUtils.loadToClass(Grasscutter.configFile.toPath(), JsonObject.class);
             if (!configObject.has("version")) {
                 Grasscutter.getLogger().info("Updating legacy config...");
                 Grasscutter.saveConfig(null);
             }
-        } catch (Exception ignored) { }
+        } catch (Exception ignored) {
+        }
 
         var existing = config.version;
         var latest = version();
 
-        if (existing == latest)
-            return;
+        if (existing == latest) return;
 
         // Keep the original object untouched while preparing the updated configuration.
         var updated = JsonUtils.decode(JsonUtils.toJson(config), ConfigContainer.class);
@@ -134,8 +130,9 @@ public class ConfigContainer {
         public volatile boolean logCommands = false;
 
         /**
-         * If enabled, the 'require' Lua function will load the script's compiled varient into the context. (faster; doesn't work as well)
-         * If disabled, all 'require' calls will be replaced with the referenced script's source. (slower; works better)
+         * If enabled, the 'require' Lua function will load the script's compiled varient into the
+         * context. (faster; doesn't work as well) If disabled, all 'require' calls will be replaced
+         * with the referenced script's source. (slower; works better)
          */
         public boolean fastRequire = true;
 
@@ -219,8 +216,8 @@ public class ConfigContainer {
         public boolean EXPERIMENTAL_RealPassword = false;
 
         /**
-         * Take the account and the password from the username box together, as
-         * {@code account&&password}, and ignore the password box.
+         * Take the account and the password from the username box together, as {@code
+         * account&&password}, and ignore the password box.
          *
          * <p>The launcher's password box is not always usable, so this puts both halves somewhere
          * the player can definitely type them. It also turns autoCreate off for this path: a typo
@@ -231,7 +228,6 @@ public class ConfigContainer {
 
         public String[] defaultPermissions = {};
         public int maxPlayer = -1;
-
     }
 
     /* Server options. */
@@ -326,16 +322,18 @@ public class ConfigContainer {
         public GameOptions gameOptions = new GameOptions();
         public JoinOptions joinOptions = new JoinOptions();
         public ConsoleAccount serverAccount = new ConsoleAccount();
+
         /** Appearance of the DPS commander account in the friend list. */
         public ConsoleAccount dpsAccount = defaultDpsAccount();
 
-        public VisionOptions[] visionOptions = new VisionOptions[] {
-            new VisionOptions("VISION_LEVEL_NORMAL"         , 80    , 20),
-            new VisionOptions("VISION_LEVEL_LITTLE_REMOTE"  , 16    , 40),
-            new VisionOptions("VISION_LEVEL_REMOTE"         , 1000  , 250),
-            new VisionOptions("VISION_LEVEL_SUPER"          , 4000  , 1000),
-            new VisionOptions("VISION_LEVEL_NEARBY"         , 40    , 20),
-            new VisionOptions("VISION_LEVEL_SUPER_NEARBY"   , 20    , 20)
+        public VisionOptions[] visionOptions =
+                new VisionOptions[] {
+                    new VisionOptions("VISION_LEVEL_NORMAL", 80, 20),
+                    new VisionOptions("VISION_LEVEL_LITTLE_REMOTE", 16, 40),
+                    new VisionOptions("VISION_LEVEL_REMOTE", 1000, 250),
+                    new VisionOptions("VISION_LEVEL_SUPER", 4000, 1000),
+                    new VisionOptions("VISION_LEVEL_NEARBY", 40, 20),
+                    new VisionOptions("VISION_LEVEL_SUPER_NEARBY", 20, 20)
         };
     }
 
@@ -350,8 +348,7 @@ public class ConfigContainer {
         /* A unique key used for encryption. */
         public byte[] encryptionKey = Crypto.createSessionKey(32);
         /* A unique key used for authentication. */
-        public String dispatchKey = Utils.base64Encode(
-            Crypto.createSessionKey(32));
+        public String dispatchKey = Utils.base64Encode(Crypto.createSessionKey(32));
 
         public String defaultName = "Grasscutter";
 
@@ -397,7 +394,7 @@ public class ConfigContainer {
 
         public static class CORS {
             public boolean enabled = true;
-            public String[] allowedOrigins = new String[]{"*"};
+            public String[] allowedOrigins = new String[] {"*"};
         }
     }
 
@@ -446,7 +443,10 @@ public class ConfigContainer {
         public boolean disableCutscenes = false;
 
         public static class IceCreatureOptions {
-            /** Positive values override each type's area cap, up to Integer.MAX_VALUE; 0 uses the tables. */
+            /**
+             * Positive values override each type's area cap, up to Integer.MAX_VALUE; 0 uses the
+             * tables.
+             */
             public int areaLimitOverride = 0;
 
             /** Keep build material full instead of reserving it for standing creatures. */
@@ -470,9 +470,15 @@ public class ConfigContainer {
 
             public int costMora = 20000;
             public int costPrimogems = 0;
-            /** An item to charge on top of the currencies above, e.g. 220007 for Sanctifying Unction. */
+
+            /**
+             * An item to charge on top of the currencies above, e.g. 220007 for Sanctifying
+             * Unction.
+             */
             public int costItemId = 0;
+
             public int costItemCount = 0;
+
             /** How many of each piece one player may buy. 0 for unlimited. */
             public int buyLimit = 0;
 
@@ -481,8 +487,10 @@ public class ConfigContainer {
 
             /** Weight multiplier for CRIT Rate and CRIT DMG. 1 rolls them as the game does. */
             public double critWeight = 8;
+
             /** Weight multiplier for ATK%, Elemental Mastery and the DMG bonuses. */
             public double damageWeight = 3;
+
             /**
              * How hard each stat leans towards the top of its four possible values. 0 picks between
              * them evenly, the way the game does.
@@ -497,8 +505,8 @@ public class ConfigContainer {
          * fight, and the choice of Traveler - instead of silently making one Lumine.
          *
          * <p>Enabled by default for accounts without avatars. Existing accounts keep their chosen
-         * Traveler. Zero CmdId overrides use the built-in 7.1 protocol IDs; setting enabled to false
-         * retains automatic Traveler creation.
+         * Traveler. Zero CmdId overrides use the built-in 7.1 protocol IDs; setting enabled to
+         * false retains automatic Traveler creation.
          */
         public static class NewAccountIntro {
             public boolean enabled = true;
@@ -511,6 +519,7 @@ public class ConfigContainer {
 
         @SerializedName(value = "questing", alternate = "questOptions")
         public Questing questing = new Questing();
+
         public ResinOptions resinOptions = new ResinOptions();
         public Rates rates = new Rates();
         public TowerOptions tower = new TowerOptions();
@@ -551,8 +560,8 @@ public class ConfigContainer {
             /**
              * Cycle through rotations on the 1st and the 16th instead of always serving the newest.
              *
-             * <p>Off by default: the newest rotation this server can build is the closest it gets to
-             * the live game, and rotating only ever moves backwards from it.
+             * <p>Off by default: the newest rotation this server can build is the closest it gets
+             * to the live game, and rotating only ever moves backwards from it.
              */
             public boolean rotate = false;
 
@@ -573,7 +582,7 @@ public class ConfigContainer {
 
         public static class Questing {
             /* Should questing behavior be used? */
-            public boolean enabled = false;
+            public boolean enabled = true;
 
             /**
              * Sweep every quest's begin condition at login and start the ones that already qualify.
@@ -682,12 +691,12 @@ public class ConfigContainer {
 
         public static class Mail {
             public String title = "Welcome to LunaGC 6.6.0";
-            public String content = """
+            public String content =
+                    """
                     Hi there!\r\nWelcome to LunaGC!
                     """;
             public String sender = "Kei-Luna and pmagixc";
-            public emu.grasscutter.game.mail.Mail.MailItem[] items = {
-            };
+            public emu.grasscutter.game.mail.Mail.MailItem[] items = {};
         }
     }
 
@@ -722,10 +731,7 @@ public class ConfigContainer {
         public String Ip = "127.0.0.1";
         public int Port = 22102;
 
-        public Region(
-            String name, String title,
-            String address, int port
-        ) {
+        public Region(String name, String title, String address, int port) {
             this.Name = name;
             this.Title = title;
             this.Ip = address;

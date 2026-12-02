@@ -10,7 +10,10 @@ public class PacketGetHomeLevelUpRewardRsp extends BasePacket {
         super(PacketOpcodes.GetHomeLevelUpRewardRsp);
 
         GetHomeLevelUpRewardRsp proto =
-                GetHomeLevelUpRewardRsp.newBuilder().setLevel(level).setRetcode(retcode.getNumber()).build();
+                GetHomeLevelUpRewardRsp.newBuilder()
+                        .setLevel(level)
+                        .setRetcode(retcode.getNumber())
+                        .build();
 
         this.setData(proto);
     }

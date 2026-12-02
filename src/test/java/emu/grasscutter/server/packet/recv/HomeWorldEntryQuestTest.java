@@ -47,10 +47,11 @@ final class HomeWorldEntryQuestTest {
         var server = TestPlayers.server();
         var owner = new RecordingPlayer(701, new GameSession(server));
         var guest = new RecordingPlayer(702, new GameSession(server));
-        var home = new HomeWorld(server, owner) {
-            @Override
-            public void refreshModuleManager() {}
-        };
+        var home =
+                new HomeWorld(server, owner) {
+                    @Override
+                    public void refreshModuleManager() {}
+                };
         var outdoorScene = new TestWorld.TestScene(home, 2008, SceneType.SCENE_HOME_WORLD);
         owner.setScene(outdoorScene);
         guest.setScene(outdoorScene);

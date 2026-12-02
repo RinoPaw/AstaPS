@@ -5,7 +5,6 @@ import emu.grasscutter.game.player.Player;
 import emu.grasscutter.net.packet.BasePacket;
 import emu.grasscutter.net.packet.PacketOpcodes;
 import emu.grasscutter.net.proto.GetProfilePictureDataRspOuterClass.GetProfilePictureDataRsp;
-
 import java.util.Collection;
 
 /** Current portrait and frame choices, using the 7.2 native response layout. */

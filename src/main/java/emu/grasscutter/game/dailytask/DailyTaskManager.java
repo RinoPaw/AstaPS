@@ -12,6 +12,7 @@ import emu.grasscutter.data.excels.DailyTaskLevelData;
 import emu.grasscutter.data.excels.DailyTaskRewardData;
 import emu.grasscutter.data.excels.RewardPreviewData;
 import emu.grasscutter.database.DatabaseHelper;
+import emu.grasscutter.game.entity.EntityMonster;
 import emu.grasscutter.game.inventory.GameItem;
 import emu.grasscutter.game.inventory.InventoryGrantBuilder;
 import emu.grasscutter.game.player.Player;
@@ -19,25 +20,24 @@ import emu.grasscutter.game.props.ActionReason;
 import emu.grasscutter.game.props.WatcherTriggerType;
 import emu.grasscutter.game.world.Position;
 import emu.grasscutter.game.world.Scene;
-import emu.grasscutter.game.entity.EntityMonster;
 import emu.grasscutter.scripts.ScriptLoader;
-import emu.grasscutter.utils.FileUtils;
-import emu.grasscutter.utils.GameDay;
-import emu.grasscutter.utils.Utils;
 import emu.grasscutter.server.packet.send.PacketDailyTaskDataNotify;
 import emu.grasscutter.server.packet.send.PacketDailyTaskProgressNotify;
 import emu.grasscutter.server.packet.send.PacketWorldOwnerDailyTaskNotify;
+import emu.grasscutter.utils.FileUtils;
+import emu.grasscutter.utils.GameDay;
+import emu.grasscutter.utils.Utils;
+import java.nio.file.Files;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Collection;
 import java.util.Collections;
-import java.util.concurrent.ThreadLocalRandom;
 import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Set;
-import java.nio.file.Files;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.ConcurrentMap;
+import java.util.concurrent.ThreadLocalRandom;
 import lombok.Getter;
 import org.bson.types.ObjectId;
 
@@ -54,9 +54,9 @@ public class DailyTaskManager {
 	public static final int UNLOCK_LEVEL = 12;
 
 	/**
-	 * A commission monster only counts when a player is this close as it dies. Deaths far from every
-	 * player (script kills, falling under the scene, a group loaded while nobody is there) are not the
-	 * player's doing.
+     * A commission monster only counts when a player is this close as it dies. Deaths far from
+     * every player (script kills, falling under the scene, a group loaded while nobody is there)
+     * are not the player's doing.
 	 */
 	static final float KILL_RANGE = 200f;
 
@@ -65,17 +65,14 @@ public class DailyTaskManager {
 
 	private static final int TEYVAT_SCENE_ID = 3;
 
-    private static final String SUPPORTED_TASK_TYPE =
-            "DAILY_TASK_SCENE";
+    private static final String SUPPORTED_TASK_TYPE = "DAILY_TASK_SCENE";
 
-    private static final String SUPPORTED_FINISH_TYPE =
-            "DAILY_FINISH_MONSTER_NUM";
+    private static final String SUPPORTED_FINISH_TYPE = "DAILY_FINISH_MONSTER_NUM";
 			
 	private static final ConcurrentMap<Integer, Boolean> GROUP_RESOURCE_SUPPORT_CACHE =
         new ConcurrentHashMap<>();
 
-    @Id
-    private ObjectId id;
+    @Id private ObjectId id;
 
     @Indexed(options = @IndexOptions(unique = true))
     private int ownerUid;
@@ -172,8 +169,7 @@ public class DailyTaskManager {
 							this.lastGenerationDate);
 		}
 
-		this.player.sendPacket(
-				new PacketDailyTaskDataNotify(this.player));
+        this.player.sendPacket(new PacketDailyTaskDataNotify(this.player));
 		// Quota reuse must not suppress the joining player's existing board. Do not regenerate,
 		// persist, or broadcast another player's board merely to initialize this client.
 		// A failed generation leaves the previous day's tasks in place; do not advertise them.
@@ -187,14 +183,13 @@ public class DailyTaskManager {
 	/**
 	 * 确保玩家在当前游戏日有一组每日委托。
 	 *
-	 * This is the method automatic systems must use.
+     * <p>This is the method automatic systems must use.
 	 */
 	public synchronized int ensureDailyTasksForToday() {
 		return this.ensureDailyTasksForToday(true);
 	}
 
-	private synchronized int ensureDailyTasksForToday(
-			boolean syncClient) {
+    private synchronized int ensureDailyTasksForToday(boolean syncClient) {
 		if (this.player == null || !this.isUnlocked()) {
 			return 0;
 		}
@@ -203,8 +198,7 @@ public class DailyTaskManager {
 			this.dailyTasks = new ArrayList<>();
 		}
 
-		int today =
-				getCurrentDateKey();
+        int today = getCurrentDateKey();
 
 		/*
 		 * This is the main quota guard.
@@ -230,8 +224,7 @@ public class DailyTaskManager {
 		 * If four commissions are already stored, preserve them rather than
 		 * rerolling them once just because this new field defaults to zero.
 		 */
-		if (this.lastGenerationDate == 0
-				&& this.dailyTasks.size() == DAILY_TASK_COUNT) {
+        if (this.lastGenerationDate == 0 && this.dailyTasks.size() == DAILY_TASK_COUNT) {
 			this.lastGenerationDate = today;
 
 			Grasscutter.getLogger()
@@ -246,16 +239,14 @@ public class DailyTaskManager {
 			return this.dailyTasks.size();
 		}
 
-		return this.generateDailyTasks(
-				syncClient,
-				today);
+        return this.generateDailyTasks(syncClient, today);
 	}
 
 	/**
 	 * Called by Player.doDailyReset().
 	 *
-	 * Despite Player already having lastDailyReset, DailyTaskManager performs
-	 * its own persisted date check as a second and authoritative safeguard.
+     * <p>Despite Player already having lastDailyReset, DailyTaskManager performs its own persisted
+     * date check as a second and authoritative safeguard.
 	 */
 	public synchronized int resetDailyTasksForNewDay() {
 		return this.ensureDailyTasksForToday(true);
@@ -264,26 +255,20 @@ public class DailyTaskManager {
 	/**
 	 * Explicit administrative reroll.
 	 *
-	 * /dt reset is intentionally allowed to replace today's existing set.
+     * <p>/dt reset is intentionally allowed to replace today's existing set.
 	 */
 	public synchronized int resetDailyTasks() {
-		return this.generateDailyTasks(
-				true,
-				getCurrentDateKey());
+        return this.generateDailyTasks(true, getCurrentDateKey());
 	}
 
-	private synchronized int generateDailyTasks(
-			boolean syncClient,
-			int generationDate) {
+    private synchronized int generateDailyTasks(boolean syncClient, int generationDate) {
 		if (this.player == null) {
 			return 0;
 		}
 
-		Set<Integer> previousGroupIds =
-				this.collectTaskGroupIds(false);
+        Set<Integer> previousGroupIds = this.collectTaskGroupIds(false);
 
-		int selectedCityId =
-				this.resolveCityIdForReset();
+        int selectedCityId = this.resolveCityIdForReset();
 
 		if (selectedCityId == RANDOM_CITY_ID) {
 			Grasscutter.getLogger()
@@ -295,17 +280,10 @@ public class DailyTaskManager {
 		}
 
 		List<DailyTaskData> candidates =
-				GameData.getDailyTaskDataMap()
-						.values()
-						.stream()
-						.filter(
-								data ->
-										data.getCityId()
-												== selectedCityId)
+                GameData.getDailyTaskDataMap().values().stream()
+                        .filter(data -> data.getCityId() == selectedCityId)
 						.filter(DailyTaskManager::isSupportedTask)
-						.collect(
-								java.util.stream.Collectors.toCollection(
-										ArrayList::new));
+                        .collect(java.util.stream.Collectors.toCollection(ArrayList::new));
 
 		Collections.shuffle(candidates);
 
@@ -316,10 +294,7 @@ public class DailyTaskManager {
 				break;
 			}
 
-			DailyTask task =
-					DailyTask.create(
-							this.player,
-							data.getId());
+            DailyTask task = DailyTask.create(this.player, data.getId());
 
 			if (task != null) {
 				this.dailyTasks.add(task);
@@ -346,21 +321,16 @@ public class DailyTaskManager {
 							this.cityId);
 		}
 
-		this.lastGenerationDate =
-				generationDate;
+        this.lastGenerationDate = generationDate;
 		this.generationSerial++;
 
 		this.save();
 
 		if (syncClient) {
-			if (this.player.isOnline()
-					&& this.player.getScene() != null) {
-				this.unloadGroups(
-						this.player.getScene(),
-						previousGroupIds);
+            if (this.player.isOnline() && this.player.getScene() != null) {
+                this.unloadGroups(this.player.getScene(), previousGroupIds);
 
-				this.loadActiveGroups(
-						this.player.getScene());
+                this.loadActiveGroups(this.player.getScene());
 			}
 
 			this.syncAll();
@@ -376,8 +346,7 @@ public class DailyTaskManager {
 		if (newCityId == RANDOM_CITY_ID) {
 			this.cityId = RANDOM_CITY_ID;
 
-			return this.resetDailyTasks()
-					== DAILY_TASK_COUNT;
+            return this.resetDailyTasks() == DAILY_TASK_COUNT;
 		}
 
 		if (!this.getSupportedCityIds().contains(newCityId)) {
@@ -386,8 +355,7 @@ public class DailyTaskManager {
 
 		this.cityId = newCityId;
 
-		return this.resetDailyTasks()
-				== DAILY_TASK_COUNT;
+        return this.resetDailyTasks() == DAILY_TASK_COUNT;
 	}
 
 	private static boolean isBaseSupportedTask(DailyTaskData data) {
@@ -416,8 +384,7 @@ public class DailyTaskManager {
 
 	private static boolean hasUsableGroupResources(int groupId) {
 		return GROUP_RESOURCE_SUPPORT_CACHE.computeIfAbsent(
-				groupId,
-				DailyTaskManager::probeGroupResources);
+                groupId, DailyTaskManager::probeGroupResources);
 	}
 
 	private static boolean probeGroupResources(int groupId) {
@@ -427,11 +394,9 @@ public class DailyTaskManager {
 
 		int blockId = getBlockIdFromGroupId(groupId);
 
-		var sceneMeta =
-				ScriptLoader.getSceneMeta(TEYVAT_SCENE_ID);
+        var sceneMeta = ScriptLoader.getSceneMeta(TEYVAT_SCENE_ID);
 
-		if (sceneMeta == null
-				|| sceneMeta.blocks == null) {
+        if (sceneMeta == null || sceneMeta.blocks == null) {
 			Grasscutter.getLogger()
 					.warn(
 							"[DailyTask] Cannot validate group {} because Scene {} metadata is unavailable.",
@@ -461,26 +426,17 @@ public class DailyTaskManager {
 		}
 
 		String blockScript =
-				"Scene/%d/scene%d_block%d.lua"
-						.formatted(
-								TEYVAT_SCENE_ID,
-								TEYVAT_SCENE_ID,
-								blockId);
+                "Scene/%d/scene%d_block%d.lua".formatted(TEYVAT_SCENE_ID, TEYVAT_SCENE_ID, blockId);
 
 		String groupScript =
-				"Scene/%d/scene%d_group%d.lua"
-						.formatted(
-								TEYVAT_SCENE_ID,
-								TEYVAT_SCENE_ID,
-								groupId);
+                "Scene/%d/scene%d_group%d.lua".formatted(TEYVAT_SCENE_ID, TEYVAT_SCENE_ID, groupId);
 
 		/*
 		 * File existence checks are enough for eligibility.
 		 *
 		 * The real scene loader will parse and instantiate the block/group later.
 		 */
-		if (!Files.isRegularFile(
-				FileUtils.getScriptPath(blockScript))) {
+        if (!Files.isRegularFile(FileUtils.getScriptPath(blockScript))) {
 			Grasscutter.getLogger()
 					.debug(
 							"[DailyTask] Rejecting group {}: missing block script {}.",
@@ -490,8 +446,7 @@ public class DailyTaskManager {
 			return false;
 		}
 
-		if (!Files.isRegularFile(
-				FileUtils.getScriptPath(groupScript))) {
+        if (!Files.isRegularFile(FileUtils.getScriptPath(groupScript))) {
 			Grasscutter.getLogger()
 					.debug(
 							"[DailyTask] Rejecting group {}: missing group script {}.",
@@ -513,15 +468,11 @@ public class DailyTaskManager {
 		 * Every group required by the commission must actually be
 		 * representable by the current Lua world resources.
 		 */
-		return data.getNewGroupVec()
-				.stream()
-				.allMatch(DailyTaskManager::hasUsableGroupResources);
+        return data.getNewGroupVec().stream().allMatch(DailyTaskManager::hasUsableGroupResources);
 	}
 
 	public List<Integer> getSupportedCityIds() {
-		return GameData.getDailyTaskDataMap()
-				.values()
-				.stream()
+        return GameData.getDailyTaskDataMap().values().stream()
 				.filter(DailyTaskManager::isSupportedTask)
 				.map(DailyTaskData::getCityId)
 				.distinct()
@@ -531,18 +482,16 @@ public class DailyTaskManager {
 	}
 
 	private boolean hasEnoughSupportedTasks(int cityId) {
-		return GameData.getDailyTaskDataMap()
-				.values()
-				.stream()
+        return GameData.getDailyTaskDataMap().values().stream()
 				.filter(data -> data.getCityId() == cityId)
 				.filter(DailyTaskManager::isSupportedTask)
 				.limit(DAILY_TASK_COUNT)
-				.count() >= DAILY_TASK_COUNT;
+                        .count()
+                >= DAILY_TASK_COUNT;
 	}
 
 	private int resolveCityIdForReset() {
-		List<Integer> supportedCities =
-				this.getSupportedCityIds();
+        List<Integer> supportedCities = this.getSupportedCityIds();
 
 		if (supportedCities.isEmpty()) {
 			return RANDOM_CITY_ID;
@@ -552,8 +501,7 @@ public class DailyTaskManager {
 		 * A positive cityId means the player/server explicitly requested
 		 * one region.
 		 */
-		if (this.cityId > RANDOM_CITY_ID
-				&& supportedCities.contains(this.cityId)) {
+        if (this.cityId > RANDOM_CITY_ID && supportedCities.contains(this.cityId)) {
 			return this.cityId;
 		}
 
@@ -563,14 +511,11 @@ public class DailyTaskManager {
 		 * Pick one supported region for today's entire set of four
 		 * commissions, while leaving the stored filter at 0.
 		 */
-		return supportedCities.get(
-				ThreadLocalRandom.current()
-						.nextInt(supportedCities.size()));
+        return supportedCities.get(ThreadLocalRandom.current().nextInt(supportedCities.size()));
 	}
 
 	public int getActiveCityId() {
-		if (this.dailyTasks == null
-				|| this.dailyTasks.isEmpty()) {
+        if (this.dailyTasks == null || this.dailyTasks.isEmpty()) {
 			return RANDOM_CITY_ID;
 		}
 
@@ -579,9 +524,7 @@ public class DailyTaskManager {
 				continue;
 			}
 
-			DailyTaskData data =
-					GameData.getDailyTaskDataMap()
-							.get(task.getTaskId());
+            DailyTaskData data = GameData.getDailyTaskDataMap().get(task.getTaskId());
 
 			if (data != null) {
 				return data.getCityId();
@@ -607,10 +550,7 @@ public class DailyTaskManager {
             return 0;
         }
 
-        return (int)
-                this.dailyTasks.stream()
-                        .filter(DailyTask::isFinished)
-                        .count();
+        return (int) this.dailyTasks.stream().filter(DailyTask::isFinished).count();
     }
 
 	private Set<Integer> collectTaskGroupIds(boolean unfinishedOnly) {
@@ -629,9 +569,7 @@ public class DailyTaskManager {
 				continue;
 			}
 
-			DailyTaskData data =
-					GameData.getDailyTaskDataMap()
-							.get(task.getTaskId());
+            DailyTaskData data = GameData.getDailyTaskDataMap().get(task.getTaskId());
 
 			if (!isSupportedTask(data)
 					|| data.getNewGroupVec() == null
@@ -658,9 +596,7 @@ public class DailyTaskManager {
 			return false;
 		}
 
-		return scene.getLoadedGroups()
-				.stream()
-				.anyMatch(group -> group.id == groupId);
+        return scene.getLoadedGroups().stream().anyMatch(group -> group.id == groupId);
 	}
 
 	public boolean isUnlocked() {
@@ -708,13 +644,9 @@ public class DailyTaskManager {
 			return;
 		}
 
-		DailyTaskData data =
-				GameData.getDailyTaskDataMap()
-						.get(task.getTaskId());
+        DailyTaskData data = GameData.getDailyTaskDataMap().get(task.getTaskId());
 
-		if (data == null
-				|| data.getNewGroupVec() == null
-				|| data.getNewGroupVec().isEmpty()) {
+        if (data == null || data.getNewGroupVec() == null || data.getNewGroupVec().isEmpty()) {
 			return;
 		}
 
@@ -728,14 +660,10 @@ public class DailyTaskManager {
 
         int playerLevel = this.player.getLevel();
 
-        return GameData.getDailyTaskLevelDataMap()
-                .values()
-                .stream()
-                .filter(
-                        data ->
+        return GameData.getDailyTaskLevelDataMap().values().stream()
+                .filter(data ->
                                 data.getMinPlayerLevel() <= playerLevel
-                                        && playerLevel
-                                                <= data.getMaxPlayerLevel())
+                                && playerLevel <= data.getMaxPlayerLevel())
                 .findFirst()
                 .orElse(null);
     }
@@ -747,12 +675,9 @@ public class DailyTaskManager {
             return 0;
         }
 
-        DailyTaskRewardData rewardData =
-                GameData.getDailyTaskRewardDataMap()
-                        .get(taskRewardId);
+        DailyTaskRewardData rewardData = GameData.getDailyTaskRewardDataMap().get(taskRewardId);
 
-        if (rewardData == null
-                || rewardData.getDropVec() == null) {
+        if (rewardData == null || rewardData.getDropVec() == null) {
             return 0;
         }
 
@@ -762,14 +687,11 @@ public class DailyTaskManager {
          */
         int rewardIndex = levelData.getId() - 1;
 
-        if (rewardIndex < 0
-                || rewardIndex >= rewardData.getDropVec().size()) {
+        if (rewardIndex < 0 || rewardIndex >= rewardData.getDropVec().size()) {
             return 0;
         }
 
-        return rewardData.getDropVec()
-                .get(rewardIndex)
-                .getPreviewRewardId();
+        return rewardData.getDropVec().get(rewardIndex).getPreviewRewardId();
     }
 
     public int getScoreRewardId() {
@@ -783,10 +705,7 @@ public class DailyTaskManager {
         return levelData.getScorePreviewRewardId();
     }
 
-	public synchronized void onMonsterDeath(
-			Scene scene,
-			int groupId,
-			Position deathPos) {
+    public synchronized void onMonsterDeath(Scene scene, int groupId, Position deathPos) {
 		if (groupId <= 0
 				|| this.player == null
 				|| this.dailyTasks == null
@@ -809,9 +728,7 @@ public class DailyTaskManager {
 				continue;
 			}
 
-			DailyTaskData data =
-					GameData.getDailyTaskDataMap()
-							.get(task.getTaskId());
+            DailyTaskData data = GameData.getDailyTaskDataMap().get(task.getTaskId());
 
 			if (!isSupportedTask(data)) {
 				continue;
@@ -847,17 +764,13 @@ public class DailyTaskManager {
 
                 this.queueTaskReward(task.getRewardId());
 
-				this.unloadTaskGroups(
-						scene,
-						task);
+                this.unloadTaskGroups(scene, task);
 			} else {
 				/*
 				 * Normally Lua will create/add subsequent waves itself.
 				 * Check two seconds later only in case that transition failed.
 				 */
-				this.scheduleStalledWaveRecovery(
-						scene,
-						task);
+                this.scheduleStalledWaveRecovery(scene, task);
 			}
 		}
 
@@ -889,12 +802,8 @@ public class DailyTaskManager {
 		return false;
 	}
 
-	private void scheduleStalledWaveRecovery(
-			Scene scene,
-			DailyTask task) {
-		if (scene == null
-				|| task == null
-				|| task.isFinished()) {
+    private void scheduleStalledWaveRecovery(Scene scene, DailyTask task) {
+        if (scene == null || task == null || task.isFinished()) {
 			return;
 		}
 
@@ -909,50 +818,40 @@ public class DailyTaskManager {
 		Grasscutter.getGameServer()
 				.getScheduler()
 				.scheduleDelayedTask(
-						() ->
-								this.recoverStalledTwoSuiteTask(scene, task, scheduledGeneration),
+                        () -> this.recoverStalledTwoSuiteTask(scene, task, scheduledGeneration),
 						// The scheduler counts server ticks, not seconds.
-						(int) Math.max(
+                        (int)
+                                Math.max(
 								1,
 								Math.ceil(
 										WAVE_RECOVERY_DELAY_MS
-												/ (double) Math.max(
-														1,
-														Grasscutter.getConfig().server.game.tickRateMs))));
+                                                        / (double)
+                                                                Math.max(
+                                                                        1,
+                                                                        Grasscutter.getConfig().server.game.tickRateMs))));
 	}
 
-	private boolean hasLivingMonsterForTask(
-			Scene scene,
-			DailyTaskData data) {
-		if (scene == null
-				|| data == null
-				|| data.getNewGroupVec() == null) {
+    private boolean hasLivingMonsterForTask(Scene scene, DailyTaskData data) {
+        if (scene == null || data == null || data.getNewGroupVec() == null) {
 			return false;
 		}
 
-		return scene.getEntities()
-				.values()
-				.stream()
-				.anyMatch(
-						entity ->
+        return scene.getEntities().values().stream()
+                .anyMatch(entity ->
 								entity instanceof EntityMonster monster
-										&& data.getNewGroupVec()
-												.contains(
-														monster.getGroupId()));
+                                && data.getNewGroupVec().contains(monster.getGroupId()));
 	}
 
     boolean isCurrentWaveRecoveryTask(DailyTask task, int scheduledGeneration) {
-        return generationSerial == scheduledGeneration && task != null && !task.isFinished()
+        return generationSerial == scheduledGeneration
+                && task != null
+                && !task.isFinished()
                 && getDailyTask(task.getTaskId()) == task;
     }
 
 	private synchronized void recoverStalledTwoSuiteTask(
-			Scene scene,
-			DailyTask task,
-            int scheduledGeneration) {
-		if (this.player == null
-				|| scene == null
-				|| this.player.getScene() != scene) {
+            Scene scene, DailyTask task, int scheduledGeneration) {
+        if (this.player == null || scene == null || this.player.getScene() != scene) {
 			return;
 		}
 
@@ -962,9 +861,7 @@ public class DailyTaskManager {
         // A delayed wave repair must not recreate a proximity-suspended encounter.
         if (!DailyTaskGroupLifecycle.isActive(this, scene, taskId)) return;
 
-		DailyTaskData data =
-				GameData.getDailyTaskDataMap()
-						.get(taskId);
+        DailyTaskData data = GameData.getDailyTaskDataMap().get(taskId);
 
 		if (!isSupportedTask(data)) {
 			return;
@@ -974,21 +871,16 @@ public class DailyTaskManager {
 		 * If Lua successfully produced another monster/wave,
 		 * there is nothing for us to repair.
 		 */
-		if (this.hasLivingMonsterForTask(
-				scene,
-				data)) {
+        if (this.hasLivingMonsterForTask(scene, data)) {
 			return;
 		}
 
-		var scriptManager =
-				scene.getScriptManager();
+        var scriptManager = scene.getScriptManager();
 
 		for (int groupId : data.getNewGroupVec()) {
-			var group =
-					scriptManager.getGroupById(groupId);
+            var group = scriptManager.getGroupById(groupId);
 
-			var instance =
-					scriptManager.getGroupInstanceById(groupId);
+            var instance = scriptManager.getGroupInstanceById(groupId);
 
 			if (group == null
 					|| instance == null
@@ -1013,25 +905,19 @@ public class DailyTaskManager {
 				continue;
 			}
 
-			var firstSuite =
-					group.getSuiteByIndex(1);
+            var firstSuite = group.getSuiteByIndex(1);
 
-			var secondSuite =
-					group.getSuiteByIndex(2);
+            var secondSuite = group.getSuiteByIndex(2);
 
-			if (firstSuite == null
-					|| secondSuite == null) {
+            if (firstSuite == null || secondSuite == null) {
 				continue;
 			}
 
-			int firstWaveCount =
-					firstSuite.sceneMonsters.size();
+            int firstWaveCount = firstSuite.sceneMonsters.size();
 
-			int secondWaveCount =
-					secondSuite.sceneMonsters.size();
+            int secondWaveCount = secondSuite.sceneMonsters.size();
 
-			if (firstWaveCount <= 0
-					|| secondWaveCount <= 0) {
+            if (firstWaveCount <= 0 || secondWaveCount <= 0) {
 				continue;
 			}
 
@@ -1044,8 +930,7 @@ public class DailyTaskManager {
 				continue;
 			}
 
-			if (firstWaveCount + secondWaveCount
-					< task.getFinishProgress()) {
+            if (firstWaveCount + secondWaveCount < task.getFinishProgress()) {
 				continue;
 			}
 
@@ -1071,9 +956,7 @@ public class DailyTaskManager {
 			 * This is the same underlying operation used by
 			 * ScriptLib.AddExtraGroupSuite().
 			 */
-			scriptManager.addGroupSuite(
-					instance,
-					secondSuite);
+            scriptManager.addGroupSuite(instance, secondSuite);
 
 			return;
 		}
@@ -1089,8 +972,7 @@ public class DailyTaskManager {
 
 	public synchronized boolean finishDailyTask(int taskId) {
         if (!this.hasCurrentBoard()) return false;
-		DailyTask task =
-				this.getDailyTask(taskId);
+        DailyTask task = this.getDailyTask(taskId);
 
 		if (task == null) {
 			return false;
@@ -1105,11 +987,8 @@ public class DailyTaskManager {
 
         this.queueTaskReward(task.getRewardId());
 
-		if (this.player != null
-				&& this.player.getScene() != null) {
-			this.unloadTaskGroups(
-					this.player.getScene(),
-					task);
+        if (this.player != null && this.player.getScene() != null) {
+            this.unloadTaskGroups(this.player.getScene(), task);
 		}
 
 		/*
@@ -1130,9 +1009,11 @@ public class DailyTaskManager {
         try {
             battlePass.triggerMission(WatcherTriggerType.TRIGGER_DAILY_TASK);
         } catch (RuntimeException e) {
-            Grasscutter.getLogger().warn(
+            Grasscutter.getLogger()
+                    .warn(
                     "Commission finished but battle-pass progress could not be recorded for UID {}",
-                    player.getUid(), e);
+                            player.getUid(),
+                            e);
         }
     }
 
@@ -1149,12 +1030,9 @@ public class DailyTaskManager {
 			return false;
 		}
 
-		int rewardId =
-				this.getScoreRewardId();
+        int rewardId = this.getScoreRewardId();
 
-		if (!this.grantPreviewReward(
-				rewardId,
-				ActionReason.DailyTaskScore)) {
+        if (!this.grantPreviewReward(rewardId, ActionReason.DailyTaskScore)) {
 			Grasscutter.getLogger()
 					.warn(
 							"[DailyTask] Failed to automatically grant the four-commission reward {} to UID {}.",
@@ -1188,13 +1066,11 @@ public class DailyTaskManager {
 
 	/**
 	 * The items the four-commission bonus pays out. The reward is granted automatically the moment
-	 * the fourth commission is finished, but the client still asks for it and wants the list back to
-	 * show, so this reads the same preview the grant used.
+     * the fourth commission is finished, but the client still asks for it and wants the list back
+     * to show, so this reads the same preview the grant used.
 	 */
 	public List<ItemParamData> getScoreRewardItems() {
-		RewardPreviewData reward =
-				GameData.getRewardPreviewDataMap()
-						.get(this.getScoreRewardId());
+        RewardPreviewData reward = GameData.getRewardPreviewDataMap().get(this.getScoreRewardId());
 
 		if (reward == null || reward.getPreviewItems() == null) {
 			return List.of();
@@ -1237,22 +1113,16 @@ public class DailyTaskManager {
         return paid;
     }
 
-    private boolean grantPreviewReward(
-            int rewardPreviewId,
-            ActionReason reason) {
+    private boolean grantPreviewReward(int rewardPreviewId, ActionReason reason) {
         if (this.player == null || rewardPreviewId <= 0) {
             return false;
         }
 
-        RewardPreviewData reward =
-                GameData.getRewardPreviewDataMap()
-                        .get(rewardPreviewId);
+        RewardPreviewData reward = GameData.getRewardPreviewDataMap().get(rewardPreviewId);
 
         if (reward == null) {
             Grasscutter.getLogger()
-                    .warn(
-                            "[DailyTask] RewardPreview {} was not found.",
-                            rewardPreviewId);
+                    .warn("[DailyTask] RewardPreview {} was not found.", rewardPreviewId);
             return false;
         }
 
@@ -1280,7 +1150,8 @@ public class DailyTaskManager {
                 return false;
             }
         }
-        if (grant.isEmpty() || !this.player.getInventory().addItems(grant, reason).allAccepted()) return false;
+        if (grant.isEmpty() || !this.player.getInventory().addItems(grant, reason).allAccepted())
+            return false;
 
         /*
          * Material inventory entries save themselves, but commission rewards
@@ -1291,14 +1162,12 @@ public class DailyTaskManager {
         return true;
     }
 
-
     private void broadcastProgress(DailyTask task) {
         if (this.player == null || !this.player.isOnline()) {
             return;
         }
 
-        var packet =
-                new PacketDailyTaskProgressNotify(task);
+        var packet = new PacketDailyTaskProgressNotify(task);
 
         if (this.player.getScene() != null) {
             this.player.getScene().broadcastPacket(packet);
@@ -1308,18 +1177,14 @@ public class DailyTaskManager {
     }
 
 	public static long getDefinedCombatTaskCount(int cityId) {
-		return GameData.getDailyTaskDataMap()
-				.values()
-				.stream()
+        return GameData.getDailyTaskDataMap().values().stream()
 				.filter(data -> data.getCityId() == cityId)
 				.filter(DailyTaskManager::isBaseSupportedTask)
 				.count();
 	}
 
 	public static long getResourceBackedTaskCount(int cityId) {
-		return GameData.getDailyTaskDataMap()
-				.values()
-				.stream()
+        return GameData.getDailyTaskDataMap().values().stream()
 				.filter(data -> data.getCityId() == cityId)
 				.filter(DailyTaskManager::isSupportedTask)
 				.count();
@@ -1330,9 +1195,7 @@ public class DailyTaskManager {
 	}
 
 	private int getStoredTaskCount() {
-		return this.dailyTasks == null
-				? 0
-				: this.dailyTasks.size();
+        return this.dailyTasks == null ? 0 : this.dailyTasks.size();
 	}
 
     public void syncAll() {
@@ -1340,11 +1203,9 @@ public class DailyTaskManager {
             return;
         }
 
-        this.player.sendPacket(
-                new PacketDailyTaskDataNotify(this.player));
+        this.player.sendPacket(new PacketDailyTaskDataNotify(this.player));
 
-        var packet =
-                new PacketWorldOwnerDailyTaskNotify(this.player);
+        var packet = new PacketWorldOwnerDailyTaskNotify(this.player);
 
         if (this.player.getScene() != null) {
             this.player.getScene().broadcastPacket(packet);

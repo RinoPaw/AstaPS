@@ -40,7 +40,8 @@ public class AchievementData extends GameResource {
         }
         for (var row : stages.values()) {
             if (stages.containsKey(row.preStageAchievementId)) {
-                children.computeIfAbsent(row.preStageAchievementId, id -> new ArrayList<>()).add(row.getId());
+                children.computeIfAbsent(row.preStageAchievementId, id -> new ArrayList<>())
+                        .add(row.getId());
             }
         }
 
@@ -59,7 +60,8 @@ public class AchievementData extends GameResource {
                 var successors = children.getOrDefault(id, List.of());
                 stage.isParent = successors.isEmpty();
                 pending.addAll(successors);
-                if (stages.containsKey(stage.preStageAchievementId)) pending.add(stage.preStageAchievementId);
+                if (stages.containsKey(stage.preStageAchievementId))
+                    pending.add(stage.preStageAchievementId);
             }
             if (group.size() > 1) {
                 for (int id : group) stages.get(id).groupAchievementIdList.addAll(group);

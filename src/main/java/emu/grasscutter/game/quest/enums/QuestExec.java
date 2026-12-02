@@ -1,7 +1,6 @@
 package emu.grasscutter.game.quest.enums;
 
 import it.unimi.dsi.fastutil.ints.*;
-
 import java.util.*;
 import java.util.stream.Stream;
 
@@ -53,7 +52,7 @@ public enum QuestExec implements QuestTrigger {
     QUEST_EXEC_DEC_QUEST_GLOBAL_VAR(45),
     QUEST_EXEC_REGISTER_DYNAMIC_GROUP(
             46), // test, maybe the dynamic should be saved on a list and when you enter the view
-                 // range
+    // range
     // this loads it again
     QUEST_EXEC_UNREGISTER_DYNAMIC_GROUP(47), // test, same for this
     QUEST_EXEC_SET_QUEST_VAR(48),
@@ -109,11 +108,10 @@ public enum QuestExec implements QuestTrigger {
     static {
         Stream.of(values())
                 .filter(e -> e.name().startsWith("QUEST_EXEC_"))
-                .forEach(
-                        e -> {
-                            if (e.getValue() >= 0) contentMap.put(e.getValue(), e);
-                            contentStringMap.put(e.name(), e);
-                        });
+                .forEach(e -> {
+                    if (e.getValue() >= 0) contentMap.put(e.getValue(), e);
+                    contentStringMap.put(e.name(), e);
+                });
     }
 
     public static QuestExec getContentTriggerByValue(int value) {

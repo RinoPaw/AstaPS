@@ -42,10 +42,14 @@ final class ShopPurchaseProtocolTest {
 
     @Test
     void buysTheAdvertisedPacksAndReturnsPurchaseQuantityAndUpdatedStock() throws Exception {
-        var player = new Player() {
-            @Override public void save() {}
-            @Override public void sendPacket(BasePacket packet) {}
-        };
+        var player =
+                new Player() {
+                    @Override
+                    public void save() {}
+
+                    @Override
+                    public void sendPacket(BasePacket packet) {}
+                };
         var session = new RecordingSession(serverWith(stardustGoods()));
         session.setPlayer(player);
         var inventory = player.getInventory();
@@ -112,11 +116,14 @@ final class ShopPurchaseProtocolTest {
 
     @Test
     void anExcelGoodsEntryRestocksAfterItsConfiguredDailyLimitExpires() throws Exception {
-        var row = JsonUtils.decode("""
-                {"goodsId":702003,"shopType":1113,"itemId":112125,"itemCount":1,
-                 "costItems":[{"id":222,"count":5}],"buyLimit":10,
-                 "refreshType":"SHOP_REFRESH_DAILY","refreshParam":1}
-                """, ShopGoodsData.class);
+        var row =
+                JsonUtils.decode(
+                        """
+                        {"goodsId":702003,"shopType":1113,"itemId":112125,"itemCount":1,
+                        "costItems":[{"id":222,"count":5}],"buyLimit":10,
+                        "refreshType":"SHOP_REFRESH_DAILY","refreshParam":1}
+                        """,
+                        ShopGoodsData.class);
         row.onLoad();
         var goods = new ShopInfo(row);
         var player = quietPlayer();
@@ -143,8 +150,11 @@ final class ShopPurchaseProtocolTest {
 
     private static Player quietPlayer() {
         return new Player() {
-            @Override public void save() {}
-            @Override public void sendPacket(BasePacket packet) {}
+            @Override
+            public void save() {}
+
+            @Override
+            public void sendPacket(BasePacket packet) {}
         };
     }
 
@@ -155,17 +165,22 @@ final class ShopPurchaseProtocolTest {
     }
 
     private static ShopInfo stardustGoods() {
-        return JsonUtils.decode("""
+        return JsonUtils.decode(
+                """
                 {"goodsId":102578,"goodsItem":{"id":112125,"count":3},
-                 "costItemList":[{"id":222,"count":5}],"buyLimit":30,
-                 "refreshType":"SHOP_REFRESH_MONTHLY","shopRefreshParam":1}
-                """, ShopInfo.class);
+                "costItemList":[{"id":222,"count":5}],"buyLimit":30,
+                "refreshType":"SHOP_REFRESH_MONTHLY","shopRefreshParam":1}
+                """,
+                ShopInfo.class);
     }
 
     private static ItemData material(int id) {
-        return JsonUtils.decode("""
+        return JsonUtils.decode(
+                """
                 {"id":%d,"itemType":"ITEM_MATERIAL","materialType":"MATERIAL_NONE","stackLimit":9999}
-                """.formatted(id), ItemData.class);
+                """
+                        .formatted(id),
+                ItemData.class);
     }
 
     private static BuyGoodsRsp exchange(RecordingSession session, int quantity) throws Exception {
@@ -174,11 +189,12 @@ final class ShopPurchaseProtocolTest {
 
     private static BuyGoodsRsp exchange(RecordingSession session, ShopInfo goods, int quantity)
             throws Exception {
-        var request = BuyGoodsReq.newBuilder()
-                .setShopType(SHOP_TYPE)
-                .setGoods(ShopGoodsBuilder.fromShopInfo(goods, 27, 0))
-                .setBuyCount(quantity)
-                .build();
+        var request =
+                BuyGoodsReq.newBuilder()
+                        .setShopType(SHOP_TYPE)
+                        .setGoods(ShopGoodsBuilder.fromShopInfo(goods, 27, 0))
+                        .setBuyCount(quantity)
+                        .build();
         session.reply = null;
         new HandlerBuyGoodsReq().handle(session, new byte[0], request.toByteArray());
         assertNotNull(session.reply);
@@ -217,7 +233,8 @@ final class ShopPurchaseProtocolTest {
             super(server);
         }
 
-        @Override public void send(BasePacket packet) {
+        @Override
+        public void send(BasePacket packet) {
             if (packet.getOpcode() == PacketOpcodes.BuyGoodsRsp) reply = packet;
         }
     }

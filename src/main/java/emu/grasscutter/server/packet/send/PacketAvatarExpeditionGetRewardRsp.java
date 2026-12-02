@@ -3,10 +3,10 @@ package emu.grasscutter.server.packet.send;
 import emu.grasscutter.game.expedition.ExpeditionInfo;
 import emu.grasscutter.game.inventory.GameItem;
 import emu.grasscutter.net.packet.*;
-import emu.grasscutter.net.proto.AvatarExpeditionGetRewardRspOuterClass.AvatarExpeditionGetRewardRsp;
-import emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam;
 import emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo;
+import emu.grasscutter.net.proto.AvatarExpeditionGetRewardRspOuterClass.AvatarExpeditionGetRewardRsp;
 import emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo;
+import emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam;
 import emu.grasscutter.net.proto.RetcodeOuterClass.Retcode;
 import java.util.*;
 
@@ -34,7 +34,8 @@ public class PacketAvatarExpeditionGetRewardRsp extends BasePacket {
 
     public PacketAvatarExpeditionGetRewardRsp(
             Map<Long, ExpeditionInfo> expeditionInfo,
-            Collection<_AvatarExpeditionRewardInfo> rewardInfos, Retcode result) {
+            Collection<_AvatarExpeditionRewardInfo> rewardInfos,
+            Retcode result) {
         this(expeditionInfo, rewardInfos, result.getNumber());
     }
 
@@ -49,7 +50,8 @@ public class PacketAvatarExpeditionGetRewardRsp extends BasePacket {
                             .setHourTime(expInfo.getHourTime())
                             .build());
         } else {
-            b.setBasicInfo(_AvatarExpeditionBasicInfo.newBuilder().setAvatarGuid(avatarGuid).build());
+            b.setBasicInfo(
+                    _AvatarExpeditionBasicInfo.newBuilder().setAvatarGuid(avatarGuid).build());
         }
         if (items != null) {
             for (GameItem item : items) {

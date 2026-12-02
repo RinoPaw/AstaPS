@@ -35,13 +35,18 @@ public class HomeAvatarRewardEvent extends HomeAvatarEvent {
         var rewards = new ArrayList<GameItem>();
         try {
             for (var item : data.getAllRewardItems()) {
-                rewards.addAll(InventoryGrantBuilder.create(
-                        GameData.getItemDataMap().get(item.getId()), item.getCount(), 1));
+                rewards.addAll(
+                        InventoryGrantBuilder.create(
+                                GameData.getItemDataMap().get(item.getId()), item.getCount(), 1));
             }
         } catch (IllegalArgumentException invalidReward) {
             return List.of();
         }
-        return this.getHomeOwner().getInventory().addItems(rewards, ActionReason.HomeAvatarEventReward)
-                .allAccepted() ? rewards : List.of();
+        return this.getHomeOwner()
+                        .getInventory()
+                        .addItems(rewards, ActionReason.HomeAvatarEventReward)
+                        .allAccepted()
+                ? rewards
+                : List.of();
     }
 }

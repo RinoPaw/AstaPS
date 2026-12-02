@@ -44,8 +44,11 @@ public class HandlerAvatarExpeditionStartReq extends PacketHandler {
             var retcode = startBatch(player, assignments, slotLimit);
             var expeditions = player.getExpeditionInfo();
             // A successful start must echo the basic info list to refresh the open UI.
-            startRsp = new PacketAvatarExpeditionStartRsp(
-                    expeditions, retcode == Retcode.RET_SUCC ? assignments : List.of(), retcode);
+            startRsp =
+                    new PacketAvatarExpeditionStartRsp(
+                            expeditions,
+                            retcode == Retcode.RET_SUCC ? assignments : List.of(),
+                            retcode);
             dataNotify = new PacketAvatarExpeditionDataNotify(expeditions);
             allDataRsp = new PacketAvatarExpeditionAllDataRsp(expeditions, slotLimit);
         }
@@ -90,7 +93,10 @@ public class HandlerAvatarExpeditionStartReq extends PacketHandler {
         int startTime = Utils.getCurrentSeconds();
         for (var assignment : pending) {
             player.addExpeditionInfo(
-                    assignment.getAvatarGuid(), assignment.getExpId(), assignment.getHourTime(), startTime);
+                    assignment.getAvatarGuid(),
+                    assignment.getExpId(),
+                    assignment.getHourTime(),
+                    startTime);
         }
         player.save();
         return Retcode.RET_SUCC;

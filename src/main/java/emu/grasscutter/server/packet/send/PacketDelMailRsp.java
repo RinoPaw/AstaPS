@@ -15,10 +15,11 @@ public class PacketDelMailRsp extends BasePacket {
     public PacketDelMailRsp(Player player, List<Integer> toDeleteIds, Retcode retcode) {
         super(PacketOpcodes.DelMailRsp);
 
-        DelMailRsp proto = DelMailRsp.newBuilder()
-                .setRetcode(retcode.getNumber())
-                .addAllMailIdList(toDeleteIds)
-                .build();
+        DelMailRsp proto =
+                DelMailRsp.newBuilder()
+                        .setRetcode(retcode.getNumber())
+                        .addAllMailIdList(toDeleteIds)
+                        .build();
 
         this.setData(proto);
     }

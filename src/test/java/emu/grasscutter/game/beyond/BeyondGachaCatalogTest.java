@@ -3,16 +3,13 @@ package emu.grasscutter.game.beyond;
 import static org.junit.jupiter.api.Assertions.*;
 
 import com.google.protobuf.CodedInputStream;
-
 import emu.grasscutter.ServerResourceFixture;
 import emu.grasscutter.net.proto.BeyondGachaBriefInfoNotify._BeyondGachaBriefInfoNotify;
 import emu.grasscutter.server.packet.send.PacketBeyondGachaBriefInfoNotify;
-
+import java.util.HashSet;
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
-
-import java.util.HashSet;
 
 @ExtendWith(ServerResourceFixture.class)
 final class BeyondGachaCatalogTest {

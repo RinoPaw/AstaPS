@@ -47,6 +47,11 @@ Windows 用 `.\gradlew.bat`。
 4. 再跑一次。Dispatch 預設監聽 `8088`，遊戲伺服器 `22101`。
 5. 把客戶端指向 dispatch：[GrasscutterTools](https://github.com/jie65535/GrasscutterCommandGenerator) 內建代理，也可以用 Fiddler、mitmproxy 或客戶端補丁。
 
+新產生的設定預設開啟任務。舊安裝若任務清單為空，請檢查 `config.json` 中的
+`server.game.gameOptions.questing.enabled` 和 `server.game.enableScriptInBigWorld`，兩項都應為 `true`。
+Docker 對應檔案為 `docker_volumes/astaps-run/config.json`。升級會保留既有設定中明確關閉的選項。
+`questing.triggerAllOnLogin` 可繼續保持 `false`；它控制登入時的批次接取，不是任務總開關。修改後重新啟動伺服器。
+
 ## 指令
 
 遊戲內指令以 `/` 開頭，伺服器主控台不需要。輸入 `help` 查看指令列表，`help <指令> [子指令...]` 查看語法及別名。主控台支援 Tab 補齊，參數錯誤時會顯示對應語法。

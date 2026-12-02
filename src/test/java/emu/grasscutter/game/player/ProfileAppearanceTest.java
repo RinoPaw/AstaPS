@@ -3,7 +3,6 @@ package emu.grasscutter.game.player;
 import static org.junit.jupiter.api.Assertions.*;
 
 import com.google.protobuf.CodedInputStream;
-
 import emu.grasscutter.ServerResourceFixture;
 import emu.grasscutter.net.packet.BasePacket;
 import emu.grasscutter.net.packet.Opcodes;
@@ -13,12 +12,10 @@ import emu.grasscutter.server.game.GameSession;
 import emu.grasscutter.server.packet.recv.HandlerGetProfilePictureDataReq;
 import emu.grasscutter.server.packet.recv.HandlerSetPlayerHeadImageReq;
 import emu.grasscutter.server.packet.recv.HandlerSetPlayerProfileFrameReq;
-
-import org.junit.jupiter.api.*;
-import org.junit.jupiter.api.extension.ExtendWith;
-
 import java.lang.reflect.Field;
 import java.util.*;
+import org.junit.jupiter.api.*;
+import org.junit.jupiter.api.extension.ExtendWith;
 
 @ExtendWith(ServerResourceFixture.class)
 final class ProfileAppearanceTest {

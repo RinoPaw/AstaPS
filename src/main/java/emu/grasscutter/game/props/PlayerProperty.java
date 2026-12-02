@@ -1,10 +1,8 @@
 package emu.grasscutter.game.props;
 
 import it.unimi.dsi.fastutil.ints.*;
-
-import lombok.Getter;
-
 import java.util.stream.Stream;
+import lombok.Getter;
 
 public enum PlayerProperty {
     PROP_NONE(0),
@@ -15,14 +13,16 @@ public enum PlayerProperty {
     PROP_LEVEL(4001, 0, 90),
     PROP_LAST_CHANGE_AVATAR_TIME(10001),
     PROP_MAX_SPRING_VOLUME(
-            10002, 0, 8_500_000), // Maximum volume of the Statue of the Seven for the player [0, 8500000]
+            10002, 0,
+            8_500_000), // Maximum volume of the Statue of the Seven for the player [0, 8500000]
     PROP_CUR_SPRING_VOLUME(
             10003, true), // Current volume of the Statue of the Seven [0, PROP_MAX_SPRING_VOLUME]
     PROP_IS_SPRING_AUTO_USE(
             10004, 0, 1), // Auto HP recovery when approaching the Statue of the Seven [0, 1]
     PROP_SPRING_AUTO_USE_PERCENT(10005, 0, 100), // Auto HP recovery percentage [0, 100]
     PROP_IS_FLYABLE(
-            10006, 0, 1), // Are you in a state that disables your flying ability? e.g. new player [0, 1]
+            10006, 0,
+            1), // Are you in a state that disables your flying ability? e.g. new player [0, 1]
     PROP_IS_WEATHER_LOCKED(10007, 0, 1), // Weather will not change in this state.
     PROP_IS_GAME_TIME_LOCKED(10008, 0, 1), // Game time will not move in this state.
     PROP_IS_TRANSFERABLE(10009, 0, 1),
@@ -36,11 +36,13 @@ public enum PlayerProperty {
     //   his gems and then got a money refund, so negative is allowed.
     PROP_PLAYER_SCOIN(10016, 0), // Mora [0, +inf)
     PROP_PLAYER_MP_SETTING_TYPE(
-            10017, 0, 2), // Do you allow other players to join your game? [0=no 1=direct 2=approval]
+            10017, 0,
+            2), // Do you allow other players to join your game? [0=no 1=direct 2=approval]
     PROP_IS_MP_MODE_AVAILABLE(10018, 0, 1), // 0 if in quest or something that disables MP [0, 1]
     PROP_PLAYER_WORLD_LEVEL(10019, 0, 9), // [0, 9] // [0, 8]
     PROP_PLAYER_RESIN(
-            10020, 0, 2000), // Original Resin [0, 2000] - note that values above 160 require refills
+            10020, 0,
+            2000), // Original Resin [0, 2000] - note that values above 160 require refills
     PROP_PLAYER_WAIT_SUB_HCOIN(10022),
     PROP_PLAYER_WAIT_SUB_SCOIN(10023),
     PROP_IS_ONLY_MP_WITH_PS_PLAYER(10024, 0, 1), // Is only MP with PlayStation players? [0, 1]
@@ -55,7 +57,8 @@ public enum PlayerProperty {
     PROP_CUR_CLIMATE_AREA_CLIMATE_TYPE(10038),
     PROP_PLAYER_WORLD_LEVEL_LIMIT(10039, 0, 9), // [0, 8] World level limit, up to 8.
     PROP_PLAYER_WORLD_LEVEL_ADJUST_CD(10040), // Time until world level can be increased/decreased.
-    PROP_PLAYER_LEGENDARY_DAILY_TASK_NUM(10041), // Amount of remaining quests for another story key.
+    PROP_PLAYER_LEGENDARY_DAILY_TASK_NUM(
+            10041), // Amount of remaining quests for another story key.
     PROP_PLAYER_HOME_COIN(10042, 0), // Realm currency [0, +inf)
     PROP_PLAYER_WAIT_SUB_HOME_COIN(10043),
     PROP_IS_AUTO_UNLOCK_SPECIFIC_EQUIP(10044), // New; unknown/un-used.
@@ -66,10 +69,9 @@ public enum PlayerProperty {
     PROP_DIVE_MAX_STAMINA(
             10049, 0, 12000), // 7.2 CONST_VALUE_DIVE_STAMINA_LIMIT = 120, scaled by 100.
     PROP_DIVE_CUR_STAMINA(
-        10050, true), // Current diving stamina is bounded by PROP_DIVE_MAX_STAMINA.
-        PROP_PHLOGISTON_ENABLE(10052, 0, 1), 
-        PROP_PHLOGISTON_MAX_VALUE(
-                10053, 0, 10000),
+            10050, true), // Current diving stamina is bounded by PROP_DIVE_MAX_STAMINA.
+    PROP_PHLOGISTON_ENABLE(10052, 0, 1),
+    PROP_PHLOGISTON_MAX_VALUE(10053, 0, 10000),
     PROP_CUR_PHLOGISTON(10054),
     PROP_RELIQUARY_TRANSFER_EXP(10055, 0), // 圣遗物分解的结余经验。
     PROP_MAX_TPS_STAMINA(10080, 0, 40_000), // 基础 200，供奉最多增加 200；协议值放大 100 倍。

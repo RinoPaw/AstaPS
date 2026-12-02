@@ -11,14 +11,23 @@ import java.util.Arrays;
 public final class ContentFinishAnyFoodCook extends BaseContent {
     @Override
     public boolean execute(
-            GameQuest quest, QuestData.QuestContentCondition condition, String paramStr, int... params) {
+            GameQuest quest,
+            QuestData.QuestContentCondition condition,
+            String paramStr,
+            int... params) {
         var expected = condition.getParam();
-        if (expected == null || expected.length < 2 || params.length < 3 || params[2] <= 0
-                || expected[0] != params[0] || expected[1] != params[1]) {
+        if (expected == null
+                || expected.length < 2
+                || params.length < 3
+                || params[2] <= 0
+                || expected[0] != params[0]
+                || expected[1] != params[1]) {
             return false;
         }
         var itemIds = condition.getParamStr();
-        return itemIds == null || itemIds.isBlank()
-                || Arrays.stream(ContentCurrentState.parseIds(itemIds)).anyMatch(id -> id == params[2]);
+        return itemIds == null
+                || itemIds.isBlank()
+                || Arrays.stream(ContentCurrentState.parseIds(itemIds))
+                        .anyMatch(id -> id == params[2]);
     }
 }

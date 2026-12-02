@@ -44,20 +44,19 @@ public class SatiationManager extends BasePlayerManager {
     public synchronized void reduceSatiation() {
         /* Satiation may not reduce while paused on official but it will here */
         // Get all avatars with satiation
-        player
-                .getAvatars()
-                .forEach(
-                        avatar -> {
-                            if (avatar.getSatiation() <= 0 && avatar.getSatiationPenalty() <= 0) return;
-                            if (avatar.getSatiationPenalty() > 0) {
-                                int reduction = avatar.getSatiation() > 0 ? 100 : avatar.getSatiationPenalty();
-                                avatar.reduceSatiationPenalty(reduction);
-                            } else {
-                                avatar.reduceSatiation(30);
-                            }
-                            avatar.save();
-                            updateSingleAvatar(avatar, 0);
-                        });
+        player.getAvatars()
+                .forEach(avatar -> {
+                    if (avatar.getSatiation() <= 0 && avatar.getSatiationPenalty() <= 0) return;
+                    if (avatar.getSatiationPenalty() > 0) {
+                        int reduction =
+                                avatar.getSatiation() > 0 ? 100 : avatar.getSatiationPenalty();
+                        avatar.reduceSatiationPenalty(reduction);
+                    } else {
+                        avatar.reduceSatiation(30);
+                    }
+                    avatar.save();
+                    updateSingleAvatar(avatar, 0);
+                });
     }
 
     /********************

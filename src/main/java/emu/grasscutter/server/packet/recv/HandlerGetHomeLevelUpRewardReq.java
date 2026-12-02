@@ -22,7 +22,9 @@ public class HandlerGetHomeLevelUpRewardReq extends PacketHandler {
             var home = player.getHome();
             var levelData = GameData.getHomeWorldLevelDataMap().get(level);
             if (level <= 0 || levelData == null || home == null || level > home.getLevel()) {
-                session.send(new PacketGetHomeLevelUpRewardRsp(level, Retcode.RET_HOME_CLIENT_PARAM_INVALID));
+                session.send(
+                        new PacketGetHomeLevelUpRewardRsp(
+                                level, Retcode.RET_HOME_CLIENT_PARAM_INVALID));
                 return;
             }
 
@@ -40,14 +42,19 @@ public class HandlerGetHomeLevelUpRewardReq extends PacketHandler {
             var rewards = new ArrayList<GameItem>();
             try {
                 for (var item : data.getAllRewardItems()) {
-                    rewards.addAll(InventoryGrantBuilder.create(
-                            GameData.getItemDataMap().get(item.getId()), item.getCount(), 1));
+                    rewards.addAll(
+                            InventoryGrantBuilder.create(
+                                    GameData.getItemDataMap().get(item.getId()),
+                                    item.getCount(),
+                                    1));
                 }
             } catch (IllegalArgumentException invalidReward) {
                 session.send(new PacketGetHomeLevelUpRewardRsp(level, Retcode.RET_FAIL));
                 return;
             }
-            if (!player.getInventory().addItems(rewards, ActionReason.GetHomeLevelupReward).allAccepted()) {
+            if (!player.getInventory()
+                    .addItems(rewards, ActionReason.GetHomeLevelupReward)
+                    .allAccepted()) {
                 session.send(new PacketGetHomeLevelUpRewardRsp(level, Retcode.RET_FAIL));
                 return;
             }

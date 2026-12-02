@@ -9,11 +9,11 @@ import emu.grasscutter.net.proto.WeaponAwakenRspOuterClass.WeaponAwakenRsp;
 public class PacketWeaponAwakenRsp extends BasePacket {
     public PacketWeaponAwakenRsp(long targetGuid, Retcode error) {
         super(PacketOpcodes.WeaponAwakenRsp);
-        this.setData(WeaponAwakenRsp.newBuilder()
-                .setTargetWeaponGuid(targetGuid)
-                .setRetcode(error.getNumber()));
+        this.setData(
+                WeaponAwakenRsp.newBuilder()
+                        .setTargetWeaponGuid(targetGuid)
+                        .setRetcode(error.getNumber()));
     }
-
 
     public PacketWeaponAwakenRsp(
             Avatar avatar, GameItem item, GameItem feedWeapon, int oldRefineLevel) {

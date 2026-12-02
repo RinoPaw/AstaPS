@@ -1,22 +1,14 @@
 package emu.grasscutter.game.entity;
 
-import emu.grasscutter.GameConstants;
 import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.binout.config.ConfigEntityGadget;
+import emu.grasscutter.data.binout.config.fields.ConfigAbilityData;
 import emu.grasscutter.data.excels.GadgetData;
 import emu.grasscutter.data.excels.avatar.VehicleData;
-import emu.grasscutter.net.proto.AbilityControlBlockOuterClass.AbilityControlBlock;
 import emu.grasscutter.game.ability.*;
-import emu.grasscutter.data.binout.config.fields.ConfigAbilityData;
-import emu.grasscutter.game.ability.Ability;
 import emu.grasscutter.game.player.Player;
-import emu.grasscutter.game.quest.enums.QuestContent;
-import emu.grasscutter.net.proto.AbilityAppliedAbilityOuterClass.AbilityAppliedAbility;
-import emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier;
-import emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry;
-import emu.grasscutter.net.proto.AbilityStringOuterClass;
-import emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString;
 import emu.grasscutter.game.props.*;
+import emu.grasscutter.game.quest.enums.QuestContent;
 import emu.grasscutter.game.world.*;
 import emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo;
 import emu.grasscutter.net.proto.AnimatorParameterValueInfoPairOuterClass.AnimatorParameterValueInfoPair;
@@ -25,7 +17,6 @@ import emu.grasscutter.net.proto.EntityRendererChangedInfoOuterClass.EntityRende
 import emu.grasscutter.net.proto.MotionInfoOuterClass.MotionInfo;
 import emu.grasscutter.net.proto.PropPairOuterClass.PropPair;
 import emu.grasscutter.net.proto.ProtEntityTypeOuterClass.ProtEntityType;
-import emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfo;
 import emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo;
 import emu.grasscutter.net.proto.SceneGadgetInfoOuterClass.SceneGadgetInfo;
 import emu.grasscutter.net.proto.VectorOuterClass.Vector;
@@ -55,28 +46,29 @@ public class EntityVehicle extends EntityBaseGadget {
     @Getter private List<VehicleMember> vehicleMembers;
     @Nullable @Getter private ConfigEntityGadget configGadget;
     public int transformEntityId;
+
     public EntityVehicle(
             Scene scene, Player player, int gadgetId, int pointId, Position pos, Position rot) {
-                super(scene, pos, rot);
-                this.owner = player;
-                this.id = getScene().getWorld().getNextEntityId(EntityIdType.GADGET);
-                this.fightProperties = new Int2FloatOpenHashMap();
-                this.gadgetId = gadgetId;
-                this.pointId = pointId;
-                this.curStamina = 240; // might be in configGadget.GCALKECLLLP.JBAKBEFIMBN.ANBMPHPOALP
-                this.curPhlogiston = 50;
-                this.vehicleMembers = new ArrayList<>();
-                GadgetData data = GameData.getGadgetDataMap().get(gadgetId);
-                if (data != null && data.getJsonName() != null) {
-                        this.configGadget = GameData.getGadgetConfigData().get(data.getJsonName());
-                }
+        super(scene, pos, rot);
+        this.owner = player;
+        this.id = getScene().getWorld().getNextEntityId(EntityIdType.GADGET);
+        this.fightProperties = new Int2FloatOpenHashMap();
+        this.gadgetId = gadgetId;
+        this.pointId = pointId;
+        this.curStamina = 240; // might be in configGadget.GCALKECLLLP.JBAKBEFIMBN.ANBMPHPOALP
+        this.curPhlogiston = 50;
+        this.vehicleMembers = new ArrayList<>();
+        GadgetData data = GameData.getGadgetDataMap().get(gadgetId);
+        if (data != null && data.getJsonName() != null) {
+            this.configGadget = GameData.getGadgetConfigData().get(data.getJsonName());
+        }
 
-                fillFightProps(configGadget);
-                if (getFightProperty(FightProperty.FIGHT_PROP_MAX_HP) <= 0) {
-                    setFightProperty(FightProperty.FIGHT_PROP_MAX_HP, 1000);
-                    setFightProperty(FightProperty.FIGHT_PROP_CUR_HP, 1000);
-                }
-                this.initAbilities();
+        fillFightProps(configGadget);
+        if (getFightProperty(FightProperty.FIGHT_PROP_MAX_HP) <= 0) {
+            setFightProperty(FightProperty.FIGHT_PROP_MAX_HP, 1000);
+            setFightProperty(FightProperty.FIGHT_PROP_CUR_HP, 1000);
+        }
+        this.initAbilities();
     }
 
     public synchronized boolean updateMember(VehicleMember member, boolean boarding) {
@@ -97,14 +89,20 @@ public class EntityVehicle extends EntityBaseGadget {
         if (rider != null) {
             var quests = rider.getQuestManager();
             quests.queueEvent(
-                    boarding ? QuestContent.QUEST_CONTENT_ENTER_VEHICLE : QuestContent.QUEST_CONTENT_LEAVE_VEHICLE,
+                    boarding
+                            ? QuestContent.QUEST_CONTENT_ENTER_VEHICLE
+                            : QuestContent.QUEST_CONTENT_LEAVE_VEHICLE,
                     gadgetId);
             var vehicle = GameData.getVehicleDataMap().get(gadgetId);
-            var group = vehicle == null ? null
-                    : GameData.getFeatureTagGroupDataMap().get(vehicle.getFeatureTagGroupID());
+            var group =
+                    vehicle == null
+                            ? null
+                            : GameData.getFeatureTagGroupDataMap()
+                                    .get(vehicle.getFeatureTagGroupID());
             if (group != null && group.getTagIds() != null) {
                 quests.queueEvent(
-                        boarding ? QuestContent.QUEST_CONTENT_ENTER_FEATURE_TAG_VEHICLE
+                        boarding
+                                ? QuestContent.QUEST_CONTENT_ENTER_FEATURE_TAG_VEHICLE
                                 : QuestContent.QUEST_CONTENT_LEAVE_FEATURE_TAG_VEHICLE,
                         group.getTagIds());
             }
@@ -118,10 +116,14 @@ public class EntityVehicle extends EntityBaseGadget {
         this.addFightProperty(FightProperty.FIGHT_PROP_CUR_SPEED, 0);
         this.addFightProperty(FightProperty.FIGHT_PROP_CHARGE_EFFICIENCY, 0);
 
-        // Every vehicle gadget in the data is flagged isInvincible, and fillFightProps reads that as an
-        // infinite CUR_HP - which made a ridden Saurian unable to be hurt at all. The same config carries
-        // a real HP figure (10000 for the Natlan mounts) and that is the bar the client draws, so it is
-        // used as the pool instead: the vehicle can be fought, and onDeath puts the rider off when it
+        // Every vehicle gadget in the data is flagged isInvincible, and fillFightProps reads that
+        // as an
+        // infinite CUR_HP - which made a ridden Saurian unable to be hurt at all. The same config
+        // carries
+        // a real HP figure (10000 for the Natlan mounts) and that is the bar the client draws, so
+        // it is
+        // used as the pool instead: the vehicle can be fought, and onDeath puts the rider off when
+        // it
         // runs out.
         if (!NatsaurusVehicleHelper.isNatsaurusMount(this)) return;
 
@@ -153,8 +155,7 @@ public class EntityVehicle extends EntityBaseGadget {
                 EntityAuthorityInfo.newBuilder()
                         .setAbilityInfo(AbilitySyncStateInfo.newBuilder())
                         .setRendererChangedInfo(EntityRendererChangedInfo.newBuilder())
-                        .setAiInfo(
-                                gadgetAiInfo())
+                        .setAiInfo(gadgetAiInfo())
                         .setBornPos(getPosition().toProto())
                         .build();
 
@@ -206,12 +207,13 @@ public class EntityVehicle extends EntityBaseGadget {
     /**
      * Puts the riders off once the mount's own death has been announced.
      *
-     * <p>Two orderings were tried and lost. Telling the client to dismount while the mount is still in the
-     * scene makes it play its "possession ended, the Saurian becomes a soul candle" transformation instead
-     * of the death; not telling it at all leaves the player stuck in the dead dragon's camera, unable to
-     * switch back, with only a teleport out. {@code Scene.killEntity} broadcasts the death, takes the
-     * entity out, and only then gets here - so the collapse is already underway by the time the rider is
-     * released, and nothing is left standing to be turned into a candle.
+     * <p>Two orderings were tried and lost. Telling the client to dismount while the mount is still
+     * in the scene makes it play its "possession ended, the Saurian becomes a soul candle"
+     * transformation instead of the death; not telling it at all leaves the player stuck in the
+     * dead dragon's camera, unable to switch back, with only a teleport out. {@code
+     * Scene.killEntity} broadcasts the death, takes the entity out, and only then gets here - so
+     * the collapse is already underway by the time the rider is released, and nothing is left
+     * standing to be turned into a candle.
      */
     @Override
     public void onDeath(int killerId) {
@@ -237,7 +239,8 @@ public class EntityVehicle extends EntityBaseGadget {
                 NatsaurusVehicleHelper.dismount(rider, this, member);
             } else {
                 var type = VehicleInteractType.VehicleInteractType_VEHICLE_INTERACT_OUT;
-                rider.getStaminaManager().handleVehicleInteractReq(rider.getSession(), getId(), type);
+                rider.getStaminaManager()
+                        .handleVehicleInteractReq(rider.getSession(), getId(), type);
                 getScene().broadcastPacket(new PacketVehicleInteractRsp(this, member, type));
             }
         }

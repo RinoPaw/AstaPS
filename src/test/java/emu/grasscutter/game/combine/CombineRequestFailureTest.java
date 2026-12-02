@@ -33,10 +33,11 @@ final class CombineRequestFailureTest {
 
     @BeforeEach
     void setup() {
-        var recipe = JsonUtils.decode(
-                "{combineId:%d,resultItemId:%d,resultItemCount:1,materialItems:[{id:%d,count:2}]}"
-                        .formatted(RECIPE, OUTPUT, INGREDIENT),
-                CombineData.class);
+        var recipe =
+                JsonUtils.decode(
+                        "{combineId:%d,resultItemId:%d,resultItemCount:1,materialItems:[{id:%d,count:2}]}"
+                                .formatted(RECIPE, OUTPUT, INGREDIENT),
+                        CombineData.class);
         recipe.onLoad();
         previousRecipe = GameData.getCombineDataMap().put(RECIPE, recipe);
         output = material(OUTPUT);
@@ -98,12 +99,15 @@ final class CombineRequestFailureTest {
 
         RecordingPlayer(int capacity) {
             materials = new MaterialInventoryTab(capacity);
-            inventory = new Inventory(this) {
-                @Override
-                public InventoryTab getInventoryTab(ItemType type) {
-                    return type == ItemType.ITEM_MATERIAL ? materials : super.getInventoryTab(type);
-                }
-            };
+            inventory =
+                    new Inventory(this) {
+                        @Override
+                        public InventoryTab getInventoryTab(ItemType type) {
+                            return type == ItemType.ITEM_MATERIAL
+                                    ? materials
+                                    : super.getInventoryTab(type);
+                        }
+                    };
         }
 
         void addStock(ItemData data, int count) {

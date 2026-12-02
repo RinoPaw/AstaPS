@@ -73,7 +73,9 @@ final class DungeonEntryOriginTest {
         guestOrigin.setPrevScenePoint(99);
 
         for (int id : new int[] {DUNGEON, OTHER_DUNGEON}) {
-            var data = JsonUtils.decode("{id:%d,sceneId:%d}".formatted(id, CHAMBER), EntryDungeonData.class);
+            var data =
+                    JsonUtils.decode(
+                            "{id:%d,sceneId:%d}".formatted(id, CHAMBER), EntryDungeonData.class);
             previousDungeons.put(id, GameData.getDungeonDataMap().put(id, data));
         }
         dungeons = new DungeonSystem(null);

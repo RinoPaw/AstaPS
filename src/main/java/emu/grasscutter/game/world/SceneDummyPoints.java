@@ -3,19 +3,18 @@ package emu.grasscutter.game.world;
 import emu.grasscutter.Grasscutter;
 import emu.grasscutter.data.GameData;
 import emu.grasscutter.utils.FileUtils;
-
-import org.luaj.vm2.Globals;
-import org.luaj.vm2.LuaValue;
-import org.luaj.vm2.compiler.LuaC;
-
 import java.io.IOException;
 import java.io.Reader;
 import java.nio.file.Files;
+import java.nio.file.NoSuchFileException;
 import java.nio.file.Path;
 import java.util.HashMap;
 import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;
 import javax.annotation.Nullable;
+import org.luaj.vm2.Globals;
+import org.luaj.vm2.LuaValue;
+import org.luaj.vm2.compiler.LuaC;
 
 /** Resolves named coordinates from the scene globals or the corresponding authored Lua table. */
 public final class SceneDummyPoints {
@@ -30,8 +29,7 @@ public final class SceneDummyPoints {
         this.sceneRoot = sceneRoot;
     }
 
-    @Nullable
-    public Position resolve(int sceneId, String name) {
+    @Nullable public Position resolve(int sceneId, String name) {
         if (sceneId <= 0 || name == null || name.isBlank()) return null;
         var point = fromSceneData(sceneId, name);
         if (point != null) return point;
@@ -41,16 +39,20 @@ public final class SceneDummyPoints {
     }
 
     private Map<String, Position> loadScene(int sceneId) {
-        var path = sceneRoot.resolve(Integer.toString(sceneId)).resolve("scene" + sceneId + "_dummy_points.lua");
+        var path =
+                sceneRoot
+                        .resolve(Integer.toString(sceneId))
+                        .resolve("scene" + sceneId + "_dummy_points.lua");
         return Files.isRegularFile(path) ? load(path) : Map.of();
     }
 
-    @Nullable
-    public static Position fromSceneData(int sceneId, String name) {
-        var globals = GameData.getScriptSceneDataMap().get("flat.luas.scenes.full_globals.lua.json");
+    @Nullable public static Position fromSceneData(int sceneId, String name) {
+        var globals =
+                GameData.getScriptSceneDataMap().get("flat.luas.scenes.full_globals.lua.json");
         if (globals == null || globals.getScriptObjectList() == null) return null;
         var script =
-                globals.getScriptObjectList().get(sceneId + "/scene" + sceneId + "_dummy_points.lua");
+                globals.getScriptObjectList()
+                        .get(sceneId + "/scene" + sceneId + "_dummy_points.lua");
         if (script == null || script.getDummyPoints() == null) return null;
         var xyz = script.getDummyPoints().get(name + ".pos");
         if (xyz == null
@@ -64,12 +66,13 @@ public final class SceneDummyPoints {
     public static Map<String, Position> load(Path path) {
         try (var reader = Files.newBufferedReader(path)) {
             return read(reader);
+        } catch (NoSuchFileException missing) {
+            // This resource is optional: an absent file simply means the scene has no authored
+            // dummy points, not that anything is broken.
+            Grasscutter.getLogger().debug("Scene dummy points file {} does not exist.", path);
+            return Map.of();
         } catch (IOException | RuntimeException failure) {
-            Grasscutter.getLogger()
-                    .warn(
-                            "Cannot read scene dummy points from {}.",
-                            path,
-                            failure);
+            Grasscutter.getLogger().warn("Cannot read scene dummy points from {}.", path, failure);
             return Map.of();
         }
     }

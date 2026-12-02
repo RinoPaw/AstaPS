@@ -3,7 +3,6 @@ package emu.grasscutter.game.player;
 import static org.junit.jupiter.api.Assertions.*;
 
 import com.google.gson.Gson;
-
 import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.binout.ScenePointEntry;
 import emu.grasscutter.data.common.PointData;
@@ -11,11 +10,9 @@ import emu.grasscutter.game.quest.QuestEventRecorder;
 import emu.grasscutter.game.quest.QuestManager;
 import emu.grasscutter.game.quest.enums.QuestContent;
 import emu.grasscutter.net.packet.BasePacket;
-
-import org.junit.jupiter.api.Test;
-
 import java.util.HashSet;
 import java.util.List;
+import org.junit.jupiter.api.Test;
 
 final class PlayerProgressManagerTransPointStateTest {
     @Test
@@ -76,8 +73,7 @@ final class PlayerProgressManagerTransPointStateTest {
         unlocked.add(1720);
         forceLocked.add(1720);
 
-        var transition =
-                PlayerProgressManager.applyTransPointUnlock(unlocked, forceLocked, 1720);
+        var transition = PlayerProgressManager.applyTransPointUnlock(unlocked, forceLocked, 1720);
 
         assertTrue(transition.changed());
         assertFalse(transition.newlyUnlocked());
@@ -110,9 +106,15 @@ final class PlayerProgressManagerTransPointStateTest {
     void ambiguousRewardExceptionLeavesPendingForJournalInspection() {
         var pending = new HashSet<Integer>();
         pending.add(42);
-        assertThrows(IllegalStateException.class,
-                () -> PlayerProgressManager.settlePendingTransPointReward(
-                        pending, 42, () -> { throw new IllegalStateException("delivery uncertain"); }));
+        assertThrows(
+                IllegalStateException.class,
+                () ->
+                        PlayerProgressManager.settlePendingTransPointReward(
+                                pending,
+                                42,
+                                () -> {
+                                    throw new IllegalStateException("delivery uncertain");
+                                }));
         assertTrue(pending.contains(42));
     }
 
@@ -121,12 +123,30 @@ final class PlayerProgressManagerTransPointStateTest {
         var pending = new HashSet<Integer>();
         pending.add(9);
         var deliveryCount = new java.util.concurrent.atomic.AtomicInteger();
-        assertTrue(PlayerProgressManager.settlePendingTransPointReward(
-                pending, 9, () -> { deliveryCount.incrementAndGet(); return true; }));
-        assertFalse(PlayerProgressManager.settlePendingTransPointReward(
-                pending, 9, () -> { deliveryCount.incrementAndGet(); return true; }));
-        assertFalse(PlayerProgressManager.settlePendingTransPointReward(
-                pending, 99, () -> { deliveryCount.incrementAndGet(); return true; }));
+        assertTrue(
+                PlayerProgressManager.settlePendingTransPointReward(
+                        pending,
+                        9,
+                        () -> {
+                            deliveryCount.incrementAndGet();
+                            return true;
+                        }));
+        assertFalse(
+                PlayerProgressManager.settlePendingTransPointReward(
+                        pending,
+                        9,
+                        () -> {
+                            deliveryCount.incrementAndGet();
+                            return true;
+                        }));
+        assertFalse(
+                PlayerProgressManager.settlePendingTransPointReward(
+                        pending,
+                        99,
+                        () -> {
+                            deliveryCount.incrementAndGet();
+                            return true;
+                        }));
         assertEquals(1, deliveryCount.get());
     }
 
@@ -135,7 +155,8 @@ final class PlayerProgressManagerTransPointStateTest {
         assertEquals("3:7", PlayerProgressManager.transPointSnapshotKey(3, 7));
         assertEquals("3:20", PlayerProgressManager.transPointSnapshotKey(3, 20));
         assertFalse(PlayerProgressManager.transPointSnapshotKey(3, 7).contains("."));
-        assertNotEquals(PlayerProgressManager.transPointSnapshotKey(3, 7),
+        assertNotEquals(
+                PlayerProgressManager.transPointSnapshotKey(3, 7),
                 PlayerProgressManager.transPointSnapshotKey(3, 20));
     }
 
@@ -143,15 +164,24 @@ final class PlayerProgressManagerTransPointStateTest {
     void firstActivationSnapshotSurvivesConfigChangesAndFailedAdmission() {
         var snapshots = new java.util.HashMap<String, java.util.Map<Integer, Integer>>();
         var rolls = new java.util.concurrent.atomic.AtomicInteger();
-        var original = PlayerProgressManager.freezeRewardSnapshot(snapshots, PlayerProgressManager.transPointSnapshotKey(3, 6), () -> {
-            rolls.incrementAndGet();
-            return java.util.Map.of(102, 10);
-        });
+        var original =
+                PlayerProgressManager.freezeRewardSnapshot(
+                        snapshots,
+                        PlayerProgressManager.transPointSnapshotKey(3, 6),
+                        () -> {
+                            rolls.incrementAndGet();
+                            return java.util.Map.of(102, 10);
+                        });
         assertEquals(java.util.Map.of(102, 10), original);
-        assertEquals(original, PlayerProgressManager.freezeRewardSnapshot(snapshots, PlayerProgressManager.transPointSnapshotKey(3, 6), () -> {
-            rolls.incrementAndGet();
-            return java.util.Map.of(201, 999);
-        }));
+        assertEquals(
+                original,
+                PlayerProgressManager.freezeRewardSnapshot(
+                        snapshots,
+                        PlayerProgressManager.transPointSnapshotKey(3, 6),
+                        () -> {
+                            rolls.incrementAndGet();
+                            return java.util.Map.of(201, 999);
+                        }));
         assertEquals(1, rolls.get());
         assertThrows(UnsupportedOperationException.class, () -> original.put(201, 999));
     }
@@ -160,27 +190,46 @@ final class PlayerProgressManagerTransPointStateTest {
     void intentionalZeroPayoutIsFrozenAndNotRerolled() {
         var snapshots = new java.util.HashMap<String, java.util.Map<Integer, Integer>>();
         var rolls = new java.util.concurrent.atomic.AtomicInteger();
-        assertTrue(PlayerProgressManager.freezeRewardSnapshot(snapshots, PlayerProgressManager.transPointSnapshotKey(3, 7), () -> {
-            rolls.incrementAndGet();
-            return java.util.Map.of();
-        }).isEmpty());
-        assertTrue(PlayerProgressManager.freezeRewardSnapshot(snapshots, PlayerProgressManager.transPointSnapshotKey(3, 7), () -> {
-            rolls.incrementAndGet();
-            return java.util.Map.of(201, 5);
-        }).isEmpty());
+        assertTrue(
+                PlayerProgressManager.freezeRewardSnapshot(
+                                snapshots,
+                                PlayerProgressManager.transPointSnapshotKey(3, 7),
+                                () -> {
+                                    rolls.incrementAndGet();
+                                    return java.util.Map.of();
+                                })
+                        .isEmpty());
+        assertTrue(
+                PlayerProgressManager.freezeRewardSnapshot(
+                                snapshots,
+                                PlayerProgressManager.transPointSnapshotKey(3, 7),
+                                () -> {
+                                    rolls.incrementAndGet();
+                                    return java.util.Map.of(201, 5);
+                                })
+                        .isEmpty());
         assertEquals(1, rolls.get());
     }
 
     @Test
     void failedRollLeavesSnapshotAbsentForLaterValidConfiguration() {
         var snapshots = new java.util.HashMap<String, java.util.Map<Integer, Integer>>();
-        assertThrows(IllegalStateException.class, () ->
-                PlayerProgressManager.freezeRewardSnapshot(snapshots, PlayerProgressManager.transPointSnapshotKey(3, 8), () -> {
-                    throw new IllegalStateException("configuration unavailable");
-                }));
+        assertThrows(
+                IllegalStateException.class,
+                () ->
+                        PlayerProgressManager.freezeRewardSnapshot(
+                                snapshots,
+                                PlayerProgressManager.transPointSnapshotKey(3, 8),
+                                () -> {
+                                    throw new IllegalStateException("configuration unavailable");
+                                }));
         assertFalse(snapshots.containsKey(PlayerProgressManager.transPointSnapshotKey(3, 8)));
-        assertEquals(java.util.Map.of(201, 5), PlayerProgressManager.freezeRewardSnapshot(
-                snapshots, PlayerProgressManager.transPointSnapshotKey(3, 8), () -> java.util.Map.of(201, 5)));
+        assertEquals(
+                java.util.Map.of(201, 5),
+                PlayerProgressManager.freezeRewardSnapshot(
+                        snapshots,
+                        PlayerProgressManager.transPointSnapshotKey(3, 8),
+                        () -> java.util.Map.of(201, 5)));
     }
 
     @Test
@@ -188,8 +237,7 @@ final class PlayerProgressManagerTransPointStateTest {
         var unlocked = new HashSet<Integer>();
         var forceLocked = new HashSet<Integer>();
 
-        var transition =
-                PlayerProgressManager.applyTransPointUnlock(unlocked, forceLocked, 6);
+        var transition = PlayerProgressManager.applyTransPointUnlock(unlocked, forceLocked, 6);
 
         assertTrue(transition.changed());
         assertTrue(transition.newlyUnlocked());

@@ -25,7 +25,9 @@ final class DungeonCheckpointRegressionTest {
     void repeatedClientActivationKeepsTheNewestCheckpointAndRejectsANonCheckpoint() {
         var player = new RecordingPlayer();
         var world = TestWorld.create(player);
-        var dungeon = new DungeonManager(new RecordingScene(world, SceneType.SCENE_DUNGEON), dungeonData());
+        var dungeon =
+                new DungeonManager(
+                        new RecordingScene(world, SceneType.SCENE_DUNGEON), dungeonData());
 
         int first = 31;
         int next = 32;
@@ -52,7 +54,8 @@ final class DungeonCheckpointRegressionTest {
     }
 
     @Test
-    void delayedDeathRequestCannotRespawnThePlayerInADifferentDungeonOrTheOpenWorld() throws Exception {
+    void delayedDeathRequestCannotRespawnThePlayerInADifferentDungeonOrTheOpenWorld()
+            throws Exception {
         var player = new RecordingPlayer();
         var world = TestWorld.create(player);
         var openWorld = new RecordingScene(world, SceneType.SCENE_WORLD);
@@ -73,15 +76,22 @@ final class DungeonCheckpointRegressionTest {
     }
 
     private static void putPoint(int id, String type, int x) {
-        var point = JsonUtils.decode(
-                "{id:%d,$type:'%s',tranPos:{x:%d,y:11,z:12}}".formatted(id, type, x), PointData.class);
+        var point =
+                JsonUtils.decode(
+                        "{id:%d,$type:'%s',tranPos:{x:%d,y:11,z:12}}".formatted(id, type, x),
+                        PointData.class);
         GameData.getScenePointEntryMap().put((SCENE << 16) + id, new ScenePointEntry(SCENE, point));
     }
 
-    private static DungeonPlayerDieRsp sendDeath(RecordingPlayer player, int dungeon) throws Exception {
-        var session = new GameSession(null) {
-            @Override public Player getPlayer() { return player; }
-        };
+    private static DungeonPlayerDieRsp sendDeath(RecordingPlayer player, int dungeon)
+            throws Exception {
+        var session =
+                new GameSession(null) {
+                    @Override
+                    public Player getPlayer() {
+                        return player;
+                    }
+                };
         var payload = DungeonPlayerDieReq.newBuilder().setDungeonId(dungeon).build().toByteArray();
         new HandlerDungeonPlayerDieReq().handle(session, new byte[0], payload);
         return DungeonPlayerDieRsp.parseFrom(player.lastPacket.getData());
@@ -89,7 +99,11 @@ final class DungeonCheckpointRegressionTest {
 
     private static final class RecordingPlayer extends Player {
         BasePacket lastPacket;
-        @Override public void sendPacket(BasePacket packet) { lastPacket = packet; }
+
+        @Override
+        public void sendPacket(BasePacket packet) {
+            lastPacket = packet;
+        }
     }
 
     private static final class RecordingScene extends TestWorld.TestScene {

@@ -28,7 +28,8 @@ public final class ForgingManager extends BasePlayerManager {
      * Blueprint unlocking.
      **********/
     public boolean unlockForgingBlueprint(int id) {
-        // Tell the client that this blueprint is now unlocked and add the unlocked item to the player.
+        // Tell the client that this blueprint is now unlocked and add the unlocked item to the
+        // player.
         if (!this.player.getUnlockedForgingBlueprints().add(id)) {
             return false; // Already unlocked
         }
@@ -85,7 +86,8 @@ public final class ForgingManager extends BasePlayerManager {
         var queueData = this.determineCurrentForgeQueueData();
 
         // Reply.
-        this.player.sendPacket(new PacketForgeGetQueueDataRsp(Retcode.RET_SUCC, numQueues, queueData));
+        this.player.sendPacket(
+                new PacketForgeGetQueueDataRsp(Retcode.RET_SUCC, numQueues, queueData));
     }
 
     /**********
@@ -116,14 +118,17 @@ public final class ForgingManager extends BasePlayerManager {
         // Get the required forging information for the target item.
         if (!GameData.getForgeDataMap().containsKey(req.getForgeId())) {
             this.player.sendPacket(
-                    new PacketForgeStartRsp(Retcode.RET_FAIL)); // ToDo: Probably the wrong return code.
+                    new PacketForgeStartRsp(
+                            Retcode.RET_FAIL)); // ToDo: Probably the wrong return code.
             return;
         }
 
         ForgeData forgeData = GameData.getForgeDataMap().get(req.getForgeId());
         if (this.player.getLevel() < forgeData.getPlayerLevel()
                 || (!forgeData.isDefaultShow()
-                        && !this.player.getUnlockedForgingBlueprints().contains(forgeData.getId()))) {
+                        && !this.player
+                                .getUnlockedForgingBlueprints()
+                                .contains(forgeData.getId()))) {
             this.player.sendPacket(new PacketForgeStartRsp(Retcode.RET_FORGE_IS_LOCKED));
             return;
         }
@@ -145,14 +150,14 @@ public final class ForgingManager extends BasePlayerManager {
         List<ItemParamData> material = new ArrayList<>(forgeData.getMaterialItems());
         material.add(new ItemParamData(202, forgeData.getScoinCost()));
 
-        boolean success =
-                player.getInventory().payItems(material, count, ActionReason.ForgeCost);
+        boolean success = player.getInventory().payItems(material, count, ActionReason.ForgeCost);
 
         if (!success) {
             // TODO:I'm not sure this one is correct.
             this.player.sendPacket(
                     new PacketForgeStartRsp(
-                            Retcode.RET_ITEM_COUNT_NOT_ENOUGH)); // ToDo: Probably the wrong return code.
+                            Retcode.RET_ITEM_COUNT_NOT_ENOUGH)); // ToDo: Probably the wrong return
+            // code.
             return;
         }
 
@@ -264,7 +269,8 @@ public final class ForgingManager extends BasePlayerManager {
             }
 
             ForgeData data = GameData.getForgeDataMap().get(forge.getForgeId());
-            int resultId = data.getResultItemId() > 0 ? data.getResultItemId() : data.getShowItemId();
+            int resultId =
+                    data.getResultItemId() > 0 ? data.getResultItemId() : data.getShowItemId();
             ItemData resultItemData = GameData.getItemDataMap().get(resultId);
             GameItem addItem = new GameItem(resultItemData, data.getResultItemCount() * finished);
 
@@ -323,8 +329,10 @@ public final class ForgingManager extends BasePlayerManager {
 
     private Retcode addForgeOutput(GameItem item) {
         if (item == null) return Retcode.RET_FAIL;
-        var result = this.player.getInventory().addItems(
-                List.of(item), null, InventoryAddPolicy.BEST_EFFORT);
+        var result =
+                this.player
+                        .getInventory()
+                        .addItems(List.of(item), null, InventoryAddPolicy.BEST_EFFORT);
         if (result.allAccepted()) return Retcode.RET_SUCC;
         if (result.entries().isEmpty()) return Retcode.RET_FAIL;
         return switch (result.entries().getFirst().status()) {
@@ -347,8 +355,11 @@ public final class ForgingManager extends BasePlayerManager {
 
         var data = GameData.getForgeDataMap().get(forge.getForgeId());
         int count = forge.getCount();
-        if (data == null || data.getMaterialItems() == null || count <= 0
-                || data.getScoinCost() < 0 || data.getForgePoint() < 0) {
+        if (data == null
+                || data.getMaterialItems() == null
+                || count <= 0
+                || data.getScoinCost() < 0
+                || data.getForgePoint() < 0) {
             sendQueueManipulateError(Retcode.RET_FAIL, type);
             return;
         }
@@ -358,13 +369,18 @@ public final class ForgingManager extends BasePlayerManager {
             for (var material : data.getMaterialItems()) {
                 if (material == null) throw new IllegalArgumentException("Missing forge material");
                 if (material.getItemCount() == 0) continue;
-                refund.addAll(InventoryGrantBuilder.create(
-                        GameData.getItemDataMap().get(material.getItemId()),
-                        Math.multiplyExact(material.getItemCount(), count), 1));
+                refund.addAll(
+                        InventoryGrantBuilder.create(
+                                GameData.getItemDataMap().get(material.getItemId()),
+                                Math.multiplyExact(material.getItemCount(), count),
+                                1));
             }
             if (data.getScoinCost() > 0) {
-                refund.addAll(InventoryGrantBuilder.create(GameData.getItemDataMap().get(202),
-                        Math.multiplyExact(data.getScoinCost(), count), 1));
+                refund.addAll(
+                        InventoryGrantBuilder.create(
+                                GameData.getItemDataMap().get(202),
+                                Math.multiplyExact(data.getScoinCost(), count),
+                                1));
             }
         } catch (IllegalArgumentException | ArithmeticException invalidRecipe) {
             sendQueueManipulateError(Retcode.RET_FAIL, type);
@@ -375,29 +391,33 @@ public final class ForgingManager extends BasePlayerManager {
         if (!refund.isEmpty()) {
             var result = player.getInventory().addItems(refund);
             if (!result.allAccepted()) {
-                var retcode = result.entries().isEmpty() ? Retcode.RET_FAIL
-                        : switch (result.entries().getFirst().status()) {
-                            case CAPACITY_FULL -> Retcode.RET_PACK_EXCEED_MAX_WEIGHT;
-                            case STACK_LIMIT -> Retcode.RET_FORGE_OUTPUT_STACK_LIMIT;
-                            default -> Retcode.RET_FAIL;
-                        };
+                var retcode =
+                        result.entries().isEmpty()
+                                ? Retcode.RET_FAIL
+                                : switch (result.entries().getFirst().status()) {
+                                    case CAPACITY_FULL -> Retcode.RET_PACK_EXCEED_MAX_WEIGHT;
+                                    case STACK_LIMIT -> Retcode.RET_FORGE_OUTPUT_STACK_LIMIT;
+                                    default -> Retcode.RET_FAIL;
+                                };
                 sendQueueManipulateError(retcode, type);
                 return;
             }
         }
 
         long points = player.getForgePoints() + (long) data.getForgePoint() * count;
-        player.setForgePoints((int) Math.min(points, PlayerProperty.PROP_PLAYER_FORGE_POINT.getMax()));
+        player.setForgePoints(
+                (int) Math.min(points, PlayerProperty.PROP_PLAYER_FORGE_POINT.getMax()));
         queues.remove(queueId - 1);
         player.save();
         sendForgeQueueDataNotify(true);
-        player.sendPacket(new PacketForgeQueueManipulateRsp(
-                Retcode.RET_SUCC, type, List.of(), refund, List.of()));
+        player.sendPacket(
+                new PacketForgeQueueManipulateRsp(
+                        Retcode.RET_SUCC, type, List.of(), refund, List.of()));
     }
 
     private void sendQueueManipulateError(Retcode retcode, ForgeQueueManipulateType type) {
-        player.sendPacket(new PacketForgeQueueManipulateRsp(
-                retcode, type, List.of(), List.of(), List.of()));
+        player.sendPacket(
+                new PacketForgeQueueManipulateRsp(retcode, type, List.of(), List.of(), List.of()));
     }
 
     public synchronized void handleForgeQueueManipulateReq(ForgeQueueManipulateReq req) {
@@ -438,7 +458,8 @@ public final class ForgingManager extends BasePlayerManager {
         }
 
         boolean hasChanges =
-                this.player.getActiveForges().stream().anyMatch(forge -> forge.updateChanged(currentTime));
+                this.player.getActiveForges().stream()
+                        .anyMatch(forge -> forge.updateChanged(currentTime));
 
         if (!hasChanges) {
             return;

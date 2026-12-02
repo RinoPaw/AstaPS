@@ -11,7 +11,8 @@ public class HandlerPlayerApplyEnterMpResultReq extends PacketHandler {
         PlayerApplyEnterMpResultReq req = PlayerApplyEnterMpResultReq.parseFrom(payload);
         var host = session.getPlayer();
         if (host == null || req.getApplyUid() == 0) return;
-        session.getServer().getMultiplayerSystem()
+        session.getServer()
+                .getMultiplayerSystem()
                 .applyEnterMpReply(host, req.getApplyUid(), req.getIsAgreed());
     }
 }

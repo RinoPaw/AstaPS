@@ -1,7 +1,6 @@
 package emu.grasscutter.game.tower;
 
 import emu.grasscutter.Grasscutter;
-
 import static org.junit.jupiter.api.Assertions.*;
 
 import emu.grasscutter.ServerResourceFixture;
@@ -16,17 +15,6 @@ import emu.grasscutter.net.proto.TowerFloorRecordOuterClass.TowerFloorRecord;
 import emu.grasscutter.server.game.GameServer;
 import emu.grasscutter.server.packet.send.PacketTowerAllDataRsp;
 import emu.grasscutter.utils.JsonUtils;
-
-import org.junit.jupiter.api.AfterEach;
-import org.junit.jupiter.api.BeforeEach;
-import org.junit.jupiter.api.Test;
-import org.junit.jupiter.api.extension.ExtendWith;
-import org.junit.jupiter.api.parallel.ResourceLock;
-import org.junit.jupiter.params.ParameterizedTest;
-import org.junit.jupiter.params.provider.ValueSource;
-
-import sun.misc.Unsafe;
-
 import java.lang.reflect.Field;
 import java.time.Instant;
 import java.util.Date;
@@ -35,6 +23,14 @@ import java.util.IdentityHashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.stream.Collectors;
+import org.junit.jupiter.api.AfterEach;
+import org.junit.jupiter.api.BeforeEach;
+import org.junit.jupiter.api.Test;
+import org.junit.jupiter.api.extension.ExtendWith;
+import org.junit.jupiter.api.parallel.ResourceLock;
+import org.junit.jupiter.params.ParameterizedTest;
+import org.junit.jupiter.params.provider.ValueSource;
+import sun.misc.Unsafe;
 
 @ExtendWith(ServerResourceFixture.class)
 @ResourceLock("GameData")
@@ -91,11 +87,10 @@ public final class TowerScheduleAvailabilityTest {
     @AfterEach
     @SuppressWarnings({"rawtypes", "unchecked"})
     void restoreResources() {
-        originalResources.forEach(
-                (resources, original) -> {
-                    resources.clear();
-                    ((Map) resources).putAll(original);
-                });
+        originalResources.forEach((resources, original) -> {
+            resources.clear();
+            ((Map) resources).putAll(original);
+        });
         Grasscutter.getConfig().server.game.gameOptions.tower.scheduleId = originalScheduleId;
         Grasscutter.getConfig().server.game.gameOptions.tower.rotate = originalRotate;
         Grasscutter.getConfig().server.game.gameOptions.tower.skipEntranceFloors = originalSkipEntranceFloors;
@@ -258,9 +253,9 @@ public final class TowerScheduleAvailabilityTest {
     private static TowerScheduleData schedule(String key) {
         var data =
                 JsonUtils.decode(
-                        """
+"""
 {"scheduleId":45,"entranceFloorId":[1001,1002,1003,1004,1005,1006,1007,1008],
- "%s":[null,{}, {"floorList":[]}, {"floorList":[2009,2010,2011,2012]}]}
+"%s":[null,{}, {"floorList":[]}, {"floorList":[2009,2010,2011,2012]}]}
 """
                                 .formatted(key),
                         TowerScheduleData.class);

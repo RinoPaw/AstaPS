@@ -28,11 +28,14 @@ public class ShopSystem extends BaseGameSystem {
 
     public static int getShopNextRefreshTime(ShopInfo shopInfo) {
         return switch (shopInfo.getShopRefreshType()) {
-            case SHOP_REFRESH_DAILY -> Utils.getNextTimestampOfThisHour(
+            case SHOP_REFRESH_DAILY ->
+                    Utils.getNextTimestampOfThisHour(
                     REFRESH_HOUR, TIME_ZONE, shopInfo.getShopRefreshParam());
-            case SHOP_REFRESH_WEEKLY -> Utils.getNextTimestampOfThisHourInNextWeek(
+            case SHOP_REFRESH_WEEKLY ->
+                    Utils.getNextTimestampOfThisHourInNextWeek(
                     REFRESH_HOUR, TIME_ZONE, shopInfo.getShopRefreshParam());
-            case SHOP_REFRESH_MONTHLY -> Utils.getNextTimestampOfThisHourInNextMonth(
+            case SHOP_REFRESH_MONTHLY ->
+                    Utils.getNextTimestampOfThisHourInNextMonth(
                     REFRESH_HOUR, TIME_ZONE, shopInfo.getShopRefreshParam());
             default -> 0;
         };
@@ -65,8 +68,7 @@ public class ShopSystem extends BaseGameSystem {
                 // excel data, so appending there would list those items twice. Fill only the
                 // shops it does not define.
                 GameData.getShopGoodsDataEntries()
-                        .forEach(
-                                (k, v) -> {
+                        .forEach((k, v) -> {
                                     int shopId = k.intValue();
                                     if (getShopData().containsKey(shopId)) return;
 
@@ -87,8 +89,7 @@ public class ShopSystem extends BaseGameSystem {
         try {
             Map<Integer, String> chestMap =
                     DataLoader.loadMap("ShopChest.v2.json", Integer.class, String.class);
-            chestMap.forEach(
-                    (chestId, itemStr) -> {
+            chestMap.forEach((chestId, itemStr) -> {
                         if (itemStr.isEmpty()) return;
                         var entries = itemStr.split(",");
                         var list = new ArrayList<ItemParamData>(entries.length);

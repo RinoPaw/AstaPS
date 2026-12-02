@@ -30,7 +30,11 @@ public class HandlerBuyGoodsReq extends PacketHandler {
             return;
         }
         int goodsId = request.getGoods().getGoodsId();
-        var goods = catalog.stream().filter(item -> item.getGoodsId() == goodsId).findFirst().orElse(null);
+        var goods =
+                catalog.stream()
+                        .filter(item -> item.getGoodsId() == goodsId)
+                        .findFirst()
+                        .orElse(null);
         if (goods == null || goods.getGoodsItem() == null || goods.getGoodsItem().getCount() <= 0) {
             session.send(new PacketBuyGoodsRsp(Retcode.RET_SVR_ERROR));
             return;
@@ -39,7 +43,9 @@ public class HandlerBuyGoodsReq extends PacketHandler {
         var player = session.getPlayer();
         PacketBuyGoodsRsp response;
         synchronized (player.getInventory()) {
-            response = purchase(player, shop.getArtifactShop(), goods, request.getShopType(), buyCount);
+            response =
+                    purchase(
+                            player, shop.getArtifactShop(), goods, request.getShopType(), buyCount);
         }
         session.send(response);
     }
@@ -123,19 +129,25 @@ public class HandlerBuyGoodsReq extends PacketHandler {
                 }
             }
             // The inventory checks admission before it authorizes the payment.
-            var receipt = inventory.addItems(
-                    output, ActionReason.Shop, InventoryAddPolicy.ALL_OR_NOTHING,
-                    () -> inventory.payItems(costs, buyCount), () -> {});
+            var receipt =
+                    inventory.addItems(
+                            output,
+                            ActionReason.Shop,
+                            InventoryAddPolicy.ALL_OR_NOTHING,
+                            () -> inventory.payItems(costs, buyCount),
+                            () -> {});
             if (!receipt.allAccepted()) {
-                if (receipt.entries().isEmpty()) return new PacketBuyGoodsRsp(Retcode.RET_SVR_ERROR);
+                if (receipt.entries().isEmpty())
+                    return new PacketBuyGoodsRsp(Retcode.RET_SVR_ERROR);
                 var status = receipt.entries().getFirst().status();
                 if (costume == null || status != InventoryAddResult.Status.EFFECT_FAILED) {
-                    return new PacketBuyGoodsRsp(switch (status) {
-                        case AUTHORIZATION_FAILED -> Retcode.RET_SHOP_CONTENT_NOT_MATCH;
-                        case CAPACITY_FULL -> Retcode.RET_PACK_EXCEED_MAX_WEIGHT;
-                        case STACK_LIMIT -> Retcode.RET_ITEM_EXCEED_LIMIT;
-                        default -> Retcode.RET_SVR_ERROR;
-                    });
+                    return new PacketBuyGoodsRsp(
+                            switch (status) {
+                                case AUTHORIZATION_FAILED -> Retcode.RET_SHOP_CONTENT_NOT_MATCH;
+                                case CAPACITY_FULL -> Retcode.RET_PACK_EXCEED_MAX_WEIGHT;
+                                case STACK_LIMIT -> Retcode.RET_ITEM_EXCEED_LIMIT;
+                                default -> Retcode.RET_SVR_ERROR;
+                            });
                 }
             }
             if (costume != null && !player.getCostumeList().contains(costume.getId())) {
@@ -149,11 +161,15 @@ public class HandlerBuyGoodsReq extends PacketHandler {
     }
 
     private static boolean hasCostumeUseAction(ItemData item) {
-        return item != null && item.isUseOnGain() && item.getItemType() == ItemType.ITEM_MATERIAL
+        return item != null
+                && item.isUseOnGain()
+                && item.getItemType() == ItemType.ITEM_MATERIAL
                 && item.getMaterialType() == MaterialType.MATERIAL_COSTUME
                 && item.getItemUseActions() != null
                 && item.getItemUseActions().stream()
-                        .anyMatch(action -> action != null
-                                && action.getItemUseOp() == ItemUseOp.ITEM_USE_GAIN_COSTUME);
+                        .anyMatch(action ->
+                                action != null
+                                        && action.getItemUseOp()
+                                                == ItemUseOp.ITEM_USE_GAIN_COSTUME);
     }
 }

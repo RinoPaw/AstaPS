@@ -1,12 +1,10 @@
 package emu.grasscutter;
 
 import com.google.gson.JsonParser;
-
-import org.junit.jupiter.api.extension.BeforeAllCallback;
-import org.junit.jupiter.api.extension.ExtensionContext;
-
 import java.nio.file.Files;
 import java.nio.file.Path;
+import org.junit.jupiter.api.extension.BeforeAllCallback;
+import org.junit.jupiter.api.extension.ExtensionContext;
 
 /** Prepares minimal resource paths for tests without starting a server. */
 public final class ServerResourceFixture implements BeforeAllCallback {

@@ -4,7 +4,6 @@ import static org.junit.jupiter.api.Assertions.*;
 
 import com.google.gson.JsonParser;
 import com.google.protobuf.CodedInputStream;
-
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.world.Position;
 import emu.grasscutter.net.packet.Opcodes;
@@ -14,11 +13,9 @@ import emu.grasscutter.net.proto.IceCreatureBuildReqOuterClass.IceCreatureBuildR
 import emu.grasscutter.net.proto.IceCreatureBuildRspOuterClass.IceCreatureBuildRsp;
 import emu.grasscutter.net.proto.IceCreatureSetTypeGadgetReqOuterClass.IceCreatureSetTypeGadgetReq;
 import emu.grasscutter.server.packet.recv.HandlerIceCreatureSetTypeGadgetReq;
-
-import org.junit.jupiter.api.Test;
-
 import java.util.HexFormat;
 import java.util.List;
+import org.junit.jupiter.api.Test;
 
 final class IceCreatureWheelTest {
     private static IceCreatureConfig config() {
@@ -27,8 +24,8 @@ final class IceCreatureWheelTest {
                 JsonParser.parseString(
                         """
                         [{"id":2,"order":1,"gadgetIdList":[73094010,73190019],"EIJNPJAALDL":20},
-                         {"id":20,"order":7,"gadgetIdList":[73174002,73174007],"EIJNPJAALDL":50},
-                         {"id":99,"gadgetIdList":[70000000]}]
+                        {"id":20,"order":7,"gadgetIdList":[73174002,73174007],"EIJNPJAALDL":50},
+                        {"id":99,"gadgetIdList":[70000000]}]
                         """));
         return config;
     }

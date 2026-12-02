@@ -12,10 +12,8 @@ public final class PacketBeyondHallUnlockNotify extends BasePacket {
         var themes =
                 GameData.getBeyondHallDataMap().values().stream()
                         .filter(hall -> !hall.isPublic())
-                        .filter(
-                                hall ->
-                                        GameData.getSceneDataMap()
-                                                .containsKey(hall.getMainSceneId()))
+                        .filter(hall ->
+                                GameData.getSceneDataMap().containsKey(hall.getMainSceneId()))
                         .map(hall -> hall.getId())
                         .sorted()
                         .toList();

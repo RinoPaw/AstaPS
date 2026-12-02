@@ -2,12 +2,10 @@ package emu.grasscutter.game.icecreature;
 
 import com.google.gson.JsonObject;
 import com.google.gson.JsonParser;
-
 import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.binout.config.ConfigEntityGadget;
 import emu.grasscutter.data.excels.GadgetData;
 import emu.grasscutter.utils.JsonUtils;
-
 import java.io.InputStreamReader;
 import java.nio.charset.StandardCharsets;
 import java.util.Map;
@@ -51,13 +49,11 @@ public final class IceCreatureResources {
         Definitions.DATA
                 .getAsJsonObject("gadgetConfigs")
                 .entrySet()
-                .forEach(
-                        entry ->
-                                configs.computeIfAbsent(
-                                        entry.getKey(),
-                                        ignored ->
-                                                JsonUtils.decode(
-                                                        entry.getValue(),
-                                                        ConfigEntityGadget.class)));
+                .forEach(entry ->
+                        configs.computeIfAbsent(
+                                entry.getKey(),
+                                ignored ->
+                                        JsonUtils.decode(
+                                                entry.getValue(), ConfigEntityGadget.class)));
     }
 }

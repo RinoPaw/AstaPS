@@ -50,7 +50,6 @@ public class MailHandler extends BasePlayerManager {
                                 + ":"
                                 + this.getPlayer().getNickname()
                                 + "]!");
-
     }
 
     public boolean deleteMail(int mailId) {
@@ -80,10 +79,14 @@ public class MailHandler extends BasePlayerManager {
                 int clientId = getClientMailId(message);
                 if (deleteMail(index)) deletedClientIds.add(clientId);
             }
-            Retcode result = deletedClientIds.isEmpty() && protectedMail ? Retcode.RET_FAIL : Retcode.RET_SUCC;
+            Retcode result =
+                    deletedClientIds.isEmpty() && protectedMail
+                            ? Retcode.RET_FAIL
+                            : Retcode.RET_SUCC;
             player.getSession().send(new PacketDelMailRsp(player, deletedClientIds, result));
             if (!deletedClientIds.isEmpty()) {
-                player.getSession().send(new PacketMailChangeNotify(player, null, deletedClientIds));
+                player.getSession()
+                        .send(new PacketMailChangeNotify(player, null, deletedClientIds));
             }
         }
     }

@@ -35,22 +35,40 @@ final class TeamSwitchResponseProtocolTest {
         assertEquals(8831, acknowledgement.getOpcode());
         assertEquals(8831, PacketOpcodes.ChooseCurAvatarTeamRsp);
         assertArrayEquals(new byte[] {0x10, (byte) teamId}, acknowledgement.getData());
-        assertEquals(teamId, ChooseCurAvatarTeamRsp.parseFrom(acknowledgement.getData()).getCurTeamId());
-        assertEquals(2, ChooseCurAvatarTeamRsp.getDescriptor().findFieldByName("cur_team_id").getNumber());
+        assertEquals(
+                teamId, ChooseCurAvatarTeamRsp.parseFrom(acknowledgement.getData()).getCurTeamId());
+        assertEquals(
+                2,
+                ChooseCurAvatarTeamRsp.getDescriptor().findFieldByName("cur_team_id").getNumber());
     }
 
     @Test
     void errorRetcodeUsesSignedInt32Field14() {
         var error = ChooseCurAvatarTeamRsp.newBuilder().setRetcode(-1).build();
         assertArrayEquals(HexFormat.of().parseHex("70ffffffffffffffffff01"), error.toByteArray());
-        assertEquals(14, ChooseCurAvatarTeamRsp.getDescriptor().findFieldByName("retcode").getNumber());
+        assertEquals(
+                14, ChooseCurAvatarTeamRsp.getDescriptor().findFieldByName("retcode").getNumber());
     }
 
     private static final class RecordingTransport implements GameSessionManager.KcpTunnel {
         final List<byte[]> writes = new ArrayList<>();
-        @Override public InetSocketAddress getAddress() { return new InetSocketAddress("127.0.0.1", 1); }
-        @Override public void writeData(byte[] data) { writes.add(data); }
-        @Override public void close() {}
-        @Override public int getSrtt() { return 0; }
+
+        @Override
+        public InetSocketAddress getAddress() {
+            return new InetSocketAddress("127.0.0.1", 1);
+        }
+
+        @Override
+        public void writeData(byte[] data) {
+            writes.add(data);
+        }
+
+        @Override
+        public void close() {}
+
+        @Override
+        public int getSrtt() {
+            return 0;
+        }
     }
 }

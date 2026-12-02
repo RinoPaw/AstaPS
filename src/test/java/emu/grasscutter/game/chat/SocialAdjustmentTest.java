@@ -45,12 +45,16 @@ class SocialAdjustmentTest {
 
         var unsafeField = Unsafe.class.getDeclaredField("theUnsafe");
         unsafeField.setAccessible(true);
-        var plugins = (PluginManager) ((Unsafe) unsafeField.get(null)).allocateInstance(PluginManager.class);
+        var plugins =
+                (PluginManager)
+                        ((Unsafe) unsafeField.get(null)).allocateInstance(PluginManager.class);
         var handlers = PluginManager.class.getDeclaredField("handlers");
         handlers.setAccessible(true);
         handlers.set(plugins, new LinkedHashMap<>());
-        plugins.registerListener(new EventHandler<>(PlayerChatEvent.class)
-                .priority(HandlerPriority.NORMAL).listener(event -> event.setTo(redirected)));
+        plugins.registerListener(
+                new EventHandler<>(PlayerChatEvent.class)
+                        .priority(HandlerPriority.NORMAL)
+                        .listener(event -> event.setTo(redirected)));
         var installed = Grasscutter.class.getDeclaredField("pluginManager");
         installed.setAccessible(true);
         var previous = installed.get(null);
@@ -66,7 +70,9 @@ class SocialAdjustmentTest {
         assertEquals(2, sender.sent.size());
         assertEquals(2, redirected.sent.size());
         for (BasePacket packet : redirected.sent) {
-            assertEquals(redirected.getUid(), ((PacketPrivateChatNotify) packet).getChatInfo().getToUid());
+            assertEquals(
+                    redirected.getUid(),
+                    ((PacketPrivateChatNotify) packet).getChatInfo().getToUid());
         }
     }
 
@@ -74,12 +80,13 @@ class SocialAdjustmentTest {
     void emptySignatureIsSavedAndAcknowledged() throws Exception {
         var packets = new ArrayList<BasePacket>();
         var player = new RecordingPlayer();
-        var session = new GameSession(null) {
-            @Override
-            public void send(BasePacket packet) {
-                packets.add(packet);
-            }
-        };
+        var session =
+                new GameSession(null) {
+                    @Override
+                    public void send(BasePacket packet) {
+                        packets.add(packet);
+                    }
+                };
         session.setPlayer(player);
         player.setSignature("previous signature");
 
@@ -88,7 +95,8 @@ class SocialAdjustmentTest {
 
         assertEquals("", player.getSignature());
         assertEquals(1, player.saves);
-        assertEquals("", SetPlayerSignatureRsp.parseFrom(packets.getLast().getData()).getSignature());
+        assertEquals(
+                "", SetPlayerSignatureRsp.parseFrom(packets.getLast().getData()).getSignature());
     }
 
     @Test
@@ -98,19 +106,26 @@ class SocialAdjustmentTest {
         var friend = new TestPlayer(server, 712002);
         var chat = new ChatSystem(server);
         chat.sendPrivateMessageFromServer(player.getUid(), "server welcome");
-        chat.sendPrivateMessageFromBot(GameConstants.SERVER_DPS_UID, player.getUid(), "test result");
+        chat.sendPrivateMessageFromBot(
+                GameConstants.SERVER_DPS_UID, player.getUid(), "test result");
         chat.sendPrivateMessage(friend, player.getUid(), "previous message");
         chat.sendPrivateMessage(player, friend.getUid(), "latest reply");
         player.sent.clear();
 
         chat.handlePullRecentChatReq(player);
 
-        var packet = player.sent.stream().filter(PacketPullRecentChatRsp.class::isInstance)
-                .findFirst().orElseThrow();
+        var packet =
+                player.sent.stream()
+                        .filter(PacketPullRecentChatRsp.class::isInstance)
+                        .findFirst()
+                        .orElseThrow();
         var recent = PullRecentChatRsp.parseFrom(packet.getData());
         assertEquals(3, recent.getChatInfoCount());
-        assertEquals(Set.of("server welcome", "test result", "latest reply"),
-                recent.getChatInfoList().stream().map(message -> message.getText()).collect(Collectors.toSet()));
+        assertEquals(
+                Set.of("server welcome", "test result", "latest reply"),
+                recent.getChatInfoList().stream()
+                        .map(message -> message.getText())
+                        .collect(Collectors.toSet()));
     }
 
     @Test
@@ -121,12 +136,16 @@ class SocialAdjustmentTest {
         int ownedId = 10000021;
         int removedId = 10000023;
         player.setShowAvatarList(List.of(removedId, ownedId));
-        player.getAvatars().getAvatars().put(ownedId, new Avatar() {
-            @Override
-            public ShowAvatarInfo toShowAvatarInfoProto() {
-                return ShowAvatarInfo.newBuilder().setAvatarId(ownedId).build();
-            }
-        });
+        player.getAvatars()
+                .getAvatars()
+                .put(
+                        ownedId,
+                        new Avatar() {
+                            @Override
+                            public ShowAvatarInfo toShowAvatarInfoProto() {
+                                return ShowAvatarInfo.newBuilder().setAvatarId(ownedId).build();
+                            }
+                        });
 
         var detail = player.getSocialDetail().build();
         assertEquals("Profile Traveler", detail.getNickname());

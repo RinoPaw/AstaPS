@@ -28,11 +28,15 @@ class AchievementGroupedWatcherProgressTest {
         var data = GameData.getAchievementDataMap();
         var previous = new HashMap<Integer, AchievementData>();
         for (int id : List.of(FIRST, SECOND, LAST)) {
-            var row = new Gson().fromJson("""
-                    {"id":%d,"progress":%d,"groupAchievementIdList":[%d,%d,%d],
-                     "triggerConfig":{"triggerType":"TRIGGER_UNLOCK_RECIPE","paramList":[""]}}
-                    """.formatted(id, 10 << (id - FIRST), FIRST, SECOND, LAST),
-                    AchievementData.class);
+            var row =
+                    new Gson()
+                            .fromJson(
+                                    """
+                                    {"id":%d,"progress":%d,"groupAchievementIdList":[%d,%d,%d],
+                                    "triggerConfig":{"triggerType":"TRIGGER_UNLOCK_RECIPE","paramList":[""]}}
+                                    """
+                                            .formatted(id, 10 << (id - FIRST), FIRST, SECOND, LAST),
+                                    AchievementData.class);
             previous.put(id, data.put(id, row));
         }
         try {
@@ -64,22 +68,34 @@ class AchievementGroupedWatcherProgressTest {
             assertEquals(40, last.getCurProgress());
         } finally {
             previous.forEach((id, old) -> {
-                if (old == null) data.remove(id.intValue()); else data.put(id.intValue(), old);
+                if (old == null) data.remove(id.intValue());
+                else data.put(id.intValue(), old);
             });
         }
     }
 
     private static final class RecordingPlayer extends Player {
         final RecordingAchievements achievements = new RecordingAchievements(this);
-        @Override public Achievements getAchievements() { return achievements; }
-        @Override public void sendPacket(BasePacket packet) {}
+
+        @Override
+        public Achievements getAchievements() {
+            return achievements;
+        }
+
+        @Override
+        public void sendPacket(BasePacket packet) {}
     }
 
     private static final class RecordingAchievements extends Achievements {
         int saves;
+
         RecordingAchievements(Player player) {
             super(null, 1, player, new HashMap<>(), 0, new ArrayList<>());
         }
-        @Override public void save() { saves++; }
+
+        @Override
+        public void save() {
+            saves++;
+        }
     }
 }

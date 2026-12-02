@@ -24,14 +24,18 @@ public class BattlePassMissionData extends GameResource {
     private transient Set<Integer> mainParams;
 
     public WatcherTriggerType getTriggerType() {
-        return triggerConfig == null ? WatcherTriggerType.TRIGGER_NONE : triggerConfig.getTriggerType();
+        return triggerConfig == null
+                ? WatcherTriggerType.TRIGGER_NONE
+                : triggerConfig.getTriggerType();
     }
 
     public boolean isCycleRefresh() {
         return getRefreshType() == null
-                || getRefreshType() == BattlePassMissionRefreshType.BATTLE_PASS_MISSION_REFRESH_DAILY
                 || getRefreshType()
-                        == BattlePassMissionRefreshType.BATTLE_PASS_MISSION_REFRESH_CYCLE_CROSS_SCHEDULE;
+                        == BattlePassMissionRefreshType.BATTLE_PASS_MISSION_REFRESH_DAILY
+                || getRefreshType()
+                        == BattlePassMissionRefreshType
+                                .BATTLE_PASS_MISSION_REFRESH_CYCLE_CROSS_SCHEDULE;
     }
 
     public boolean isValidRefreshType() {
@@ -42,40 +46,47 @@ public class BattlePassMissionData extends GameResource {
     public void onLoad() {
         if (triggerConfig != null && triggerConfig.isResinConsumption()) {
             this.mainParams = Set.of(106);
-        } else if (triggerConfig != null && triggerConfig.paramList != null
+        } else if (triggerConfig != null
+                && triggerConfig.paramList != null
                 && triggerConfig.paramList.length > 0) {
             var params = getTriggerConfig().getParamList()[0];
             if ((params != null) && !params.isEmpty()) {
-                this.mainParams = Arrays.stream(params.split("[:;,]"))
-                .filter(s -> s.matches("\\d+"))
-                .map(Integer::parseInt)
-                .collect(Collectors.toSet());
+                this.mainParams =
+                        Arrays.stream(params.split("[:;,]"))
+                                .filter(s -> s.matches("\\d+"))
+                                .map(Integer::parseInt)
+                                .collect(Collectors.toSet());
             }
         }
     }
 
     public emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission toProto() {
         var protoBuilder =
-                emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission.newBuilder();
+                emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission
+                        .newBuilder();
 
         protoBuilder
                 .setMissionId(getId())
                 .setTotalProgress(this.getProgress())
                 .setRewardBattlePassPoint(this.getAddPoint())
                 .setMissionStatus(MissionStatus.MissionStatus_MISSION_UNFINISHED)
-                .setMissionType(this.getRefreshType() == null ? 0 : this.getRefreshType().getValue());
+                .setMissionType(
+                        this.getRefreshType() == null ? 0 : this.getRefreshType().getValue());
 
         return protoBuilder.build();
     }
 
     @Getter
     public static class TriggerConfig {
-        @SerializedName("triggerType") private String triggerName;
+        @SerializedName("triggerType")
+        private String triggerName;
+
         private String[] paramList;
 
         public WatcherTriggerType getTriggerType() {
             // The authored resin watcher subscribes to the server's original-resin spending event.
-            return isResinConsumption() ? WatcherTriggerType.TRIGGER_COST_MATERIAL
+            return isResinConsumption()
+                    ? WatcherTriggerType.TRIGGER_COST_MATERIAL
                     : WatcherTriggerType.getTypeByName(triggerName);
         }
 

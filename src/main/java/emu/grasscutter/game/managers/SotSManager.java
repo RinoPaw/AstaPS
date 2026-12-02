@@ -28,8 +28,8 @@ public class SotSManager extends BasePlayerManager {
 
     /**
      * How close the player must be to a statue for the region to count as entered. Deliberately
-     * conservative: the real client-side value is not exposed in any config we can read, and
-     * {@link #updateStatueProximity()} logs the measured distance so this can be corrected.
+     * conservative: the real client-side value is not exposed in any config we can read, and {@link
+     * #updateStatueProximity()} logs the measured distance so this can be corrected.
      */
     private static final double STATUE_REGION_RADIUS = 15.0;
 
@@ -39,7 +39,8 @@ public class SotSManager extends BasePlayerManager {
     private static final long PROXIMITY_PERIOD_MS = 2000;
 
     /** Shared by every player's proximity timer thread, so it has to be a concurrent map. */
-    private static final java.util.Map<Integer, java.util.List<emu.grasscutter.data.binout.ScenePointEntry>>
+    private static final java.util.Map<
+                    Integer, java.util.List<emu.grasscutter.data.binout.ScenePointEntry>>
             STATUE_POINT_CACHE = new java.util.concurrent.ConcurrentHashMap<>();
 
     private Timer proximityTimer;
@@ -115,17 +116,17 @@ public class SotSManager extends BasePlayerManager {
      * Distance-driven replacement for {@link #handleEnterTransPointRegionNotify()}.
      *
      * <p>7.1's CmdId for {@code EnterTransPointRegionNotify} is unknown in PacketOpcodes (the value
-     * there is a guess carried over from 7.0), so the client's own region notification never reaches
-     * this class and the auto-recover timer never starts: standing at a statue heals nothing and the
-     * client's 神像的恩泽 panel reads a spring volume of zero. Detecting proximity here gives the
-     * same behaviour without depending on that opcode, and it logs the measured distance so the
-     * radius below can be calibrated against the real one.
+     * there is a guess carried over from 7.0), so the client's own region notification never
+     * reaches this class and the auto-recover timer never starts: standing at a statue heals
+     * nothing and the client's 神像的恩泽 panel reads a spring volume of zero. Detecting proximity here
+     * gives the same behaviour without depending on that opcode, and it logs the measured distance
+     * so the radius below can be calibrated against the real one.
      */
     public void refreshNearbyStatueInteractions() {
         this.updateStatueProximity();
         if (player.getScene() != null && nearbyStatuePointId > 0) {
-            player.getProgressManager().refreshStatueGoddessInteractions(
-                    player.getSceneId(), nearbyStatuePointId);
+            player.getProgressManager()
+                    .refreshStatueGoddessInteractions(player.getSceneId(), nearbyStatuePointId);
         }
     }
 
@@ -160,7 +161,10 @@ public class SotSManager extends BasePlayerManager {
             if (nearestId != nearbyStatuePointId) {
                 logger.info(
                         "Statue region entered by proximity uid={} scene={} point={} dist={}",
-                        player.getUid(), sceneId, nearestId, String.format("%.1f", nearest));
+                        player.getUid(),
+                        sceneId,
+                        nearestId,
+                        String.format("%.1f", nearest));
                 nearbyStatuePointId = nearestId;
                 handleEnterTransPointRegionNotify();
             }
@@ -171,7 +175,10 @@ public class SotSManager extends BasePlayerManager {
                 lastNearLogMs = nowMs;
                 logger.info(
                         "Near statue uid={} scene={} point={} dist={} (radius={})",
-                        player.getUid(), sceneId, nearestId, String.format("%.1f", nearest),
+                        player.getUid(),
+                        sceneId,
+                        nearestId,
+                        String.format("%.1f", nearest),
                         String.format("%.1f", STATUE_REGION_RADIUS));
             }
             if (nearbyStatuePointId != 0) leaveStatueRegion();
@@ -186,8 +193,8 @@ public class SotSManager extends BasePlayerManager {
     }
 
     /** Statue trans points of one scene, resolved once and cached. */
-    private static java.util.List<emu.grasscutter.data.binout.ScenePointEntry>
-            statuePointsForScene(int sceneId) {
+    private static java.util.List<emu.grasscutter.data.binout.ScenePointEntry> statuePointsForScene(
+            int sceneId) {
         return STATUE_POINT_CACHE.computeIfAbsent(
                 sceneId,
                 id -> {
@@ -208,7 +215,10 @@ public class SotSManager extends BasePlayerManager {
         if (proximityTimer != null) return;
         proximityTimer = new Timer("SotSProximity-" + player.getUid(), true);
         proximityTimer.schedule(new ProximityTick(), 1000, PROXIMITY_PERIOD_MS);
-        logger.info("Statue proximity probe started uid={} period={}ms", player.getUid(), PROXIMITY_PERIOD_MS);
+        logger.info(
+                "Statue proximity probe started uid={} period={}ms",
+                player.getUid(),
+                PROXIMITY_PERIOD_MS);
     }
 
     public void stopProximityProbe() {
@@ -242,26 +252,25 @@ public class SotSManager extends BasePlayerManager {
             } catch (Throwable t) {
                 // A probe failure must never take the player or the server down; the region heal is
                 // an enhancement, not a requirement.
-                logger.trace("Statue proximity probe failed uid={}: {}", player.getUid(), t.toString());
+                logger.trace(
+                        "Statue proximity probe failed uid={}: {}", player.getUid(), t.toString());
             }
         }
     }
 
     // autoRevive automatically revives all team members.
     public void autoRevive() {
-        player
-                .getTeamManager()
+        player.getTeamManager()
                 .getActiveTeam()
-                .forEach(
-                        entity -> {
-                            boolean isAlive = entity.isAlive();
-                            if (isAlive) {
-                                return;
-                            }
-                            logger.trace("Reviving avatar " + entity.getAvatar().getAvatarData().getName());
-                            player.getTeamManager().reviveAvatar(entity.getAvatar());
-                            player.getTeamManager().healAvatar(entity.getAvatar(), 30, 0);
-                        });
+                .forEach(entity -> {
+                    boolean isAlive = entity.isAlive();
+                    if (isAlive) {
+                        return;
+                    }
+                    logger.trace("Reviving avatar " + entity.getAvatar().getAvatarData().getName());
+                    player.getTeamManager().reviveAvatar(entity.getAvatar());
+                    player.getTeamManager().healAvatar(entity.getAvatar(), 30, 0);
+                });
     }
 
     public void checkAndHealAvatar(EntityAvatar entity) {
@@ -278,7 +287,8 @@ public class SotSManager extends BasePlayerManager {
                 return;
             }
 
-            // healAvatar() refuses a character that is not alive, so a knocked-out team member has to
+            // healAvatar() refuses a character that is not alive, so a knocked-out team member has
+            // to
             // be revived before it can be healed.
             boolean healed;
             if (entity.isAlive()) {
@@ -292,12 +302,15 @@ public class SotSManager extends BasePlayerManager {
             if (!healed) {
                 logger.info(
                         "Statue heal did not apply uid={} avatar={}",
-                        player.getUid(), entity.getAvatar().getAvatarId());
+                        player.getUid(),
+                        entity.getAvatar().getAvatarId());
                 return;
             }
 
-            // The spring volume budget is deliberately not charged. Genshin's refill wait only makes
-            // the statue unusable exactly when it is needed - a player who just died gets revived and
+            // The spring volume budget is deliberately not charged. Genshin's refill wait only
+            // makes
+            // the statue unusable exactly when it is needed - a player who just died gets revived
+            // and
             // then sits at 1 HP because the balance is empty - and recharging it takes ~25 minutes.
             // On a private server that wait buys nothing, so healing is free and the volume stays
             // full for display purposes only.
@@ -306,8 +319,7 @@ public class SotSManager extends BasePlayerManager {
                     entity.getAvatar().getAvatarData().getName(),
                     needHP,
                     getCurrentVolume());
-            player
-                    .getSession()
+            player.getSession()
                     .send(
                             new PacketEntityFightPropChangeReasonNotify(
                                     entity,
@@ -316,14 +328,16 @@ public class SotSManager extends BasePlayerManager {
                                     List.of(3),
                                     PropChangeReason.PropChangeReason_PROP_CHANGE_STATUE_RECOVER,
                                     ChangHpReason.ChangHpReason_CHANGE_HP_ADD_STATUE));
-            player
-                    .getSession()
-                    .send(new PacketEntityFightPropUpdateNotify(entity, FightProperty.FIGHT_PROP_CUR_HP));
+            player.getSession()
+                    .send(
+                            new PacketEntityFightPropUpdateNotify(
+                                    entity, FightProperty.FIGHT_PROP_CUR_HP));
         }
     }
 
     public void refillSpringVolume() {
-        // Temporary: Max spring volume depends on level of the statues in Mondstadt and Liyue. Override
+        // Temporary: Max spring volume depends on level of the statues in Mondstadt and Liyue.
+        // Override
         // until we have statue level.
         // TODO: remove
         // https://genshin-impact.fandom.com/wiki/Statue_of_The_Seven#:~:text=region%20of%20Inazuma.-,Statue%20Levels,-Upon%20first%20unlocking
@@ -339,9 +353,9 @@ public class SotSManager extends BasePlayerManager {
     /**
      * Accrues spring volume from the time since it was last spent, independent of where the player
      * is. Split out of {@link #refillSpringVolume()} because that method also force-enables 100%
-     * auto recovery, which must not be re-applied on a tick the player is nowhere near a statue
-     * (it would override their own panel settings). Running this from the always-on proximity tick
-     * is what makes the volume recover after being spent; before, it only ran off the auto-recover
+     * auto recovery, which must not be re-applied on a tick the player is nowhere near a statue (it
+     * would override their own panel settings). Running this from the always-on proximity tick is
+     * what makes the volume recover after being spent; before, it only ran off the auto-recover
      * timer, which stops the moment the player walks away, so the balance stayed at zero forever.
      */
     private void applyTimeBasedRefill() {
@@ -361,7 +375,10 @@ public class SotSManager extends BasePlayerManager {
             lastRefillLogMs = nowMs;
             logger.info(
                     "Statue spring volume refilled uid={} +{} ({} -> {})",
-                    player.getUid(), volumeRefilled, currentVolume, newVolume);
+                    player.getUid(),
+                    volumeRefilled,
+                    currentVolume,
+                    newVolume);
         }
         setCurrentVolume(newVolume);
     }
@@ -382,12 +399,15 @@ public class SotSManager extends BasePlayerManager {
                 List<EntityAvatar> activeTeam = player.getTeamManager().getActiveTeam();
                 // When the statue does not have enough remaining volume:
                 //      Enhanced experience: Enable priority healing
-                //                              The current active character will get healed first, then
+                //                              The current active character will get healed first,
+                // then
                 // sequential.
                 //      Vanilla experience: Disable priority healing
                 //                              Sequential healing based on character index.
                 int priorityIndex =
-                        enablePriorityHealing ? player.getTeamManager().getCurrentCharacterIndex() : -1;
+                        enablePriorityHealing
+                                ? player.getTeamManager().getCurrentCharacterIndex()
+                                : -1;
                 if (priorityIndex >= 0) {
                     checkAndHealAvatar(activeTeam.get(priorityIndex));
                 }
@@ -438,7 +458,8 @@ public class SotSManager extends BasePlayerManager {
         // "Offer all" used to only process one level per request; loop until max
         // level, out of oculi, or inventory empty.
         while (remainingOffer > 0) {
-            var nextStatuePromoteData = GameData.getStatuePromoteData(cityId, cityInfo.getLevel() + 1);
+            var nextStatuePromoteData =
+                    GameData.getStatuePromoteData(cityId, cityInfo.getLevel() + 1);
             var nextCityLevelup = GameData.getCityLevelupData(cityId, cityInfo.getLevel() + 1);
 
             int costItemId;
@@ -507,9 +528,11 @@ public class SotSManager extends BasePlayerManager {
             if (!grants.isEmpty()) {
                 for (var e : grants.int2IntEntrySet()) {
                     if (e.getIntValue() > 0) {
-                        player
-                                .getInventory()
-                                .addItem(e.getIntKey(), e.getIntValue(), ActionReason.CityLevelupReward);
+                        player.getInventory()
+                                .addItem(
+                                        e.getIntKey(),
+                                        e.getIntValue(),
+                                        ActionReason.CityLevelupReward);
                     }
                 }
             } else if (rewardIds != null) {
@@ -517,9 +540,9 @@ public class SotSManager extends BasePlayerManager {
                 for (var rewardId : rewardIds) {
                     RewardData rewardData = GameData.getRewardDataMap().get(rewardId);
                     if (rewardData == null) continue;
-                    player
-                            .getInventory()
-                            .addItemParamDatas(rewardData.getRewardItemList(), ActionReason.CityLevelupReward);
+                    player.getInventory()
+                            .addItemParamDatas(
+                                    rewardData.getRewardItemList(), ActionReason.CityLevelupReward);
                 }
             }
 

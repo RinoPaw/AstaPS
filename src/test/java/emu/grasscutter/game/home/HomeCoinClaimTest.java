@@ -36,12 +36,13 @@ final class HomeCoinClaimTest {
         currency = new Gson().fromJson("{id:204,itemType:'ITEM_VIRTUAL'}", ItemData.class);
         previous = GameData.getItemDataMap().put(HOME_COIN, currency);
         player = new RecordingPlayer();
-        session = new GameSession(null) {
-            @Override
-            public void send(BasePacket packet) {
-                packets.add(packet);
-            }
-        };
+        session =
+                new GameSession(null) {
+                    @Override
+                    public void send(BasePacket packet) {
+                        packets.add(packet);
+                    }
+                };
         session.setPlayer(player);
         player.home.setStoredCoin(AMOUNT);
     }
@@ -58,8 +59,11 @@ final class HomeCoinClaimTest {
         var refusal = claim();
         assertEquals(Retcode.RET_HOME_COIN_EXCEED_LIMIT_VALUE, refusal.getRetcode());
         assertEquals(AMOUNT, refusal.getHomeCoin().getStoreValue());
-        assertEquals(AMOUNT, HomeResourceNotify.parseFrom(
-                packet(PacketOpcodes.HomeResourceNotify).getData()).getHomeCoin().getStoreValue());
+        assertEquals(
+                AMOUNT,
+                HomeResourceNotify.parseFrom(packet(PacketOpcodes.HomeResourceNotify).getData())
+                        .getHomeCoin()
+                        .getStoreValue());
         assertEquals(Integer.MAX_VALUE - AMOUNT + 1, player.getHomeCoin());
         assertEquals(0, player.home.saves);
 
@@ -100,7 +104,10 @@ final class HomeCoinClaimTest {
     }
 
     private BasePacket packet(int opcode) {
-        return packets.stream().filter(packet -> packet.getOpcode() == opcode).findFirst().orElseThrow();
+        return packets.stream()
+                .filter(packet -> packet.getOpcode() == opcode)
+                .findFirst()
+                .orElseThrow();
     }
 
     private static final class RecordingPlayer extends Player {
@@ -122,7 +129,23 @@ final class HomeCoinClaimTest {
         private int saves;
 
         private RecordingHome() {
-            super(null, 0, null, 1, 0, 0, 0, 0, 0, new ArrayList<>(), null, null, null, 0, null, null);
+            super(
+                    null,
+                    0,
+                    null,
+                    1,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    new ArrayList<>(),
+                    null,
+                    null,
+                    null,
+                    0,
+                    null,
+                    null);
         }
 
         @Override

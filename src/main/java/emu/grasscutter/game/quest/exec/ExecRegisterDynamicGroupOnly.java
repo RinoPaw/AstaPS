@@ -27,11 +27,16 @@ public final class ExecRegisterDynamicGroupOnly extends QuestExecHandler {
         var state = quest.getState();
         scripts.whenInitialized(ready -> {
             if (!ready) return;
-            scene.getScheduler().scheduleDelayedTask(() -> {
-                if (!scripts.isDestroyed() && owner.getScene() == scene && quest.getState() == state) {
-                    registerGroups(quest, scene, groups);
-                }
-            }, 1);
+            scene.getScheduler()
+                    .scheduleDelayedTask(
+                            () -> {
+                                if (!scripts.isDestroyed()
+                                        && owner.getScene() == scene
+                                        && quest.getState() == state) {
+                                    registerGroups(quest, scene, groups);
+                                }
+                            },
+                            1);
         });
         return true;
     }
@@ -39,8 +44,12 @@ public final class ExecRegisterDynamicGroupOnly extends QuestExecHandler {
     static int[] parseGroupIds(String... params) {
         if (params == null || params.length != 1 || params[0] == null) return new int[0];
         try {
-            var ids = Arrays.stream(params[0].split(",", -1))
-                    .map(String::trim).mapToInt(Integer::parseInt).distinct().toArray();
+            var ids =
+                    Arrays.stream(params[0].split(",", -1))
+                            .map(String::trim)
+                            .mapToInt(Integer::parseInt)
+                            .distinct()
+                            .toArray();
             return Arrays.stream(ids).allMatch(id -> id > 0) ? ids : new int[0];
         } catch (NumberFormatException ignored) {
             return new int[0];
@@ -57,8 +66,13 @@ public final class ExecRegisterDynamicGroupOnly extends QuestExecHandler {
                 success = false;
                 continue;
             }
-            changed |= parent.rememberRegisteredGroup(QuestGroupSuite.of()
-                    .scene(scene.getId()).group(group).suite(initialSuite).build());
+            changed |=
+                    parent.rememberRegisteredGroup(
+                            QuestGroupSuite.of()
+                                    .scene(scene.getId())
+                                    .group(group)
+                                    .suite(initialSuite)
+                                    .build());
         }
         if (changed) parent.save();
         return success;

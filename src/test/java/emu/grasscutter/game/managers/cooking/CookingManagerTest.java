@@ -3,7 +3,6 @@ package emu.grasscutter.game.managers.cooking;
 import static org.junit.jupiter.api.Assertions.*;
 
 import com.google.gson.Gson;
-
 import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.common.ItemParamData;
 import emu.grasscutter.data.excels.*;
@@ -20,11 +19,9 @@ import emu.grasscutter.game.systems.InventorySystem;
 import emu.grasscutter.net.packet.*;
 import emu.grasscutter.net.proto.PlayerCookReqOuterClass.PlayerCookReq;
 import emu.grasscutter.net.proto.PlayerCookRspOuterClass.PlayerCookRsp;
-
-import org.junit.jupiter.api.*;
-
 import java.util.*;
 import java.util.function.BooleanSupplier;
+import org.junit.jupiter.api.*;
 
 final class CookingManagerTest {
     private static final Gson GSON = new Gson();
@@ -99,21 +96,33 @@ final class CookingManagerTest {
     void specialtyReplacementUsesTheAuthoredRateForTheCookedQuality() throws Exception {
         final int specialty = 991334;
         var items = GameData.getItemDataMap();
-        var previousSpecialty = items.put(specialty, GSON.fromJson(
-                """
-                {"id":991334,"itemType":"ITEM_MATERIAL","rankLevel":1,"stackLimit":99}
-                """, ItemData.class));
+        var previousSpecialty =
+                items.put(
+                        specialty,
+                        GSON.fromJson(
+                                """
+                                {"id":991334,"itemType":"ITEM_MATERIAL","rankLevel":1,"stackLimit":99}
+                                """,
+                                ItemData.class));
         try {
             player.ownsAssistant = true;
-            GameData.getCookRecipeDataMap().put(RECIPE, GSON.fromJson(
-                    """
-                    {"id":991330,"maxProficiency":10,"inputVec":[{"id":100001,"count":2}],
-                     "qualityOutputVec":[{"id":991331,"count":1},{"id":991331,"count":1},{"id":991331,"count":1}]}
-                    """, CookRecipeData.class));
-            GameData.getCookBonusDataMap().put(ASSISTANT, GSON.fromJson(
-                    """
-                    {"avatarId":991332,"recipeId":991330,"paramVec":[991334,0],"complexParamVec":[0,0,100]}
-                    """, CookBonusData.class));
+            GameData.getCookRecipeDataMap()
+                    .put(
+                            RECIPE,
+                            GSON.fromJson(
+                                    """
+                                    {"id":991330,"maxProficiency":10,"inputVec":[{"id":100001,"count":2}],
+                                    "qualityOutputVec":[{"id":991331,"count":1},{"id":991331,"count":1},{"id":991331,"count":1}]}
+                                    """,
+                                    CookRecipeData.class));
+            GameData.getCookBonusDataMap()
+                    .put(
+                            ASSISTANT,
+                            GSON.fromJson(
+                                    """
+                                    {"avatarId":991332,"recipeId":991330,"paramVec":[991334,0],"complexParamVec":[0,0,100]}
+                                    """,
+                                    CookBonusData.class));
 
             var normal = cook(4, ASSISTANT, 1);
             assertEquals(1, normal.getItemListCount());
@@ -226,10 +235,14 @@ final class CookingManagerTest {
 
     @Test
     void alreadyKnownOrMissingRecipesDoNotConsumeTheBook() {
-        var bookData = GSON.fromJson("""
-                {"id":991335,"itemType":"ITEM_MATERIAL","useTarget":"ITEM_USE_TARGET_NONE",
-                 "itemUse":[{"useOp":"ITEM_USE_UNLOCK_COOK_RECIPE","useParam":["%d"]}]}
-                """.formatted(RECIPE), ItemData.class);
+        var bookData =
+                GSON.fromJson(
+                        """
+                        {"id":991335,"itemType":"ITEM_MATERIAL","useTarget":"ITEM_USE_TARGET_NONE",
+                        "itemUse":[{"useOp":"ITEM_USE_UNLOCK_COOK_RECIPE","useParam":["%d"]}]}
+                        """
+                                .formatted(RECIPE),
+                        ItemData.class);
         bookData.onLoad();
         player.inventory.book = new GameItem(bookData, 2);
         var system = new InventorySystem(null);
@@ -258,14 +271,15 @@ final class CookingManagerTest {
         final TestInventory inventory = new TestInventory(this);
         final CookingManager cooking = new CookingManager(this);
         int cookedForMission;
-        final BattlePassManager battlePass = new BattlePassManager(this) {
-            @Override
-            public void triggerMission(WatcherTriggerType type, int param, int progress) {
-                assertEquals(WatcherTriggerType.TRIGGER_DO_COOK, type);
-                assertEquals(1, param);
-                cookedForMission += progress;
-            }
-        };
+        final BattlePassManager battlePass =
+                new BattlePassManager(this) {
+                    @Override
+                    public void triggerMission(WatcherTriggerType type, int param, int progress) {
+                        assertEquals(WatcherTriggerType.TRIGGER_DO_COOK, type);
+                        assertEquals(1, param);
+                        cookedForMission += progress;
+                    }
+                };
         boolean ownsAssistant;
         final AvatarStorage storage =
                 new AvatarStorage(this) {

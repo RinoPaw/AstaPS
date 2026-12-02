@@ -8,10 +8,8 @@ import emu.grasscutter.game.avatar.Avatar;
 import emu.grasscutter.game.props.FightProperty;
 import emu.grasscutter.net.proto.ChangeEnergyReasonOuterClass.ChangeEnergyReason;
 import emu.grasscutter.utils.JsonUtils;
-
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
-
 import sun.misc.Unsafe;
 
 @ExtendWith(ServerResourceFixture.class)
@@ -36,16 +34,11 @@ final class BurstlessAvatarEnergyTest {
             ownedAvatar.set(entity, avatar);
             assertNull(entity.GetEnergyProp(avatar));
             // The former code threw here during a Hall void respawn, before transfer could finish.
-            assertDoesNotThrow(
-                    () ->
-                            entity.clearEnergy(
-                                    ChangeEnergyReason.ChangeEnergyReason_CHANGE_ENERGY_NONE));
-            assertDoesNotThrow(
-                    () ->
-                            entity.consumeEnergy(
-                                    30,
-                                    ChangeEnergyReason
-                                            .ChangeEnergyReason_CHANGE_ENERGY_SKILL_START));
+            assertDoesNotThrow(() ->
+                    entity.clearEnergy(ChangeEnergyReason.ChangeEnergyReason_CHANGE_ENERGY_NONE));
+            assertDoesNotThrow(() ->
+                    entity.consumeEnergy(
+                            30, ChangeEnergyReason.ChangeEnergyReason_CHANGE_ENERGY_SKILL_START));
         }
     }
 

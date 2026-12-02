@@ -14,7 +14,8 @@ import org.junit.jupiter.api.Test;
  * Pins TowerTeamSelectReq's field numbers to what the 7.2 client writes.
  *
  * <p>A dump that reads fields out of the client's parse routine alone loses this message's team
- * list - the client only ever sends it - and the abyss then silently gets no team. In 7.2, tower_team_list is field 1 and floor_id is field 11.
+ * list - the client only ever sends it - and the abyss then silently gets no team. In 7.2,
+ * tower_team_list is field 1 and floor_id is field 11.
  *
  * <p>These cases build the payload by hand at those numbers rather than through the generated
  * builder, so a regeneration that dropped tower_team_list again would fail here instead of in game.

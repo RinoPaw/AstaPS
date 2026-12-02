@@ -26,26 +26,33 @@ final class QuestSavedConditionsRegressionTest {
     @Test
     void startingOrResumingAQuestRechecksSavedSubquestStates() {
         var recorder = new QuestEventRecorder(new Player());
-        var quest = quest(null, """
-                {"subId":7722202,"mainId":77222,"finishCond":[
-                  {"type":"QUEST_CONTENT_QUEST_STATE_EQUAL","param":[7721603,3]},
-                  {"type":"QUEST_CONTENT_QUEST_STATE_EQUAL","param":[7721703,3]}],
-                 "failCond":[{"type":"QUEST_CONTENT_QUEST_STATE_NOT_EQUAL","param":[7721803,3]}]}
-                """);
+        var quest =
+                quest(
+                        null,
+                        """
+                        {"subId":7722202,"mainId":77222,"finishCond":[
+                          {"type":"QUEST_CONTENT_QUEST_STATE_EQUAL","param":[7721603,3]},
+                          {"type":"QUEST_CONTENT_QUEST_STATE_EQUAL","param":[7721703,3]}],
+                         "failCond":[{"type":"QUEST_CONTENT_QUEST_STATE_NOT_EQUAL","param":[7721803,3]}]}
+                        """);
 
         recorder.manager().checkQuestAlreadyFulfilled(quest);
 
-        assertEquals(List.of(QUEST_CONTENT_QUEST_STATE_EQUAL, QUEST_CONTENT_QUEST_STATE_NOT_EQUAL),
+        assertEquals(
+                List.of(QUEST_CONTENT_QUEST_STATE_EQUAL, QUEST_CONTENT_QUEST_STATE_NOT_EQUAL),
                 recorder.types());
     }
 
     @Test
     void loginRechecksInventoryPredicatesInFailConditions() {
         var recorder = new QuestEventRecorder(new Player());
-        var quest = quest(null, """
-                {"subId":2003604,"mainId":20036,"finishCond":[],
-                 "failCond":[{"type":"QUEST_CONTENT_ITEM_LESS_THAN","param":[100057,3]}]}
-                """);
+        var quest =
+                quest(
+                        null,
+                        """
+                        {"subId":2003604,"mainId":20036,"finishCond":[],
+                         "failCond":[{"type":"QUEST_CONTENT_ITEM_LESS_THAN","param":[100057,3]}]}
+                        """);
 
         recorder.manager().checkQuestAlreadyFulfilled(quest);
 
@@ -62,14 +69,21 @@ final class QuestSavedConditionsRegressionTest {
         manager.checkGameTimeWindow(24);
         manager.checkGameTimeWindow(24);
         manager.checkGameTimeWindow(48);
-        assertEquals(List.of(QUEST_CONTENT_GAME_TIME_TICK, QUEST_CONTENT_GAME_TIME_TICK,
-                QUEST_CONTENT_GAME_TIME_TICK), recorder.types());
+        assertEquals(
+                List.of(
+                        QUEST_CONTENT_GAME_TIME_TICK,
+                        QUEST_CONTENT_GAME_TIME_TICK,
+                        QUEST_CONTENT_GAME_TIME_TICK),
+                recorder.types());
 
-        var quest = quest(null, """
-                {"subId":2074207,"mainId":20742,"finishCond":[
-                  {"type":"QUEST_CONTENT_GAME_TIME_TICK","param":[1,0],"param_str":"18,6"}],
-                 "failCond":[]}
-                """);
+        var quest =
+                quest(
+                        null,
+                        """
+                        {"subId":2074207,"mainId":20742,"finishCond":[
+                          {"type":"QUEST_CONTENT_GAME_TIME_TICK","param":[1,0],"param_str":"18,6"}],
+                         "failCond":[]}
+                        """);
         manager.checkQuestAlreadyFulfilled(quest);
         assertEquals(4, recorder.types().size());
     }
@@ -77,17 +91,28 @@ final class QuestSavedConditionsRegressionTest {
     @Test
     void nativeCricketConditionMatchesOnlyAnObtainedMaterialOfItsSubtype() {
         var items = GameData.getItemDataMap();
-        var oldCricket = items.put(100121, JsonUtils.decode(
-                "{id:100121,itemType:ITEM_MATERIAL,materialType:MATERIAL_CRICKET}", ItemData.class));
-        var oldIngredient = items.put(100057, JsonUtils.decode(
-                "{id:100057,itemType:ITEM_MATERIAL,materialType:MATERIAL_FOOD}", ItemData.class));
+        var oldCricket =
+                items.put(
+                        100121,
+                        JsonUtils.decode(
+                                "{id:100121,itemType:ITEM_MATERIAL,materialType:MATERIAL_CRICKET}",
+                                ItemData.class));
+        var oldIngredient =
+                items.put(
+                        100057,
+                        JsonUtils.decode(
+                                "{id:100057,itemType:ITEM_MATERIAL,materialType:MATERIAL_FOOD}",
+                                ItemData.class));
         try {
             var system = new QuestSystem(null);
-            var quest = quest(null, """
-                    {"subId":40702,"mainId":407,"finishCond":[
-                      {"type":"QUEST_CONTENT_OBTAIN_MATERIAL_WITH_SUBTYPE","param":[9,0]}],
-                     "failCond":[]}
-                    """);
+            var quest =
+                    quest(
+                            null,
+                            """
+                            {"subId":40702,"mainId":407,"finishCond":[
+                              {"type":"QUEST_CONTENT_OBTAIN_MATERIAL_WITH_SUBTYPE","param":[9,0]}],
+                             "failCond":[]}
+                            """);
             var condition = quest.getQuestData().getFinishCond().getFirst();
             assertFalse(system.triggerContent(quest, condition, ""));
             assertFalse(system.triggerContent(quest, condition, "", 100057));
@@ -110,32 +135,37 @@ final class QuestSavedConditionsRegressionTest {
         var questSystem = GameServer.class.getDeclaredField("questSystem");
         questSystem.setAccessible(true);
         questSystem.set(server, new QuestSystem(server));
-        var player = new Player() {
-            @Override
-            public void sendPacket(BasePacket packet) {
-                if (packet instanceof PacketQuestProgressUpdateNotify) packets.add(packet);
-            }
+        var player =
+                new Player() {
+                    @Override
+                    public void sendPacket(BasePacket packet) {
+                        if (packet instanceof PacketQuestProgressUpdateNotify) packets.add(packet);
+                    }
 
-            private final List<BasePacket> packets = new ArrayList<>();
-        };
+                    private final List<BasePacket> packets = new ArrayList<>();
+                };
         player.setSession(new GameSession(server));
         var parents = GameData.getMainQuestDataMap();
         var oldParent = parents.put(309, JsonUtils.decode("{subQuests:[]}", MainQuestData.class));
         try {
             var snapshots = new ArrayList<int[]>();
-            var parent = new GameMainQuest(player, 309) {
-                @Override
-                public void save() {
-                    snapshots.add(getChildQuestById(30901).getFinishProgressList().clone());
-                }
-            };
-            var quest = quest(parent, """
-                    {"subId":30901,"mainId":309,"finishCondComb":"LOGIC_AND","finishCond":[
-                      {"type":"QUEST_CONTENT_FINISH_DUNGEON","param":[1001,0]},
-                      {"type":"QUEST_CONTENT_FINISH_DUNGEON","param":[1002,0]},
-                      {"type":"QUEST_CONTENT_FINISH_DUNGEON","param":[1003,0]}],
-                     "failCond":[]}
-                    """);
+            var parent =
+                    new GameMainQuest(player, 309) {
+                        @Override
+                        public void save() {
+                            snapshots.add(getChildQuestById(30901).getFinishProgressList().clone());
+                        }
+                    };
+            var quest =
+                    quest(
+                            parent,
+                            """
+                            {"subId":30901,"mainId":309,"finishCondComb":"LOGIC_AND","finishCond":[
+                              {"type":"QUEST_CONTENT_FINISH_DUNGEON","param":[1001,0]},
+                              {"type":"QUEST_CONTENT_FINISH_DUNGEON","param":[1002,0]},
+                              {"type":"QUEST_CONTENT_FINISH_DUNGEON","param":[1003,0]}],
+                             "failCond":[]}
+                            """);
             parent.getChildQuests().put(30901, quest);
             quest.setState(QuestState.QUEST_STATE_UNFINISHED);
             player.getPlayerProgress().getCompletedDungeons().add(1001);

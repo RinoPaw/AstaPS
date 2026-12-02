@@ -14,7 +14,10 @@ public final class GameDay {
     private GameDay() {}
 
     public static LocalDate date(long epochSeconds) {
-        return Instant.ofEpochSecond(epochSeconds).atZone(ZONE).minusHours(RESET_HOUR).toLocalDate();
+        return Instant.ofEpochSecond(epochSeconds)
+                .atZone(ZONE)
+                .minusHours(RESET_HOUR)
+                .toLocalDate();
     }
 
     public static int dateKey(long epochSeconds) {

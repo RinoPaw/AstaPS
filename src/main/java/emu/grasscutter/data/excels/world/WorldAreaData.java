@@ -1,10 +1,8 @@
 package emu.grasscutter.data.excels.world;
 
 import com.google.gson.annotations.SerializedName;
-
 import emu.grasscutter.data.*;
 import emu.grasscutter.game.props.ElementType;
-
 import lombok.Getter;
 
 /**

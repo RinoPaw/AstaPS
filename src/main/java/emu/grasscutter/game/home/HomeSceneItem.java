@@ -42,8 +42,14 @@ public class HomeSceneItem {
                                 .map(HomeBlockItem::parseFrom)
                                 .collect(Collectors.toMap(HomeBlockItem::getBlockId, y -> y)))
                 .bornPos(defaultItem.getBornPos())
-                .bornRot(defaultItem.getBornRot() == null ? new Position() : defaultItem.getBornRot())
-                .djinnPos(defaultItem.getDjinPos() == null ? new Position() : defaultItem.getDjinPos())
+                .bornRot(
+                        defaultItem.getBornRot() == null
+                                ? new Position()
+                                : defaultItem.getBornRot())
+                .djinnPos(
+                        defaultItem.getDjinPos() == null
+                                ? new Position()
+                                : defaultItem.getDjinPos())
                 .mainHouse(
                         defaultItem.getMainhouse() == null
                                 ? null
@@ -55,7 +61,8 @@ public class HomeSceneItem {
         for (var blockItem : arrangementInfo.getBlockArrangementInfoListList()) {
             var block = this.blockItems.get(blockItem.getBlockId());
             if (block == null) {
-                Grasscutter.getLogger().warn("Could not found the Home Block {}", blockItem.getBlockId());
+                Grasscutter.getLogger()
+                        .warn("Could not found the Home Block {}", blockItem.getBlockId());
                 continue;
             }
             block.update(blockItem, owner);
@@ -100,17 +107,17 @@ public class HomeSceneItem {
         return this.blockItems.values().stream()
                 .map(HomeBlockItem::getDeployAnimalList)
                 .flatMap(Collection::stream)
-                .filter(
-                        homeAnimalItem ->
-                                GameData.getHomeWorldAnimalDataMap().containsKey(homeAnimalItem.getFurnitureId()))
-                .map(
-                        homeAnimalItem -> {
-                            return new EntityHomeAnimal(
-                                    scene,
-                                    GameData.getHomeWorldAnimalDataMap().get(homeAnimalItem.getFurnitureId()),
-                                    homeAnimalItem.getSpawnPos(),
-                                    homeAnimalItem.getSpawnRot());
-                        })
+                .filter(homeAnimalItem ->
+                        GameData.getHomeWorldAnimalDataMap()
+                                .containsKey(homeAnimalItem.getFurnitureId()))
+                .map(homeAnimalItem -> {
+                    return new EntityHomeAnimal(
+                            scene,
+                            GameData.getHomeWorldAnimalDataMap()
+                                    .get(homeAnimalItem.getFurnitureId()),
+                            homeAnimalItem.getSpawnPos(),
+                            homeAnimalItem.getSpawnRot());
+                })
                 .toList();
     }
 
@@ -122,8 +129,7 @@ public class HomeSceneItem {
         var proto = HomeSceneArrangementInfo.newBuilder();
         blockItems.values().forEach(b -> proto.addBlockArrangementInfoList(b.toProto()));
 
-        proto
-                .setComfortValue(calComfort())
+        proto.setComfortValue(calComfort())
                 .setBornPos(bornPos.toProto())
                 .setDjinnPos(djinnPos.toProto())
                 .setSceneId(sceneId)

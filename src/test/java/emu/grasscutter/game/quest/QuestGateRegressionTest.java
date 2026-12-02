@@ -20,8 +20,10 @@ final class QuestGateRegressionTest {
         var amber = JsonUtils.decode("{subId:48101,mainId:481}", QuestData.class);
         var razor = JsonUtils.decode("{subId:45101,mainId:451}", QuestData.class);
         var index = GameData.getBeginCondQuestMap();
-        String amberKey = QuestData.questConditionKey(QUEST_COND_PLAYER_LEVEL_EQUAL_GREATER, 8, null);
-        String razorKey = QuestData.questConditionKey(QUEST_COND_PLAYER_LEVEL_EQUAL_GREATER, 21, null);
+        String amberKey =
+                QuestData.questConditionKey(QUEST_COND_PLAYER_LEVEL_EQUAL_GREATER, 8, null);
+        String razorKey =
+                QuestData.questConditionKey(QUEST_COND_PLAYER_LEVEL_EQUAL_GREATER, 21, null);
         var oldAmber = index.put(amberKey, List.of(amber));
         var oldRazor = index.put(razorKey, List.of(razor));
         try {

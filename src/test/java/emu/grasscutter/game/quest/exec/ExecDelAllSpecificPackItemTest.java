@@ -56,13 +56,15 @@ final class ExecDelAllSpecificPackItemTest {
         player = new RecordingPlayer();
         player.setUid(991908);
         var questData =
-                JsonUtils.decode("{subId:991909,mainId:99191,finishCond:[],failCond:[]}", QuestData.class);
-        quest = new GameQuest(null, questData) {
-            @Override
-            public Player getOwner() {
-                return player;
-            }
-        };
+                JsonUtils.decode(
+                        "{subId:991909,mainId:99191,finishCond:[],failCond:[]}", QuestData.class);
+        quest =
+                new GameQuest(null, questData) {
+                    @Override
+                    public Player getOwner() {
+                        return player;
+                    }
+                };
         action = new QuestData.QuestExecParam();
         action.setType(QuestExec.QUEST_EXEC_DEL_ALL_SPECIFIC_PACK_ITEM);
     }
@@ -70,11 +72,10 @@ final class ExecDelAllSpecificPackItemTest {
     @AfterEach
     void restoreItems() {
         var items = GameData.getItemDataMap();
-        previousItems.forEach(
-                (id, previous) -> {
-                    if (previous == null) items.remove(id);
-                    else items.put(id, previous);
-                });
+        previousItems.forEach((id, previous) -> {
+            if (previous == null) items.remove(id);
+            else items.put(id, previous);
+        });
     }
 
     @Test
@@ -87,10 +88,12 @@ final class ExecDelAllSpecificPackItemTest {
 
         // A preceding authored rollback can reset the quest state before the cleanup executes.
         quest.setState(QuestState.QUEST_STATE_UNSTARTED);
-        new QuestSystem(null).triggerExec(quest, action, FIRST + "," + SECOND + "," + FIRST + "," + ABSENT);
+        new QuestSystem(null)
+                .triggerExec(quest, action, FIRST + "," + SECOND + "," + FIRST + "," + ABSENT);
         drainQuestEvents();
 
-        var expected = Set.of(firstStack.getGuid(), legacyDuplicate.getGuid(), secondStack.getGuid());
+        var expected =
+                Set.of(firstStack.getGuid(), legacyDuplicate.getGuid(), secondStack.getGuid());
         assertEquals(expected, player.deletedGuids());
         assertEquals(expected.size(), player.deletions.size());
         assertEquals(Set.of(unrelated.getGuid()), inventory.getItems().keySet());
@@ -108,15 +111,16 @@ final class ExecDelAllSpecificPackItemTest {
     void rejectsInvalidListsBeforeRemovingAnyValidMaterial() {
         var untouched = store(FIRST, 4);
         var handler = new ExecDelAllSpecificPackItem();
-        for (var invalid : List.of(
-                FIRST + ",",
-                FIRST + ",invalid",
-                FIRST + ":2",
-                FIRST + ",0",
-                FIRST + ",2147483648",
-                FIRST + "," + UNKNOWN,
-                FIRST + "," + VIRTUAL,
-                FIRST + "," + WEAPON)) {
+        for (var invalid :
+                List.of(
+                        FIRST + ",",
+                        FIRST + ",invalid",
+                        FIRST + ":2",
+                        FIRST + ",0",
+                        FIRST + ",2147483648",
+                        FIRST + "," + UNKNOWN,
+                        FIRST + "," + VIRTUAL,
+                        FIRST + "," + WEAPON)) {
             assertFalse(handler.execute(quest, action, invalid), invalid);
         }
         assertFalse(handler.execute(quest, action));
@@ -128,7 +132,9 @@ final class ExecDelAllSpecificPackItemTest {
     }
 
     private void register(int id, ItemType type) {
-        var data = JsonUtils.decode("{id:%d,itemType:\"%s\"}".formatted(id, type.name()), ItemData.class);
+        var data =
+                JsonUtils.decode(
+                        "{id:%d,itemType:\"%s\"}".formatted(id, type.name()), ItemData.class);
         previousItems.put(id, GameData.getItemDataMap().put(id, data));
     }
 

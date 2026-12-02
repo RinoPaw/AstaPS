@@ -64,31 +64,41 @@ final class HomeGameplayRegressionTest {
         oldSlots.add(FurnitureMakeSlotItem.of().index(0).makeId(MAKE).beginTime(20).build());
         furniture.queryStatus();
         var queried = FurnitureMakeRsp.parseFrom(player.session.lastData());
-        assertEquals(List.of(0, 1), slotIndices(queried.getFurnitureMakeSlot().getFurnitureMakeDataListList()));
-        assertEquals(List.of(10, 20), oldSlots.stream().map(FurnitureMakeSlotItem::getBeginTime).toList());
+        assertEquals(
+                List.of(0, 1),
+                slotIndices(queried.getFurnitureMakeSlot().getFurnitureMakeDataListList()));
+        assertEquals(
+                List.of(10, 20),
+                oldSlots.stream().map(FurnitureMakeSlotItem::getBeginTime).toList());
 
         furniture.startMake(MAKE, 0);
         var started = FurnitureMakeStartRsp.parseFrom(player.session.lastData());
         assertEquals(0, started.getRetcode());
-        assertEquals(List.of(0, 1, 2),
+        assertEquals(
+                List.of(0, 1, 2),
                 slotIndices(started.getFurnitureMakeSlot().getFurnitureMakeDataListList()));
         assertEquals(1, player.inventory.payments);
     }
 
     @Test
-    void craftingUsesTheBlueprintOutputIdAndRejectsUnlearnedRecipesBeforePayment() throws Exception {
+    void craftingUsesTheBlueprintOutputIdAndRejectsUnlearnedRecipesBeforePayment()
+            throws Exception {
         registerRecipe();
-        var blueprint = GSON.fromJson("""
-                {"id":991483,"itemType":"ITEM_MATERIAL","itemUse":[
-                  {"useOp":"ITEM_USE_UNLOCK_FURNITURE_FORMULA","useParam":["991482"]}]}
-                """, ItemData.class);
+        var blueprint =
+                GSON.fromJson(
+                        """
+                        {"id":991483,"itemType":"ITEM_MATERIAL","itemUse":[
+                          {"useOp":"ITEM_USE_UNLOCK_FURNITURE_FORMULA","useParam":["991482"]}]}
+                        """,
+                        ItemData.class);
         blueprint.onLoad();
         replace(GameData.getItemDataMap(), BLUEPRINT, blueprint);
         var furniture = player.getFurnitureManager();
         player.getUnlockedFurniture().add(MAKE);
 
         furniture.startMake(MAKE, 0);
-        assertEquals(Retcode.RET_FURNITURE_MAKE_LOCKED_VALUE,
+        assertEquals(
+                Retcode.RET_FURNITURE_MAKE_LOCKED_VALUE,
                 FurnitureMakeStartRsp.parseFrom(player.session.lastData()).getRetcode());
         assertEquals(0, player.inventory.payments);
         assertTrue(player.home.getFurnitureMakeSlotItemList().isEmpty());
@@ -152,8 +162,11 @@ final class HomeGameplayRegressionTest {
         player.setCurrentRealmId(5);
         assertEquals(35, claimBounty().getFetterExp().getStoreValue());
 
-        replace(GameData.getAvatarFetterLevelDataMap(), 1,
-                GSON.fromJson("{\"fetter_level\":1,\"need_exp\":100}", AvatarFetterLevelData.class));
+        replace(
+                GameData.getAvatarFetterLevelDataMap(),
+                1,
+                GSON.fromJson(
+                        "{\"fetter_level\":1,\"need_exp\":100}", AvatarFetterLevelData.class));
         player.getAvatars().getAvatars().put(1, new Avatar());
         var maxed = new Avatar();
         maxed.setFetterLevel(10);
@@ -168,13 +181,16 @@ final class HomeGameplayRegressionTest {
         player.getAvatars().getAvatars().put(1, companion);
         var server = createServer();
         player.server = server;
-        setServerField(server, "inventorySystem", new InventorySystem(server) {
-            @Override
-            public void upgradeAvatarFetterLevel(Player owner, Avatar avatar, int amount) {
-                assertSame(companion, avatar);
-                avatar.setFetterExp(avatar.getFetterExp() + amount);
-            }
-        });
+        setServerField(
+                server,
+                "inventorySystem",
+                new InventorySystem(server) {
+                    @Override
+                    public void upgradeAvatarFetterLevel(Player owner, Avatar avatar, int amount) {
+                        assertSame(companion, avatar);
+                        avatar.setFetterExp(avatar.getFetterExp() + amount);
+                    }
+                });
         var result = claimBounty();
         assertEquals(0, result.getRetcode());
         assertEquals(0, result.getFetterExp().getStoreValue());
@@ -185,21 +201,35 @@ final class HomeGameplayRegressionTest {
 
     private void registerRecipe() {
         registerLevel(LEVEL);
-        replace(GameData.getFurnitureMakeConfigDataMap(), MAKE, GSON.fromJson("""
-                {"configID":991481,"furnitureItemID":991482,"count":1,"makeTime":30,
-                 "materialItems":[{"id":101308,"count":2}]}
-                """, FurnitureMakeConfigData.class));
+        replace(
+                GameData.getFurnitureMakeConfigDataMap(),
+                MAKE,
+                GSON.fromJson(
+                        """
+                        {"configID":991481,"furnitureItemID":991482,"count":1,"makeTime":30,
+                         "materialItems":[{"id":101308,"count":2}]}
+                        """,
+                        FurnitureMakeConfigData.class));
     }
 
     private void registerLevel(int level) {
-        replace(GameData.getHomeWorldLevelDataMap(), level, GSON.fromJson(
-                "{\"level\":" + level + ",\"rewardId\":991484,\"furnitureMakeSlotCount\":4}",
-                HomeWorldLevelData.class));
+        replace(
+                GameData.getHomeWorldLevelDataMap(),
+                level,
+                GSON.fromJson(
+                        "{\"level\":"
+                                + level
+                                + ",\"rewardId\":991484,\"furnitureMakeSlotCount\":4}",
+                        HomeWorldLevelData.class));
     }
 
     private void registerReward() {
-        replace(GameData.getItemDataMap(), PRIZE, GSON.fromJson(
-                "{\"id\":991485,\"itemType\":\"ITEM_MATERIAL\",\"stackLimit\":100}", ItemData.class));
+        replace(
+                GameData.getItemDataMap(),
+                PRIZE,
+                GSON.fromJson(
+                        "{\"id\":991485,\"itemType\":\"ITEM_MATERIAL\",\"stackLimit\":100}",
+                        ItemData.class));
         var reward = new RewardData();
         reward.rewardId = REWARD;
         reward.rewardItemList = List.of(new ItemParamData(PRIZE, 2));
@@ -215,8 +245,11 @@ final class HomeGameplayRegressionTest {
     }
 
     private GetHomeLevelUpRewardRsp claimLevel(int level) throws Exception {
-        new HandlerGetHomeLevelUpRewardReq().handle(player.session, new byte[0],
-                GetHomeLevelUpRewardReq.newBuilder().setLevel(level).build().toByteArray());
+        new HandlerGetHomeLevelUpRewardReq()
+                .handle(
+                        player.session,
+                        new byte[0],
+                        GetHomeLevelUpRewardReq.newBuilder().setLevel(level).build().toByteArray());
         return GetHomeLevelUpRewardRsp.parseFrom(player.session.lastData());
     }
 
@@ -230,8 +263,13 @@ final class HomeGameplayRegressionTest {
     }
 
     private static HomeSceneItem arranged(int... avatarIds) {
-        var npcs = Arrays.stream(avatarIds).mapToObj(id -> HomeNPCItem.of().avatarId(id).build()).toList();
-        return HomeSceneItem.of().blockItems(Map.of(1, HomeBlockItem.of().deployNPCList(npcs).build())).build();
+        var npcs =
+                Arrays.stream(avatarIds)
+                        .mapToObj(id -> HomeNPCItem.of().avatarId(id).build())
+                        .toList();
+        return HomeSceneItem.of()
+                .blockItems(Map.of(1, HomeBlockItem.of().deployNPCList(npcs).build()))
+                .build();
     }
 
     private static GameServer createServer() throws ReflectiveOperationException {
@@ -257,22 +295,60 @@ final class HomeGameplayRegressionTest {
         GameServer server;
         int saves;
 
-        @Override public GameHome getHome() { return home; }
-        @Override public AvatarStorage getAvatars() { return avatars; }
-        @Override public Inventory getInventory() { return inventory; }
-        @Override public GameSession getSession() { return session; }
-        @Override public GameServer getServer() { return server; }
-        @Override public void save() { saves++; }
+        @Override
+        public GameHome getHome() {
+            return home;
+        }
+
+        @Override
+        public AvatarStorage getAvatars() {
+            return avatars;
+        }
+
+        @Override
+        public Inventory getInventory() {
+            return inventory;
+        }
+
+        @Override
+        public GameSession getSession() {
+            return session;
+        }
+
+        @Override
+        public GameServer getServer() {
+            return server;
+        }
+
+        @Override
+        public void save() {
+            saves++;
+        }
     }
 
     private static final class TransientHome extends GameHome {
         private TransientHome() {
-            super(null, 0, null, LEVEL, 0, 0, 0, 0, 0, new ArrayList<>(),
-                    new ConcurrentHashMap<>(), new ConcurrentHashMap<>(), new HashSet<>(), 0,
-                    new HashMap<>(), new HashSet<>());
+            super(
+                    null,
+                    0,
+                    null,
+                    LEVEL,
+                    0,
+                    0,
+                    0,
+                    0,
+                    0,
+                    new ArrayList<>(),
+                    new ConcurrentHashMap<>(),
+                    new ConcurrentHashMap<>(),
+                    new HashSet<>(),
+                    0,
+                    new HashMap<>(),
+                    new HashSet<>());
         }
 
-        @Override public void save() {}
+        @Override
+        public void save() {}
     }
 
     private static final class RecordingInventory extends Inventory {
@@ -292,11 +368,18 @@ final class HomeGameplayRegressionTest {
 
         @Override
         public InventoryAddResult addItems(Collection<GameItem> items, ActionReason reason) {
-            if (refuse) return InventoryAddResult.rejected(items, InventoryAddResult.Status.CAPACITY_FULL);
+            if (refuse)
+                return InventoryAddResult.rejected(items, InventoryAddResult.Status.CAPACITY_FULL);
             grants++;
-            return new InventoryAddResult(items.stream()
-                    .map(item -> new InventoryAddResult.Entry(item.getItemId(), item.getCount(),
-                            item.getCount(), InventoryAddResult.Status.ADDED)).toList());
+            return new InventoryAddResult(
+                    items.stream()
+                            .map(item ->
+                                    new InventoryAddResult.Entry(
+                                            item.getItemId(),
+                                            item.getCount(),
+                                            item.getCount(),
+                                            InventoryAddResult.Status.ADDED))
+                            .toList());
         }
     }
 
@@ -309,8 +392,18 @@ final class HomeGameplayRegressionTest {
             this.player = player;
         }
 
-        @Override public Player getPlayer() { return player; }
-        @Override public void send(BasePacket packet) { packets.add(packet); }
-        byte[] lastData() { return packets.getLast().getData(); }
+        @Override
+        public Player getPlayer() {
+            return player;
+        }
+
+        @Override
+        public void send(BasePacket packet) {
+            packets.add(packet);
+        }
+
+        byte[] lastData() {
+            return packets.getLast().getData();
+        }
     }
 }

@@ -19,6 +19,7 @@ import picocli.CommandLine;
         dispatchCompatible = true)
 public final class StopCommand implements CommandHandler {
     static final int NORMAL_EXIT_CODE = 0;
+
     @Override
     public CommandLine createCommandLine(Player sender, Player targetPlayer) {
         return new CommandLine(new Args(sender));
@@ -42,7 +43,8 @@ public final class StopCommand implements CommandHandler {
                 }
             }
             // In game this runs on the logic thread. System.exit blocks until the shutdown hook
-            // finishes, and the hook saves every player on that same thread, so exit from another one.
+            // finishes, and the hook saves every player on that same thread, so exit from another
+            // one.
             new Thread(() -> System.exit(NORMAL_EXIT_CODE), "server-stop").start();
             return 0;
         }

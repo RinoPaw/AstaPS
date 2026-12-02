@@ -44,13 +44,19 @@ final class DungeonCompletionQuestTest {
         assertFalse(system.triggerContent(quest, conditions.getFirst(), "", FIRST_DUNGEON));
         completed.add(FIRST_DUNGEON);
         assertFalse(system.triggerContent(quest, conditions.getFirst(), "", SECOND_DUNGEON));
-        assertTrue(QuestProgress.recordMatch(
-                progress, 0, system.triggerContent(quest, conditions.getFirst(), "", FIRST_DUNGEON)));
+        assertTrue(
+                QuestProgress.recordMatch(
+                        progress,
+                        0,
+                        system.triggerContent(quest, conditions.getFirst(), "", FIRST_DUNGEON)));
         assertFalse(LogicType.calculate(quest.getQuestData().getFinishCondComb(), progress));
 
         completed.add(SECOND_DUNGEON);
-        assertTrue(QuestProgress.recordMatch(
-                progress, 1, system.triggerContent(quest, conditions.getLast(), "", SECOND_DUNGEON)));
+        assertTrue(
+                QuestProgress.recordMatch(
+                        progress,
+                        1,
+                        system.triggerContent(quest, conditions.getLast(), "", SECOND_DUNGEON)));
         assertTrue(LogicType.calculate(quest.getQuestData().getFinishCondComb(), progress));
 
         var invalid = new QuestData.QuestContentCondition();
@@ -64,19 +70,22 @@ final class DungeonCompletionQuestTest {
     }
 
     private static GameQuest dungeonQuest(Player player) {
-        var data = new Gson().fromJson(
-                """
-                {
-                  "subId": 30901,
-                  "mainId": 309,
-                  "finishCondComb": "LOGIC_AND",
-                  "finishCond": [
-                    {"type": "QUEST_CONTENT_FINISH_DUNGEON", "param": [1001, 0]},
-                    {"type": "QUEST_CONTENT_FINISH_DUNGEON", "param": [1003, 0]}
-                  ],
-                  "failCond": []
-                }
-                """, QuestData.class);
+        var data =
+                new Gson()
+                        .fromJson(
+                                """
+                                {
+                                  "subId": 30901,
+                                  "mainId": 309,
+                                  "finishCondComb": "LOGIC_AND",
+                                  "finishCond": [
+                                    {"type": "QUEST_CONTENT_FINISH_DUNGEON", "param": [1001, 0]},
+                                    {"type": "QUEST_CONTENT_FINISH_DUNGEON", "param": [1003, 0]}
+                                  ],
+                                  "failCond": []
+                                }
+                                """,
+                                QuestData.class);
         return new GameQuest(null, data) {
             @Override
             public Player getOwner() {

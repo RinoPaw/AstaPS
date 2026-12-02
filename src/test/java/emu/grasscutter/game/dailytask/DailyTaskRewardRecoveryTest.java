@@ -27,20 +27,27 @@ class DailyTaskRewardRecoveryTest {
 
     @Test
     void blockedIndividualRewardsSurviveRelogAndArePaidOnceEach() {
-        var item = GSON.fromJson(
-                "{id:991901,itemType:ITEM_MATERIAL,materialType:MATERIAL_EXCHANGE}", ItemData.class);
-        var reward = GSON.fromJson(
-                "{id:991902,previewItemsArray:[{id:991901,count:2}]}", RewardPreviewData.class);
+        var item =
+                GSON.fromJson(
+                        "{id:991901,itemType:ITEM_MATERIAL,materialType:MATERIAL_EXCHANGE}",
+                        ItemData.class);
+        var reward =
+                GSON.fromJson(
+                        "{id:991902,previewItemsArray:[{id:991901,count:2}]}",
+                        RewardPreviewData.class);
         var oldItem = GameData.getItemDataMap().put(MATERIAL, item);
         var oldReward = GameData.getRewardPreviewDataMap().put(PREVIEW, reward);
         try {
             var player = new RewardPlayer();
-            var manager = attach(player, """
-                    {"lastGenerationDate":20261129,"dailyTasks":[
-                      {"taskId":10102,"finishProgress":8,"rewardId":991902},
-                      {"taskId":10103,"finishProgress":6,"rewardId":991902}
-                    ]}
-                    """);
+            var manager =
+                    attach(
+                            player,
+                            """
+                            {"lastGenerationDate":20261129,"dailyTasks":[
+                              {"taskId":10102,"finishProgress":8,"rewardId":991902},
+                              {"taskId":10103,"finishProgress":6,"rewardId":991902}
+                            ]}
+                            """);
 
             assertTrue(manager.finishDailyTask(10102));
             assertTrue(manager.finishDailyTask(10103));
@@ -119,11 +126,18 @@ class DailyTaskRewardRecoveryTest {
         @Override
         public InventoryAddResult addItems(Collection<GameItem> items, ActionReason reason) {
             assertEquals(ActionReason.DailyTaskHost, reason);
-            if (!accept) return InventoryAddResult.rejected(items, InventoryAddResult.Status.CAPACITY_FULL);
+            if (!accept)
+                return InventoryAddResult.rejected(items, InventoryAddResult.Status.CAPACITY_FULL);
             delivered += items.stream().mapToInt(GameItem::getCount).sum();
-            return new InventoryAddResult(items.stream().map(item ->
-                    new InventoryAddResult.Entry(item.getItemId(), item.getCount(), item.getCount(),
-                            InventoryAddResult.Status.ADDED)).toList());
+            return new InventoryAddResult(
+                    items.stream()
+                            .map(item ->
+                                    new InventoryAddResult.Entry(
+                                            item.getItemId(),
+                                            item.getCount(),
+                                            item.getCount(),
+                                            InventoryAddResult.Status.ADDED))
+                            .toList());
         }
     }
 }

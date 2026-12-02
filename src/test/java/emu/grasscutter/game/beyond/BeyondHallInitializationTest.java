@@ -3,7 +3,6 @@ package emu.grasscutter.game.beyond;
 import static org.junit.jupiter.api.Assertions.*;
 
 import com.google.protobuf.CodedInputStream;
-
 import emu.grasscutter.ServerResourceFixture;
 import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.excels.scene.BeyondHallData;
@@ -15,13 +14,11 @@ import emu.grasscutter.server.packet.send.PacketBeyondHallDataNotify;
 import emu.grasscutter.server.packet.send.PacketBeyondHallUnlockNotify;
 import emu.grasscutter.utils.FileUtils;
 import emu.grasscutter.utils.JsonUtils;
-
+import java.util.HashMap;
+import java.util.List;
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
-
-import java.util.HashMap;
-import java.util.List;
 
 @ExtendWith(ServerResourceFixture.class)
 final class BeyondHallInitializationTest {

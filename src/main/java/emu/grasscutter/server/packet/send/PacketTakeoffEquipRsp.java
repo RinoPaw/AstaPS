@@ -14,8 +14,11 @@ public class PacketTakeoffEquipRsp extends BasePacket {
         super(PacketOpcodes.TakeoffEquipRsp);
 
         TakeoffEquipRsp proto =
-                TakeoffEquipRsp.newBuilder().setAvatarGuid(avatarGuid).setSlot(slot)
-                        .setRetcode(retcode.getNumber()).build();
+                TakeoffEquipRsp.newBuilder()
+                        .setAvatarGuid(avatarGuid)
+                        .setSlot(slot)
+                        .setRetcode(retcode.getNumber())
+                        .build();
 
         this.setData(proto);
     }

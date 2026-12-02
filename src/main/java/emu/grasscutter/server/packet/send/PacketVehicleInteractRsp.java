@@ -8,13 +8,15 @@ import emu.grasscutter.net.proto.RetcodeOuterClass.Retcode;
 import emu.grasscutter.net.proto.VehicleInteractRspOuterClass.VehicleInteractRsp;
 import emu.grasscutter.net.proto.VehicleInteractTypeOuterClass.VehicleInteractType;
 import emu.grasscutter.net.proto.VehicleMemberOuterClass.VehicleMember;
-
 import java.util.Locale;
 
 public class PacketVehicleInteractRsp extends BasePacket {
     public PacketVehicleInteractRsp(int entityId, VehicleInteractType type, Retcode retcode) {
         super(PacketOpcodes.VehicleInteractRsp);
-        var proto = VehicleInteractRsp.newBuilder().setEntityId(entityId).setRetcode(retcode.getNumber());
+        var proto =
+                VehicleInteractRsp.newBuilder()
+                        .setEntityId(entityId)
+                        .setRetcode(retcode.getNumber());
         if (type != VehicleInteractType.UNRECOGNIZED) proto.setInteractType(type);
         this.setData(proto.build());
     }

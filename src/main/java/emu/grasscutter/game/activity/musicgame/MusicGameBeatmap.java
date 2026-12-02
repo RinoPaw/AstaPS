@@ -73,7 +73,10 @@ public class MusicGameBeatmap {
         int endTime;
 
         public static BeatmapNote parse(UgcMusicNoteOuterClass.UgcMusicNote note) {
-            return BeatmapNote.of().startTime(note.getStartTime()).endTime(note.getEndTime()).build();
+            return BeatmapNote.of()
+                    .startTime(note.getStartTime())
+                    .endTime(note.getEndTime())
+                    .build();
         }
 
         public UgcMusicNoteOuterClass.UgcMusicNote toProto() {

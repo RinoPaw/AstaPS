@@ -20,11 +20,14 @@ import lombok.experimental.FieldDefaults;
 @Data
 @FieldDefaults(level = AccessLevel.PRIVATE)
 @Builder(builderMethodName = "of")
+@NoArgsConstructor(access = AccessLevel.PRIVATE)
+@AllArgsConstructor(access = AccessLevel.PACKAGE)
 public class PlayerActivityData {
     @Id String id;
     int uid;
     int activityId;
     Map<Integer, WatcherInfo> watcherInfoMap;
+
     /** the detail data of each type of activity (Json format) */
     String detail;
 
@@ -80,7 +83,8 @@ public class PlayerActivityData {
             }
             // Keep the target recorded with the player's progress. Older records without a target
             // still have to meet the configured requirement.
-            int required = watcher.totalProgress > 0 ? watcher.totalProgress : metadata.getProgress();
+            int required =
+                    watcher.totalProgress > 0 ? watcher.totalProgress : metadata.getProgress();
             if (watcher.curProgress < required) {
                 return Retcode.RET_ACTIVITY_WATCHER_REWARD_NOT_FINISHED;
             }
@@ -94,8 +98,11 @@ public class PlayerActivityData {
             List<GameItem> rewards = new ArrayList<>();
             try {
                 for (var item : reward.getAllRewardItems()) {
-                    rewards.addAll(InventoryGrantBuilder.create(
-                            GameData.getItemDataMap().get(item.getId()), item.getCount(), 1));
+                    rewards.addAll(
+                            InventoryGrantBuilder.create(
+                                    GameData.getItemDataMap().get(item.getId()),
+                                    item.getCount(),
+                                    1));
                 }
             } catch (IllegalArgumentException invalidReward) {
                 return Retcode.RET_ACTIVITY_ITEM_ERROR;
@@ -130,6 +137,8 @@ public class PlayerActivityData {
     @Data
     @FieldDefaults(level = AccessLevel.PRIVATE)
     @Builder(builderMethodName = "of")
+    @NoArgsConstructor(access = AccessLevel.PRIVATE)
+    @AllArgsConstructor(access = AccessLevel.PACKAGE)
     public static class WatcherInfo {
         int watcherId;
         int totalProgress;

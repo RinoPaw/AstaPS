@@ -3,16 +3,13 @@ package emu.grasscutter.game.player;
 import static org.junit.jupiter.api.Assertions.*;
 
 import com.google.gson.Gson;
-
 import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.excels.world.WorldAreaData;
-
+import java.util.HashMap;
+import java.util.Map;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
-
-import java.util.HashMap;
-import java.util.Map;
 
 final class SnezhnayaRegionTest {
     private Map<Integer, WorldAreaData> original;

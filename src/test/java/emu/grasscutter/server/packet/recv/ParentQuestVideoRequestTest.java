@@ -43,11 +43,18 @@ final class ParentQuestVideoRequestTest {
 
     @BeforeEach
     void setUp() {
-        oldKey = GameData.getParentQuestVideoKeys().put(PARENT, new ParentQuestVideoKey(KEY1, KEY2));
-        oldParent = GameData.getMainQuestDataMap().put(
-                PARENT, JsonUtils.decode("{subQuests:[]}", MainQuestData.class));
-        oldQuestKey = GameData.getMainQuestEncryptionMap().put(
-                PARENT, JsonUtils.decode("{mainQuestId:991823,encryptionKey:123}", QuestEncryptionKey.class));
+        oldKey =
+                GameData.getParentQuestVideoKeys().put(PARENT, new ParentQuestVideoKey(KEY1, KEY2));
+        oldParent =
+                GameData.getMainQuestDataMap()
+                        .put(PARENT, JsonUtils.decode("{subQuests:[]}", MainQuestData.class));
+        oldQuestKey =
+                GameData.getMainQuestEncryptionMap()
+                        .put(
+                                PARENT,
+                                JsonUtils.decode(
+                                        "{mainQuestId:991823,encryptionKey:123}",
+                                        QuestEncryptionKey.class));
     }
 
     @AfterEach
@@ -64,10 +71,13 @@ final class ParentQuestVideoRequestTest {
 
     @Test
     void handlesTheNativeRequestAndAnswersArchivedQuestsWithoutAnActiveQuest() throws Exception {
-        assertEquals(2974, HandlerGetParentQuestVideoKeyReq.class.getAnnotation(Opcodes.class).value());
+        assertEquals(
+                2974, HandlerGetParentQuestVideoKeyReq.class.getAnnotation(Opcodes.class).value());
         // Native request tag 0x10 (field 2), value 5006. Do not derive this from our descriptor.
-        assertEquals(5006, GetParentQuestVideoKeyReq.parseFrom(new byte[] {0x10, (byte) 0x8e, 0x27})
-                .getParentQuestId());
+        assertEquals(
+                5006,
+                GetParentQuestVideoKeyReq.parseFrom(new byte[] {0x10, (byte) 0x8e, 0x27})
+                        .getParentQuestId());
         var session = new RecordingSession(); // Deliberately no player/active quest manager.
         var request = GetParentQuestVideoKeyReq.newBuilder().setParentQuestId(PARENT).build();
         new HandlerGetParentQuestVideoKeyReq().handle(session, new byte[0], request.toByteArray());
@@ -91,7 +101,7 @@ final class ParentQuestVideoRequestTest {
         assertTrue(wireStrings(packet.getData()).isEmpty());
         var input = CodedInputStream.newInstance(packet.getData());
         boolean foundRetcode = false;
-        for (int tag; (tag = input.readTag()) != 0;) {
+        for (int tag; (tag = input.readTag()) != 0; ) {
             if (tag == 112) { // field 14, varint. The old uint64 video_key here was incorrect.
                 assertNotEquals(0, input.readInt32());
                 foundRetcode = true;
@@ -117,13 +127,19 @@ final class ParentQuestVideoRequestTest {
         var before = quest.getState();
         var vars = quest.getQuestVars().clone();
 
-        var login = FinishedParentQuestNotify.parseFrom(new PacketFinishedParentQuestNotify(player).getData());
-        assertParentKeys(login.getParentQuestListList().stream()
-                .filter(p -> p.getParentQuestId() == PARENT).findFirst().orElseThrow());
-        for (var packet : List.of(
-                new PacketFinishedParentQuestUpdateNotify(quest),
-                new PacketFinishedParentQuestUpdateNotify(List.of(quest)),
-                new PacketFinishedParentQuestUpdateNotify(PARENT))) {
+        var login =
+                FinishedParentQuestNotify.parseFrom(
+                        new PacketFinishedParentQuestNotify(player).getData());
+        assertParentKeys(
+                login.getParentQuestListList().stream()
+                        .filter(p -> p.getParentQuestId() == PARENT)
+                        .findFirst()
+                        .orElseThrow());
+        for (var packet :
+                List.of(
+                        new PacketFinishedParentQuestUpdateNotify(quest),
+                        new PacketFinishedParentQuestUpdateNotify(List.of(quest)),
+                        new PacketFinishedParentQuestUpdateNotify(PARENT))) {
             var update = FinishedParentQuestUpdateNotify.parseFrom(packet.getData());
             assertParentKeys(update.getParentQuestList(0));
         }
@@ -139,7 +155,7 @@ final class ParentQuestVideoRequestTest {
     private static Map<Integer, String> wireStrings(byte[] bytes) throws Exception {
         var result = new HashMap<Integer, String>();
         var input = CodedInputStream.newInstance(bytes);
-        for (int tag; (tag = input.readTag()) != 0;) {
+        for (int tag; (tag = input.readTag()) != 0; ) {
             int field = tag >>> 3;
             if (field == 3 || field == 4 || field == 395 || field == 773) {
                 assertEquals(2, tag & 7);
@@ -152,9 +168,13 @@ final class ParentQuestVideoRequestTest {
     private static final class RecordingSession extends GameSession {
         final List<BasePacket> sent = new ArrayList<>();
 
-        RecordingSession() { super(null); }
+        RecordingSession() {
+            super(null);
+        }
 
         @Override
-        public void send(BasePacket packet) { sent.add(packet); }
+        public void send(BasePacket packet) {
+            sent.add(packet);
+        }
     }
 }

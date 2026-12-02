@@ -3,7 +3,6 @@ package emu.grasscutter.game.player;
 import static org.junit.jupiter.api.Assertions.*;
 
 import com.google.gson.Gson;
-
 import emu.grasscutter.ServerResourceFixture;
 import emu.grasscutter.config.ConfigContainer;
 import emu.grasscutter.data.GameData;
@@ -16,18 +15,16 @@ import emu.grasscutter.game.quest.enums.QuestState;
 import emu.grasscutter.net.packet.BasePacket;
 import emu.grasscutter.net.proto.OpenStateChangeNotifyOuterClass.OpenStateChangeNotify;
 import emu.grasscutter.server.game.GameSession;
-
+import java.util.ArrayList;
+import java.util.HashMap;
+import java.util.List;
+import java.util.Map;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.ValueSource;
-
-import java.util.ArrayList;
-import java.util.HashMap;
-import java.util.List;
-import java.util.Map;
 
 @ExtendWith(ServerResourceFixture.class)
 final class PlayerProgressManagerOpenStateTest {
@@ -68,15 +65,16 @@ final class PlayerProgressManagerOpenStateTest {
     void loginBulkUnlockIsOptInEvenWhenQuestingIsOff() {
         var defaultConfig = new ConfigContainer.GameOptions();
         assertFalse(defaultConfig.unlockAllOpenStatesOnLogin);
-        assertFalse(defaultConfig.questing.enabled);
+        assertTrue(defaultConfig.questing.enabled);
 
         var configured =
                 new Gson()
                         .fromJson(
                                 "{\"server\":{\"game\":{\"gameOptions\":{\"questing\":{\"enabled\":false},"
-                                    + "\"unlockAllOpenStatesOnLogin\":true}}}}",
+                                        + "\"unlockAllOpenStatesOnLogin\":true}}}}",
                                 ConfigContainer.class);
         assertTrue(configured.server.game.gameOptions.unlockAllOpenStatesOnLogin);
+        assertFalse(configured.server.game.gameOptions.questing.enabled);
     }
 
     @Test
@@ -153,21 +151,18 @@ final class PlayerProgressManagerOpenStateTest {
             assertNull(player.getQuestManager().getMainQuestById(350));
             assertTrue(
                     session.sent.stream()
-                            .anyMatch(
-                                    packet -> {
-                                        try {
-                                            return packet.getOpcode()
-                                                            == emu.grasscutter.net.packet
-                                                                    .PacketOpcodes
-                                                                    .OpenStateChangeNotify
-                                                    && OpenStateChangeNotify.parseFrom(
-                                                                            packet.getData())
-                                                                    .getOpenStateMapOrDefault(47, 0)
-                                                            == 1;
-                                        } catch (Exception exception) {
-                                            throw new AssertionError(exception);
-                                        }
-                                    }));
+                            .anyMatch(packet -> {
+                                try {
+                                    return packet.getOpcode()
+                                                    == emu.grasscutter.net.packet.PacketOpcodes
+                                                            .OpenStateChangeNotify
+                                            && OpenStateChangeNotify.parseFrom(packet.getData())
+                                                            .getOpenStateMapOrDefault(47, 0)
+                                                    == 1;
+                                } catch (Exception exception) {
+                                    throw new AssertionError(exception);
+                                }
+                            }));
 
             // 旧账号已有对话记录时，登录重查也能补回遗漏的状态。
             player.getOpenStates().remove(47);

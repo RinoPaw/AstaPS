@@ -2,7 +2,6 @@ package emu.grasscutter.game.quest;
 
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.quest.enums.*;
-
 import java.util.*;
 import java.util.concurrent.CopyOnWriteArrayList;
 import java.util.concurrent.TimeUnit;

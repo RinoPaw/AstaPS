@@ -52,8 +52,11 @@ final class DungeonGuestExitTest {
     @BeforeEach
     void setUp() {
         previousCombatConfig = GameData.getConfigGlobalCombat();
-        previousOrigin = GameData.getSceneDataMap().put(
-                ORIGIN_SCENE_ID, TestWorld.sceneData(ORIGIN_SCENE_ID, SceneType.SCENE_WORLD));
+        previousOrigin =
+                GameData.getSceneDataMap()
+                        .put(
+                                ORIGIN_SCENE_ID,
+                                TestWorld.sceneData(ORIGIN_SCENE_ID, SceneType.SCENE_WORLD));
         host = new RecordingPlayer(991838);
         guest = new RecordingPlayer(991839);
         world = TestWorld.create(host);
@@ -61,9 +64,12 @@ final class DungeonGuestExitTest {
         world.getPlayers().add(guest);
         scene = new TestWorld.TestScene(world, SCENE_ID, SceneType.SCENE_DUNGEON);
         scene.setPrevScene(ORIGIN_SCENE_ID);
-        var data = new Gson().fromJson(
-                "{id:%d,sceneId:%d,type:'DUNGEON_PLOT'}".formatted(DUNGEON_ID, SCENE_ID),
-                DungeonData.class);
+        var data =
+                new Gson()
+                        .fromJson(
+                                "{id:%d,sceneId:%d,type:'DUNGEON_PLOT'}"
+                                        .formatted(DUNGEON_ID, SCENE_ID),
+                                DungeonData.class);
         manager = new DungeonManager(scene, data);
         scene.setDungeonManager(manager);
         scene.addDungeonSettleObserver((run, reason) -> settlements.add(reason));
@@ -74,11 +80,12 @@ final class DungeonGuestExitTest {
             player.getTeamManager().getActiveTeam().add(new EntityAvatar(scene, new Avatar()));
         }
         world.transferResult = true;
-        world.transferEffect = (player, properties) -> {
-            scene.getPlayers().remove(player);
-            player.setScene(null);
-            player.setSceneId(properties.getSceneId());
-        };
+        world.transferEffect =
+                (player, properties) -> {
+                    scene.getPlayers().remove(player);
+                    player.setScene(null);
+                    player.setSceneId(properties.getSceneId());
+                };
         dungeons = new DungeonSystem(null);
     }
 

@@ -47,6 +47,11 @@ Windows 上用 `.\gradlew.bat`。
 4. 再启动一次。默认情况下，调度服务器监听 `8088`，游戏服务器监听 `22101`。
 5. 把客户端指向调度服务器：[GrasscutterTools](https://github.com/jie65535/GrasscutterCommandGenerator) 自带代理，也可以用 Fiddler、mitmproxy 或客户端补丁。
 
+新生成的配置默认开启任务。旧安装若任务列表为空，请检查 `config.json` 中的
+`server.game.gameOptions.questing.enabled` 和 `server.game.enableScriptInBigWorld`，两项都应为 `true`。
+Docker 对应文件为 `docker_volumes/astaps-run/config.json`。升级会保留已有配置中显式关闭的设置。
+`questing.triggerAllOnLogin` 可继续保持 `false`；它控制登录时的批量接取，不是任务总开关。修改后重启服务端。
+
 ## 命令
 
 游戏内命令以 `/` 开头，服务器控制台不需要。输入 `help` 查看命令列表，`help <命令> [子命令...]` 查看语法和别名。控制台支持 Tab 补全，参数错误时会显示对应语法。

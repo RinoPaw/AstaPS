@@ -18,7 +18,9 @@ public final class GadgetData extends GameResource {
     private String[] tags;
     private String itemJsonName;
     private long nameTextMapHash;
+
     @SerializedName(value = "campID", alternate = "campId")
     private int campId;
+
     private String visionLevel;
 }

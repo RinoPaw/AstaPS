@@ -3,17 +3,14 @@ package emu.grasscutter.game.beyond;
 import static org.junit.jupiter.api.Assertions.*;
 
 import com.google.protobuf.CodedInputStream;
-
 import emu.grasscutter.ServerResourceFixture;
 import emu.grasscutter.net.proto.LGBAAILOFOGOuterClass.LGBAAILOFOG;
 import emu.grasscutter.server.packet.send.PacketBeyondHandbookDataNotify;
-
+import java.util.List;
+import java.util.stream.IntStream;
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
-
-import java.util.List;
-import java.util.stream.IntStream;
 
 @ExtendWith(ServerResourceFixture.class)
 final class BeyondHandbookTest {
@@ -27,12 +24,11 @@ final class BeyondHandbookTest {
                 state.getMOACOEINDFAList().stream().map(t -> t.getFNJNNGLACCH()).toList());
         assertTrue(
                 state.getMOACOEINDFAList().stream()
-                        .allMatch(
-                                t ->
-                                        t.getStatus() == LGBAAILOFOG.Value.Unfinished
-                                                && t.getWatcherInfoListCount() > 0
-                                                && t.getWatcherInfoListList().stream()
-                                                        .allMatch(w -> w.getCurProgress() == 0)));
+                        .allMatch(t ->
+                                t.getStatus() == LGBAAILOFOG.Value.Unfinished
+                                        && t.getWatcherInfoListCount() > 0
+                                        && t.getWatcherInfoListList().stream()
+                                                .allMatch(w -> w.getCurProgress() == 0)));
         assertEquals(
                 17,
                 state.getMOACOEINDFAList().stream()

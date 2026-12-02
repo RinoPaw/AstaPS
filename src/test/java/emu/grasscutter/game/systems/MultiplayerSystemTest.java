@@ -6,21 +6,21 @@ import static org.junit.jupiter.api.Assertions.*;
 
 import emu.grasscutter.ServerResourceFixture;
 import emu.grasscutter.data.GameData;
+import emu.grasscutter.data.excels.scene.SceneData;
 import emu.grasscutter.game.CoopRequest;
 import emu.grasscutter.game.player.Player.SceneLoadState;
-import emu.grasscutter.game.systems.TestPlayers.TestPlayer;
-import emu.grasscutter.data.excels.scene.SceneData;
-import emu.grasscutter.game.world.Scene;
-import emu.grasscutter.game.world.World;
-import emu.grasscutter.game.world.TestWorld;
 import emu.grasscutter.game.props.SceneType;
+import emu.grasscutter.game.systems.TestPlayers.TestPlayer;
+import emu.grasscutter.game.world.Scene;
+import emu.grasscutter.game.world.TestWorld;
+import emu.grasscutter.game.world.World;
 import emu.grasscutter.net.packet.PacketHandler;
 import emu.grasscutter.net.proto.PlayerApplyEnterMpResultNotifyOuterClass.PlayerApplyEnterMpResultNotify;
 import emu.grasscutter.net.proto.PlayerApplyEnterMpResultReqOuterClass.PlayerApplyEnterMpResultReq;
-import emu.grasscutter.utils.JsonUtils;
 import emu.grasscutter.server.game.GameServer;
 import emu.grasscutter.server.game.GameServerPacketHandler;
 import emu.grasscutter.server.game.GameSession;
+import emu.grasscutter.utils.JsonUtils;
 import java.util.*;
 import org.junit.jupiter.api.*;
 import org.junit.jupiter.api.extension.ExtendWith;
@@ -139,7 +139,8 @@ public final class MultiplayerSystemTest {
     void loadedGuestCanLeaveWhileAnotherMemberIsLoading() {
         host.setSceneLoadState(SceneLoadState.LOADING);
         int sceneId = guest.getSceneId();
-        var sceneData = JsonUtils.decode(
+        var sceneData =
+                JsonUtils.decode(
                 "{\"id\":%d,\"type\":\"SCENE_WORLD\"}".formatted(sceneId), SceneData.class);
         var previous = GameData.getSceneDataMap().put(sceneId, sceneData);
         var scene = new Scene(party, sceneData);
@@ -198,7 +199,8 @@ public final class MultiplayerSystemTest {
     @Test
     void nativeHostDeclineRoutesToTheApplicantsResultNotify() throws Exception {
         host.getCoopRequests().put(outsider.getUid(), new CoopRequest(outsider));
-        var session = new GameSession(server) {
+        var session =
+                new GameSession(server) {
             @Override
             public TestPlayer getPlayer() {
                 return host;

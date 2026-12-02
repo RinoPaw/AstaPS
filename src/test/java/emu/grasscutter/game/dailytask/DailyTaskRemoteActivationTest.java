@@ -71,11 +71,14 @@ class DailyTaskRemoteActivationTest {
         var generationDate = DailyTaskManager.class.getDeclaredField("lastGenerationDate");
         generationDate.setAccessible(true);
         generationDate.setInt(manager, manager.getCurrentDateKey());
-        manager
-                .getDailyTasks()
-                .add(gson.fromJson("{\"taskId\":" + TASK + ",\"finishProgress\":1}", DailyTask.class));
+        manager.getDailyTasks()
+                .add(
+                        gson.fromJson(
+                                "{\"taskId\":" + TASK + ",\"finishProgress\":1}", DailyTask.class));
         assertEquals(
-                Set.of(GROUP), manager.getActiveGroupIds(), "Fixture must admit the real loader boundary");
+                Set.of(GROUP),
+                manager.getActiveGroupIds(),
+                "Fixture must admit the real loader boundary");
     }
 
     @AfterEach

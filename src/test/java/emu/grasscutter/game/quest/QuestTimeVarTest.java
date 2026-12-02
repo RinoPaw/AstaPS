@@ -61,11 +61,13 @@ final class QuestTimeVarTest {
         manager.rebuildActiveQuestTimers();
 
         manager.checkTimeVars(216);
-        assertEquals(1, recorder.types().stream().filter(QUEST_CONTENT_TIME_VAR_GT_EQ::equals).count());
+        assertEquals(
+                1, recorder.types().stream().filter(QUEST_CONTENT_TIME_VAR_GT_EQ::equals).count());
         manager.checkTimeVars(217);
         manager.checkTimeVars(217);
         manager.checkTimeVars(218);
-        assertEquals(2, recorder.types().stream().filter(QUEST_CONTENT_TIME_VAR_GT_EQ::equals).count());
+        assertEquals(
+                2, recorder.types().stream().filter(QUEST_CONTENT_TIME_VAR_GT_EQ::equals).count());
     }
 
     private static final class RecordingMainQuest extends GameMainQuest {

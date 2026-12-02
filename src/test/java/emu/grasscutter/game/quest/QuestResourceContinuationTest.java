@@ -40,8 +40,10 @@ class QuestResourceContinuationTest {
         var definitions = GameData.getQuestDataMap();
         var first = definitions.put(FIRST, quest(FIRST, 1, false));
         try {
-            var saved = savedParent(
-                    savedChild(FIRST, QUEST_STATE_FINISHED), savedChild(SECOND, QUEST_STATE_UNFINISHED));
+            var saved =
+                    savedParent(
+                            savedChild(FIRST, QUEST_STATE_FINISHED),
+                            savedChild(SECOND, QUEST_STATE_UNFINISHED));
             saved.restoreChildQuests();
 
             assertEquals(QUEST_STATE_FINISHED, saved.getChildQuestById(FIRST).getState());
@@ -70,8 +72,12 @@ class QuestResourceContinuationTest {
         var parents = GameData.getMainQuestDataMap();
         var first = definitions.put(FIRST, quest(FIRST, 1, false));
         var second = definitions.put(SECOND, quest(SECOND, 2, false));
-        var parent = parents.put(PARENT, JsonUtils.decode(
-                "{subQuests:[{subId:%d},{subId:%d}]}".formatted(FIRST, SECOND), MainQuestData.class));
+        var parent =
+                parents.put(
+                        PARENT,
+                        JsonUtils.decode(
+                                "{subQuests:[{subId:%d},{subId:%d}]}".formatted(FIRST, SECOND),
+                                MainQuestData.class));
         try {
             var completed = savedChild(FIRST, QUEST_STATE_FINISHED);
             completed.setFinishTime(123);
@@ -96,36 +102,50 @@ class QuestResourceContinuationTest {
         var teleports = GameData.getTeleportDataMap();
         var scripts = GameData.getScriptSceneDataMap();
         var previous = definitions.put(FIRST, quest(FIRST, 1, false));
-        // Q1010ShareConfig includes a second point. The fixture also uses an irregular sub/parent ID.
-        var oldTeleport = teleports.put(FIRST, JsonUtils.decode("""
-                {"transmit_points":[{"point_id":1,"scene_id":3,"pos":"First"},
-                                    {"point_id":2,"scene_id":5,"pos":"Second"}]}
-                """, TeleportData.class));
-        var oldGlobals = scripts.put(GLOBALS, JsonUtils.decode("""
-                {"scriptObjectList":{"3/scene3_dummy_points.lua":{"dummy_points":{"First.pos":[1,2,3]}},
-                 "5/scene5_dummy_points.lua":{"dummy_points":{"Second.pos":[4,5,6]}}}}
-                """, ScriptSceneData.class));
+        // Q1010ShareConfig includes a second point. The fixture also uses an irregular sub/parent
+        // ID.
+        var oldTeleport =
+                teleports.put(
+                        FIRST,
+                        JsonUtils.decode(
+                                """
+                                {"transmit_points":[{"point_id":1,"scene_id":3,"pos":"First"},
+                                                    {"point_id":2,"scene_id":5,"pos":"Second"}]}
+                                """,
+                                TeleportData.class));
+        var oldGlobals =
+                scripts.put(
+                        GLOBALS,
+                        JsonUtils.decode(
+                                """
+                                {"scriptObjectList":{"3/scene3_dummy_points.lua":{"dummy_points":{"First.pos":[1,2,3]}},
+                                 "5/scene5_dummy_points.lua":{"dummy_points":{"Second.pos":[4,5,6]}}}}
+                                """,
+                                ScriptSceneData.class));
         try {
             var packets = new ArrayList<BasePacket>();
             var server = TestPlayers.server();
             var player = new Player();
-            var session = new GameSession(server) {
-                @Override
-                public void send(BasePacket packet) {
-                    packets.add(packet);
-                }
-            };
+            var session =
+                    new GameSession(server) {
+                        @Override
+                        public void send(BasePacket packet) {
+                            packets.add(packet);
+                        }
+                    };
             player.setSession(session);
             session.setPlayer(player);
             var transfers = new ArrayList<Integer>();
-            player.setWorld(new World(server, player) {
-                @Override
-                public boolean transferPlayerToScene(Player player, int sceneId, Position position) {
-                    transfers.add(sceneId);
-                    assertEquals(4, position.getX());
-                    return true;
-                }
-            });
+            player.setWorld(
+                    new World(server, player) {
+                        @Override
+                        public boolean transferPlayerToScene(
+                                Player player, int sceneId, Position position) {
+                            transfers.add(sceneId);
+                            assertEquals(4, position.getX());
+                            return true;
+                        }
+                    });
             var saved = savedParent(savedChild(FIRST, QUEST_STATE_UNFINISHED));
             saved.restoreChildQuests();
             player.getQuestManager().getMainQuests().put(PARENT, saved);
@@ -135,8 +155,12 @@ class QuestResourceContinuationTest {
             handler.handle(session, null, request.build().toByteArray());
             handler.handle(session, null, request.setPointId(99).build().toByteArray());
             assertEquals(List.of(5), transfers);
-            assertEquals(RET_SUCC_VALUE, QuestTransmitRsp.parseFrom(packets.get(0).getData()).getRetcode());
-            assertEquals(RET_FAIL_VALUE, QuestTransmitRsp.parseFrom(packets.get(1).getData()).getRetcode());
+            assertEquals(
+                    RET_SUCC_VALUE,
+                    QuestTransmitRsp.parseFrom(packets.get(0).getData()).getRetcode());
+            assertEquals(
+                    RET_FAIL_VALUE,
+                    QuestTransmitRsp.parseFrom(packets.get(1).getData()).getRetcode());
         } finally {
             restore(definitions, FIRST, previous);
             restore(teleports, FIRST, oldTeleport);
@@ -155,21 +179,30 @@ class QuestResourceContinuationTest {
         var firstRewind = rewinds.put(FIRST, rewindAt("First"));
         var secondRewind = rewinds.put(SECOND, rewindAt("Second"));
         var thirdRewind = rewinds.put(THIRD, rewindAt("Incomplete"));
-        var oldGlobals = scripts.put(GLOBALS, JsonUtils.decode("""
-                {"scriptObjectList":{"3/scene3_dummy_points.lua":{"dummy_points":{
-                   "First.pos":[1,1,1],"First.rot":[0,1,0],
-                   "Second.pos":[2,2,2],"Second.rot":[0,2,0],
-                   "Incomplete.pos":[3,3,3]}}}}
-                """, ScriptSceneData.class));
+        var oldGlobals =
+                scripts.put(
+                        GLOBALS,
+                        JsonUtils.decode(
+                                """
+                                {"scriptObjectList":{"3/scene3_dummy_points.lua":{"dummy_points":{
+                                   "First.pos":[1,1,1],"First.rot":[0,1,0],
+                                   "Second.pos":[2,2,2],"Second.rot":[0,2,0],
+                                   "Incomplete.pos":[3,3,3]}}}}
+                                """,
+                                ScriptSceneData.class));
         try {
-            var saved = savedParent(
-                    savedChild(FIRST, QUEST_STATE_FINISHED), savedChild(SECOND, QUEST_STATE_FINISHED));
+            var saved =
+                    savedParent(
+                            savedChild(FIRST, QUEST_STATE_FINISHED),
+                            savedChild(SECOND, QUEST_STATE_FINISHED));
             saved.restoreChildQuests();
-            var target = new GameQuest(saved, definitions.get(THIRD)) {
-                @Override public boolean rewind(boolean notifyDelete) {
-                    return true;
-                }
-            };
+            var target =
+                    new GameQuest(saved, definitions.get(THIRD)) {
+                        @Override
+                        public boolean rewind(boolean notifyDelete) {
+                            return true;
+                        }
+                    };
 
             var positionAndRotation = saved.rewindTo(target, false);
             assertNotNull(positionAndRotation);
@@ -189,11 +222,14 @@ class QuestResourceContinuationTest {
     @Test
     void cookingQuestUsesItsNativePotAndOutputFilter() {
         var system = new QuestSystem(null);
-        var data = JsonUtils.decode("""
-                {"subId":7603303,"mainId":76033,"finishCond":[
-                  {"type":"QUEST_CONTENT_FINISH_ANY_FOOD_COOK",
-                   "param":[133601030,30001],"param_str":"108880,108881"}],"failCond":[]}
-                """, QuestData.class);
+        var data =
+                JsonUtils.decode(
+                        """
+                        {"subId":7603303,"mainId":76033,"finishCond":[
+                          {"type":"QUEST_CONTENT_FINISH_ANY_FOOD_COOK",
+                           "param":[133601030,30001],"param_str":"108880,108881"}],"failCond":[]}
+                        """,
+                        QuestData.class);
         var quest = new GameQuest(null, data);
         var condition = data.getFinishCond().getFirst();
         assertFalse(system.triggerContent(quest, condition, "", 133601031, 30001, 108880));
@@ -231,17 +267,20 @@ class QuestResourceContinuationTest {
     }
 
     private static QuestData quest(int id, int order, boolean rewind) {
-        return JsonUtils.decode("""
+        return JsonUtils.decode(
+                """
                 {"subId":%d,"mainId":%d,"order":%d,"isRewind":%b,
                  "guide":{"guideScene":3},"finishCond":[],"failCond":[]}
-                """.formatted(id, PARENT, order, rewind), QuestData.class);
+                """
+                        .formatted(id, PARENT, order, rewind),
+                QuestData.class);
     }
 
     private static RewindData rewindAt(String point) {
         return JsonUtils.decode("{\"avatar\":{\"pos\":\"%s\"}}".formatted(point), RewindData.class);
     }
 
-    private static <K,V> void restore(Map<K,V> map, K key, V previous) {
+    private static <K, V> void restore(Map<K, V> map, K key, V previous) {
         if (previous == null) map.remove(key);
         else map.put(key, previous);
     }

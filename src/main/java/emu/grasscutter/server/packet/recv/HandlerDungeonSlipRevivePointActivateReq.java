@@ -16,9 +16,12 @@ public class HandlerDungeonSlipRevivePointActivateReq extends PacketHandler {
 
         boolean success = false;
         if (dungeonManager != null) {
-            success = dungeonManager.activateRespawnPoint(req.getSlipRevivePointId(), "DungeonSlipRevivePoint");
+            success =
+                    dungeonManager.activateRespawnPoint(
+                            req.getSlipRevivePointId(), "DungeonSlipRevivePoint");
         }
 
-        session.send(new PacketDungeonSlipRevivePointActivateRsp(success, req.getSlipRevivePointId()));
+        session.send(
+                new PacketDungeonSlipRevivePointActivateRsp(success, req.getSlipRevivePointId()));
     }
 }

@@ -46,8 +46,11 @@ final class DungeonSettlementTest {
         scene.getPlayers().add(player);
         player.setScene(scene);
         scripts = scene.scripts;
-        var data = new Gson().fromJson(
-                "{\"id\":" + DUNGEON + ",\"type\":\"DUNGEON_NONE\"}", DungeonData.class);
+        var data =
+                new Gson()
+                        .fromJson(
+                                "{\"id\":" + DUNGEON + ",\"type\":\"DUNGEON_NONE\"}",
+                                DungeonData.class);
         manager = new DungeonManager(scene, data);
         scene.setDungeonManager(manager);
         scene.addDungeonSettleObserver((ignored, result) -> settlements.add(result));

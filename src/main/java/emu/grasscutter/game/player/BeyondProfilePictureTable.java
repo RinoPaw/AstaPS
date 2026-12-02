@@ -3,7 +3,6 @@ package emu.grasscutter.game.player;
 import emu.grasscutter.Grasscutter;
 import emu.grasscutter.utils.FileUtils;
 import emu.grasscutter.utils.JsonUtils;
-
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.ArrayList;

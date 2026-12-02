@@ -5,7 +5,6 @@ import emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfo;
 import emu.grasscutter.net.proto.BeyondGachaTypeStateOuterClass.BeyondGachaTypeState;
 import emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp;
 import emu.grasscutter.net.proto.RetcodeOuterClass.Retcode;
-
 import java.io.IOException;
 import java.util.ArrayList;
 import java.util.List;

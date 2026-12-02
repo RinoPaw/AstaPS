@@ -39,45 +39,62 @@ public class ExecNotifyGroupLua extends QuestExecHandler {
         // The action's phase was captured before earlier actions, such as a rollback, ran.
         // Independently ensure a deferred callback still belongs to this invocation.
         QuestState stateWhenQueuedForScene = quest.getState();
-        Runnable dispatch = () -> {
-            boolean sceneGone = world.getScenes().get(sceneId) != scene;
-            if (player.getWorld() != world
-                    || !canDeliver(stateWhenQueuedForScene, quest.getState(), sceneId,
-                            player.getSceneId(), sceneGone)) {
-                return;
-            }
-            // The destination group can be outside the visible grid. Resolve
-            // and register it before dispatching the native Lua quest event.
-            if (scriptManager.getGroupById(groupId) == null) {
-                Grasscutter.getLogger().warn(
-                        "Quest {} could not notify Lua group {} in scene {}",
-                        quest.getSubQuestId(), groupId, sceneId);
-                return;
-            }
-            scriptManager.callEvent(
-                    new ScriptArgs(groupId, eventTypeFor(actionState), quest.getSubQuestId(),
-                            questSucceeded(actionState))
-                            .setEventSource(quest.getSubQuestId()));
-        };
+        Runnable dispatch =
+                () -> {
+                    boolean sceneGone = world.getScenes().get(sceneId) != scene;
+                    if (player.getWorld() != world
+                            || !canDeliver(
+                                    stateWhenQueuedForScene,
+                                    quest.getState(),
+                                    sceneId,
+                                    player.getSceneId(),
+                                    sceneGone)) {
+                        return;
+                    }
+                    // The destination group can be outside the visible grid. Resolve
+                    // and register it before dispatching the native Lua quest event.
+                    if (scriptManager.getGroupById(groupId) == null) {
+                        Grasscutter.getLogger()
+                                .warn(
+                                        "Quest {} could not notify Lua group {} in scene {}",
+                                        quest.getSubQuestId(),
+                                        groupId,
+                                        sceneId);
+                        return;
+                    }
+                    scriptManager.callEvent(
+                            new ScriptArgs(
+                                            groupId,
+                                            eventTypeFor(actionState),
+                                            quest.getSubQuestId(),
+                                            questSucceeded(actionState))
+                                    .setEventSource(quest.getSubQuestId()));
+                };
 
         // Scene 3 may exist and finish its initial load before the player returns
         // from 39403's dungeon scene 1008. The load and player-presence gates
         // must both be true or the one-shot event is silently lost.
         scriptManager.whenInitialized(ready -> {
             if (ready) {
-                scene.runWhenPlayerEnters(
-                        player, () -> scene.runWhenFinished(dispatch));
+                scene.runWhenPlayerEnters(player, () -> scene.runWhenFinished(dispatch));
             } else {
-                Grasscutter.getLogger().warn(
-                        "Quest {} Lua group {} cannot initialize scripts in scene {}",
-                        quest.getSubQuestId(), groupId, sceneId);
+                Grasscutter.getLogger()
+                        .warn(
+                                "Quest {} Lua group {} cannot initialize scripts in scene {}",
+                                quest.getSubQuestId(),
+                                groupId,
+                                sceneId);
             }
         });
         return true;
     }
 
-    static boolean canDeliver(QuestState dispatched, QuestState actual,
-            int targetSceneId, int playerSceneId, boolean sceneGone) {
+    static boolean canDeliver(
+            QuestState dispatched,
+            QuestState actual,
+            int targetSceneId,
+            int playerSceneId,
+            boolean sceneGone) {
         return dispatched == actual && targetSceneId == playerSceneId && !sceneGone;
     }
 

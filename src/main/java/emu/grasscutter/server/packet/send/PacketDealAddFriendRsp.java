@@ -14,9 +14,10 @@ public class PacketDealAddFriendRsp extends BasePacket {
     public PacketDealAddFriendRsp(int targetUid, DealAddFriendResultType result, Retcode retcode) {
         super(PacketOpcodes.DealAddFriendRsp);
 
-        var proto = DealAddFriendRsp.newBuilder()
-                .setTargetUid(targetUid)
-                .setRetcode(retcode.getNumber());
+        var proto =
+                DealAddFriendRsp.newBuilder()
+                        .setTargetUid(targetUid)
+                        .setRetcode(retcode.getNumber());
         if (result != DealAddFriendResultType.UNRECOGNIZED) proto.setDealAddFriendResult(result);
         this.setData(proto);
     }

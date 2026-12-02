@@ -7,7 +7,6 @@ import emu.grasscutter.net.packet.PacketOpcodes;
 import emu.grasscutter.net.proto.ReadMailNotifyOuterClass.ReadMailNotify;
 import emu.grasscutter.server.game.GameSession;
 import emu.grasscutter.server.packet.send.PacketMailChangeNotify;
-
 import java.util.ArrayList;
 import java.util.List;
 
@@ -15,20 +14,13 @@ import java.util.List;
 public class HandlerReadMailNotify extends PacketHandler {
 
     @Override
-    public void handle(
-            GameSession session,
-            byte[] header,
-            byte[] payload)
-            throws Exception {
+    public void handle(GameSession session, byte[] header, byte[] payload) throws Exception {
 
-        ReadMailNotify req =
-                ReadMailNotify.parseFrom(payload);
+        ReadMailNotify req = ReadMailNotify.parseFrom(payload);
 
-        var player =
-                session.getPlayer();
+        var player = session.getPlayer();
 
-        var mailHandler =
-                player.getMailHandler();
+        var mailHandler = player.getMailHandler();
 
         synchronized (player) {
             List<Mail> updated = new ArrayList<>();

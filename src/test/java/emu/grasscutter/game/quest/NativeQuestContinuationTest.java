@@ -25,18 +25,21 @@ final class NativeQuestContinuationTest {
     @Test
     void existingCountedProgressResumesOnlyItsAuthoredQuestObjective() {
         var player = new RecordingPlayer();
-        var data = JsonUtils.decode(
-                """
-                {"subId":1909206,"mainId":19092,"finishCond":[
-                  {"type":"QUEST_CONTENT_ADD_QUEST_PROGRESS","param":[1909206,0],"count":12}],
-                  "failCond":[]}
-                """, QuestData.class);
-        var quest = new GameQuest(null, data) {
-            @Override
-            public Player getOwner() {
-                return player;
-            }
-        };
+        var data =
+                JsonUtils.decode(
+                        """
+                        {"subId":1909206,"mainId":19092,"finishCond":[
+                          {"type":"QUEST_CONTENT_ADD_QUEST_PROGRESS","param":[1909206,0],"count":12}],
+                          "failCond":[]}
+                        """,
+                        QuestData.class);
+        var quest =
+                new GameQuest(null, data) {
+                    @Override
+                    public Player getOwner() {
+                        return player;
+                    }
+                };
         var condition = data.getFinishCond().getFirst();
         player.getPlayerProgress().addToCurrentProgress("1909206", 11);
         assertEquals(0, QuestManager.replayableProgressId(player, condition));
@@ -56,27 +59,34 @@ final class NativeQuestContinuationTest {
         try {
             var world = TestWorld.create(player);
             var groups = new ArrayList<Integer>();
-            var scene = new TestWorld.TestScene(world, 3, SceneType.SCENE_WORLD) {
-                @Override
-                public int loadDynamicGroup(int groupId) {
-                    groups.add(groupId);
-                    return groupId == 133302057 ? 1 : -1;
-                }
-            };
+            var scene =
+                    new TestWorld.TestScene(world, 3, SceneType.SCENE_WORLD) {
+                        @Override
+                        public int loadDynamicGroup(int groupId) {
+                            groups.add(groupId);
+                            return groupId == 133302057 ? 1 : -1;
+                        }
+                    };
             player.setScene(scene);
             var readyField = SceneScriptManager.class.getDeclaredField("isInit");
             readyField.setAccessible(true);
             readyField.setBoolean(scene.getScriptManager(), true);
-            var parent = new GameMainQuest(player, 3003) {
-                @Override
-                public void save() {
-                    player.saves++;
-                }
-            };
-            var quest = new GameQuest(parent, JsonUtils.decode(
-                    "{subId:300307,mainId:3003,finishCond:[],failCond:[]}", QuestData.class));
-            var actions = new it.unimi.dsi.fastutil.ints.Int2ObjectOpenHashMap<
-                    emu.grasscutter.game.quest.handlers.QuestExecHandler>();
+            var parent =
+                    new GameMainQuest(player, 3003) {
+                        @Override
+                        public void save() {
+                            player.saves++;
+                        }
+                    };
+            var quest =
+                    new GameQuest(
+                            parent,
+                            JsonUtils.decode(
+                                    "{subId:300307,mainId:3003,finishCond:[],failCond:[]}",
+                                    QuestData.class));
+            var actions =
+                    new it.unimi.dsi.fastutil.ints.Int2ObjectOpenHashMap<
+                            emu.grasscutter.game.quest.handlers.QuestExecHandler>();
             new QuestSystem(null).registerHandler(actions, ExecRegisterDynamicGroupOnly.class);
             var action = actions.get(QuestExec.QUEST_EXEC_REGISTER_DYNAMIC_GROUP_ONLY.getValue());
 

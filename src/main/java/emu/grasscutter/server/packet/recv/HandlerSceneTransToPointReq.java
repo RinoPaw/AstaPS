@@ -16,8 +16,10 @@ public class HandlerSceneTransToPointReq extends PacketHandler {
         var player = session.getPlayer();
 
         var pointId = req.getPointId();
-        var scenePointEntry = pointId > 0 && pointId <= 0xffff
-                ? GameData.getScenePointEntryById(req.getSceneId(), pointId) : null;
+        var scenePointEntry =
+                pointId > 0 && pointId <= 0xffff
+                        ? GameData.getScenePointEntryById(req.getSceneId(), pointId)
+                        : null;
         var point = scenePointEntry == null ? null : scenePointEntry.getPointData();
         var destination = point == null ? null : point.getTeleportDestination();
 
@@ -29,18 +31,26 @@ public class HandlerSceneTransToPointReq extends PacketHandler {
                 dungeonManager != null
                         && player.getSceneId() == req.getSceneId()
                         && dungeonManager.isWayPointActive(req.getPointId());
-        boolean unlocked = player.getUnlockedScenePoints(req.getSceneId()).contains(req.getPointId());
-        if (destination != null && player.getWorld() != null
+        boolean unlocked =
+                player.getUnlockedScenePoints(req.getSceneId()).contains(req.getPointId());
+        if (destination != null
+                && player.getWorld() != null
                 && !player.isScenePointHidden(req.getSceneId(), req.getPointId())
                 && !player.isScenePointForceLocked(req.getSceneId(), req.getPointId())
                 && (dungeonPoint || unlocked)) {
             var pos = destination.clone();
             var home = player.getCurHomeWorld();
-            boolean moved = home != null && home.isInHome(player)
-                    ? session.getServer().getHomeWorldMPSystem().leaveCoop(player, req.getSceneId(), pos)
-                    : player.getWorld().transferPlayerToScene(player, req.getSceneId(), TeleportType.WAYPOINT, pos);
+            boolean moved =
+                    home != null && home.isInHome(player)
+                            ? session.getServer()
+                                    .getHomeWorldMPSystem()
+                                    .leaveCoop(player, req.getSceneId(), pos)
+                            : player.getWorld()
+                                    .transferPlayerToScene(
+                                            player, req.getSceneId(), TeleportType.WAYPOINT, pos);
             if (moved) {
-                session.send(new PacketSceneTransToPointRsp(player, req.getPointId(), req.getSceneId()));
+                session.send(
+                        new PacketSceneTransToPointRsp(player, req.getPointId(), req.getSceneId()));
                 return;
             }
         }

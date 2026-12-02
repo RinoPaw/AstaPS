@@ -27,7 +27,10 @@ public final class SafeBattlePassSchedule {
         boolean paid = battlePassManager != null && battlePassManager.isPaid();
         int plan =
                 battlePassManager != null && battlePassManager.getPlayer() != null
-                        ? Math.max(1, BattlePassCompatHelper.getSelectedPlan(battlePassManager.getPlayer()))
+                        ? Math.max(
+                                1,
+                                BattlePassCompatHelper.getSelectedPlan(
+                                        battlePassManager.getPlayer()))
                         : 1;
 
         long activeTime = Math.clamp(now, BEGIN_TIME, END_TIME);
@@ -48,8 +51,10 @@ public final class SafeBattlePassSchedule {
                         .setIsViewed(true)
                         .setUnlockStatus(
                                 paid
-                                        ? BattlePassUnlockStatus.BattlePassUnlockStatus_BATTLE_PASS_UNLOCK_PAID
-                                        : BattlePassUnlockStatus.BattlePassUnlockStatus_BATTLE_PASS_UNLOCK_FREE)
+                                        ? BattlePassUnlockStatus
+                                                .BattlePassUnlockStatus_BATTLE_PASS_UNLOCK_PAID
+                                        : BattlePassUnlockStatus
+                                                .BattlePassUnlockStatus_BATTLE_PASS_UNLOCK_FREE)
                         .setEndTime(END_TIME)
                         .setCurCycle(
                                 BattlePassCycle.newBuilder()

@@ -38,8 +38,9 @@ final class ExecRandomQuestVarTest {
         oldParentData = GameData.getMainQuestDataMap().put(PARENT_ID, parentData);
         player = new RecordingPlayer();
         parent = new RecordingMainQuest(player);
-        var data = JsonUtils.decode(
-                "{subId:991815,mainId:991814,finishCond:[],failCond:[]}", QuestData.class);
+        var data =
+                JsonUtils.decode(
+                        "{subId:991815,mainId:991814,finishCond:[],failCond:[]}", QuestData.class);
         quest = new GameQuest(parent, data);
     }
 
@@ -52,7 +53,11 @@ final class ExecRandomQuestVarTest {
 
     @Test
     void closedActionDispatchesASingletonAtMaxIntAndSavesTheUpdatedVariable() throws Exception {
-        trigger(QuestExec.QUEST_EXEC_RANDOM_CLOSED_QUEST_VAR, 1, Integer.MAX_VALUE, Integer.MAX_VALUE);
+        trigger(
+                QuestExec.QUEST_EXEC_RANDOM_CLOSED_QUEST_VAR,
+                1,
+                Integer.MAX_VALUE,
+                Integer.MAX_VALUE);
 
         assertEquals(Integer.MAX_VALUE, parent.getQuestVar(1));
         assertEquals(1, parent.saves);
@@ -88,11 +93,13 @@ final class ExecRandomQuestVarTest {
     }
 
     private void trigger(QuestExec type, int index, int low, int high) throws Exception {
-        var action = JsonUtils.decode(
-                """
-                {"type":"%s","param":["%d","%d","%d"]}
-                """.formatted(type.name(), index, low, high),
-                QuestData.QuestExecParam.class);
+        var action =
+                JsonUtils.decode(
+                        """
+                        {"type":"%s","param":["%d","%d","%d"]}
+                        """
+                                .formatted(type.name(), index, low, high),
+                        QuestData.QuestExecParam.class);
         assertEquals(type, action.getType());
         new QuestSystem(null).triggerExec(quest, action, action.getParam());
         QuestManager.eventExecutor.submit(() -> {}).get(5, TimeUnit.SECONDS);

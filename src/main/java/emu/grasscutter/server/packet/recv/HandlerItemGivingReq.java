@@ -30,17 +30,26 @@ public final class HandlerItemGivingReq extends PacketHandler {
                     || player.getSession() != session) return;
             int givingId = req.getGivingId();
             var data = GameData.getGivingDataMap().get(givingId);
-            boolean success = givingId > 0 && data != null && data.getGiveType() == GiveType.QUEST
-                    && data.getGivingMethod() == GiveMethod.GIVING_METHOD_EXACT
-                    && player.getQuestManager().tryCompleteExactItemGiving(
-                            givingId, () -> submitExactItems(player.getInventory(), data, req));
-            session.send(success
-                    ? new PacketItemGivingRsp(givingId, Mode.EXACT_SUCCESS)
-                    : new PacketItemGivingRsp());
+            boolean success =
+                    givingId > 0
+                            && data != null
+                            && data.getGiveType() == GiveType.QUEST
+                            && data.getGivingMethod() == GiveMethod.GIVING_METHOD_EXACT
+                            && player.getQuestManager()
+                                    .tryCompleteExactItemGiving(
+                                            givingId,
+                                            () ->
+                                                    submitExactItems(
+                                                            player.getInventory(), data, req));
+            session.send(
+                    success
+                            ? new PacketItemGivingRsp(givingId, Mode.EXACT_SUCCESS)
+                            : new PacketItemGivingRsp());
         });
     }
 
-    private static boolean submitExactItems(Inventory inventory, GivingData data, ItemGivingReq req) {
+    private static boolean submitExactItems(
+            Inventory inventory, GivingData data, ItemGivingReq req) {
         var costs = data.getExactItems();
         if (costs == null) return false;
         var expected = new HashMap<Integer, Integer>();
@@ -69,7 +78,8 @@ public final class HandlerItemGivingReq extends PacketHandler {
                 for (var entry : req.getItemGuidCountMapMap().entrySet()) {
                     var item = inventory.getItemByGuid(entry.getKey());
                     int count = entry.getValue();
-                    if (item == null || item.getItemType() != ItemType.ITEM_MATERIAL
+                    if (item == null
+                            || item.getItemType() != ItemType.ITEM_MATERIAL
                             || item.getCount() < count
                             || inventory.getItemById(item.getItemId()) != item
                             || !addQuantity(byGuid, item.getItemId(), count)) {

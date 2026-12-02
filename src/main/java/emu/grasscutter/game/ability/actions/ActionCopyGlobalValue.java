@@ -10,7 +10,10 @@ import emu.grasscutter.game.entity.GameEntity;
 public final class ActionCopyGlobalValue extends AbilityActionHandler {
     @Override
     public boolean execute(
-            Ability ability, AbilityModifierAction action, ByteString abilityData, GameEntity entity) {
+            Ability ability,
+            AbilityModifierAction action,
+            ByteString abilityData,
+            GameEntity entity) {
         // Get the entities referred to.
         var source = this.getTarget(ability, entity, action.srcTarget);
         var destination = this.getTarget(ability, entity, action.dstTarget);
@@ -23,7 +26,8 @@ public final class ActionCopyGlobalValue extends AbilityActionHandler {
         // An action can name neither key - Skirk's pickable handler does - and the map these go
         // into rejects a null key outright.
         if (action.srcKey == null || action.dstKey == null) {
-            Grasscutter.getLogger().debug("ActionCopyGlobalValue: source or destination key is null");
+            Grasscutter.getLogger()
+                    .debug("ActionCopyGlobalValue: source or destination key is null");
             return false;
         }
 

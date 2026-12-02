@@ -4,6 +4,10 @@ Reviewed on 2026-11-20 against `04a94ef8` (main, including #252 and #254).
 This document distinguishes code changes, existing fixes, and remaining reproduction or data gaps.
 Offline tests do not establish that every affected client flow works in game.
 
+For the 2026-12-01 follow-up, including #270, #271, #272, #274 and the remaining
+#283 healing-protocol gap, see [the repair and verification notes](issue-fixes-2026-12-01.md).
+The coverage counts below describe the 2026-11-20 resource snapshot, not current main.
+
 ## Changes in this branch
 
 - Friendship reward requests with a GUID and no level now collect all eligible, unclaimed

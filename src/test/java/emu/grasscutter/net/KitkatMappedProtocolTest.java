@@ -25,9 +25,14 @@ final class KitkatMappedProtocolTest {
     @Test
     void requestsUseCurrentFieldsAndRetainTheUnboundDrownDescriptor() throws Exception {
         // entity_id 5 on field 15, way_point_id 7 on field 3, is_enter_room_scene on field 8.
-        assertEquals(5, SceneEntityDrownReq.parseFrom(HexFormat.of().parseHex("7805")).getEntityId());
-        assertEquals(7, DungeonWayPointActivateReq.parseFrom(HexFormat.of().parseHex("7007")).getWayPointId());
-        assertTrue(HomeSceneJumpReq.parseFrom(HexFormat.of().parseHex("4801")).getIsEnterRoomScene());
+        assertEquals(
+                5, SceneEntityDrownReq.parseFrom(HexFormat.of().parseHex("7805")).getEntityId());
+        assertEquals(
+                7,
+                DungeonWayPointActivateReq.parseFrom(HexFormat.of().parseHex("7007"))
+                        .getWayPointId());
+        assertTrue(
+                HomeSceneJumpReq.parseFrom(HexFormat.of().parseHex("4801")).getIsEnterRoomScene());
     }
 
     @Test

@@ -33,7 +33,10 @@ final class DailyTaskEligibilityTest {
     static void reportProductionOrigin() {
         System.out.println(
                 "DailyTaskManager production origin: "
-                        + DailyTaskManager.class.getProtectionDomain().getCodeSource().getLocation());
+                        + DailyTaskManager.class
+                                .getProtectionDomain()
+                                .getCodeSource()
+                                .getLocation());
     }
 
     @BeforeEach
@@ -147,7 +150,8 @@ final class DailyTaskEligibilityTest {
         assertEquals(4, manager.ensureDailyTasksForToday());
         assertEquals(1, manager.saves);
         assertTrue(manager.getDailyTasks().stream().noneMatch(DailyTask::isFinished));
-        assertEquals(4, manager.getDailyTasks().stream().map(DailyTask::getTaskId).distinct().count());
+        assertEquals(
+                4, manager.getDailyTasks().stream().map(DailyTask::getTaskId).distinct().count());
     }
 
     @Test
@@ -221,7 +225,8 @@ final class DailyTaskEligibilityTest {
     }
 
     private List<DailyTask> seedFourTasks() {
-        for (int i = 0; i < 4; i++) manager.getDailyTasks().add(DailyTask.create(player, 991000 + i));
+        for (int i = 0; i < 4; i++)
+            manager.getDailyTasks().add(DailyTask.create(player, 991000 + i));
         return List.copyOf(manager.getDailyTasks());
     }
 
@@ -233,7 +238,8 @@ final class DailyTaskEligibilityTest {
 
     private static int today() {
         // The stored quota belongs to the game day, including the hours before the 04:00 reset.
-        return emu.grasscutter.utils.GameDay.dateKey(emu.grasscutter.utils.Utils.getCurrentSeconds());
+        return emu.grasscutter.utils.GameDay.dateKey(
+                emu.grasscutter.utils.Utils.getCurrentSeconds());
     }
 
     private static <T> T allocate(Class<T> type) throws Exception {

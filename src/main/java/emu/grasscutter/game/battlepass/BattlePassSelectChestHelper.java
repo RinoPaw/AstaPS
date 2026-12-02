@@ -56,7 +56,9 @@ public final class BattlePassSelectChestHelper {
         if (chosen <= 0) return List.of();
         if (use.getUseOp() == ItemUseOp.ITEM_USE_ADD_SELECT_ITEM) {
             var definition = GameData.getItemDataMap().get(chosen);
-            return definition == null ? List.of() : InventoryGrantBuilder.create(definition, count, 1);
+            return definition == null
+                    ? List.of()
+                    : InventoryGrantBuilder.create(definition, count, 1);
         }
 
         if (use.getUseOp() != ItemUseOp.ITEM_USE_GRANT_SELECT_REWARD) return List.of();
@@ -68,15 +70,14 @@ public final class BattlePassSelectChestHelper {
             if (entry == null || entry.getItemId() <= 0) continue;
             var definition = GameData.getItemDataMap().get(entry.getItemId());
             if (definition == null) return List.of();
-            items.addAll(InventoryGrantBuilder.create(
-                    definition, Math.multiplyExact(entry.getItemCount(), count), 1));
+            items.addAll(
+                    InventoryGrantBuilder.create(
+                            definition, Math.multiplyExact(entry.getItemCount(), count), 1));
         }
         return items;
     }
 
-    /**
-     * Map client option_idx to a reward id (GRANT_SELECT) or item id (ADD_SELECT).
-     */
+    /** Map client option_idx to a reward id (GRANT_SELECT) or item id (ADD_SELECT). */
     private static int resolveChoiceRewardOrItem(int chestId, ItemUseData use, int optionIdx) {
         String raw = use.getUseParam()[0];
         if (raw == null || raw.isBlank()) {

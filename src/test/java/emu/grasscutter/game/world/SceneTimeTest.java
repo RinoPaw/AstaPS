@@ -14,8 +14,8 @@ import org.junit.jupiter.api.extension.ExtendWith;
 class SceneTimeTest {
     private static Scene scene(AtomicLong nanos, int uid) {
         var player = new TestPlayers.TestPlayer(TestPlayers.server(), uid);
-        return new Scene(new World(player),
-                JsonUtils.decode("{\"id\":3}", SceneData.class), nanos::get);
+        return new Scene(
+                new World(player), JsonUtils.decode("{\"id\":3}", SceneData.class), nanos::get);
     }
 
     @Test

@@ -16,7 +16,10 @@ import java.util.concurrent.Callable;
 import picocli.CommandLine;
 import picocli.CommandLine.Parameters;
 
-@Command(label = "switchelement", aliases = {"se"}, threading = true)
+@Command(
+        label = "switchelement",
+        aliases = {"se"},
+        threading = true)
 public final class seCommand implements CommandHandler {
     private record ElementArg(Element value) {}
 
@@ -83,7 +86,9 @@ public final class seCommand implements CommandHandler {
                 Position position = targetPlayer.getPosition();
                 targetPlayer.getWorld().transferPlayerToScene(targetPlayer, 1, position);
                 targetPlayer.getWorld().transferPlayerToScene(targetPlayer, sceneId, position);
-                targetPlayer.getScene().broadcastPacket(new PacketSceneEntityAppearNotify(targetPlayer));
+                targetPlayer
+                        .getScene()
+                        .broadcastPacket(new PacketSceneEntityAppearNotify(targetPlayer));
                 CommandOutput.sendMessage(sender, "Switched to " + element.value().name());
                 return 0;
             } catch (Exception ignored) {

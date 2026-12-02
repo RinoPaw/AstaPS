@@ -80,7 +80,9 @@ public final class ProtoSniff {
                         if (depth < maxDepth && n > 0 && !isPrintable(data, i, n)) {
                             byte[] nested = Arrays.copyOfRange(data, i, i + n);
                             if (isValidMessage(nested)) {
-                                sb.append(" { ").append(describe(nested, depth + 1, maxDepth)).append(" }");
+                                sb.append(" { ")
+                                        .append(describe(nested, depth + 1, maxDepth))
+                                        .append(" }");
                             }
                         }
                         i += n;

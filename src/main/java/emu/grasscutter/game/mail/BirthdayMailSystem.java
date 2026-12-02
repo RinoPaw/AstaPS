@@ -26,9 +26,9 @@ import java.util.List;
  *   <li>Uses {@link Language#translate(Player, String, Object...)} so the mail is shown in each
  *       player's own configured language, instead of a hardcoded English string.
  *   <li>Reads the gift items, mail expiry, and an enable/disable switch from {@link
- *       BirthdayMailOptions} instead of hardcoding them, so server owners can configure or turn
- *       off the feature. The mail is sent from "Server", matching the convention already used by
- *       {@link emu.grasscutter.command.commands.SendMailCommand}.
+ *       BirthdayMailOptions} instead of hardcoding them, so server owners can configure or turn off
+ *       the feature. The mail is sent from "Server", matching the convention already used by {@link
+ *       emu.grasscutter.command.commands.SendMailCommand}.
  *   <li>Tracks the last year a player was mailed (see {@link Player#getLastBirthdayMailYear()}) so
  *       the mail is only ever sent once per birthday, no matter how many times the player logs in
  *       that day.
@@ -55,8 +55,8 @@ public final class BirthdayMailSystem {
 
         var birthday = player.getBirthday();
         if (birthday == null || birthday.getDay() <= 0) return;
-        if (birthday.getMonth() != today.getMonthValue() || birthday.getDay() != today.getDayOfMonth())
-            return;
+        if (birthday.getMonth() != today.getMonthValue()
+                || birthday.getDay() != today.getDayOfMonth()) return;
 
         // Don't send the mail more than once per year (e.g. multiple logins on the same day).
         if (player.getLastBirthdayMailYear() >= today.getYear()) return;

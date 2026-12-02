@@ -119,23 +119,26 @@ final class ForgeOutputClaimTest {
     }
 
     private void configure(int forgeId, int itemId) {
-        var item = GSON.fromJson(
-                "{id:%d,itemType:ITEM_MATERIAL,materialType:MATERIAL_NONE,stackLimit:10}"
-                        .formatted(itemId),
-                ItemData.class);
+        var item =
+                GSON.fromJson(
+                        "{id:%d,itemType:ITEM_MATERIAL,materialType:MATERIAL_NONE,stackLimit:10}"
+                                .formatted(itemId),
+                        ItemData.class);
         oldItems.put(itemId, GameData.getItemDataMap().put(itemId, item));
-        var forge = GSON.fromJson(
-                "{id:%d,resultItemId:%d,resultItemCount:2,forgeTime:%d}"
-                        .formatted(forgeId, itemId, FORGE_SECONDS),
-                ForgeData.class);
+        var forge =
+                GSON.fromJson(
+                        "{id:%d,resultItemId:%d,resultItemCount:2,forgeTime:%d}"
+                                .formatted(forgeId, itemId, FORGE_SECONDS),
+                        ForgeData.class);
         oldForges.put(forgeId, GameData.getForgeDataMap().put(forgeId, forge));
     }
 
     private GameItem stock(int itemId, int count) {
-        var item = new GameItem(GameData.getItemDataMap().get(itemId), count) {
-            @Override
-            public void save() {}
-        };
+        var item =
+                new GameItem(GameData.getItemDataMap().get(itemId), count) {
+                    @Override
+                    public void save() {}
+                };
         player.getInventory().getInventoryTab(ItemType.ITEM_MATERIAL).onAddItem(item);
         return item;
     }
@@ -152,29 +155,35 @@ final class ForgeOutputClaimTest {
 
     private ForgeQueueManipulateRsp claimFirst() throws Exception {
         player.packets.clear();
-        player.getForgingManager().handleForgeQueueManipulateReq(
-                ForgeQueueManipulateReq.newBuilder()
-                        .setForgeQueueId(1)
-                        .setManipulateType(ForgeQueueManipulateType.ForgeQueueManipulateType_RECEIVE_OUTPUT)
-                        .build());
-        return ForgeQueueManipulateRsp.parseFrom(player.response(PacketOpcodes.ForgeQueueManipulateRsp).getData());
+        player.getForgingManager()
+                .handleForgeQueueManipulateReq(
+                        ForgeQueueManipulateReq.newBuilder()
+                                .setForgeQueueId(1)
+                                .setManipulateType(
+                                        ForgeQueueManipulateType
+                                                .ForgeQueueManipulateType_RECEIVE_OUTPUT)
+                                .build());
+        return ForgeQueueManipulateRsp.parseFrom(
+                player.response(PacketOpcodes.ForgeQueueManipulateRsp).getData());
     }
 
     private _TakeAllForgeOutputRsp claimAll() throws Exception {
         player.packets.clear();
         player.getForgingManager().handleTakeAllForgeOutputReq();
-        return _TakeAllForgeOutputRsp.parseFrom(player.response(PacketOpcodes._TakeAllForgeOutputRsp).getData());
+        return _TakeAllForgeOutputRsp.parseFrom(
+                player.response(PacketOpcodes._TakeAllForgeOutputRsp).getData());
     }
 
     private static final class RecordingPlayer extends Player {
         private final List<BasePacket> packets = new ArrayList<>();
         private int forged;
-        private final BattlePassManager battlePass = new BattlePassManager(this) {
-            @Override
-            public void triggerMission(WatcherTriggerType type, int param, int progress) {
-                if (type == WatcherTriggerType.TRIGGER_DO_FORGE) forged += progress;
-            }
-        };
+        private final BattlePassManager battlePass =
+                new BattlePassManager(this) {
+                    @Override
+                    public void triggerMission(WatcherTriggerType type, int param, int progress) {
+                        if (type == WatcherTriggerType.TRIGGER_DO_FORGE) forged += progress;
+                    }
+                };
 
         @Override
         public BattlePassManager getBattlePassManager() {
@@ -190,7 +199,10 @@ final class ForgeOutputClaimTest {
         public void save() {}
 
         private BasePacket response(int opcode) {
-            return packets.stream().filter(packet -> packet.getOpcode() == opcode).findFirst().orElseThrow();
+            return packets.stream()
+                    .filter(packet -> packet.getOpcode() == opcode)
+                    .findFirst()
+                    .orElseThrow();
         }
     }
 }

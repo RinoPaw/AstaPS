@@ -11,11 +11,9 @@ import emu.grasscutter.net.proto.WatcherEventNotifyOuterClass.WatcherEventNotify
 import emu.grasscutter.net.proto.WatcherEventTypeNotifyOuterClass.WatcherEventTypeNotify;
 import emu.grasscutter.server.packet.send.PacketWatcherAllDataNotify;
 import emu.grasscutter.server.packet.send.PacketWatcherChangeNotify;
-
-import org.junit.jupiter.api.Test;
-
 import java.util.HexFormat;
 import java.util.List;
+import org.junit.jupiter.api.Test;
 
 final class WatcherProtocolTest {
     private static String hex(byte[] data) {

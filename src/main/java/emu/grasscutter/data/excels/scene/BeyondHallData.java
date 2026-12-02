@@ -1,10 +1,8 @@
 package emu.grasscutter.data.excels.scene;
 
 import com.google.gson.annotations.SerializedName;
-
 import emu.grasscutter.data.GameResource;
 import emu.grasscutter.data.ResourceType;
-
 import lombok.Getter;
 
 /** Hall definitions from the 7.2 resources; private halls are not public entry destinations. */

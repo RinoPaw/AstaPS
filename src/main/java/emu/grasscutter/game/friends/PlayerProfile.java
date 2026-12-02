@@ -67,8 +67,7 @@ public class PlayerProfile {
         this.playerLevel = player.getLevel();
         this.worldLevel = player.getWorldLevel();
         this.enterHomeOption =
-                player
-                        .tryGetHome()
+                player.tryGetHome()
                         .map(GameHome::getEnterHomeOption)
                         .orElse(
                                 FriendEnterHomeOptionOuterClass.FriendEnterHomeOption

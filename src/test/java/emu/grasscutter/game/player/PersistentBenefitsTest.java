@@ -53,7 +53,10 @@ class PersistentBenefitsTest {
         player.getTodayMoonCard(nextDay);
         player.getTodayMoonCard(nextDay);
         assertEquals(90, player.bag.primogems);
-        assertEquals(29, CardProductRewardNotify.parseFrom(player.packets.getFirst().getData()).getRemainDays());
+        assertEquals(
+                29,
+                CardProductRewardNotify.parseFrom(player.packets.getFirst().getData())
+                        .getRemainDays());
         assertEquals(30, player.getMoonCardDuration());
         assertEquals(1, player.saves);
 
@@ -123,14 +126,18 @@ class PersistentBenefitsTest {
     @Test
     void lunchBoxSavesFoodSelectionsAndReportsThemOnLogin() throws Exception {
         var items = GameData.getItemDataMap();
-        var foodDefinition = new Gson().fromJson(
+        var foodDefinition =
+                new Gson()
+                        .fromJson(
                 """
                 {"id":986901,"itemType":"ITEM_MATERIAL","materialType":"MATERIAL_FOOD"}
-                """, ItemData.class);
+                                """,
+                                ItemData.class);
         var previous = items.put(FOOD, foodDefinition);
         try {
             var player = new TestPlayer();
-            var session = new GameSession(null) {
+            var session =
+                    new GameSession(null) {
                 @Override
                 public void send(BasePacket packet) {
                     player.packets.add(packet);
@@ -149,7 +156,8 @@ class PersistentBenefitsTest {
             var denied = SetUpLunchBoxWidgetRsp.parseFrom(player.packets.getLast().getData());
             assertEquals(Retcode.RET_ITEM_NOT_USABLE_VALUE, denied.getRetcode());
             assertEquals(1, player.saves);
-            var login = AllWidgetDataNotify.parseFrom(new PacketAllWidgetDataNotify(player).getData());
+            var login =
+                    AllWidgetDataNotify.parseFrom(new PacketAllWidgetDataNotify(player).getData());
             assertEquals(chosen, login.getLunchBoxData());
 
             sendLunchBox(session, LunchBoxData.getDefaultInstance());
@@ -162,7 +170,8 @@ class PersistentBenefitsTest {
     }
 
     private static void sendLunchBox(GameSession session, LunchBoxData data) throws Exception {
-        byte[] request = SetUpLunchBoxWidgetReq.newBuilder().setLunchBoxData(data).build().toByteArray();
+        byte[] request =
+                SetUpLunchBoxWidgetReq.newBuilder().setLunchBoxData(data).build().toByteArray();
         new HandlerSetUpLunchBoxWidgetReq().handle(session, null, request);
     }
 

@@ -27,7 +27,8 @@ public class HandlerTakeBattlePassRewardReq extends PacketHandler {
         Player player = session.getPlayer();
         if (player == null || player.getBattlePassManager() == null) return;
         BattlePassManager manager = player.getBattlePassManager();
-        List<BattlePassRewardTakeOptionOuterClass.BattlePassRewardTakeOption> options = new ArrayList<>();
+        List<BattlePassRewardTakeOptionOuterClass.BattlePassRewardTakeOption> options =
+                new ArrayList<>();
         try {
             TakeBattlePassRewardReq req = TakeBattlePassRewardReq.parseFrom(payload);
             options.addAll(req.getTakeOptionListList());
@@ -40,11 +41,28 @@ public class HandlerTakeBattlePassRewardReq extends PacketHandler {
         manager.takeReward(options);
     }
 
-    private static List<BattlePassRewardTakeOptionOuterClass.BattlePassRewardTakeOption> parseOptionsFromWire(byte[] payload) {
-        List<BattlePassRewardTakeOptionOuterClass.BattlePassRewardTakeOption> result = new ArrayList<>();
+    private static List<BattlePassRewardTakeOptionOuterClass.BattlePassRewardTakeOption>
+            parseOptionsFromWire(byte[] payload) {
+        List<BattlePassRewardTakeOptionOuterClass.BattlePassRewardTakeOption> result =
+                new ArrayList<>();
         try {
             UnknownFieldSet fields = UnknownFieldSet.parseFrom(payload);
-            for (int fieldNumber : new int[] {TakeBattlePassRewardReq.TAKE_OPTION_LIST_FIELD_NUMBER, 10, 11, 8, 1, 2, 5, 7, 9, 12, 13, 14, 15}) {
+            for (int fieldNumber :
+                    new int[] {
+                        TakeBattlePassRewardReq.TAKE_OPTION_LIST_FIELD_NUMBER,
+                        10,
+                        11,
+                        8,
+                        1,
+                        2,
+                        5,
+                        7,
+                        9,
+                        12,
+                        13,
+                        14,
+                        15
+                    }) {
                 UnknownFieldSet.Field field = fields.getField(fieldNumber);
                 if (field == null) continue;
                 for (ByteString bytes : field.getLengthDelimitedList()) {
@@ -59,11 +77,20 @@ public class HandlerTakeBattlePassRewardReq extends PacketHandler {
         return result;
     }
 
-    private static BattlePassRewardTakeOptionOuterClass.BattlePassRewardTakeOption parseOneOption(byte[] payload) {
+    private static BattlePassRewardTakeOptionOuterClass.BattlePassRewardTakeOption parseOneOption(
+            byte[] payload) {
         try {
             UnknownFieldSet fields = UnknownFieldSet.parseFrom(payload);
-            int optionIdx = firstVarint(fields, BattlePassRewardTakeOptionOuterClass.BattlePassRewardTakeOption.OPTION_IDX_FIELD_NUMBER);
-            ByteString tagBytes = firstBytes(fields, BattlePassRewardTakeOptionOuterClass.BattlePassRewardTakeOption.TAG_FIELD_NUMBER);
+            int optionIdx =
+                    firstVarint(
+                            fields,
+                            BattlePassRewardTakeOptionOuterClass.BattlePassRewardTakeOption
+                                    .OPTION_IDX_FIELD_NUMBER);
+            ByteString tagBytes =
+                    firstBytes(
+                            fields,
+                            BattlePassRewardTakeOptionOuterClass.BattlePassRewardTakeOption
+                                    .TAG_FIELD_NUMBER);
             if (tagBytes == null) return null;
             int rewardId = 0, level = 1, unlock = 0;
             try {
@@ -78,12 +105,23 @@ public class HandlerTakeBattlePassRewardReq extends PacketHandler {
                 unlock = firstVarint(tag, 4, 13);
             }
             if (rewardId <= 0) return null;
-            var status = unlock == BattlePassUnlockStatusOuterClass.BattlePassUnlockStatus.BattlePassUnlockStatus_BATTLE_PASS_UNLOCK_PAID.getNumber()
-                    ? BattlePassUnlockStatusOuterClass.BattlePassUnlockStatus.BattlePassUnlockStatus_BATTLE_PASS_UNLOCK_PAID
-                    : BattlePassUnlockStatusOuterClass.BattlePassUnlockStatus.BattlePassUnlockStatus_BATTLE_PASS_UNLOCK_FREE;
-            var builder = BattlePassRewardTakeOptionOuterClass.BattlePassRewardTakeOption.newBuilder()
-                    .setTag(BattlePassRewardTagOuterClass.BattlePassRewardTag.newBuilder().setRewardId(rewardId)
-                            .setLevel(level).setUnlockStatus(status).build());
+            var status =
+                    unlock
+                                    == BattlePassUnlockStatusOuterClass.BattlePassUnlockStatus
+                                            .BattlePassUnlockStatus_BATTLE_PASS_UNLOCK_PAID
+                                            .getNumber()
+                            ? BattlePassUnlockStatusOuterClass.BattlePassUnlockStatus
+                                    .BattlePassUnlockStatus_BATTLE_PASS_UNLOCK_PAID
+                            : BattlePassUnlockStatusOuterClass.BattlePassUnlockStatus
+                                    .BattlePassUnlockStatus_BATTLE_PASS_UNLOCK_FREE;
+            var builder =
+                    BattlePassRewardTakeOptionOuterClass.BattlePassRewardTakeOption.newBuilder()
+                            .setTag(
+                                    BattlePassRewardTagOuterClass.BattlePassRewardTag.newBuilder()
+                                            .setRewardId(rewardId)
+                                            .setLevel(level)
+                                            .setUnlockStatus(status)
+                                            .build());
             if (optionIdx > 0) builder.setOptionIdx(optionIdx);
             return builder.build();
         } catch (Throwable ignored) {
@@ -91,37 +129,65 @@ public class HandlerTakeBattlePassRewardReq extends PacketHandler {
         }
     }
 
-    private static List<BattlePassRewardTakeOptionOuterClass.BattlePassRewardTakeOption> buildAllClaimableNonSelectable(BattlePassManager manager) {
-        List<BattlePassRewardTakeOptionOuterClass.BattlePassRewardTakeOption> result = new ArrayList<>();
+    private static List<BattlePassRewardTakeOptionOuterClass.BattlePassRewardTakeOption>
+            buildAllClaimableNonSelectable(BattlePassManager manager) {
+        List<BattlePassRewardTakeOptionOuterClass.BattlePassRewardTakeOption> result =
+                new ArrayList<>();
         int maxLevel = Math.min(Math.max(manager.getLevel(), 0), 50);
         Map<Integer, BattlePassReward> taken = manager.getTakenRewards();
         for (int level = 1; level <= maxLevel; level++) {
-            BattlePassRewardData data = GameData.getBattlePassRewardDataMap().get(BattlePassCompatHelper.rewardDataKey(level));
+            BattlePassRewardData data =
+                    GameData.getBattlePassRewardDataMap()
+                            .get(BattlePassCompatHelper.rewardDataKey(level));
             if (data == null) {
-                for (int plan = 1; plan <= 4 && data == null; plan++) data = GameData.getBattlePassRewardDataMap().get(plan * 100 + level);
+                for (int plan = 1; plan <= 4 && data == null; plan++)
+                    data = GameData.getBattlePassRewardDataMap().get(plan * 100 + level);
             }
             if (data == null) continue;
             addOptions(result, taken, level, data.getFreeRewardIdList(), false);
-            if (manager.isPaid()) addOptions(result, taken, level, data.getPaidRewardIdList(), true);
+            if (manager.isPaid())
+                addOptions(result, taken, level, data.getPaidRewardIdList(), true);
         }
         return result;
     }
 
-    private static void addOptions(List<BattlePassRewardTakeOptionOuterClass.BattlePassRewardTakeOption> result, Map<Integer, BattlePassReward> taken, int level, List<Integer> ids, boolean paid) {
+    private static void addOptions(
+            List<BattlePassRewardTakeOptionOuterClass.BattlePassRewardTakeOption> result,
+            Map<Integer, BattlePassReward> taken,
+            int level,
+            List<Integer> ids,
+            boolean paid) {
         if (ids == null) return;
         for (Integer id : ids) {
-            if (id == null || id <= 0 || taken.containsKey(id) || BattlePassSelectChestHelper.isSelectableReward(id)) continue;
-            result.add(BattlePassRewardTakeOptionOuterClass.BattlePassRewardTakeOption.newBuilder().setOptionIdx(1)
-                    .setTag(BattlePassRewardTagOuterClass.BattlePassRewardTag.newBuilder().setRewardId(id).setLevel(level)
-                            .setUnlockStatus(paid ? BattlePassUnlockStatusOuterClass.BattlePassUnlockStatus.BattlePassUnlockStatus_BATTLE_PASS_UNLOCK_PAID
-                                    : BattlePassUnlockStatusOuterClass.BattlePassUnlockStatus.BattlePassUnlockStatus_BATTLE_PASS_UNLOCK_FREE).build()).build());
+            if (id == null
+                    || id <= 0
+                    || taken.containsKey(id)
+                    || BattlePassSelectChestHelper.isSelectableReward(id)) continue;
+            result.add(
+                    BattlePassRewardTakeOptionOuterClass.BattlePassRewardTakeOption.newBuilder()
+                            .setOptionIdx(1)
+                            .setTag(
+                                    BattlePassRewardTagOuterClass.BattlePassRewardTag.newBuilder()
+                                            .setRewardId(id)
+                                            .setLevel(level)
+                                            .setUnlockStatus(
+                                                    paid
+                                                            ? BattlePassUnlockStatusOuterClass
+                                                                    .BattlePassUnlockStatus
+                                                                    .BattlePassUnlockStatus_BATTLE_PASS_UNLOCK_PAID
+                                                            : BattlePassUnlockStatusOuterClass
+                                                                    .BattlePassUnlockStatus
+                                                                    .BattlePassUnlockStatus_BATTLE_PASS_UNLOCK_FREE)
+                                            .build())
+                            .build());
         }
     }
 
     private static int firstVarint(UnknownFieldSet fields, int... numbers) {
         for (int number : numbers) {
             UnknownFieldSet.Field field = fields.getField(number);
-            if (field != null && !field.getVarintList().isEmpty()) return field.getVarintList().get(0).intValue();
+            if (field != null && !field.getVarintList().isEmpty())
+                return field.getVarintList().get(0).intValue();
         }
         return 0;
     }
@@ -129,7 +195,8 @@ public class HandlerTakeBattlePassRewardReq extends PacketHandler {
     private static ByteString firstBytes(UnknownFieldSet fields, int... numbers) {
         for (int number : numbers) {
             UnknownFieldSet.Field field = fields.getField(number);
-            if (field != null && !field.getLengthDelimitedList().isEmpty()) return field.getLengthDelimitedList().get(0);
+            if (field != null && !field.getLengthDelimitedList().isEmpty())
+                return field.getLengthDelimitedList().get(0);
         }
         return null;
     }

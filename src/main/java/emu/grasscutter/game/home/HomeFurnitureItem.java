@@ -21,7 +21,8 @@ public class HomeFurnitureItem implements HomeMarkPointProtoFactory {
     public static final int TELEPORT_FURNITURE_ID = 373501;
     public static final Set<Integer> APARTMENT_FURNITURE_ID_SET =
             GameData.getItemDataMap().values().stream()
-                    .filter(itemData -> itemData.getSpecialFurnitureType() == SpecialFurnitureType.Apartment)
+                    .filter(itemData ->
+                            itemData.getSpecialFurnitureType() == SpecialFurnitureType.Apartment)
                     .map(ItemData::getId)
                     .collect(Collectors.toUnmodifiableSet());
 
@@ -44,7 +45,8 @@ public class HomeFurnitureItem implements HomeMarkPointProtoFactory {
                 .build();
     }
 
-    public static HomeFurnitureItem parseFrom(HomeworldDefaultSaveData.HomeFurniture homeFurniture) {
+    public static HomeFurnitureItem parseFrom(
+            HomeworldDefaultSaveData.HomeFurniture homeFurniture) {
         return HomeFurnitureItem.of()
                 .furnitureId(homeFurniture.getId())
                 .parentFurnitureIndex(1)
@@ -97,9 +99,10 @@ public class HomeFurnitureItem implements HomeMarkPointProtoFactory {
         return switch (this.furnitureId) {
             case PAIMON_FURNITURE_ID -> SpecialFurnitureType.Paimon;
             case TELEPORT_FURNITURE_ID -> SpecialFurnitureType.TeleportPoint;
-            default -> APARTMENT_FURNITURE_ID_SET.contains(this.furnitureId)
-                    ? SpecialFurnitureType.Apartment
-                    : SpecialFurnitureType.NOT_SPECIAL;
+            default ->
+                    APARTMENT_FURNITURE_ID_SET.contains(this.furnitureId)
+                            ? SpecialFurnitureType.Apartment
+                            : SpecialFurnitureType.NOT_SPECIAL;
         };
     }
 }

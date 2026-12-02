@@ -44,6 +44,7 @@ public class HandlerTakeDailyTaskScoreRewardReq extends PacketHandler {
 
         List<emu.grasscutter.data.common.ItemParamData> items = manager.getScoreRewardItems();
         session.send(
-                new PacketTakeDailyTaskScoreRewardRsp(Retcode.RET_SUCC_VALUE, fromAttendance, items));
+                new PacketTakeDailyTaskScoreRewardRsp(
+                        Retcode.RET_SUCC_VALUE, fromAttendance, items));
     }
 }

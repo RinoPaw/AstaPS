@@ -11,17 +11,15 @@ public class PacketDestroyMaterialRsp extends BasePacket {
         this.setData(DestroyMaterialRsp.newBuilder().setRetcode(error.getNumber()));
     }
 
-
     public PacketDestroyMaterialRsp(Int2IntMap returnMaterialMap) {
         super(PacketOpcodes.DestroyMaterialRsp);
 
         var proto = DestroyMaterialRsp.newBuilder();
 
-        returnMaterialMap.forEach(
-                (id, count) -> {
-                    proto.addItemIdList(id);
-                    proto.addItemCountList(count);
-                });
+        returnMaterialMap.forEach((id, count) -> {
+            proto.addItemIdList(id);
+            proto.addItemCountList(count);
+        });
 
         this.setData(proto);
     }

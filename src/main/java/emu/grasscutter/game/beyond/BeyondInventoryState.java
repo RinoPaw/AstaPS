@@ -1,13 +1,11 @@
 package emu.grasscutter.game.beyond;
 
 import dev.morphia.annotations.Entity;
-
-import lombok.Getter;
-
 import java.util.HashMap;
 import java.util.HashSet;
 import java.util.Map;
 import java.util.Set;
+import lombok.Getter;
 
 /** Embedded in the player document. Cosmetic values are their first acquisition time. */
 @Entity(useDiscriminator = false)

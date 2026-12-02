@@ -18,8 +18,7 @@ public final class ExpeditionHelper {
         int now = Utils.getCurrentSeconds();
         boolean changed = false;
         for (ExpeditionInfo info : player.getExpeditionInfo().values()) {
-            if (info.getState() == 1
-                    && now - info.getStartTime() >= info.getHourTime() * 60 * 60) {
+            if (info.getState() == 1 && now - info.getStartTime() >= info.getHourTime() * 60 * 60) {
                 info.setState(2);
                 changed = true;
             }
@@ -28,8 +27,8 @@ public final class ExpeditionHelper {
     }
 
     /**
-     * Configured overrides take precedence over the native duration-specific drop table.
-     * Missing or invalid rewards stay pending so corrected resources can be retried.
+     * Configured overrides take precedence over the native duration-specific drop table. Missing or
+     * invalid rewards stay pending so corrected resources can be retried.
      */
     public static Optional<List<GameItem>> rollRewards(Player player, ExpeditionInfo expInfo) {
         List<GameItem> items = new ArrayList<>();
@@ -37,8 +36,7 @@ public final class ExpeditionHelper {
             return Optional.empty();
         }
         List<ExpeditionRewardDataList> lists =
-                player
-                        .getServer()
+                player.getServer()
                         .getExpeditionSystem()
                         .getExpeditionRewardDataList()
                         .get(expInfo.getExpId());
@@ -49,11 +47,14 @@ public final class ExpeditionHelper {
             }
             configured = true;
             var rewards = list.getExpeditionRewardData();
-            if (rewards == null || rewards.stream().anyMatch(
-                    reward -> reward == null
-                            || reward.getMinCount() <= 0
-                            || reward.getMaxCount() < reward.getMinCount()
-                            || !GameData.getItemDataMap().containsKey(reward.getItemId()))) {
+            if (rewards == null
+                    || rewards.stream()
+                            .anyMatch(reward ->
+                                    reward == null
+                                            || reward.getMinCount() <= 0
+                                            || reward.getMaxCount() < reward.getMinCount()
+                                            || !GameData.getItemDataMap()
+                                                    .containsKey(reward.getItemId()))) {
                 return Optional.empty();
             }
             items.addAll(list.getRewards());

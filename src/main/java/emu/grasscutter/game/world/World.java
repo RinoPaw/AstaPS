@@ -7,15 +7,15 @@ import emu.grasscutter.Grasscutter;
 import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.excels.dungeon.DungeonData;
 import emu.grasscutter.game.ability.NatsaurusVehicleHelper;
+import emu.grasscutter.game.dungeons.DomainDungeonHelper;
 import emu.grasscutter.game.entity.EntityTeam;
 import emu.grasscutter.game.entity.EntityWorld;
-import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.player.PhlogistonRegion;
+import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.player.Player.SceneLoadState;
 import emu.grasscutter.game.props.EnterReason;
 import emu.grasscutter.game.props.EntityIdType;
 import emu.grasscutter.game.props.PlayerProperty;
-import emu.grasscutter.game.dungeons.DomainDungeonHelper;
 import emu.grasscutter.game.props.SceneType;
 import emu.grasscutter.game.quest.enums.QuestContent;
 import emu.grasscutter.game.world.data.TeleportProperties;
@@ -96,9 +96,10 @@ public class World implements Iterable<Player> {
         this.isMultiplayer = isMultiplayer;
         this.timeLocked = player.getProperty(PlayerProperty.PROP_IS_GAME_TIME_LOCKED) != 0;
         if (this.timeLocked) {
-            Grasscutter.getLogger().debug(
-                    "World for uid {} restored with the game clock locked; scene time runs independently.",
-                    player.getUid());
+            Grasscutter.getLogger()
+                    .debug(
+                            "World for uid {} restored with the game clock locked; scene time runs independently.",
+                            player.getUid());
         }
 
         this.lastUpdateTime = System.currentTimeMillis();
@@ -182,7 +183,8 @@ public class World implements Iterable<Player> {
      * @return The next entity ID.
      */
     public int getNextEntityId(EntityIdType idType) {
-        return (idType.getId() << GameConstants.ENTITY_ID_BIT_SHIFT) + this.nextEntityId.incrementAndGet();
+        return (idType.getId() << GameConstants.ENTITY_ID_BIT_SHIFT)
+                + this.nextEntityId.incrementAndGet();
     }
 
     public synchronized void addPlayer(Player player) {
@@ -207,8 +209,7 @@ public class World implements Iterable<Player> {
 
         // Copy main team to multiplayer team
         if (this.isMultiplayer()) {
-            player
-                    .getTeamManager()
+            player.getTeamManager()
                     .getMpTeam()
                     .copyFrom(
                             player.getTeamManager().getCurrentSinglePlayerTeamInfo(),
@@ -248,8 +249,7 @@ public class World implements Iterable<Player> {
 
         // Copy main team to multiplayer team
         if (this.isMultiplayer()) {
-            player
-                    .getTeamManager()
+            player.getTeamManager()
                     .getMpTeam()
                     .copyFrom(
                             player.getTeamManager().getCurrentSinglePlayerTeamInfo(),
@@ -262,7 +262,10 @@ public class World implements Iterable<Player> {
                                 player,
                                 0,
                                 SystemHintOuterClass.SystemHint.newBuilder()
-                                        .setType(SystemHintTypeOuterClass.SystemHintType.SYSTEM_HINT_TYPE_CHAT_ENTER_WORLD.getNumber())
+                                        .setType(
+                                                SystemHintTypeOuterClass.SystemHintType
+                                                        .SYSTEM_HINT_TYPE_CHAT_ENTER_WORLD
+                                                        .getNumber())
                                         .build()));
             }
         }
@@ -284,11 +287,10 @@ public class World implements Iterable<Player> {
                 new PacketDelTeamEntityNotify(
                         DomainDungeonHelper.notifySceneId(player),
                         this.getPlayers().stream()
-                                .map(
-                                        p ->
-                                                p.getTeamManager().getEntity() == null
-                                                        ? 0
-                                                        : p.getTeamManager().getEntity().getId())
+                                .map(p ->
+                                        p.getTeamManager().getEntity() == null
+                                                ? 0
+                                                : p.getTeamManager().getEntity().getId())
                                 .toList()));
 
         this.server.getMultiplayerSystem().onPlayerRemovedFromWorld(this, player);
@@ -326,7 +328,10 @@ public class World implements Iterable<Player> {
                             player,
                             0,
                             SystemHintOuterClass.SystemHint.newBuilder()
-                                    .setType(SystemHintTypeOuterClass.SystemHintType.SYSTEM_HINT_TYPE_CHAT_LEAVE_WORLD.getNumber())
+                                    .setType(
+                                            SystemHintTypeOuterClass.SystemHintType
+                                                    .SYSTEM_HINT_TYPE_CHAT_LEAVE_WORLD
+                                                    .getNumber())
                                     .build()));
         }
     }
@@ -346,37 +351,41 @@ public class World implements Iterable<Player> {
                 this.scenes, this.scenes::values, Scene::saveGroups);
     }
 
-    public Future<?> queueTransferPlayerToScene(Player player, int sceneId, Position pos, int delayMs) {
+    public Future<?> queueTransferPlayerToScene(
+            Player player, int sceneId, Position pos, int delayMs) {
         var destination = pos == null ? null : pos.clone();
-        var transfer = new FutureTask<Void>(() -> {
-            transferPlayerToScene(player, sceneId, destination);
-            return null;
-        }) {
-            @Override
-            public void run() {
-                if (isCancelled()) return;
-                try {
-                    Thread.sleep(delayMs);
-                } catch (InterruptedException interrupted) {
-                    cancel(false);
-                    Thread.currentThread().interrupt();
-                    return;
-                }
-                synchronized (player) {
-                    if (player.getQueuedTeleport() != this) {
-                        cancel(false);
-                        return;
+        var transfer =
+                new FutureTask<Void>(
+                        () -> {
+                            transferPlayerToScene(player, sceneId, destination);
+                            return null;
+                        }) {
+                    @Override
+                    public void run() {
+                        if (isCancelled()) return;
+                        try {
+                            Thread.sleep(delayMs);
+                        } catch (InterruptedException interrupted) {
+                            cancel(false);
+                            Thread.currentThread().interrupt();
+                            return;
+                        }
+                        synchronized (player) {
+                            if (player.getQueuedTeleport() != this) {
+                                cancel(false);
+                                return;
+                            }
+                            // The transfer must not cancel its own Future via the direct transfer
+                            // path.
+                            player.setQueuedTeleport(null);
+                            if (player.getWorld() != World.this) {
+                                cancel(false);
+                                return;
+                            }
+                            super.run();
+                        }
                     }
-                    // The transfer must not cancel its own Future via the direct transfer path.
-                    player.setQueuedTeleport(null);
-                    if (player.getWorld() != World.this) {
-                        cancel(false);
-                        return;
-                    }
-                    super.run();
-                }
-            }
-        };
+                };
         synchronized (player) {
             var previous = player.getQueuedTeleport();
             if (previous != null) previous.cancel(true);
@@ -407,8 +416,9 @@ public class World implements Iterable<Player> {
             Position teleportTo) {
         EnterReason enterReason =
                 switch (teleportType) {
-                        // shouldn't affect the teleportation, but its clearer when inspecting the packets
-                        // TODO add more conditions for different reason.
+                    // shouldn't affect the teleportation, but its clearer when inspecting the
+                    // packets
+                    // TODO add more conditions for different reason.
                     case INTERNAL -> EnterReason.TransPoint;
                     case WAYPOINT -> EnterReason.TransPoint;
                     case MAP -> EnterReason.TransPoint;
@@ -444,13 +454,17 @@ public class World implements Iterable<Player> {
             teleportProps
                     .teleportTo(dungeonData.getStartPosition())
                     .teleportRot(dungeonData.getStartRotation());
-            teleportProps.enterType(EnterType.EnterType_ENTER_DUNGEON).enterReason(EnterReason.DungeonEnter);
+            teleportProps
+                    .enterType(EnterType.EnterType_ENTER_DUNGEON)
+                    .enterReason(EnterReason.DungeonEnter);
             teleportProps.dungeonId(dungeonData.getId());
         } else if (player.getSceneId() == sceneId) {
             teleportProps.enterType(EnterType.EnterType_ENTER_GOTO);
         } else if (sceneData != null && sceneData.getSceneType() == SceneType.SCENE_HOME_WORLD) {
             // Home
-            teleportProps.enterType(EnterType.EnterType_ENTER_SELF_HOME).enterReason(EnterReason.EnterHome);
+            teleportProps
+                    .enterType(EnterType.EnterType_ENTER_SELF_HOME)
+                    .enterReason(EnterReason.EnterHome);
         }
 
         return transferPlayerToScene(player, teleportProps.build());
@@ -475,10 +489,14 @@ public class World implements Iterable<Player> {
         }
 
         // Being soul-attached is bound to the dragon's position in the world, and the client keeps
-        // steering that entity until it is told otherwise. Moving the character out from under the mount
-        // therefore teleports the avatar and leaves the camera, the inputs and the dragon behind at the
-        // old spot - unrecoverable short of a relog. The mount has to go with the rider: leaving it as a
-        // soul candle would only reappear in the scene this transfer is about to re-send, and the client
+        // steering that entity until it is told otherwise. Moving the character out from under the
+        // mount
+        // therefore teleports the avatar and leaves the camera, the inputs and the dragon behind at
+        // the
+        // old spot - unrecoverable short of a relog. The mount has to go with the rider: leaving it
+        // as a
+        // soul candle would only reappear in the scene this transfer is about to re-send, and the
+        // client
         // would hang its camera back on it and play it as a killed dragon.
         NatsaurusVehicleHelper.takeAway(player);
 
@@ -565,10 +583,12 @@ public class World implements Iterable<Player> {
         if (oldScene != null && newScene != null && newScene != oldScene) {
             synchronized (newScene) {
                 var currentDungeon = newScene.getDungeonManager();
-                boolean joinsExistingDungeon = teleportProperties.getTeleportType() == TeleportType.DUNGEON
-                        && currentDungeon != null
-                        && currentDungeon.getDungeonData().getId() == teleportProperties.getDungeonId()
-                        && newScene.getPlayerCount() > 1;
+                boolean joinsExistingDungeon =
+                        teleportProperties.getTeleportType() == TeleportType.DUNGEON
+                                && currentDungeon != null
+                                && currentDungeon.getDungeonData().getId()
+                                        == teleportProperties.getDungeonId()
+                                && newScene.getPlayerCount() > 1;
                 if (!joinsExistingDungeon) newScene.setPrevScenePoint(oldScene.getPrevScenePoint());
             }
         }
@@ -593,14 +613,15 @@ public class World implements Iterable<Player> {
                 continue;
             }
 
-            // Update team of all players since max players has been changed - Probably not the best way
+            // Update team of all players since max players has been changed - Probably not the best
+            // way
             // to do it
             if (this.isMultiplayer()) {
-                player
-                        .getTeamManager()
+                player.getTeamManager()
                         .getMpTeam()
                         .copyFrom(
-                                player.getTeamManager().getMpTeam(), player.getTeamManager().getMaxTeamSize());
+                                player.getTeamManager().getMpTeam(),
+                                player.getTeamManager().getMaxTeamSize());
                 player.getTeamManager().updateTeamEntities(null);
             }
 
@@ -686,7 +707,9 @@ public class World implements Iterable<Player> {
         return this.getGameTime() / 60;
     }
 
-    /** Returns the total number of in game days that got completed since the beginning of the game */
+    /**
+     * Returns the total number of in game days that got completed since the beginning of the game
+     */
     public long getTotalGameTimeDays() {
         return ConversionUtils.gameTimeToDays(getTotalGameTimeMinutes());
     }
@@ -755,8 +778,8 @@ public class World implements Iterable<Player> {
 
         // Update all players.
         this.host.updatePlayerGameTime(currentWorldTime);
-        this.players.forEach(
-                player -> player.getQuestManager().queueEvent(QuestContent.QUEST_CONTENT_GAME_TIME_TICK));
+        this.players.forEach(player ->
+                player.getQuestManager().queueEvent(QuestContent.QUEST_CONTENT_GAME_TIME_TICK));
     }
 
     /** Notifies all players of the current world time. */
@@ -786,7 +809,8 @@ public class World implements Iterable<Player> {
         // Notify players of the locking.
         this.updateTime();
         this.getPlayers()
-                .forEach(player -> player.setProperty(PlayerProperty.PROP_IS_GAME_TIME_LOCKED, locked));
+                .forEach(player ->
+                        player.setProperty(PlayerProperty.PROP_IS_GAME_TIME_LOCKED, locked));
     }
 
     @NotNull @Override

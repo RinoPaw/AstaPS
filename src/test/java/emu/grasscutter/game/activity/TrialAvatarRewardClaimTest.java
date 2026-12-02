@@ -34,18 +34,26 @@ class TrialAvatarRewardClaimTest {
     void firstClearRewardRequiresAPassAndCanBeRetriedAfterInventoryRefusal() {
         var handler = new TrialAvatarActivityHandler();
         var player = new TestPlayer(handler);
-        var itemData = new Gson().fromJson("""
-                {"id":991357,"itemType":"ITEM_MATERIAL","stackLimit":999}
-                """, ItemData.class);
+        var itemData =
+                new Gson()
+                        .fromJson(
+                                """
+                                {"id":991357,"itemType":"ITEM_MATERIAL","stackLimit":999}
+                                """,
+                                ItemData.class);
         var reward = new RewardData();
         reward.rewardId = REWARD;
         reward.rewardItemList = List.of(new ItemParamData(ITEM, 2));
         var previousItem = GameData.getItemDataMap().put(ITEM, itemData);
         var previousReward = GameData.getRewardDataMap().put(REWARD, reward);
         try {
-            var trial = TrialAvatarPlayerData.of()
-                    .rewardInfoList(List.of(TrialAvatarPlayerData.RewardInfoItem.create(TRIAL, REWARD)))
-                    .build();
+            var trial =
+                    TrialAvatarPlayerData.of()
+                            .rewardInfoList(
+                                    List.of(
+                                            TrialAvatarPlayerData.RewardInfoItem.create(
+                                                    TRIAL, REWARD)))
+                            .build();
             player.activity.setDetail(trial);
             assertFalse(handler.getReward(player, TRIAL));
             assertEquals(0, player.inventory.attempts);
@@ -54,12 +62,18 @@ class TrialAvatarRewardClaimTest {
             player.activity.setDetail(trial);
             player.inventory.refuse = true;
             assertFalse(handler.getReward(player, TRIAL));
-            assertFalse(handler.getTrialAvatarPlayerData(player.activity).getRewardInfo(TRIAL).isReceivedReward());
+            assertFalse(
+                    handler.getTrialAvatarPlayerData(player.activity)
+                            .getRewardInfo(TRIAL)
+                            .isReceivedReward());
             assertEquals(0, player.activity.saves);
 
             player.inventory.refuse = false;
             assertTrue(handler.getReward(player, TRIAL));
-            assertTrue(handler.getTrialAvatarPlayerData(player.activity).getRewardInfo(TRIAL).isReceivedReward());
+            assertTrue(
+                    handler.getTrialAvatarPlayerData(player.activity)
+                            .getRewardInfo(TRIAL)
+                            .isReceivedReward());
             assertEquals(2, player.inventory.received);
             assertEquals(1, player.activity.saves);
             assertFalse(handler.getReward(player, TRIAL));
@@ -80,18 +94,29 @@ class TrialAvatarRewardClaimTest {
 
         TestPlayer(TrialAvatarActivityHandler handler) {
             activity = new TestActivity(this, handler);
-            manager = new ActivityManager(this) {
-                @Override
-                public Optional<PlayerActivityData> getPlayerActivityDataByActivityType(ActivityType type) {
-                    assertEquals(ActivityType.NEW_ACTIVITY_TRIAL_AVATAR, type);
-                    return Optional.of(activity);
-                }
-            };
+            manager =
+                    new ActivityManager(this) {
+                        @Override
+                        public Optional<PlayerActivityData> getPlayerActivityDataByActivityType(
+                                ActivityType type) {
+                            assertEquals(ActivityType.NEW_ACTIVITY_TRIAL_AVATAR, type);
+                            return Optional.of(activity);
+                        }
+                    };
         }
 
-        @Override public Inventory getInventory() { return inventory; }
-        @Override public ActivityManager getActivityManager() { return manager; }
-        @Override public void sendPacket(BasePacket packet) {}
+        @Override
+        public Inventory getInventory() {
+            return inventory;
+        }
+
+        @Override
+        public ActivityManager getActivityManager() {
+            return manager;
+        }
+
+        @Override
+        public void sendPacket(BasePacket packet) {}
     }
 
     private static final class TestActivity extends PlayerActivityData {
@@ -101,7 +126,10 @@ class TrialAvatarRewardClaimTest {
             super(null, player.getUid(), 5002, Map.of(), null, player, handler);
         }
 
-        @Override public void save() { saves++; }
+        @Override
+        public void save() {
+            saves++;
+        }
     }
 
     private static final class TestInventory extends Inventory {
@@ -109,17 +137,26 @@ class TrialAvatarRewardClaimTest {
         int attempts;
         int received;
 
-        TestInventory(Player player) { super(player); }
+        TestInventory(Player player) {
+            super(player);
+        }
 
         @Override
         public InventoryAddResult addItems(Collection<GameItem> items, ActionReason reason) {
             assertEquals(ActionReason.TrialAvatarActivityFirstPassReward, reason);
             attempts++;
-            if (refuse) return InventoryAddResult.rejected(items, InventoryAddResult.Status.CAPACITY_FULL);
+            if (refuse)
+                return InventoryAddResult.rejected(items, InventoryAddResult.Status.CAPACITY_FULL);
             received += items.stream().mapToInt(GameItem::getCount).sum();
-            return new InventoryAddResult(items.stream().map(item -> new InventoryAddResult.Entry(
-                    item.getItemId(), item.getCount(), item.getCount(), InventoryAddResult.Status.ADDED))
-                    .toList());
+            return new InventoryAddResult(
+                    items.stream()
+                            .map(item ->
+                                    new InventoryAddResult.Entry(
+                                            item.getItemId(),
+                                            item.getCount(),
+                                            item.getCount(),
+                                            InventoryAddResult.Status.ADDED))
+                            .toList());
         }
     }
 }

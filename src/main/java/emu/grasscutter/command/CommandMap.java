@@ -7,6 +7,7 @@ import emu.grasscutter.database.DatabaseHelper;
 import emu.grasscutter.game.Account;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.server.event.game.ExecuteCommandEvent;
+import java.lang.reflect.Modifier;
 import java.util.ArrayList;
 import java.util.HashSet;
 import java.util.LinkedHashMap;
@@ -820,6 +821,13 @@ public final class CommandMap {
         var handlers = new ArrayList<CommandHandler>(classes.size());
 
         for (Class<?> annotated : classes) {
+            // Only public classes can be commands. Tests put their fixtures in the same package,
+            // and a non-public class can neither be instantiated by the scanner nor registered
+            // as a real command, so skip it instead of logging an instantiation failure.
+            if (!Modifier.isPublic(annotated.getModifiers())) {
+                LOGGER.debug("Skipping non-public command class {}.", annotated.getName());
+                continue;
+            }
             if (!supportsRunMode(annotated.getAnnotation(Command.class))) continue;
             try {
                 Object object = annotated.getDeclaredConstructor().newInstance();

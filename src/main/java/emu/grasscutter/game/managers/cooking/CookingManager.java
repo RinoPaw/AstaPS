@@ -17,9 +17,7 @@ import emu.grasscutter.net.proto.PlayerCookArgsReqOuterClass.PlayerCookArgsReq;
 import emu.grasscutter.net.proto.PlayerCookReqOuterClass.PlayerCookReq;
 import emu.grasscutter.net.proto.RetcodeOuterClass.Retcode;
 import emu.grasscutter.server.packet.send.*;
-
 import io.netty.util.internal.ThreadLocalRandom;
-
 import java.util.*;
 
 public class CookingManager extends BasePlayerManager {
@@ -149,7 +147,8 @@ public class CookingManager extends BasePlayerManager {
                 this.player.sendPacket(new PacketPlayerCookRsp(Retcode.RET_FAIL));
                 return;
             }
-            double specialtyChance = this.getSpecialtyChance(bonusData, qualityIndex, resultItemData);
+            double specialtyChance =
+                    this.getSpecialtyChance(bonusData, qualityIndex, resultItemData);
             for (int i = 0; i < count; i++) {
                 if (ThreadLocalRandom.current().nextDouble() < specialtyChance) {
                     specialtyCount++;
@@ -201,7 +200,8 @@ public class CookingManager extends BasePlayerManager {
             try {
                 battlePass.triggerMission(WatcherTriggerType.TRIGGER_DO_COOK, 1, count);
             } catch (RuntimeException e) {
-                Grasscutter.getLogger().warn("Couldn't record cooking mission for UID {}", player.getUid(), e);
+                Grasscutter.getLogger()
+                        .warn("Couldn't record cooking mission for UID {}", player.getUid(), e);
             }
         }
         this.player.sendPacket(
@@ -215,14 +215,20 @@ public class CookingManager extends BasePlayerManager {
     private void queueStationCookProgress(List<GameItem> outputs) {
         var interactedStation = station;
         var scene = player.getScene();
-        if (interactedStation == null || scene == null
+        if (interactedStation == null
+                || scene == null
                 || interactedStation.enterSceneToken() != player.getEnterSceneToken()
-                || !(scene.getEntityById(interactedStation.entityId()) instanceof EntityGadget gadget)) {
+                || !(scene.getEntityById(interactedStation.entityId())
+                        instanceof EntityGadget gadget)) {
             return;
         }
         for (var item : outputs) {
-            player.getQuestManager().queueEvent(QuestContent.QUEST_CONTENT_FINISH_ANY_FOOD_COOK,
-                    gadget.getGroupId(), gadget.getConfigId(), item.getItemId());
+            player.getQuestManager()
+                    .queueEvent(
+                            QuestContent.QUEST_CONTENT_FINISH_ANY_FOOD_COOK,
+                            gadget.getGroupId(),
+                            gadget.getConfigId(),
+                            item.getItemId());
         }
     }
 
@@ -242,13 +248,12 @@ public class CookingManager extends BasePlayerManager {
         this.addDefaultUnlocked();
         var unlockedRecipes = this.player.getUnlockedRecipies();
         List<CookRecipeDataOuterClass.CookRecipeData> data = new ArrayList<>();
-        unlockedRecipes.forEach(
-                (recipeId, proficiency) ->
-                        data.add(
-                                CookRecipeDataOuterClass.CookRecipeData.newBuilder()
-                                        .setRecipeId(recipeId)
-                                        .setProficiency(proficiency)
-                                        .build()));
+        unlockedRecipes.forEach((recipeId, proficiency) ->
+                data.add(
+                        CookRecipeDataOuterClass.CookRecipeData.newBuilder()
+                                .setRecipeId(recipeId)
+                                .setProficiency(proficiency)
+                                .build()));
         this.player.sendPacket(new PacketCookDataNotify(data));
     }
 }

@@ -15,7 +15,10 @@ public class PacketPersonalSceneJumpRsp extends BasePacket {
         super(PacketOpcodes.PersonalSceneJumpRsp);
 
         PersonalSceneJumpRsp proto =
-                PersonalSceneJumpRsp.newBuilder().setDestSceneId(sceneId).setDestPos(pos.toProto()).build();
+                PersonalSceneJumpRsp.newBuilder()
+                        .setDestSceneId(sceneId)
+                        .setDestPos(pos.toProto())
+                        .build();
 
         this.setData(proto);
     }

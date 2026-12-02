@@ -6,9 +6,7 @@ import emu.grasscutter.game.systems.ReliquaryDustSystem;
 import emu.grasscutter.net.packet.*;
 import emu.grasscutter.server.event.game.ReceivePacketEvent;
 import emu.grasscutter.server.game.GameSession.SessionState;
-
 import it.unimi.dsi.fastutil.ints.*;
-
 import java.util.HexFormat;
 
 public final class GameServerPacketHandler {
@@ -16,7 +14,6 @@ public final class GameServerPacketHandler {
     private final Int2ObjectMap<PacketHandler> handlers;
 
     /** Opcodes already reported as unhandled, so each one is named once rather than per packet. */
-
     public GameServerPacketHandler(Class<? extends PacketHandler> handlerClass) {
         this.handlers = new Int2ObjectOpenHashMap<>();
 
@@ -33,8 +30,8 @@ public final class GameServerPacketHandler {
             var packetHandler = handlerClass.getDeclaredConstructor().newInstance();
             this.handlers.put(opcode.value(), packetHandler);
         } catch (Exception e) {
-            Grasscutter.getLogger().warn("Unable to register handler {}.",
-                    handlerClass.getSimpleName(), e);
+            Grasscutter.getLogger()
+                    .warn("Unable to register handler {}.", handlerClass.getSimpleName(), e);
         }
     }
 
@@ -46,8 +43,13 @@ public final class GameServerPacketHandler {
 
         this.registerOpcodeAliases();
 
-        Grasscutter.getLogger().debug(
-                "Registered " + this.handlers.size() + " " + handlerClass.getSimpleName() + "s");
+        Grasscutter.getLogger()
+                .debug(
+                        "Registered "
+                                + this.handlers.size()
+                                + " "
+                                + handlerClass.getSimpleName()
+                                + "s");
     }
 
     /** Wire opcodes that differ from proto CmdId or UnionCmd messageId aliases. */
@@ -72,15 +74,20 @@ public final class GameServerPacketHandler {
                     emu.grasscutter.server.packet.recv.HandlerSeeMonsterReq.class);
         }
         // ReliquaryDust (artifact reshaping / 105006)
-        registerIfAbsent(ReliquaryDustSystem.OPCODE_DUST_REQ,
+        registerIfAbsent(
+                ReliquaryDustSystem.OPCODE_DUST_REQ,
                 emu.grasscutter.server.packet.recv.HandlerReliquaryDustReq.class);
-        registerIfAbsent(ReliquaryDustSystem.OPCODE_DUST_COMPANION_REQ,
+        registerIfAbsent(
+                ReliquaryDustSystem.OPCODE_DUST_COMPANION_REQ,
                 emu.grasscutter.server.packet.recv.HandlerReliquaryDustCompanionReq.class);
-        registerIfAbsent(ReliquaryDustSystem.OPCODE_DUST_SELECT_REQ,
+        registerIfAbsent(
+                ReliquaryDustSystem.OPCODE_DUST_SELECT_REQ,
                 emu.grasscutter.server.packet.recv.HandlerReliquaryDustSelectReq.class);
-        registerIfAbsent(ReliquaryDustSystem.OPCODE_DUST_CONFIRM_REQ_A,
+        registerIfAbsent(
+                ReliquaryDustSystem.OPCODE_DUST_CONFIRM_REQ_A,
                 emu.grasscutter.server.packet.recv.HandlerReliquaryDustConfirmReqA.class);
-        registerIfAbsent(ReliquaryDustSystem.OPCODE_DUST_CONFIRM_REQ_B,
+        registerIfAbsent(
+                ReliquaryDustSystem.OPCODE_DUST_CONFIRM_REQ_B,
                 emu.grasscutter.server.packet.recv.HandlerReliquaryDustConfirmReqB.class);
 
         // 热替换后也保持树脂购买请求已注册。
@@ -93,22 +100,30 @@ public final class GameServerPacketHandler {
                     emu.grasscutter.server.packet.recv.HandlerDungeonQuickOpenReq.class);
         }
         // Keep Katheryne claims registered when a patched class is missed by Reflections.
-        registerIfAbsent(PacketOpcodes.TakePlayerLevelRewardReq,
+        registerIfAbsent(
+                PacketOpcodes.TakePlayerLevelRewardReq,
                 emu.grasscutter.server.packet.recv.HandlerTakePlayerLevelRewardReq.class);
         // Keep native achievement claims registered if Reflections misses the patched class.
-        registerIfAbsent(PacketOpcodes.TakeAchievementRewardReq,
+        registerIfAbsent(
+                PacketOpcodes.TakeAchievementRewardReq,
                 emu.grasscutter.server.packet.recv.HandlerTakeAchievementRewardReq.class);
         // Adventurer Handbook Investigation/preparation claim rewards.
-        registerIfAbsent(PacketOpcodes.TakeInvestigationTargetRewardReq,
+        registerIfAbsent(
+                PacketOpcodes.TakeInvestigationTargetRewardReq,
                 emu.grasscutter.server.packet.recv.HandlerTakeInvestigationTargetRewardReq.class);
-        registerIfAbsent(PacketOpcodes.TakeInvestigationRewardReq,
+        registerIfAbsent(
+                PacketOpcodes.TakeInvestigationRewardReq,
                 emu.grasscutter.server.packet.recv.HandlerTakeInvestigationRewardReq.class);
-        registerIfAbsent(PacketOpcodes.TakeOfferingLevelRewardReq,
+        registerIfAbsent(
+                PacketOpcodes.TakeOfferingLevelRewardReq,
                 emu.grasscutter.server.packet.recv.HandlerTakeOfferingLevelRewardReq.class);
-        registerIfAbsent(PacketOpcodes.PlayerOfferingReq,
+        registerIfAbsent(
+                PacketOpcodes.PlayerOfferingReq,
                 emu.grasscutter.server.packet.recv.HandlerPlayerOfferingReq.class);
-        Grasscutter.getLogger().info("Registered PlayerOfferingReq handler at opcode {}",
-                PacketOpcodes.PlayerOfferingReq);
+        Grasscutter.getLogger()
+                .debug(
+                        "Registered PlayerOfferingReq handler at opcode {}",
+                        PacketOpcodes.PlayerOfferingReq);
     }
 
     private void registerIfAbsent(int opcode, Class<? extends PacketHandler> handlerClass) {
@@ -125,8 +140,8 @@ public final class GameServerPacketHandler {
         if (handler != null) {
             try {
                 if (session.getPlayer() != null) {
-                    emu.grasscutter.game.systems.ReliquaryDustSystem
-                            .noteRecvOpcode(session.getPlayer(), opcode);
+                    emu.grasscutter.game.systems.ReliquaryDustSystem.noteRecvOpcode(
+                            session.getPlayer(), opcode);
                 }
 
                 SessionState state = session.getState();
@@ -158,8 +173,9 @@ public final class GameServerPacketHandler {
                 event.call();
                 if (!event.isCanceled()) {
                     byte[] handledPayload = event.getPacketData();
-                    handledPayload = ProtoFieldNumberOverrides.rewriteIncoming(
-                            opcode, handler, handledPayload);
+                    handledPayload =
+                            ProtoFieldNumberOverrides.rewriteIncoming(
+                                    opcode, handler, handledPayload);
 
                     handler.handle(session, header, handledPayload);
                 }
@@ -170,16 +186,20 @@ public final class GameServerPacketHandler {
             return;
         }
 
-        if (!PacketOpcodesUtils.LOOP_PACKETS.contains(opcode) && opcode != PacketOpcodes.PingReq
+        if (!PacketOpcodesUtils.LOOP_PACKETS.contains(opcode)
+                && opcode != PacketOpcodes.PingReq
                 && opcode != PacketOpcodes.PingRsp) {
-            if (session.getPlayer() != null && emu.grasscutter.game.entity.gadget.OfferingHelper
-                    .tryHandleUnknownOfferingReq(session.getPlayer(), opcode, payload, header)) {
+            if (session.getPlayer() != null
+                    && emu.grasscutter.game.entity.gadget.OfferingHelper
+                            .tryHandleUnknownOfferingReq(
+                                    session.getPlayer(), opcode, payload, header)) {
                 return;
             }
             // Extra level (90->95->100): also feed unknown opcodes to the sniffer, so a
             // cap-breakthrough request that is not yet named still upgrades the avatar.
-            if (session.getPlayer() != null && emu.grasscutter.game.avatar.AvatarExtraLevelHelper
-                    .tryHandleUnregisteredPacket(session.getPlayer(), opcode, payload)) {
+            if (session.getPlayer() != null
+                    && emu.grasscutter.game.avatar.AvatarExtraLevelHelper
+                            .tryHandleUnregisteredPacket(session.getPlayer(), opcode, payload)) {
                 return;
             }
             // Unhandled requests go to debug: a 7.1 client sends dozens this server has no
@@ -191,27 +211,31 @@ public final class GameServerPacketHandler {
                     hex = " hex=" + HexFormat.of().formatHex(payload);
                 }
                 var line = "Unhandled packet opcode {} ({}) len={} from {}{}";
-                Object[] args = {opcode, PacketOpcodesUtils.getOpcodeName(opcode),
-                        payload == null ? 0 : payload.length, session.getAddress(), hex};
+                Object[] args = {
+                    opcode,
+                    PacketOpcodesUtils.getOpcodeName(opcode),
+                    payload == null ? 0 : payload.length,
+                    session.getAddress(),
+                    hex
+                };
                 logger.debug(line, args);
             }
             if (session.getPlayer() != null) {
-                emu.grasscutter.game.systems.ReliquaryDustSystem.noteRecvOpcode(session.getPlayer(),
-                        opcode);
+                emu.grasscutter.game.systems.ReliquaryDustSystem.noteRecvOpcode(
+                        session.getPlayer(), opcode);
             }
         }
     }
 
     private static boolean shouldDump(GameSession session, int opcode) {
-        if (PacketOpcodes.BANNED_PACKETS.contains(opcode))
-            return false;
+        if (PacketOpcodes.BANNED_PACKETS.contains(opcode)) return false;
         return switch (Grasscutter.getConfig().server.game.logPackets) {
-            case ALL -> !PacketOpcodesUtils.LOOP_PACKETS.contains(opcode)
-                    || Grasscutter.getConfig().server.game.isShowLoopPackets;
+            case ALL ->
+                    !PacketOpcodesUtils.LOOP_PACKETS.contains(opcode)
+                            || Grasscutter.getConfig().server.game.isShowLoopPackets;
             case WHITELIST -> Grasscutter.getConfig().server.debugWhitelist.contains(opcode);
             case BLACKLIST -> !Grasscutter.getConfig().server.debugBlacklist.contains(opcode);
             default -> false;
         };
     }
-
 }

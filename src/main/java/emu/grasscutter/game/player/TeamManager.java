@@ -17,10 +17,10 @@ import emu.grasscutter.game.world.*;
 import emu.grasscutter.net.packet.*;
 import emu.grasscutter.net.proto.*;
 import emu.grasscutter.net.proto.EnterTypeOuterClass.EnterType;
+import emu.grasscutter.net.proto.GrantReasonOuterClass.GrantReason;
 import emu.grasscutter.net.proto.MotionStateOuterClass.MotionState;
 import emu.grasscutter.net.proto.PlayerDieTypeOuterClass.PlayerDieType;
 import emu.grasscutter.net.proto.RetcodeOuterClass.Retcode;
-import emu.grasscutter.net.proto.GrantReasonOuterClass.GrantReason;
 import emu.grasscutter.server.event.entity.EntityCreationEvent;
 import emu.grasscutter.server.event.player.*;
 import emu.grasscutter.server.packet.send.*;
@@ -34,8 +34,8 @@ import lombok.*;
 @Entity
 public final class TeamManager extends BasePlayerDataManager {
     /**
-     * Global value key for the party's Verdant Dew. The client owns the running total and
-     * mirrors its updates back; the server keeps a copy because ability conditions read it as
+     * Global value key for the party's Verdant Dew. The client owns the running total and mirrors
+     * its updates back; the server keeps a copy because ability conditions read it as
      * ByTargetGlobalValue(MoonOvergrowPoint_All, Team) and would otherwise evaluate zero.
      */
     public static final String VERDANT_DEW = "MoonOvergrowPoint_All";
@@ -60,8 +60,7 @@ public final class TeamManager extends BasePlayerDataManager {
 
     @Transient @Getter @Setter private Map<Integer, Avatar> trialAvatars;
 
-    @Transient @Getter @Setter
-    private int previousIndex = -1;
+    @Transient @Getter @Setter private int previousIndex = -1;
 
     public TeamManager() {
         this.mpTeam = new TeamInfo();
@@ -110,7 +109,8 @@ public final class TeamManager extends BasePlayerDataManager {
         if (scene != null) {
             String configName = scene.getSceneData().getLevelEntityConfig();
             if (configName != null && !configName.isEmpty()) {
-                ConfigLevelEntity levelConfig = GameData.getConfigLevelEntityDataMap().get(configName);
+                ConfigLevelEntity levelConfig =
+                        GameData.getConfigLevelEntityDataMap().get(configName);
                 if (levelConfig != null && levelConfig.getTeamAbilities() != null) {
                     for (ConfigAbilityData ability : levelConfig.getTeamAbilities()) {
                         String skill = ability.getAbilityName();
@@ -122,7 +122,8 @@ public final class TeamManager extends BasePlayerDataManager {
                             AbilityEmbryoOuterClass.AbilityEmbryo.newBuilder()
                                 .setAbilityId(++embryoId)
                                 .setAbilityNameHash(Utils.abilityHash(skill))
-                                .setAbilityOverrideNameHash(GameConstants.DEFAULT_ABILITY_NAME)
+                                        .setAbilityOverrideNameHash(
+                                                GameConstants.DEFAULT_ABILITY_NAME)
                                 .build();
                         abilityControlBlock.addAbilityEmbryoList(emb);
                     }
@@ -136,7 +137,8 @@ public final class TeamManager extends BasePlayerDataManager {
                 if (skill == null || skill.isEmpty()) {
                     continue;
                 }
-                // Never emit Dive_Team on land - a leftover embryo after diving would replay ripples.
+                // Never emit Dive_Team on land - a leftover embryo after diving would replay
+                // ripples.
                 if (GameConstants.DIVE_TEAM_ABILITY.equals(skill)
                         && !emu.grasscutter.game.player.DiveAbilityHelper.isAttached(player)) {
                     continue;
@@ -183,7 +185,7 @@ public final class TeamManager extends BasePlayerDataManager {
 
     public long getCurrentCharacterGuid() {
         var currentAvatarEntity = this.getCurrentAvatarEntity();
-        if (currentAvatarEntity == null){
+        if (currentAvatarEntity == null) {
 
             Avatar mainCharacter = new Avatar(this.getPlayer().getMainCharacterId());
             return mainCharacter.getGuid();
@@ -251,7 +253,8 @@ public final class TeamManager extends BasePlayerDataManager {
             // An empty team gets the player's own main character. This used to add the entity of a
             // fresh, unowned Avatar, which has none: the team then held a null that broke the scene
             // info, ability creation and everything else that walks the team.
-            var mainCharacter = this.player.getAvatars().getAvatarById(this.player.getMainCharacterId());
+            var mainCharacter =
+                    this.player.getAvatars().getAvatarById(this.player.getMainCharacterId());
             var scene = this.player.getScene();
             if (mainCharacter == null || scene == null) return null;
             var entity =
@@ -290,7 +293,8 @@ public final class TeamManager extends BasePlayerDataManager {
         if (this.getPlayer().isInMultiplayer()) {
             int max = Grasscutter.getConfig().server.game.gameOptions.avatarLimits.multiplayerTeam;
             if (this.getPlayer().getWorld().getHost() == this.getPlayer()) {
-                return Math.max(1, (int) Math.ceil(max / (double) this.getWorld().getPlayerCount()));
+                return Math.max(
+                        1, (int) Math.ceil(max / (double) this.getWorld().getPlayerCount()));
             }
             return Math.max(1, (int) Math.floor(max / (double) this.getWorld().getPlayerCount()));
         }
@@ -337,9 +341,12 @@ public final class TeamManager extends BasePlayerDataManager {
             if (teamId != -1) {
 
                 if (teamId == this.getCurrentTeamId()) {
-                    this.updateTeamEntities(new PacketSetUpAvatarTeamRsp(this.getPlayer(), teamId, team));
+                    this.updateTeamEntities(
+                            new PacketSetUpAvatarTeamRsp(this.getPlayer(), teamId, team));
                 } else {
-                    this.getPlayer().sendPacket(new PacketSetUpAvatarTeamRsp(this.getPlayer(), teamId, team));
+                    this.getPlayer()
+                            .sendPacket(
+                                    new PacketSetUpAvatarTeamRsp(this.getPlayer(), teamId, team));
                 }
             }
         }
@@ -382,8 +389,7 @@ public final class TeamManager extends BasePlayerDataManager {
             .filter(e -> e.getIntValue() >= 2)
             .map(e -> e.getKey())
             .filter(elementType -> elementType.getTeamResonanceId() != 0)
-            .forEach(
-                elementType -> {
+                .forEach(elementType -> {
                     this.teamResonances.add(elementType.getTeamResonanceId());
                     this.teamResonancesConfig.add(elementType.getConfigHash());
                 });
@@ -396,10 +402,7 @@ public final class TeamManager extends BasePlayerDataManager {
 
     public void updateTeamProperties() {
         this.updateTeamResonances();
-        this.getWorld()
-            .broadcastPacket(
-                new PacketSceneTeamUpdateNotify(
-                    this.getPlayer()));
+        this.getWorld().broadcastPacket(new PacketSceneTeamUpdateNotify(this.getPlayer()));
 
         this.getActiveTeam().stream()
             .map(EntityAvatar::getAvatar)
@@ -407,18 +410,28 @@ public final class TeamManager extends BasePlayerDataManager {
 
         this.sendMoonsignState();
 
-        long hexenzirkelCount = this.getActiveTeam().stream()
-            .filter(e -> PacketPlayerEnterSceneInfoNotify.getHexenzirkelIds().contains(e.getAvatar().getAvatarId()))
+        long hexenzirkelCount =
+                this.getActiveTeam().stream()
+                        .filter(e ->
+                                PacketPlayerEnterSceneInfoNotify.getHexenzirkelIds()
+                                        .contains(e.getAvatar().getAvatarId()))
             .count();
-        this.getPlayer().sendPacket(new PacketServerGlobalValueChangeNotify(
-            this.getEntity().getId(), "SGV_HexenzirkelLevel", (float) hexenzirkelCount));
+        this.getPlayer()
+                .sendPacket(
+                        new PacketServerGlobalValueChangeNotify(
+                                this.getEntity().getId(),
+                                "SGV_HexenzirkelLevel",
+                                (float) hexenzirkelCount));
         this.getPlayer().sendPacket(new PacketTeamHexenzirkelChangeNotify((int) hexenzirkelCount));
     }
 
     /** How many Moonsign characters the active team is fielding - the client's Moonsign level. */
     public int getMoonsignLevel() {
-        return (int) this.getActiveTeam().stream()
-            .filter(e -> PacketPlayerEnterSceneInfoNotify.getMoonphaseIds().contains(e.getAvatar().getAvatarId()))
+        return (int)
+                this.getActiveTeam().stream()
+                        .filter(e ->
+                                PacketPlayerEnterSceneInfoNotify.getMoonphaseIds()
+                                        .contains(e.getAvatar().getAvatarId()))
             .count();
     }
 
@@ -430,13 +443,19 @@ public final class TeamManager extends BasePlayerDataManager {
     public void sendMoonsignState() {
         int moonsignLevel = this.getMoonsignLevel();
 
-        this.getPlayer().sendPacket(new PacketServerGlobalValueChangeNotify(
-            this.getEntity().getId(), "SGV_MoonPhaseLevel", (float) moonsignLevel));
+        this.getPlayer()
+                .sendPacket(
+                        new PacketServerGlobalValueChangeNotify(
+                                this.getEntity().getId(),
+                                "SGV_MoonPhaseLevel",
+                                (float) moonsignLevel));
 
         // Seeds the party's Verdant Dew. The client owns the value from here on and mirrors its
         // own updates back through AbilityManager, which is why this is a seed and not a refresh.
         if (moonsignLevel > 0) {
-            this.getPlayer().sendPacket(new PacketServerGlobalValueChangeNotify(
+            this.getPlayer()
+                    .sendPacket(
+                            new PacketServerGlobalValueChangeNotify(
                 this.getEntity().getId(), VERDANT_DEW, 100f));
         }
 
@@ -450,7 +469,8 @@ public final class TeamManager extends BasePlayerDataManager {
         }
 
         try {
-            // Scrub Dive_Team leftovers before ability rebuild so land team-swap cannot replay ripples.
+            // Scrub Dive_Team leftovers before ability rebuild so land team-swap cannot replay
+            // ripples.
             emu.grasscutter.game.player.DiveAbilityHelper.onTeamOrSceneRebuild(this.getPlayer());
         } catch (Throwable ignored) {
         }
@@ -549,7 +569,9 @@ public final class TeamManager extends BasePlayerDataManager {
 
             var event =
                 new PlayerSwitchAvatarEvent(
-                    this.getPlayer(), currentEntity.getAvatar(), newAvatarEntity.getAvatar());
+                            this.getPlayer(),
+                            currentEntity.getAvatar(),
+                            newAvatarEntity.getAvatar());
             if (!event.call()) return;
 
             this.getPlayer().getScene().replaceEntity(currentEntity, newAvatarEntity);
@@ -557,7 +579,8 @@ public final class TeamManager extends BasePlayerDataManager {
     }
 
     public synchronized void setupAvatarTeam(int teamId, List<Long> list) {
-        // Must look up by teamId. An old bug used get(list.size()) / get(team.size()) and always wrote team 1.
+        // Must look up by teamId. An old bug used get(list.size()) / get(team.size()) and always
+        // wrote team 1.
         TeamInfo teamInfo = this.getTeams().get(teamId);
 
         // Always unblock client UI with SetUpAvatarTeamRsp, even on failure / empty team.
@@ -568,7 +591,8 @@ public final class TeamManager extends BasePlayerDataManager {
                 || teamInfo == null) {
             if (teamInfo != null) {
                 this.getPlayer()
-                        .sendPacket(new PacketSetUpAvatarTeamRsp(this.getPlayer(), teamId, teamInfo));
+                        .sendPacket(
+                                new PacketSetUpAvatarTeamRsp(this.getPlayer(), teamId, teamInfo));
             } else {
                 this.getPlayer().sendPacket(new PacketAvatarTeamUpdateNotify(this.getPlayer()));
             }
@@ -580,7 +604,8 @@ public final class TeamManager extends BasePlayerDataManager {
             Avatar avatar = this.getPlayer().getAvatars().getAvatarByGuid(aLong);
             if (avatar == null || newTeam.contains(avatar)) {
                 this.getPlayer()
-                        .sendPacket(new PacketSetUpAvatarTeamRsp(this.getPlayer(), teamId, teamInfo));
+                        .sendPacket(
+                                new PacketSetUpAvatarTeamRsp(this.getPlayer(), teamId, teamInfo));
                 return;
             }
             newTeam.add(avatar);
@@ -598,11 +623,14 @@ public final class TeamManager extends BasePlayerDataManager {
     public synchronized void setupMpTeam(List<Long> list) {
 
         if (!this.getPlayer().isInMultiplayer()) {
-            this.getPlayer().sendPacket(new PacketChangeMpTeamAvatarRsp(Retcode.RET_MP_NOT_IN_MP_MODE));
+            this.getPlayer()
+                    .sendPacket(new PacketChangeMpTeamAvatarRsp(Retcode.RET_MP_NOT_IN_MP_MODE));
             return;
         }
         if (list.isEmpty() || list.size() > this.getMaxTeamSize()) {
-            this.getPlayer().sendPacket(new PacketChangeMpTeamAvatarRsp(Retcode.RET_TEAM_COST_EXCEED_LIMIT));
+            this.getPlayer()
+                    .sendPacket(
+                            new PacketChangeMpTeamAvatarRsp(Retcode.RET_TEAM_COST_EXCEED_LIMIT));
             return;
         }
 
@@ -612,7 +640,8 @@ public final class TeamManager extends BasePlayerDataManager {
         for (Long aLong : list) {
             Avatar avatar = this.getPlayer().getAvatars().getAvatarByGuid(aLong);
             if (avatar == null || newTeam.contains(avatar)) {
-                this.getPlayer().sendPacket(new PacketChangeMpTeamAvatarRsp(Retcode.RET_AVATAR_ID_ERROR));
+                this.getPlayer()
+                        .sendPacket(new PacketChangeMpTeamAvatarRsp(Retcode.RET_AVATAR_ID_ERROR));
                 return;
             }
             newTeam.add(avatar);
@@ -622,7 +651,9 @@ public final class TeamManager extends BasePlayerDataManager {
         teamInfo.getAvatars().clear();
         if (!this.addAvatarsToTeam(teamInfo, newTeam)) {
             teamInfo.getAvatars().addAll(previousRoster);
-            this.getPlayer().sendPacket(new PacketChangeMpTeamAvatarRsp(Retcode.RET_TEAM_COST_EXCEED_LIMIT));
+            this.getPlayer()
+                    .sendPacket(
+                            new PacketChangeMpTeamAvatarRsp(Retcode.RET_TEAM_COST_EXCEED_LIMIT));
         }
     }
 
@@ -640,9 +671,11 @@ public final class TeamManager extends BasePlayerDataManager {
         }
         var originalIds = new HashSet<>(this.trialAvatarTeam.getAvatars());
         var scene = this.getPlayer().getScene();
-        this.getActiveTeam().removeIf(entity -> {
+        this.getActiveTeam()
+                .removeIf(entity -> {
             if (originalIds.contains(entity.getAvatar().getAvatarId())) return false;
-            if (scene != null) scene.removeEntity(
+                    if (scene != null)
+                        scene.removeEntity(
                     entity, VisionTypeOuterClass.VisionType.VisionType_VISION_REMOVE);
             return true;
         });
@@ -660,13 +693,15 @@ public final class TeamManager extends BasePlayerDataManager {
     public void addAvatarToTrialTeam(Avatar trialAvatar) {
 
         this.getActiveTeam()
-            .forEach(
-                x ->
+                .forEach(x ->
                     this.getPlayer()
                         .getScene()
-                        .removeEntity(x, VisionTypeOuterClass.VisionType.VisionType_VISION_REMOVE));
+                                .removeEntity(
+                                        x,
+                                        VisionTypeOuterClass.VisionType.VisionType_VISION_REMOVE));
 
-        this.getActiveTeam().removeIf(x -> x.getAvatar().getAvatarId() == trialAvatar.getAvatarId());
+        this.getActiveTeam()
+                .removeIf(x -> x.getAvatar().getAvatarId() == trialAvatar.getAvatarId());
         this.getCurrentTeamInfo().getAvatars().removeIf(x -> x == trialAvatar.getAvatarId());
 
         var trialEntity =
@@ -717,15 +752,24 @@ public final class TeamManager extends BasePlayerDataManager {
     /** Retire trial identities and restore the saved roster only after the last trial leaves. */
     boolean retireTrialAvatarRoster(List<Integer> trialAvatarIds) {
         var ids = new HashSet<>(trialAvatarIds);
-        var removedAvatarIds = this.getTrialAvatars().values().stream()
+        var removedAvatarIds =
+                this.getTrialAvatars().values().stream()
             .filter(avatar -> ids.contains(avatar.getTrialAvatarId()))
-            .map(Avatar::getAvatarId).collect(java.util.stream.Collectors.toSet());
+                        .map(Avatar::getAvatarId)
+                        .collect(java.util.stream.Collectors.toSet());
         if (removedAvatarIds.isEmpty()) return false;
         this.getTrialAvatars().values().removeIf(avatar -> ids.contains(avatar.getTrialAvatarId()));
-        this.getActiveTeam().removeIf(entity -> ids.contains(entity.getAvatar().getTrialAvatarId()));
+        this.getActiveTeam()
+                .removeIf(entity -> ids.contains(entity.getAvatar().getTrialAvatarId()));
         if (!this.getTrialAvatars().isEmpty()) {
-            this.trialAvatarTeam.getAvatars().removeIf(id -> removedAvatarIds.contains(id)
-                    && (!this.useOwnedAvatarsInTrial || !this.getNonTrialTeamInfo().getAvatars().contains(id)));
+            this.trialAvatarTeam
+                    .getAvatars()
+                    .removeIf(id ->
+                            removedAvatarIds.contains(id)
+                                    && (!this.useOwnedAvatarsInTrial
+                                            || !this.getNonTrialTeamInfo()
+                                                    .getAvatars()
+                                                    .contains(id)));
             return false;
         }
         this.usingTrialTeam = false;
@@ -739,23 +783,33 @@ public final class TeamManager extends BasePlayerDataManager {
                 .noneMatch(avatar -> trialAvatarIds.contains(avatar.getTrialAvatarId()))) return;
         var player = this.getPlayer();
         var scene = player.getScene();
-        if (scene != null) this.getActiveTeam().forEach(entity -> scene.removeEntity(
-            entity, VisionTypeOuterClass.VisionType.VisionType_VISION_REMOVE));
+        if (scene != null)
+            this.getActiveTeam()
+                    .forEach(entity ->
+                            scene.removeEntity(
+                                    entity,
+                                    VisionTypeOuterClass.VisionType.VisionType_VISION_REMOVE));
         boolean finished = this.retireTrialAvatarRoster(trialAvatarIds);
         this.getActiveTeam().clear();
         if (scene != null) {
             for (int avatarId : this.getCurrentTeamInfo().getAvatars()) {
                 var avatar = this.getPartyAvatar(avatarId);
                 if (avatar == null) continue;
-                var entity = EntityCreationEvent.call(EntityAvatar.class,
-                    new Class<?>[] {Scene.class, Avatar.class}, new Object[] {scene, avatar});
+                var entity =
+                        EntityCreationEvent.call(
+                                EntityAvatar.class,
+                                new Class<?>[] {Scene.class, Avatar.class},
+                                new Object[] {scene, avatar});
                 if (entity != null) this.getActiveTeam().add(entity);
             }
             if (finished) this.unsetTrialAvatarTeam();
             else this.trialAvatarTeamPostUpdate(Math.max(0, this.getCurrentCharacterIndex()));
         } else {
             // Logout has already detached the scene; rebuilding entities here cannot succeed.
-            this.setCurrentCharacterIndex(Math.max(0, finished ? this.getPreviousIndex() : this.getCurrentCharacterIndex()));
+            this.setCurrentCharacterIndex(
+                    Math.max(
+                            0,
+                            finished ? this.getPreviousIndex() : this.getCurrentCharacterIndex()));
             if (finished) this.setPreviousIndex(-1);
         }
     }
@@ -763,16 +817,15 @@ public final class TeamManager extends BasePlayerDataManager {
     public void setupTemporaryTeam(List<List<Long>> guidList) {
         this.temporaryTeam =
             guidList.stream()
-                .map(
-                    list -> {
-
+                        .map(list -> {
                         if (list.size() == 0 || list.size() > this.getMaxTeamSize()) {
                             return null;
                         }
 
                         LinkedHashSet<Avatar> newTeam = new LinkedHashSet<>();
                         for (Long aLong : list) {
-                            Avatar avatar = this.getPlayer().getAvatars().getAvatarByGuid(aLong);
+                                Avatar avatar =
+                                        this.getPlayer().getAvatars().getAvatarByGuid(aLong);
                             if (avatar == null || newTeam.contains(avatar)) {
 
                                 return null;
@@ -834,8 +887,10 @@ public final class TeamManager extends BasePlayerDataManager {
         this.setCurrentTeamId(teamId);
         this.updateTeamEntities(new PacketChooseCurAvatarTeamRsp(teamId));
 
-        // ChooseCurAvatarTeamRsp has no 7.1 CmdId (PacketOpcodes gives it 0), and GameSession.send()
-        // drops any packet whose opcode is <= 0 - so the client never learns the active team changed.
+        // ChooseCurAvatarTeamRsp has no 7.1 CmdId (PacketOpcodes gives it 0), and
+        // GameSession.send()
+        // drops any packet whose opcode is <= 0 - so the client never learns the active team
+        // changed.
         // It keeps showing the previous team as 出战, refuses to switch back to it, and shows no
         // confirmation; only a relogin repairs the view, because the full team data goes out on
         // login. Re-send the same notify that login and add/removeCustomTeam already use, which
@@ -893,7 +948,8 @@ public final class TeamManager extends BasePlayerDataManager {
         }
 
         var event =
-            new PlayerSwitchAvatarEvent(this.getPlayer(), oldEntity.getAvatar(), newEntity.getAvatar());
+                new PlayerSwitchAvatarEvent(
+                        this.getPlayer(), oldEntity.getAvatar(), newEntity.getAvatar());
         if (!event.call()) return;
 
         newEntity = event.getNewAvatarEntity();
@@ -910,7 +966,9 @@ public final class TeamManager extends BasePlayerDataManager {
     }
 
     private void syncAvatarEnergyToClient(EntityAvatar entity) {
-        if (entity == null || entity.getAvatar() == null || entity.getAvatar().getSkillDepot() == null) {
+        if (entity == null
+                || entity.getAvatar() == null
+                || entity.getAvatar().getSkillDepot() == null) {
             return;
         }
         var depot = entity.getAvatar().getSkillDepot();
@@ -918,14 +976,15 @@ public final class TeamManager extends BasePlayerDataManager {
             return;
         }
         var curEnergyProp = depot.getElementType().getCurEnergyProp();
-        this.getPlayer().sendPacket(new PacketAvatarFightPropUpdateNotify(entity.getAvatar(), curEnergyProp));
+        this.getPlayer()
+                .sendPacket(
+                        new PacketAvatarFightPropUpdateNotify(entity.getAvatar(), curEnergyProp));
         this.getPlayer().sendPacket(new PacketEntityFightPropUpdateNotify(entity, curEnergyProp));
     }
 
     public void applyVoidDamage() {
         this.getActiveTeam()
-            .forEach(
-                entity -> {
+                .forEach(entity -> {
                     entity.damage(entity.getFightProperty(FightProperty.FIGHT_PROP_MAX_HP) * .1f);
                     player.sendPacket(new PacketAvatarLifeStateChangeNotify(entity.getAvatar()));
                 });
@@ -933,8 +992,10 @@ public final class TeamManager extends BasePlayerDataManager {
 
     public void onAvatarDie(long dieGuid, int skillId) {
         EntityAvatar deadAvatar = this.getCurrentAvatarEntity();
-        if (deadAvatar == null || dieGuid == 0
-                || (deadAvatar.getAvatar().getGuid() != dieGuid && deadAvatar.getId() != dieGuid)) return;
+        if (deadAvatar == null
+                || dieGuid == 0
+                || (deadAvatar.getAvatar().getGuid() != dieGuid && deadAvatar.getId() != dieGuid))
+            return;
 
         // Already rescued by Barbara C6 in killEntity - do not switch characters.
         float curHp = deadAvatar.getFightProperty(FightProperty.FIGHT_PROP_CUR_HP);
@@ -994,7 +1055,8 @@ public final class TeamManager extends BasePlayerDataManager {
 
                 PlayerTeamDeathEvent event =
                     new PlayerTeamDeathEvent(
-                        this.getPlayer(), this.getActiveTeam().get(this.getCurrentCharacterIndex()));
+                                this.getPlayer(),
+                                this.getActiveTeam().get(this.getCurrentCharacterIndex()));
                 event.call();
             }
         }
@@ -1003,8 +1065,8 @@ public final class TeamManager extends BasePlayerDataManager {
     }
 
     /**
-     * After a death-swap, force nearby / already-engaged monsters back into battle so the
-     * client does not flash an out-of-combat idle when the avatar entity id changes.
+     * After a death-swap, force nearby / already-engaged monsters back into battle so the client
+     * does not flash an out-of-combat idle when the avatar entity id changes.
      */
     private void reAlertMonstersAfterDeathSwap(EntityAvatar next) {
         try {
@@ -1014,7 +1076,9 @@ public final class TeamManager extends BasePlayerDataManager {
             }
             Player player = this.getPlayer();
             for (GameEntity ge : new ArrayList<>(scene.getEntities().values())) {
-                if (!(ge instanceof EntityMonster em) || !em.isAlive() || em.getPosition() == null) {
+                if (!(ge instanceof EntityMonster em)
+                        || !em.isAlive()
+                        || em.getPosition() == null) {
                     continue;
                 }
                 boolean engaged =
@@ -1110,7 +1174,8 @@ public final class TeamManager extends BasePlayerDataManager {
         return healedOffTeam;
     }
 
-    public boolean healAvatar(Avatar avatar, int healRate, int healAmount) {        for (EntityAvatar entity : this.getActiveTeam()) {
+    public boolean healAvatar(Avatar avatar, int healRate, int healAmount) {
+        for (EntityAvatar entity : this.getActiveTeam()) {
             if (entity.getAvatar() == avatar) {
                 if (!entity.isAlive()) {
                     return false;
@@ -1121,7 +1186,8 @@ public final class TeamManager extends BasePlayerDataManager {
                     (float)
                         Math.min(
                             (entity.getFightProperty(FightProperty.FIGHT_PROP_CUR_HP)
-                                + entity.getFightProperty(FightProperty.FIGHT_PROP_MAX_HP)
+                                                + entity.getFightProperty(
+                                                                FightProperty.FIGHT_PROP_MAX_HP)
                                 * (float) healRate
                                 / 100.0
                                 + (float) healAmount / 100.0),
@@ -1130,7 +1196,8 @@ public final class TeamManager extends BasePlayerDataManager {
                     .sendPacket(
                         new PacketAvatarFightPropUpdateNotify(
                             entity.getAvatar(), FightProperty.FIGHT_PROP_CUR_HP));
-                this.getPlayer().sendPacket(new PacketAvatarLifeStateChangeNotify(entity.getAvatar()));
+                this.getPlayer()
+                        .sendPacket(new PacketAvatarLifeStateChangeNotify(entity.getAvatar()));
                 return true;
             }
         }
@@ -1139,9 +1206,7 @@ public final class TeamManager extends BasePlayerDataManager {
 
     public void respawnTeam() {
 
-        this.getPlayer()
-            .getStaminaManager()
-            .stopSustainedStaminaHandler();
+        this.getPlayer().getStaminaManager().stopSustainedStaminaHandler();
 
         for (EntityAvatar entity : this.getActiveTeam()) {
             if (entity.isAlive()) {
@@ -1151,7 +1216,9 @@ public final class TeamManager extends BasePlayerDataManager {
             } else {
                 entity.reviveToRatio(.4f);
             }
-            this.getPlayer().getSatiationManager().removeSatiationDirectly(entity.getAvatar(), 15000);
+            this.getPlayer()
+                    .getSatiationManager()
+                    .removeSatiationDirectly(entity.getAvatar(), 15000);
             this.getPlayer()
                 .sendPacket(
                     new PacketAvatarFightPropUpdateNotify(
@@ -1174,7 +1241,10 @@ public final class TeamManager extends BasePlayerDataManager {
         } catch (Exception e) {
             // Stay near the death position - never dump the player on the world-start beach.
             Grasscutter.getLogger()
-                    .warn("respawnTeam notify failed uid={}: {}", this.getPlayer().getUid(), e.toString());
+                    .warn(
+                            "respawnTeam notify failed uid={}: {}",
+                            this.getPlayer().getUid(),
+                            e.toString());
             Position fallback = this.getPlayer().getPosition().clone();
             this.getPlayer()
                 .sendPacket(
@@ -1193,12 +1263,16 @@ public final class TeamManager extends BasePlayerDataManager {
     public Position getRespawnPosition() {
         // Prefer nearest unlocked teleport waypoint (TransPointNormal / SceneTransPoint).
         // Old filter only accepted exact "SceneTransPoint", which matches nothing in 7.0
-        // scene3 data ($type=TransPointNormal) made Optional.get() throw, landing on the START_POSITION beach.
+        // scene3 data ($type=TransPointNormal) made Optional.get() throw, landing on the
+        // START_POSITION beach.
         try {
             return RespawnPositionHelper.find(this.getPlayer());
         } catch (Throwable t) {
             Grasscutter.getLogger()
-                    .warn("getRespawnPosition helper failed uid={}: {}", this.getPlayer().getUid(), t.toString());
+                    .warn(
+                            "getRespawnPosition helper failed uid={}: {}",
+                            this.getPlayer().getUid(),
+                            t.toString());
             return this.getPlayer().getPosition().clone();
         }
     }
@@ -1245,7 +1319,9 @@ public final class TeamManager extends BasePlayerDataManager {
 
     public synchronized void removeCustomTeam(int id) {
 
-        if (id <= GameConstants.DEFAULT_TEAMS || id == this.getCurrentTeamId() || !this.teams.containsKey(id)) {
+        if (id <= GameConstants.DEFAULT_TEAMS
+                || id == this.getCurrentTeamId()
+                || !this.teams.containsKey(id)) {
             player.sendPacket(new PacketDelBackupAvatarTeamRsp(Retcode.RET_FAIL, id));
             return;
         }
@@ -1291,7 +1367,6 @@ public final class TeamManager extends BasePlayerDataManager {
                 avatarData.buildEmbryo();
                 if (config.getAvatarAbilities() == null) {
                     continue;
-
                 }
 
                 for (var abilities : config.getAvatarAbilities()) {
@@ -1301,7 +1376,9 @@ public final class TeamManager extends BasePlayerDataManager {
         } catch (Exception e) {
             Grasscutter.getLogger()
                 .error(
-                    "Error applying level entity config for scene {}", scene.getSceneData().getId(), e);
+                            "Error applying level entity config for scene {}",
+                            scene.getSceneData().getId(),
+                            e);
         }
     }
 
@@ -1314,8 +1391,8 @@ public final class TeamManager extends BasePlayerDataManager {
     }
 
     /**
-     * Activity trial-avatar configuration is sparse. A custom entry for a
-     * different event must not suppress the quest's original trial avatar.
+     * Activity trial-avatar configuration is sparse. A custom entry for a different event must not
+     * suppress the quest's original trial avatar.
      */
     static List<Integer> selectTrialAvatarParams(
             List<String> customParams, List<Integer> nativeParams) {
@@ -1366,8 +1443,7 @@ public final class TeamManager extends BasePlayerDataManager {
     public void addTrialAvatars(List<Integer> trialAvatarIds, int questId, boolean save) {
         this.setupTrialAvatars(save);
 
-        trialAvatarIds.forEach(
-            trialAvatarId -> {
+        trialAvatarIds.forEach(trialAvatarId -> {
                 var result =
                     this.addTrialAvatar(
                         trialAvatarId,
@@ -1386,9 +1462,12 @@ public final class TeamManager extends BasePlayerDataManager {
     public void removeTrialAvatar() {
         this.removeTrialAvatar(
             this.getTrialAvatars().values().stream()
-                .filter(avatar -> avatar.getGrantReason()
-                    == GrantReason.GRANT_REASON_BY_TRIAL_AVATAR_ACTIVITY.getNumber())
-                .map(Avatar::getTrialAvatarId).toList());
+                        .filter(avatar ->
+                                avatar.getGrantReason()
+                                        == GrantReason.GRANT_REASON_BY_TRIAL_AVATAR_ACTIVITY
+                                                .getNumber())
+                        .map(Avatar::getTrialAvatarId)
+                        .toList());
     }
 
     public void removeTrialAvatar(int trialAvatarId) {
@@ -1397,18 +1476,28 @@ public final class TeamManager extends BasePlayerDataManager {
 
     public void removeQuestTrialAvatars(int parentQuestId) {
         if (parentQuestId <= 0) return;
-        this.removeTrialAvatar(this.getTrialAvatars().values().stream()
-                .filter(avatar -> avatar.getFromParentQuestId() == parentQuestId
-                        && avatar.getGrantReason() == GrantReason.GRANT_REASON_BY_QUEST.getNumber())
-                .map(Avatar::getTrialAvatarId).toList());
+        this.removeTrialAvatar(
+                this.getTrialAvatars().values().stream()
+                        .filter(avatar ->
+                                avatar.getFromParentQuestId() == parentQuestId
+                                        && avatar.getGrantReason()
+                                                == GrantReason.GRANT_REASON_BY_QUEST.getNumber())
+                        .map(Avatar::getTrialAvatarId)
+                        .toList());
     }
 
     public void removeTrialAvatar(List<Integer> trialAvatarIds) {
         if (!this.isUsingTrialTeam()) return;
-        var equippedIds = this.getTrialAvatars().values().stream()
-            .map(Avatar::getTrialAvatarId).filter(trialAvatarIds::contains).distinct().toList();
+        var equippedIds =
+                this.getTrialAvatars().values().stream()
+                        .map(Avatar::getTrialAvatarId)
+                        .filter(trialAvatarIds::contains)
+                        .distinct()
+                        .toList();
         if (equippedIds.isEmpty()) return;
-        this.getPlayer().sendPacket(new PacketAvatarDelNotify(
+        this.getPlayer()
+                .sendPacket(
+                        new PacketAvatarDelNotify(
             equippedIds.stream().map(this::getTrialAvatarGuid).toList()));
         this.removeTrialAvatarTeam(equippedIds);
         this.getPlayer().sendPacket(new PacketAvatarTeamUpdateNotify(this.getPlayer()));

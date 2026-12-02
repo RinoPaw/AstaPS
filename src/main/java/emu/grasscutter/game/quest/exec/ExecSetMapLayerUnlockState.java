@@ -26,7 +26,8 @@ public final class ExecSetMapLayerUnlockState extends QuestExecHandler {
         } catch (NumberFormatException e) {
             return false;
         }
-        return quest.getOwner().getProgressManager()
+        return quest.getOwner()
+                .getProgressManager()
                 .setMapLayerUnlockState(layerIds, "1".equals(state));
     }
 }

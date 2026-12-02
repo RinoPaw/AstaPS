@@ -15,8 +15,9 @@ public class HandlerAvatarSkillUpgradeReq extends PacketHandler {
 
         var avatar = session.getPlayer().getAvatars().getAvatarByGuid(req.getAvatarGuid());
         if (avatar == null || !avatar.upgradeSkill(req.getAvatarSkillId())) {
-            session.send(new PacketAvatarSkillUpgradeRsp(
-                    req.getAvatarGuid(), req.getAvatarSkillId(), Retcode.RET_FAIL));
+            session.send(
+                    new PacketAvatarSkillUpgradeRsp(
+                            req.getAvatarGuid(), req.getAvatarSkillId(), Retcode.RET_FAIL));
         }
     }
 }

@@ -9,8 +9,8 @@ import emu.grasscutter.net.proto.StoreWeightLimitNotifyOuterClass.StoreWeightLim
 /**
  * StoreWeightLimitNotify.
  *
- * Client reads reliquary limit from wire field 4; writing the wrong field yields n/0
- * and soft-locks the bag UI.
+ * <p>Client reads reliquary limit from wire field 4; writing the wrong field yields n/0 and
+ * soft-locks the bag UI.
  */
 public class PacketStoreWeightLimitNotify extends BasePacket {
 

@@ -11,7 +11,9 @@ public class PacketAvatarSatiationDataNotify extends BasePacket {
         super(PacketOpcodes.AvatarSatiationDataNotify);
 
         AvatarSatiationData.Builder avatarSatiation =
-                AvatarSatiationData.newBuilder().setAvatarGuid(avatar.getGuid()).setFinishTime(finishTime);
+                AvatarSatiationData.newBuilder()
+                        .setAvatarGuid(avatar.getGuid())
+                        .setFinishTime(finishTime);
 
         // Penalty for overeating
         if (penaltyTime > 0) {
@@ -21,7 +23,9 @@ public class PacketAvatarSatiationDataNotify extends BasePacket {
         avatarSatiation.build();
 
         AvatarSatiationDataNotify notify =
-                AvatarSatiationDataNotify.newBuilder().addSatiationDataList(0, avatarSatiation).build();
+                AvatarSatiationDataNotify.newBuilder()
+                        .addSatiationDataList(0, avatarSatiation)
+                        .build();
 
         this.setData(notify);
     }
@@ -39,7 +43,9 @@ public class PacketAvatarSatiationDataNotify extends BasePacket {
         }
 
         AvatarSatiationDataNotify notify =
-                AvatarSatiationDataNotify.newBuilder().addSatiationDataList(0, avatarSatiation).build();
+                AvatarSatiationDataNotify.newBuilder()
+                        .addSatiationDataList(0, avatarSatiation)
+                        .build();
 
         this.setData(notify);
     }

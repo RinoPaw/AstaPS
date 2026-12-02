@@ -1,11 +1,9 @@
 package emu.grasscutter.game.quest.content;
 
 import static emu.grasscutter.game.quest.enums.QuestContent.*;
-
 import static org.junit.jupiter.api.Assertions.*;
 
 import com.google.gson.Gson;
-
 import emu.grasscutter.Grasscutter;
 import emu.grasscutter.ServerResourceFixture;
 import emu.grasscutter.data.GameData;
@@ -18,9 +16,7 @@ import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.props.SceneType;
 import emu.grasscutter.game.quest.*;
 import emu.grasscutter.game.world.TestWorld;
-
 import it.unimi.dsi.fastutil.ints.Int2ObjectOpenHashMap;
-
 import java.util.Map;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
@@ -39,15 +35,18 @@ final class ContentCurrentStateTest {
     @Test
     void cityLevelGateRechecksTheCorrectSavedStatueLevel() {
         var player = new Player();
-        var data = new Gson().fromJson(
-                "{\"subId\":46902,\"mainId\":469,\"finishCond\":[],\"failCond\":[]}",
-                QuestData.class);
-        var quest = new GameQuest(null, data) {
-            @Override
-            public Player getOwner() {
-                return player;
-            }
-        };
+        var data =
+                new Gson()
+                        .fromJson(
+                                "{\"subId\":46902,\"mainId\":469,\"finishCond\":[],\"failCond\":[]}",
+                                QuestData.class);
+        var quest =
+                new GameQuest(null, data) {
+                    @Override
+                    public Player getOwner() {
+                        return player;
+                    }
+                };
         var condition = new QuestData.QuestContentCondition();
         condition.setType(QUEST_CONTENT_CITY_LEVEL_UP);
         condition.setParam(new int[] {1, 2});
@@ -136,19 +135,24 @@ final class ContentCurrentStateTest {
         var previousCombat = GameData.getConfigGlobalCombat();
         var gameConfig = Grasscutter.getConfig().server.game;
         boolean scriptsEnabled = gameConfig.enableScriptInBigWorld;
-        var previous = scripts.put(key, gson.fromJson("""
-                {"scriptObjectList":{
-                    "3/scene3_dummy_points.lua":{"dummy_points":{
-                        "QuestGate.pos":[10,20,30],
-                        "QuestGate.rot":[0,180,0],
-                        "Incomplete.pos":[1,2],
-                        "MissingCoordinate.pos":[1,null,3]
-                    }},
-                    "4/scene4_dummy_points.lua":{"dummy_points":{
-                        "OtherSceneOnly.pos":[10,20,30]
-                    }}
-                }}
-                """, ScriptSceneData.class));
+        var previous =
+                scripts.put(
+                        key,
+                        gson.fromJson(
+                                """
+                                {"scriptObjectList":{
+                                    "3/scene3_dummy_points.lua":{"dummy_points":{
+                                        "QuestGate.pos":[10,20,30],
+                                        "QuestGate.rot":[0,180,0],
+                                        "Incomplete.pos":[1,2],
+                                        "MissingCoordinate.pos":[1,null,3]
+                                    }},
+                                    "4/scene4_dummy_points.lua":{"dummy_points":{
+                                        "OtherSceneOnly.pos":[10,20,30]
+                                    }}
+                                }}
+                                """,
+                                ScriptSceneData.class));
         try {
             gameConfig.enableScriptInBigWorld = false;
             var player = new Player();
@@ -156,15 +160,17 @@ final class ContentCurrentStateTest {
             var world = TestWorld.create(player);
             var matchingScene = new TestWorld.TestScene(world, 3, SceneType.SCENE_WORLD);
             player.setScene(matchingScene);
-            var data = gson.fromJson(
-                    "{\"mainId\":10101,\"subId\":1010101,\"finishCond\":[],\"failCond\":[]}",
-                    QuestData.class);
-            var quest = new GameQuest(null, data) {
-                @Override
-                public Player getOwner() {
-                    return player;
-                }
-            };
+            var data =
+                    gson.fromJson(
+                            "{\"mainId\":10101,\"subId\":1010101,\"finishCond\":[],\"failCond\":[]}",
+                            QuestData.class);
+            var quest =
+                    new GameQuest(null, data) {
+                        @Override
+                        public Player getOwner() {
+                            return player;
+                        }
+                    };
             var condition = new QuestData.QuestContentCondition();
             condition.setType(QUEST_CONTENT_LEAVE_SCENE_RANGE);
             condition.setParam(new int[] {3, 5});
@@ -180,9 +186,10 @@ final class ContentCurrentStateTest {
             player.setScene(new TestWorld.TestScene(world, 4, SceneType.SCENE_WORLD));
             assertFalse(handler.execute(quest, condition, "", 3));
             player.setScene(matchingScene);
-            for (String name : new String[] {
-                    "MissingPoint", "OtherSceneOnly", "Incomplete", "MissingCoordinate"
-            }) {
+            for (String name :
+                    new String[] {
+                        "MissingPoint", "OtherSceneOnly", "Incomplete", "MissingCoordinate"
+                    }) {
                 condition.setParamStr(name);
                 assertFalse(handler.execute(quest, condition, "", 3), name);
             }
@@ -257,11 +264,10 @@ final class ContentCurrentStateTest {
             assertTrue(ContentCurrentState.checkOnStart(QUEST_CONTENT_UNLOCKED_RECIPE));
             assertTrue(ContentCurrentState.checkOnStart(QUEST_CONTENT_NOT_UNLOCKED_RECIPE));
         } finally {
-            old.forEach(
-                    (id, row) -> {
-                        if (row == null) GameData.getCookRecipeDataMap().remove((int) id);
-                        else GameData.getCookRecipeDataMap().put((int) id, row);
-                    });
+            old.forEach((id, row) -> {
+                if (row == null) GameData.getCookRecipeDataMap().remove((int) id);
+                else GameData.getCookRecipeDataMap().put((int) id, row);
+            });
         }
     }
 

@@ -28,8 +28,12 @@ class AchievementStageGroupingTest {
     }
 
     private static AchievementData stage(int id, int previousId) {
-        return new Gson().fromJson("""
-                {"id":%d,"preStageAchievementId":%d}
-                """.formatted(id, previousId), AchievementData.class);
+        return new Gson()
+                .fromJson(
+                        """
+                        {"id":%d,"preStageAchievementId":%d}
+                        """
+                                .formatted(id, previousId),
+                        AchievementData.class);
     }
 }

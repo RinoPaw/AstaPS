@@ -11,7 +11,10 @@ import java.util.Arrays;
 public final class ContentEnterMyHomeWorld extends BaseContent {
     @Override
     public boolean execute(
-            GameQuest quest, QuestData.QuestContentCondition condition, String paramStr, int... params) {
+            GameQuest quest,
+            QuestData.QuestContentCondition condition,
+            String paramStr,
+            int... params) {
         if (params.length == 0) return false;
 
         int sceneId = params[0];

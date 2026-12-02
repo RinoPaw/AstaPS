@@ -3,7 +3,6 @@ package emu.grasscutter.game.beyond;
 import static org.junit.jupiter.api.Assertions.*;
 
 import com.google.protobuf.CodedInputStream;
-
 import emu.grasscutter.ServerResourceFixture;
 import emu.grasscutter.game.player.BeyondProfilePictureTable;
 import emu.grasscutter.game.player.Player;
@@ -20,12 +19,10 @@ import emu.grasscutter.net.proto.SetBeyondProfilePictureRspOuterClass.SetBeyondP
 import emu.grasscutter.server.game.GameSession;
 import emu.grasscutter.server.packet.recv.*;
 import emu.grasscutter.server.packet.send.PacketBeyondProfilePictureDataNotify;
-
-import org.junit.jupiter.api.*;
-import org.junit.jupiter.api.extension.ExtendWith;
-
 import java.lang.reflect.Field;
 import java.util.*;
+import org.junit.jupiter.api.*;
+import org.junit.jupiter.api.extension.ExtendWith;
 
 @ExtendWith(ServerResourceFixture.class)
 final class BeyondPlayerServicesTest {

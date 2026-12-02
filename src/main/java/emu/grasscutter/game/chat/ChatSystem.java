@@ -94,7 +94,8 @@ public class ChatSystem implements ChatSystemHandler {
         }
 
         // Create chat packet and put in history.
-        var packet = new PacketPrivateChatNotify(GameConstants.SERVER_CONSOLE_UID, targetUid, emote);
+        var packet =
+                new PacketPrivateChatNotify(GameConstants.SERVER_CONSOLE_UID, targetUid, emote);
         putInHistory(targetUid, GameConstants.SERVER_CONSOLE_UID, packet.getChatInfo());
 
         // Send.
@@ -262,7 +263,9 @@ public class ChatSystem implements ChatSystemHandler {
         if (joinOptions.welcomeEmotes != null && joinOptions.welcomeEmotes.length > 0) {
             this.sendPrivateMessageFromServer(
                     player.getUid(),
-                    joinOptions.welcomeEmotes[Utils.randomRange(0, joinOptions.welcomeEmotes.length - 1)]);
+                    joinOptions
+                            .welcomeEmotes[
+                            Utils.randomRange(0, joinOptions.welcomeEmotes.length - 1)]);
         }
 
         if (joinOptions.welcomeMessage != null && joinOptions.welcomeMessage.length() > 0) {

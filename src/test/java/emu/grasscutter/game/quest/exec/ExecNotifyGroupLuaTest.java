@@ -9,9 +9,11 @@ import org.junit.jupiter.api.Test;
 final class ExecNotifyGroupLuaTest {
     @Test
     void queuedEventKeepsItsFinishOrStartMeaning() {
-        assertEquals(EventType.EVENT_QUEST_FINISH,
+        assertEquals(
+                EventType.EVENT_QUEST_FINISH,
                 ExecNotifyGroupLua.eventTypeFor(QuestState.QUEST_STATE_FINISHED));
-        assertEquals(EventType.EVENT_QUEST_START,
+        assertEquals(
+                EventType.EVENT_QUEST_START,
                 ExecNotifyGroupLua.eventTypeFor(QuestState.QUEST_STATE_UNFINISHED));
     }
 
@@ -30,8 +32,9 @@ final class ExecNotifyGroupLuaTest {
         // 39403 finishes in dungeon 1008; its Lua cleanup is in scene 3.
         assertFalse(ExecNotifyGroupLua.canDeliver(finished, finished, 3, 1008, false));
         assertTrue(ExecNotifyGroupLua.canDeliver(finished, finished, 3, 3, false));
-        assertFalse(ExecNotifyGroupLua.canDeliver(finished,
-                QuestState.QUEST_STATE_UNSTARTED, 3, 3, false));
+        assertFalse(
+                ExecNotifyGroupLua.canDeliver(
+                        finished, QuestState.QUEST_STATE_UNSTARTED, 3, 3, false));
         assertFalse(ExecNotifyGroupLua.canDeliver(finished, finished, 3, 3, true));
     }
 }

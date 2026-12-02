@@ -39,15 +39,22 @@ public final class ProtocolGenerationTest {
         var tpsNotify = TpsEquipChangeNotify.newBuilder().setAvatarGuid(123456789L).build();
         var decodedTpsNotify = TpsEquipChangeNotify.parseFrom(tpsNotify.toByteArray());
         assertEquals(123456789L, decodedTpsNotify.getAvatarGuid());
-        assertEquals("TpsEquipChangeNotify.proto", TpsEquipChangeNotify.getDescriptor().getFile().getName());
+        assertEquals(
+                "TpsEquipChangeNotify.proto",
+                TpsEquipChangeNotify.getDescriptor().getFile().getName());
         assertEquals(
                 "SceneWeaponInfo.proto",
-                TpsEquipChangeNotify.getDescriptor().getFile().getDependencies().getFirst().getName());
+                TpsEquipChangeNotify.getDescriptor()
+                        .getFile()
+                        .getDependencies()
+                        .getFirst()
+                        .getName());
 
-        var ammunitionDescriptor =
-                AbilityMetaUpdateTpsWeaponAmmunition.getDescriptor().getFile();
+        var ammunitionDescriptor = AbilityMetaUpdateTpsWeaponAmmunition.getDescriptor().getFile();
         assertEquals("AbilityMetaUpdateTpsWeaponAmmunition.proto", ammunitionDescriptor.getName());
-        assertEquals("TpsWeaponAccessoryInfo.proto", ammunitionDescriptor.getDependencies().get(2).getName());
+        assertEquals(
+                "TpsWeaponAccessoryInfo.proto",
+                ammunitionDescriptor.getDependencies().get(2).getName());
         assertEquals(
                 6,
                 ammunitionDescriptor
@@ -57,7 +64,8 @@ public final class ProtocolGenerationTest {
                         .findFieldByName("ammunition_type")
                         .getNumber());
 
-        assertEquals(20000, AvatarInfo.getDescriptor().findFieldByName("tps_weapon_list").getNumber());
+        assertEquals(
+                20000, AvatarInfo.getDescriptor().findFieldByName("tps_weapon_list").getNumber());
         assertEquals(
                 20000,
                 SceneAvatarInfo.getDescriptor().findFieldByName("tps_weapon_list").getNumber());
@@ -66,10 +74,11 @@ public final class ProtocolGenerationTest {
                 SceneTeamAvatar.getDescriptor().findFieldByName("tps_weapon_list").getNumber());
         assertEquals(
                 20000,
-                AvatarEnterSceneInfo.getDescriptor().findFieldByName("tps_weapon_list").getNumber());
+                AvatarEnterSceneInfo.getDescriptor()
+                        .findFieldByName("tps_weapon_list")
+                        .getNumber());
         assertEquals(
-                12,
-                SceneWeaponInfo.getDescriptor().findFieldByName("ammunition_list").getNumber());
+                12, SceneWeaponInfo.getDescriptor().findFieldByName("ammunition_list").getNumber());
         assertEquals(
                 2, _TpsWeapon.getDescriptor().findFieldByName("accessory_id_list").getNumber());
     }

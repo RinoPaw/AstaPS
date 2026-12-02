@@ -14,13 +14,19 @@ public class DungeonEntryData extends GameResource {
     private int id;
 
     private int dungeonEntryId;
+
     /** Native metadata determines whether this entrance offers a first-discovery reward. */
     private int rewardDataId;
+
     private int sceneId;
     private DungunEntryType type;
     private DungeonEntryCondCombType condComb;
-    @SerializedName(value = "satisfiedCond", alternate = {"NCPHMNJMPKB"})
+
+    @SerializedName(
+            value = "satisfiedCond",
+            alternate = {"NCPHMNJMPKB"})
     private List<DungeonEntryCondition> satisfiedCond;
+
     // Missing native flag means the entrance is not listed in the Adventurer Handbook.
     private boolean isShowInAdvHandbook;
     private boolean isDefaultOpen;
@@ -47,7 +53,9 @@ public class DungeonEntryData extends GameResource {
     public int getLevelCondition() {
         if (satisfiedCond == null) return 0;
         for (var cond : satisfiedCond) {
-            if (cond != null && cond.type == DungeonEntrySatisfiedConditionType.DUNGEON_ENTRY_CONDITION_LEVEL) {
+            if (cond != null
+                    && cond.type
+                            == DungeonEntrySatisfiedConditionType.DUNGEON_ENTRY_CONDITION_LEVEL) {
                 return cond.param1;
             }
         }
@@ -57,7 +65,9 @@ public class DungeonEntryData extends GameResource {
     public int getQuestCondition() {
         if (satisfiedCond == null) return 0;
         for (var cond : satisfiedCond) {
-            if (cond != null && cond.type == DungeonEntrySatisfiedConditionType.DUNGEON_ENTRY_CONDITION_QUEST) {
+            if (cond != null
+                    && cond.type
+                            == DungeonEntrySatisfiedConditionType.DUNGEON_ENTRY_CONDITION_QUEST) {
                 return cond.param1;
             }
         }

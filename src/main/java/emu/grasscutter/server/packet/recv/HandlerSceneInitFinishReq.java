@@ -1,6 +1,5 @@
 package emu.grasscutter.server.packet.recv;
 
-import emu.grasscutter.game.dungeons.DomainDungeonHelper;
 import emu.grasscutter.game.player.Player.SceneLoadState;
 import emu.grasscutter.game.player.WidgetPetHelper;
 import emu.grasscutter.net.packet.*;
@@ -40,13 +39,21 @@ public class HandlerSceneInitFinishReq extends PacketHandler {
         session.send(new PacketSceneTimeNotify(player));
         session.send(new PacketPlayerGameTimeNotify(player));
         session.send(new PacketPlayerEnterSceneInfoNotify(player));
-        int moonPhaseCount = (int) player.getTeamManager().getActiveTeam().stream()
-                .filter(e -> PacketPlayerEnterSceneInfoNotify.getMoonphaseIds().contains(e.getAvatar().getAvatarId()))
-                .count();
+        int moonPhaseCount =
+                (int)
+                        player.getTeamManager().getActiveTeam().stream()
+                                .filter(e ->
+                                        PacketPlayerEnterSceneInfoNotify.getMoonphaseIds()
+                                                .contains(e.getAvatar().getAvatarId()))
+                                .count();
         session.send(new PacketTeamMoonPhaseChangeNotify(moonPhaseCount));
-        int hexenzirkelCount = (int) player.getTeamManager().getActiveTeam().stream()
-                .filter(e -> PacketPlayerEnterSceneInfoNotify.getHexenzirkelIds().contains(e.getAvatar().getAvatarId()))
-                .count();
+        int hexenzirkelCount =
+                (int)
+                        player.getTeamManager().getActiveTeam().stream()
+                                .filter(e ->
+                                        PacketPlayerEnterSceneInfoNotify.getHexenzirkelIds()
+                                                .contains(e.getAvatar().getAvatarId()))
+                                .count();
         session.send(new PacketTeamHexenzirkelChangeNotify(hexenzirkelCount));
         if (!player.getQuestManager().restoreActiveQuestWeather(player.getSceneId())) {
             session.send(new PacketSceneAreaWeatherNotify(player));

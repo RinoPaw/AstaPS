@@ -9,7 +9,10 @@ import emu.grasscutter.game.entity.GameEntity;
 public final class ActionSetOverrideMapValue extends AbilityActionHandler {
     @Override
     public boolean execute(
-            Ability ability, AbilityModifierAction action, ByteString abilityData, GameEntity target) {
+            Ability ability,
+            AbilityModifierAction action,
+            ByteString abilityData,
+            GameEntity target) {
         if (action.overrideMapKey == null) return false;
         float value = action.writtenValue().get(propertiesFor(ability), 0f);
         ability.getAbilitySpecials().put(action.overrideMapKey, value);

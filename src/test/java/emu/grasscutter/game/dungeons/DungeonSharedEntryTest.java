@@ -29,11 +29,15 @@ final class DungeonSharedEntryTest {
 
     @Test
     void secondParticipantJoinsTheRunWithoutReplacingItsManagerOrObserver() {
-        var dungeon = new Gson().fromJson(
-                "{id:" + DUNGEON + ",sceneId:" + SCENE + "}", TestDungeonData.class);
+        var dungeon =
+                new Gson()
+                        .fromJson(
+                                "{id:" + DUNGEON + ",sceneId:" + SCENE + "}",
+                                TestDungeonData.class);
         var previousDungeon = GameData.getDungeonDataMap().put(DUNGEON, dungeon);
-        var previousScene = GameData.getSceneDataMap().put(
-                SCENE, TestWorld.sceneData(SCENE, SceneType.SCENE_DUNGEON));
+        var previousScene =
+                GameData.getSceneDataMap()
+                        .put(SCENE, TestWorld.sceneData(SCENE, SceneType.SCENE_DUNGEON));
         var previousCombat = GameData.getConfigGlobalCombat();
         try {
             var host = new Player();
@@ -52,12 +56,13 @@ final class DungeonSharedEntryTest {
                 player.setSceneId(origin.getId());
             }
             world.transferResult = true;
-            world.transferEffect = (player, properties) -> {
-                origin.getPlayers().remove(player);
-                destination.getPlayers().add(player);
-                player.setScene(destination);
-                player.setSceneId(properties.getSceneId());
-            };
+            world.transferEffect =
+                    (player, properties) -> {
+                        origin.getPlayers().remove(player);
+                        destination.getPlayers().add(player);
+                        player.setScene(destination);
+                        player.setSceneId(properties.getSceneId());
+                    };
             var system = new DungeonSystem(null);
 
             assertTrue(system.enterDungeon(host, 57, DUNGEON, true));

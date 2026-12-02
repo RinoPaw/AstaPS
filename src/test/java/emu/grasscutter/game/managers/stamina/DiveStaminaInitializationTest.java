@@ -3,14 +3,12 @@ package emu.grasscutter.game.managers.stamina;
 import emu.grasscutter.Grasscutter;
 
 import static emu.grasscutter.game.props.PlayerProperty.*;
-
 import static org.junit.jupiter.api.Assertions.*;
 
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.net.packet.BasePacket;
 import emu.grasscutter.net.proto.PlayerDataNotifyOuterClass.PlayerDataNotify;
 import emu.grasscutter.server.packet.send.PacketPlayerDataNotify;
-
 import org.junit.jupiter.api.*;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.ValueSource;

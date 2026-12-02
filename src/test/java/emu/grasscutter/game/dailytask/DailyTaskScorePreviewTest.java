@@ -17,7 +17,6 @@ import emu.grasscutter.game.props.ActionReason;
 import emu.grasscutter.utils.GameDay;
 import emu.grasscutter.utils.Utils;
 import java.util.Collection;
-import java.util.List;
 import java.util.Map;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
@@ -35,17 +34,20 @@ final class DailyTaskScorePreviewTest {
         var oldHighLevel = levels.put(4, level(4, 16, 20, 2004));
         var oldLowPreview = previews.put(2003, preview(2003, 5575));
         var oldHighPreview = previews.put(2004, preview(2004, 6425));
-        var oldMora = items.put(202, GSON.fromJson(
-                "{id:202,itemType:ITEM_VIRTUAL}", ItemData.class));
+        var oldMora =
+                items.put(202, GSON.fromJson("{id:202,itemType:ITEM_VIRTUAL}", ItemData.class));
         try {
             var player = new RecordingPlayer();
             int date = GameDay.dateKey(Utils.getCurrentSeconds());
-            var manager = GSON.fromJson(
-                    """
-                    {"lastGenerationDate":%d,"dailyTasks":[
-                      {"taskId":10102,"finished":true},{"taskId":10103,"finished":true},
-                      {"taskId":10104,"finished":true},{"taskId":10105,"finished":true}]}
-                    """.formatted(date), RecordingManager.class);
+            var manager =
+                    GSON.fromJson(
+                            """
+                            {"lastGenerationDate":%d,"dailyTasks":[
+                              {"taskId":10102,"finished":true},{"taskId":10103,"finished":true},
+                              {"taskId":10104,"finished":true},{"taskId":10105,"finished":true}]}
+                            """
+                                    .formatted(date),
+                            RecordingManager.class);
             manager.setPlayer(player);
             assertEquals(2003, manager.getScoreRewardId());
             assertTrue(manager.claimScoreReward());
@@ -94,20 +96,29 @@ final class DailyTaskScorePreviewTest {
     private static final class RecordingPlayer extends Player {
         int rank = 15;
         int moraPaid;
-        private final Inventory inventory = new Inventory(this) {
-            @Override
-            public void addItemParamDatas(Collection<ItemParamData> items, ActionReason reason) {
-                recordPayout(items.stream().mapToInt(ItemParamData::getCount).sum());
-            }
+        private final Inventory inventory =
+                new Inventory(this) {
+                    @Override
+                    public void addItemParamDatas(
+                            Collection<ItemParamData> items, ActionReason reason) {
+                        recordPayout(items.stream().mapToInt(ItemParamData::getCount).sum());
+                    }
 
-            @Override
-            public InventoryAddResult addItems(Collection<GameItem> items, ActionReason reason) {
-                recordPayout(items.stream().mapToInt(GameItem::getCount).sum());
-                return new InventoryAddResult(items.stream().map(item ->
-                        new InventoryAddResult.Entry(item.getItemId(), item.getCount(), item.getCount(),
-                                InventoryAddResult.Status.ADDED)).toList());
-            }
-        };
+                    @Override
+                    public InventoryAddResult addItems(
+                            Collection<GameItem> items, ActionReason reason) {
+                        recordPayout(items.stream().mapToInt(GameItem::getCount).sum());
+                        return new InventoryAddResult(
+                                items.stream()
+                                        .map(item ->
+                                                new InventoryAddResult.Entry(
+                                                        item.getItemId(),
+                                                        item.getCount(),
+                                                        item.getCount(),
+                                                        InventoryAddResult.Status.ADDED))
+                                        .toList());
+                    }
+                };
 
         private void recordPayout(int mora) {
             moraPaid += mora;

@@ -29,35 +29,54 @@ class QuestLiveStateTest {
     }
 
     @Test
-    void latestFlavorQuestStateSelectsTheCorrectDialogueBranch() throws ReflectiveOperationException {
+    void latestFlavorQuestStateSelectsTheCorrectDialogueBranch()
+            throws ReflectiveOperationException {
         var player = new Player();
         var parent = loadParent(player);
         parent.setOwner(player);
         player.getQuestManager().getMainQuests().put(14044, parent);
-        var flavorData = GSON.fromJson(
-                "{subId:1404417,mainId:14044,finishCond:[],failCond:[]}", QuestData.class);
+        var flavorData =
+                GSON.fromJson(
+                        "{subId:1404417,mainId:14044,finishCond:[],failCond:[]}", QuestData.class);
         var previous = GameData.getQuestDataMap().put(1404417, flavorData);
         try {
             var flavor = new GameQuest(parent, flavorData);
             parent.getChildQuests().put(1404417, flavor);
-            var choiceData = GSON.fromJson("""
-                    {"subId":1404410,"mainId":14044,"finishCond":[
-                      {"type":"QUEST_CONTENT_QUEST_STATE_EQUAL","param":[1404417,3]},
-                      {"type":"QUEST_CONTENT_COMPLETE_TALK","param":[1404421,0]}],
-                    "failCond":[
-                      {"type":"QUEST_CONTENT_COMPLETE_TALK","param":[1404421,0]},
-                      {"type":"QUEST_CONTENT_QUEST_STATE_NOT_EQUAL","param":[1404417,3]}]}
-                    """, QuestData.class);
+            var choiceData =
+                    GSON.fromJson(
+                            """
+                            {"subId":1404410,"mainId":14044,"finishCond":[
+                              {"type":"QUEST_CONTENT_QUEST_STATE_EQUAL","param":[1404417,3]},
+                              {"type":"QUEST_CONTENT_COMPLETE_TALK","param":[1404421,0]}],
+                            "failCond":[
+                              {"type":"QUEST_CONTENT_COMPLETE_TALK","param":[1404421,0]},
+                              {"type":"QUEST_CONTENT_QUEST_STATE_NOT_EQUAL","param":[1404417,3]}]}
+                            """,
+                            QuestData.class);
             var choice = new GameQuest(parent, choiceData);
             var system = new QuestSystem(null);
 
             choice.setFailProgress(1, 1); // Previously latched before the flavor task finished.
             flavor.setState(QUEST_STATE_FINISHED);
-            assertTrue(GameMainQuest.updateContentProgress(system, choice, choiceData.getFailCond(),
-                    choice.getFailProgressList(), QUEST_CONTENT_COMPLETE_TALK, "", 1404421));
+            assertTrue(
+                    GameMainQuest.updateContentProgress(
+                            system,
+                            choice,
+                            choiceData.getFailCond(),
+                            choice.getFailProgressList(),
+                            QUEST_CONTENT_COMPLETE_TALK,
+                            "",
+                            1404421));
             assertArrayEquals(new int[] {1, 0}, choice.getFailProgressList());
-            assertTrue(GameMainQuest.updateContentProgress(system, choice, choiceData.getFinishCond(),
-                    choice.getFinishProgressList(), QUEST_CONTENT_COMPLETE_TALK, "", 1404421));
+            assertTrue(
+                    GameMainQuest.updateContentProgress(
+                            system,
+                            choice,
+                            choiceData.getFinishCond(),
+                            choice.getFinishProgressList(),
+                            QUEST_CONTENT_COMPLETE_TALK,
+                            "",
+                            1404421));
             assertArrayEquals(new int[] {1, 1}, choice.getFinishProgressList());
         } finally {
             if (previous == null) GameData.getQuestDataMap().remove(1404417);

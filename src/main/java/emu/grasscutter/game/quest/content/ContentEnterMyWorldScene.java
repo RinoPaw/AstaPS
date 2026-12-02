@@ -10,9 +10,15 @@ import emu.grasscutter.game.quest.QuestValueContent;
 public class ContentEnterMyWorldScene extends BaseContent {
     @Override
     public boolean execute(
-            GameQuest quest, QuestData.QuestContentCondition condition, String paramStr, int... params) {
+            GameQuest quest,
+            QuestData.QuestContentCondition condition,
+            String paramStr,
+            int... params) {
         int[] expected = condition.getParam();
-        return expected != null && expected.length > 0 && expected[0] > 0
-                && params.length > 0 && expected[0] == params[0];
+        return expected != null
+                && expected.length > 0
+                && expected[0] > 0
+                && params.length > 0
+                && expected[0] == params[0];
     }
 }

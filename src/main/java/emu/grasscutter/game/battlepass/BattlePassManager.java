@@ -82,9 +82,13 @@ public class BattlePassManager extends BasePlayerDataManager {
         if (isWeekly) this.cyclePoints += amount;
 
         int remainingLevels = Math.max(0, GameConstants.BATTLE_PASS_MAX_LEVEL - this.level);
-        int levelups = (int) Math.min(total / GameConstants.BATTLE_PASS_POINT_PER_LEVEL, remainingLevels);
+        int levelups =
+                (int) Math.min(total / GameConstants.BATTLE_PASS_POINT_PER_LEVEL, remainingLevels);
         this.level += levelups;
-        this.point = levelups == remainingLevels ? 0 : (int) (total % GameConstants.BATTLE_PASS_POINT_PER_LEVEL);
+        this.point =
+                levelups == remainingLevels
+                        ? 0
+                        : (int) (total % GameConstants.BATTLE_PASS_POINT_PER_LEVEL);
     }
 
     public Map<Integer, BattlePassMission> getMissions() {
@@ -181,13 +185,16 @@ public class BattlePassManager extends BasePlayerDataManager {
             int rewardId = tag.getRewardId();
             if (getTakenRewards().containsKey(rewardId)) continue;
             var status = BattlePassCompatHelper.rewardStatus(this, tag.getLevel(), rewardId);
-            if (status == BattlePassUnlockStatus.BattlePassUnlockStatus_BATTLE_PASS_UNLOCK_INVALID) continue;
+            if (status == BattlePassUnlockStatus.BattlePassUnlockStatus_BATTLE_PASS_UNLOCK_INVALID)
+                continue;
 
             List<GameItem> items = buildRewardItems(rewardId, option.getOptionIdx());
             if (items.isEmpty()) continue;
 
-            boolean paid = status == BattlePassUnlockStatus.BattlePassUnlockStatus_BATTLE_PASS_UNLOCK_PAID;
-            var reason = paid ? ActionReason.BattlePassPaidReward : ActionReason.BattlePassLevelReward;
+            boolean paid =
+                    status == BattlePassUnlockStatus.BattlePassUnlockStatus_BATTLE_PASS_UNLOCK_PAID;
+            var reason =
+                    paid ? ActionReason.BattlePassPaidReward : ActionReason.BattlePassLevelReward;
             if (!player.getInventory().addItems(items, reason).allAccepted()) {
                 failure = Retcode.RET_ITEM_EXCEED_LIMIT_VALUE;
                 continue;
@@ -202,8 +209,9 @@ public class BattlePassManager extends BasePlayerDataManager {
             save();
             player.sendPacket(new PacketBattlePassCurScheduleUpdateNotify(player));
         }
-        player.sendPacket(new PacketTakeBattlePassRewardRsp(
-                claimed, granted, claimed.isEmpty() ? failure : Retcode.RET_SUCC_VALUE));
+        player.sendPacket(
+                new PacketTakeBattlePassRewardRsp(
+                        claimed, granted, claimed.isEmpty() ? failure : Retcode.RET_SUCC_VALUE));
 
         if (!claimed.isEmpty()) {
             player.sendPacket(new PacketBeyondBattlePassCurScheduleUpdateNotify(player));
@@ -222,12 +230,15 @@ public class BattlePassManager extends BasePlayerDataManager {
                 if (definition == null) return List.of();
 
                 if (definition.getMaterialType() == MaterialType.MATERIAL_SELECTABLE_CHEST) {
-                    var selected = BattlePassSelectChestHelper.resolveItems(
-                            definition, choiceIndex, entry.getItemCount());
+                    var selected =
+                            BattlePassSelectChestHelper.resolveItems(
+                                    definition, choiceIndex, entry.getItemCount());
                     if (selected.isEmpty()) return List.of();
                     items.addAll(selected);
                 } else {
-                    int count = BattlePassCompatHelper.scaledCount(entry.getItemId(), entry.getItemCount());
+                    int count =
+                            BattlePassCompatHelper.scaledCount(
+                                    entry.getItemId(), entry.getItemCount());
                     items.addAll(InventoryGrantBuilder.create(definition, count, 1));
                 }
             }
@@ -242,7 +253,8 @@ public class BattlePassManager extends BasePlayerDataManager {
     public record LevelPurchase(int levels, int cost) {}
 
     public static LevelPurchase quoteLevelPurchase(int currentLevel, int requestedLevels) {
-        if (requestedLevels <= 0 || currentLevel < 0
+        if (requestedLevels <= 0
+                || currentLevel < 0
                 || currentLevel >= GameConstants.BATTLE_PASS_MAX_LEVEL) {
             return new LevelPurchase(0, 0);
         }
@@ -251,8 +263,8 @@ public class BattlePassManager extends BasePlayerDataManager {
     }
 
     /**
-     * Purchase levels through the same path for both the BP UI and GM command.
-     * A rejected or cancelled primogem debit must not advance the BP level.
+     * Purchase levels through the same path for both the BP UI and GM command. A rejected or
+     * cancelled primogem debit must not advance the BP level.
      */
     public synchronized int buyLevels(int requestedLevels) {
         LevelPurchase quote = quoteLevelPurchase(this.level, requestedLevels);
@@ -305,7 +317,8 @@ public class BattlePassManager extends BasePlayerDataManager {
 
         for (var mission : this.missions.values()) {
             if (mission.getData().getRefreshType()
-                    == BattlePassMissionRefreshType.BATTLE_PASS_MISSION_REFRESH_CYCLE_CROSS_SCHEDULE) {
+                    == BattlePassMissionRefreshType
+                            .BATTLE_PASS_MISSION_REFRESH_CYCLE_CROSS_SCHEDULE) {
                 mission.setStatus(BattlePassMissionStatus.MISSION_STATUS_UNFINISHED);
                 mission.setProgress(0);
 

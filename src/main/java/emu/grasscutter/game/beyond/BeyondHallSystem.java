@@ -16,7 +16,6 @@ import emu.grasscutter.server.event.player.PlayerTeleportEvent.TeleportType;
 import emu.grasscutter.server.packet.send.PacketBeyondHallDataNotify;
 import emu.grasscutter.server.packet.send.PacketBeyondHallSceneInfoNotify;
 import emu.grasscutter.server.packet.send.PacketBeyondHallUnlockNotify;
-
 import java.util.Comparator;
 import java.util.Optional;
 
@@ -62,13 +61,11 @@ public final class BeyondHallSystem {
         GameData.getBeyondHallDataMap().values().stream()
                 .filter(hall -> hall.getMainSceneId() == player.getSceneId())
                 .findFirst()
-                .ifPresent(
-                        hall -> {
-                            if (hall.isPublic())
-                                player.sendPacket(new PacketBeyondHallDataNotify(player));
-                            player.sendPacket(new PacketBeyondHallSceneInfoNotify(hall));
-                            player.sendPacket(new PacketBeyondHallUnlockNotify());
-                        });
+                .ifPresent(hall -> {
+                    if (hall.isPublic()) player.sendPacket(new PacketBeyondHallDataNotify(player));
+                    player.sendPacket(new PacketBeyondHallSceneInfoNotify(hall));
+                    player.sendPacket(new PacketBeyondHallUnlockNotify());
+                });
     }
 
     public static Retcode leaveHall(Player player) {

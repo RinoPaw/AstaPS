@@ -9,7 +9,8 @@ import emu.grasscutter.game.quest.handlers.QuestExecHandler;
 @QuestValueExec(QuestExec.QUEST_EXEC_BATCH_SET_QUEST_VAR)
 public final class ExecBatchSetQuestVar extends QuestExecHandler {
     @Override
-    public boolean execute(GameQuest quest, QuestData.QuestExecParam condition, String... paramStr) {
+    public boolean execute(
+            GameQuest quest, QuestData.QuestExecParam condition, String... paramStr) {
         if (paramStr.length < 2) return false;
         String[] indexes = paramStr[0].split(",", -1);
         String[] values = paramStr[1].split(",", -1);

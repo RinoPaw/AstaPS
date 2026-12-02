@@ -15,7 +15,8 @@ public class HandlerTakeInvestigationRewardReq extends PacketHandler {
     @Override
     public void handle(GameSession session, byte[] header, byte[] payload) throws Exception {
         int chapterId = readUInt32Field(payload, 3);
-        int retcode = InvestigationHandbookHelper.claimChapterReward(session.getPlayer(), chapterId);
+        int retcode =
+                InvestigationHandbookHelper.claimChapterReward(session.getPlayer(), chapterId);
         session.send(new PacketTakeInvestigationRewardRsp(chapterId, retcode));
     }
 

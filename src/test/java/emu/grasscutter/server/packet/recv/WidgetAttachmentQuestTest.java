@@ -26,37 +26,41 @@ final class WidgetAttachmentQuestTest {
     @Test
     void queuesQuestProgressOnlyForAttachingAnOwnedWidget() throws Exception {
         var widget =
-                new Gson().fromJson(
-                        """
-                        {
-                          "id": 220133,
-                          "itemType": "ITEM_MATERIAL",
-                          "materialType": "MATERIAL_WIDGET",
-                          "stackLimit": 1
-                        }
-                        """,
-                        ItemData.class);
+                new Gson()
+                        .fromJson(
+                                """
+                                {
+                                  "id": 220133,
+                                  "itemType": "ITEM_MATERIAL",
+                                  "materialType": "MATERIAL_WIDGET",
+                                  "stackLimit": 1
+                                }
+                                """,
+                                ItemData.class);
         int widgetId = widget.getId();
         var previous = GameData.getItemDataMap().put(widgetId, widget);
         try {
             var player = new RecordingPlayer();
-            var session = new GameSession(null) {
-                @Override
-                public void send(BasePacket packet) {}
-            };
+            var session =
+                    new GameSession(null) {
+                        @Override
+                        public void send(BasePacket packet) {}
+                    };
             session.setPlayer(player);
             var handler = new HandlerSetWidgetSlotReq();
-            var attach = SetWidgetSlotReq.newBuilder()
-                    .setOp(WidgetSlotOp.WidgetSlotOp_ATTACH)
-                    .setMaterialId(widgetId)
-                    .build();
+            var attach =
+                    SetWidgetSlotReq.newBuilder()
+                            .setOp(WidgetSlotOp.WidgetSlotOp_ATTACH)
+                            .setMaterialId(widgetId)
+                            .build();
             var detach = attach.toBuilder().setOp(WidgetSlotOp.WidgetSlotOp_DETACH).build();
 
             handler.handle(session, new byte[0], attach.toByteArray());
             assertTrue(player.events.types().isEmpty());
             handler.handle(session, new byte[0], detach.toByteArray());
 
-            player.getInventory().getInventoryTab(ItemType.ITEM_MATERIAL)
+            player.getInventory()
+                    .getInventoryTab(ItemType.ITEM_MATERIAL)
                     .onAddItem(new GameItem(widget));
             handler.handle(session, new byte[0], attach.toByteArray());
             assertEquals(widgetId, player.getWidgetId());

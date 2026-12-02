@@ -9,7 +9,6 @@ import emu.grasscutter.game.quest.*;
 import emu.grasscutter.game.quest.enums.QuestContent;
 import emu.grasscutter.game.world.Position;
 import emu.grasscutter.game.world.SceneDummyPoints;
-
 import java.util.Arrays;
 import java.util.regex.Pattern;
 
@@ -83,10 +82,13 @@ public final class ContentCurrentState extends BaseContent {
             boolean learned = Arrays.stream(ids).anyMatch(cooking::isRecipeUnlocked);
             return type == QUEST_CONTENT_UNLOCKED_RECIPE ? learned : !learned;
         }
-        int required = switch (type) {
-            case QUEST_CONTENT_PRESENT_AT_SPECIFIC_SCENE, QUEST_CONTENT_SPECIFIC_WIDGET_ATTACHED -> 1;
-            default -> 2;
-        };
+        int required =
+                switch (type) {
+                    case QUEST_CONTENT_PRESENT_AT_SPECIFIC_SCENE,
+                            QUEST_CONTENT_SPECIFIC_WIDGET_ATTACHED ->
+                            1;
+                    default -> 2;
+                };
         if (expected == null || expected.length < required) return false;
         if (params.length > 0 && params[0] != expected[0]) return false;
         var player = quest.getOwner();
@@ -130,8 +132,12 @@ public final class ContentCurrentState extends BaseContent {
     }
 
     static boolean leftRangeAndRooms(int[] expected, String spec, int sceneId, Position position) {
-        if (expected == null || expected.length < 2 || expected[0] <= 0 || expected[1] < 0
-                || spec == null || sceneId <= 0) return false;
+        if (expected == null
+                || expected.length < 2
+                || expected[0] <= 0
+                || expected[1] < 0
+                || spec == null
+                || sceneId <= 0) return false;
         var region = spec.split(";", -1);
         if (region.length != 2 || region[0].isBlank()) return false;
         int[] rooms = parseIds(region[1]);

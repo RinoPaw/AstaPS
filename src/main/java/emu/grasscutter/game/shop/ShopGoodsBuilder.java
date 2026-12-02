@@ -11,7 +11,8 @@ public final class ShopGoodsBuilder {
 
     private ShopGoodsBuilder() {}
 
-    public static ShopGoods.Builder fromShopInfo(ShopInfo info, int boughtNum, int nextRefreshTime) {
+    public static ShopGoods.Builder fromShopInfo(
+            ShopInfo info, int boughtNum, int nextRefreshTime) {
         int buyLimit = info.getBuyLimit();
         int bought = boughtNum;
         if (buyLimit > 0) {
@@ -49,12 +50,11 @@ public final class ShopGoodsBuilder {
         if (info.getCostItemList() != null) {
             goods.addAllCostItemList(
                     info.getCostItemList().stream()
-                            .map(
-                                    x ->
-                                            ItemParam.newBuilder()
-                                                    .setItemId(x.getId())
-                                                    .setCount(x.getCount())
-                                                    .build())
+                            .map(x ->
+                                    ItemParam.newBuilder()
+                                            .setItemId(x.getId())
+                                            .setCount(x.getCount())
+                                            .build())
                             .collect(Collectors.toList()));
         }
 

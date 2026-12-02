@@ -1,10 +1,9 @@
 package emu.grasscutter.server.packet.send;
 
-import java.util.List;
-
 import emu.grasscutter.net.packet.*;
 import emu.grasscutter.net.proto.AvatarWearFlycloakRspOuterClass.AvatarWearFlycloakRsp;
 import emu.grasscutter.net.proto.RetcodeOuterClass;
+import java.util.List;
 
 public class PacketAvatarWearFlycloakRsp extends BasePacket {
     public PacketAvatarWearFlycloakRsp(List<Long> avatarGuids, int flycloakId) {

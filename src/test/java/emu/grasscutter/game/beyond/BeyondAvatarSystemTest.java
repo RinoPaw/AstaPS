@@ -22,12 +22,10 @@ import emu.grasscutter.server.packet.recv.HandlerBeyondSelectAvatarReq;
 import emu.grasscutter.server.packet.send.PacketBeyondAvatarCostumeDataNotify;
 import emu.grasscutter.utils.FileUtils;
 import emu.grasscutter.utils.JsonUtils;
-
-import org.junit.jupiter.api.*;
-import org.junit.jupiter.api.extension.ExtendWith;
-
 import java.nio.file.Files;
 import java.util.*;
+import org.junit.jupiter.api.*;
+import org.junit.jupiter.api.extension.ExtendWith;
 
 @ExtendWith(ServerResourceFixture.class)
 final class BeyondAvatarSystemTest {
@@ -142,12 +140,11 @@ final class BeyondAvatarSystemTest {
         assertEquals(2, data.getAvatarDataListCount());
         assertTrue(
                 data.getAvatarDataListList().stream()
-                        .allMatch(
-                                row ->
-                                        row.getCostumeSetListCount() == 1
-                                                && row.getPlanNameListCount() == 1
-                                                && row.getDisplayInfo().getAvatarGuid()
-                                                        == row.getAvatarGuid()));
+                        .allMatch(row ->
+                                row.getCostumeSetListCount() == 1
+                                        && row.getPlanNameListCount() == 1
+                                        && row.getDisplayInfo().getAvatarGuid()
+                                                == row.getAvatarGuid()));
         var boy = (RecordingAvatar) player.storage.getAvatarById(10000117);
         var girl = player.storage.getAvatarById(10000118);
         assertEquals(

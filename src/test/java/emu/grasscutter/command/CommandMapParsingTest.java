@@ -22,6 +22,30 @@ import picocli.CommandLine;
 
 public final class CommandMapParsingTest {
     @Test
+    public void usernameAndUidResolveToTheSameLivePlayer() throws Exception {
+        var server = emu.grasscutter.game.systems.TestPlayers.server();
+        var player = new emu.grasscutter.game.systems.TestPlayers.TestPlayer(server, 10001);
+        var account = new emu.grasscutter.game.Account();
+        account.setId("command-target-account");
+        account.setUsername("command-target-user");
+        player.setAccount(account);
+
+        var field = Grasscutter.class.getDeclaredField("gameServer");
+        field.setAccessible(true);
+        var previous = field.get(null);
+        try {
+            field.set(null, server);
+            assertSame(player, CommandMap.findPlayer(CommandMap.parseTargetSelector("@10001")));
+            assertSame(player, CommandMap.findPlayer(
+                    CommandMap.parseTargetSelector("command-target-user@")));
+            assertSame(player, CommandMap.findPlayer(
+                    CommandMap.parseTargetSelector("command-target-user@10001")));
+        } finally {
+            field.set(null, previous);
+        }
+    }
+
+    @Test
     public void targetStateIsIndependentAndResettable() {
         var local = new CommandMap.TargetSession();
         var web = new CommandMap.TargetSession();

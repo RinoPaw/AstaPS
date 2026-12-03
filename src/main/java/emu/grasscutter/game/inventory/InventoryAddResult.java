@@ -35,7 +35,7 @@ public record InventoryAddResult(List<Entry> entries) {
     }
 
     public boolean partiallyAccepted() {
-        return entries.stream().anyMatch(Entry::accepted) && !allAccepted();
+        return entries.stream().anyMatch(entry -> entry.added() > 0) && !allAccepted();
     }
 
     public static InventoryAddResult rejected(Collection<GameItem> items, Status reason) {

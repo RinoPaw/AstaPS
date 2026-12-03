@@ -55,6 +55,7 @@ jobs:
           --tests 'emu.grasscutter.command.CommandOutputAnsiTest'
           --tests 'emu.grasscutter.command.commands.HelpCommandTest'
           --tests 'emu.grasscutter.command.commands.GiveInventoryAdmissionTest'
+          --tests 'emu.grasscutter.game.inventory.InventoryRewardAdmissionTest'
           --tests 'emu.grasscutter.command.commands.LookupCommandTest'
           --tests 'emu.grasscutter.command.commands.SensitiveCommandSyntaxTest'
           --tests 'emu.grasscutter.command.commands.ReloadAndStopCommandTest'

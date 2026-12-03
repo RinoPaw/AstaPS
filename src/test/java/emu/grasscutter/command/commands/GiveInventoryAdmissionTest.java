@@ -9,6 +9,7 @@ import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.excels.ItemData;
 import emu.grasscutter.game.inventory.GameItem;
 import emu.grasscutter.game.inventory.Inventory;
+import emu.grasscutter.game.inventory.InventoryAddResult;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.props.ActionReason;
 import java.util.ArrayList;
@@ -54,6 +55,17 @@ final class GiveInventoryAdmissionTest {
                         String.join(" ", args));
             }
             assertEquals(List.of(3, 1), player.inventory.delivered);
+            player.inventory.remaining = 2;
+            feedback.clear();
+            assertEquals(0, CommandOutput.withConsoleOutput(feedback::add,
+                    () -> new GiveCommand().createCommandLine(null, player).execute("100011", "5")));
+            assertEquals(List.of(3, 1, 2), player.inventory.delivered);
+            assertTrue(feedback.stream().anyMatch(line -> line.contains("Requested 5; granted 2")));
+            feedback.clear();
+            assertEquals(0, CommandOutput.withConsoleOutput(feedback::add,
+                    () -> new GiveCommand().createCommandLine(null, player).execute("100011", "5")));
+            assertEquals(List.of(3, 1, 2), player.inventory.delivered);
+            assertTrue(feedback.stream().anyMatch(line -> line.contains("Requested 5; granted 0")));
         } finally {
             if (previous == null) data.remove(100011);
             else data.put(100011, previous);
@@ -62,17 +74,22 @@ final class GiveInventoryAdmissionTest {
 
     private static final class RecordingInventory extends Inventory {
         final List<Integer> delivered = new ArrayList<>();
+        int remaining = Integer.MAX_VALUE;
 
         RecordingInventory(Player player) {
             super(player);
         }
 
         @Override
-        public boolean addItem(GameItem item, ActionReason reason) {
+        public InventoryAddResult addMaterialUpToCapacity(GameItem item, ActionReason reason) {
             assertEquals(100011, item.getItemId());
             assertEquals(ActionReason.SubfieldDrop, reason);
-            delivered.add(item.getCount());
-            return true;
+            int added = Math.min(remaining, item.getCount());
+            remaining -= added;
+            if (added > 0) delivered.add(added);
+            return new InventoryAddResult(List.of(new InventoryAddResult.Entry(
+                    item.getItemId(), item.getCount(), added,
+                    added == 0 ? InventoryAddResult.Status.STACK_LIMIT : InventoryAddResult.Status.ADDED)));
         }
     }
 }

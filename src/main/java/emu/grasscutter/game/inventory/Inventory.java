@@ -206,6 +206,13 @@ public class Inventory extends BasePlayerManager implements Iterable<GameItem> {
         return addItem(itemParam.getId(), itemParam.getCount(), reason);
     }
 
+    /** Give may fill the remaining space of one ordinary material stack. */
+    public synchronized InventoryAddResult addMaterialUpToCapacity(GameItem item, ActionReason reason) {
+        return InventoryRewardAdmission.grantMaterialUpToCapacity(
+                item, getInventoryTab(ItemType.ITEM_MATERIAL),
+                admitted -> addItemsInternal(admitted, reason, true, true, true));
+    }
+
     /** Default to complete delivery. Callers must explicitly request partial delivery. */
     public InventoryAddResult addItems(Collection<GameItem> items) {
         return addItems(items, null, InventoryAddPolicy.ALL_OR_NOTHING);

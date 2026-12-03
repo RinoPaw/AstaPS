@@ -200,6 +200,28 @@ public final class GiveCommand implements CommandHandler {
                 return 0;
             }
 
+            if (param.data.getItemType() == ItemType.ITEM_MATERIAL && !param.data.isUseOnGain()) {
+                var entry = targetPlayer.getInventory().addMaterialUpToCapacity(
+                        new GameItem(param.data, param.amount), ActionReason.SubfieldDrop)
+                        .entries().getFirst();
+                switch (entry.status()) {
+                    case ADDED, CAPACITY_FULL, STACK_LIMIT -> {
+                        CommandOutput.sendTranslatedMessage(sender, "commands.give.given",
+                                entry.added(), NameIndex.describe(param.id), targetPlayer.getUid());
+                        if (entry.added() < param.amount) {
+                            CommandOutput.sendMessage(sender,
+                                    "Requested %d; granted %d (inventory capacity)."
+                                            .formatted(param.amount, entry.added()));
+                        }
+                        return 0;
+                    }
+                    default -> {
+                        CommandOutput.sendTranslatedMessage(sender, "commands.give.grant_failed");
+                        return 1;
+                    }
+                }
+            }
+
             if (!targetPlayer.getInventory().addItem(
                     new GameItem(param.data, param.amount), ActionReason.SubfieldDrop)) {
                 CommandOutput.sendTranslatedMessage(sender, "commands.give.grant_failed");

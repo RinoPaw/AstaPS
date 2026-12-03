@@ -7,6 +7,7 @@ import java.util.Collection;
 import java.util.Collections;
 import java.util.HashMap;
 import java.util.IdentityHashMap;
+import java.util.List;
 import java.util.Map;
 import java.util.Set;
 import java.util.function.BooleanSupplier;
@@ -51,6 +52,43 @@ final class InventoryRewardAdmission {
         }
         confirmed.run();
         return grant.apply(items);
+    }
+
+    /** Admit the available quantity of one ordinary material stack, without changing reward admission. */
+    static InventoryAddResult grantMaterialUpToCapacity(
+            GameItem item, InventoryTab tab,
+            Function<Collection<GameItem>, InventoryAddResult> grant) {
+        var items = List.of(item);
+        var data = item.getItemData();
+        if (item.getCount() <= 0 || data == null || data.getId() != item.getItemId()
+                || data.getItemType() != ItemType.ITEM_MATERIAL
+                || data.isUseOnGain() || data.getMaterialType() == null
+                || data.getStackLimit() <= 0) {
+            return InventoryAddResult.rejected(items, InventoryAddResult.Status.INVALID_ITEM);
+        }
+        switch (data.getMaterialType()) {
+            case MATERIAL_AVATAR, MATERIAL_FLYCLOAK, MATERIAL_COSTUME, MATERIAL_NAMECARD -> {
+                return InventoryAddResult.rejected(items, InventoryAddResult.Status.UNSUPPORTED_TYPE);
+            }
+            default -> {}
+        }
+        if (tab == null) {
+            return InventoryAddResult.rejected(items, InventoryAddResult.Status.UNSUPPORTED_TYPE);
+        }
+        var existing = tab.getItemById(item.getItemId());
+        if (existing == null && tab.getSize() >= tab.getMaxCapacity()) {
+            return InventoryAddResult.rejected(items, InventoryAddResult.Status.CAPACITY_FULL);
+        }
+        int requested = item.getCount();
+        long remaining = (long) data.getStackLimit() - (existing == null ? 0 : existing.getCount());
+        int admitted = (int) Math.min(requested, Math.max(0, remaining));
+        if (admitted == 0) {
+            return InventoryAddResult.rejected(items, InventoryAddResult.Status.STACK_LIMIT);
+        }
+        item.setCount(admitted);
+        var delivered = grant.apply(items).entries().getFirst();
+        return new InventoryAddResult(List.of(new InventoryAddResult.Entry(
+                item.getItemId(), requested, delivered.added(), delivered.status())));
     }
 
     static boolean canAccept(

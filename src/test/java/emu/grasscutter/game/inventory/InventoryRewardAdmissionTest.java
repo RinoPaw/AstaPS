@@ -46,6 +46,42 @@ final class InventoryRewardAdmissionTest {
     }
 
     @Test
+    void materialGrantClipsToRemainingStackEvenInFullTab() {
+        var materials = new MaterialInventoryTab(1);
+        var existing = item(2001, ItemType.ITEM_MATERIAL, 7, 10);
+        materials.onAddItem(existing);
+        var result = InventoryRewardAdmission.grantMaterialUpToCapacity(
+                item(2001, ItemType.ITEM_MATERIAL, 20, 10), materials, grants -> {
+                    var grant = grants.iterator().next();
+                    assertEquals(3, grant.getCount());
+                    existing.setCount(existing.getCount() + grant.getCount());
+                    return accepted(grants);
+                });
+        assertEquals(10, existing.getCount());
+        assertEquals(20, result.entries().getFirst().requested());
+        assertEquals(3, result.entries().getFirst().added());
+        assertFalse(result.allAccepted());
+        assertTrue(result.partiallyAccepted());
+    }
+
+    @Test
+    void fullStackAndFullTabDoNotCallGrant() {
+        var materials = new MaterialInventoryTab(1);
+        materials.onAddItem(item(2001, ItemType.ITEM_MATERIAL, 10, 10));
+        var fullStack = InventoryRewardAdmission.grantMaterialUpToCapacity(
+                item(2001, ItemType.ITEM_MATERIAL, 5, 10), materials,
+                grants -> { throw new AssertionError("full stack must not grant"); });
+        var fullTab = InventoryRewardAdmission.grantMaterialUpToCapacity(
+                item(2002, ItemType.ITEM_MATERIAL, 5, 10), materials,
+                grants -> { throw new AssertionError("full tab must not grant"); });
+        assertEquals(InventoryAddResult.Status.STACK_LIMIT, fullStack.entries().getFirst().status());
+        assertEquals(InventoryAddResult.Status.CAPACITY_FULL, fullTab.entries().getFirst().status());
+        assertEquals(0, fullStack.entries().getFirst().added());
+        assertEquals(0, fullTab.entries().getFirst().added());
+        assertFalse(fullStack.partiallyAccepted());
+    }
+
+    @Test
     void rejectsFullReliquaryInventoryBeforePayment() {
         var relics = new EquipInventoryTab(1);
         relics.onAddItem(item(1001, ItemType.ITEM_RELIQUARY, 1, 1));

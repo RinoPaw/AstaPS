@@ -34,14 +34,14 @@ public class ChatSystem implements ChatSystemHandler {
         return server;
     }
 
-    private boolean tryInvokeCommand(Player sender, Player target, String rawMessage) {
+    private boolean tryInvokeCommand(Player sender, String rawMessage) {
         if (rawMessage.isEmpty()) return false;
         // The DPS test is prefix-free: sending "dps30" in chat starts it. See DPSMeter.
         if (DPSMeter.handleChat(sender, rawMessage)) return true;
         if (!RE_PREFIXES.matcher(rawMessage.substring(0, 1)).matches()) return false;
         for (String line : rawMessage.substring(1).split("\n[/!]")) {
             CommandMap.getInstance()
-                    .execute(sender, target, line)
+                    .execute(sender, null, line)
                     .whenComplete((result, failure) -> {
                         if (failure != null) {
                             Grasscutter.getLogger().error("Game command execution failed.", failure);
@@ -176,7 +176,7 @@ public class ChatSystem implements ChatSystemHandler {
         }
 
         // Check if command
-        var isCommand = tryInvokeCommand(player, target, message);
+        var isCommand = tryInvokeCommand(player, message);
 
         if (target != null && target != player && !isCommand) {
             target.sendPacket(packet);
@@ -226,7 +226,7 @@ public class ChatSystem implements ChatSystemHandler {
         }
 
         // Check if command
-        if (this.tryInvokeCommand(player, null, message)) {
+        if (this.tryInvokeCommand(player, message)) {
             return;
         }
 

@@ -22,6 +22,19 @@ import picocli.CommandLine;
 
 public final class CommandMapParsingTest {
     @Test
+    public void targetStateIsIndependentAndResettable() {
+        var local = new CommandMap.TargetSession();
+        var web = new CommandMap.TargetSession();
+        local.select(10001, "local");
+        web.select(10002, "web");
+        assertEquals(new CommandMap.SelectedTarget(10001, "local"), local.selectedTarget());
+        assertEquals(new CommandMap.SelectedTarget(10002, "web"), web.selectedTarget());
+        web.clear();
+        assertNull(web.selectedTarget());
+        assertEquals(new CommandMap.SelectedTarget(10001, "local"), local.selectedTarget());
+    }
+
+    @Test
     public void parserPreservesQuotedAndNegativeArguments() throws Exception {
         assertEquals(
                 List.of("give", "1001", "hello world", "-5"),

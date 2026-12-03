@@ -18,8 +18,6 @@ import java.util.Set;
 import java.util.TreeMap;
 import java.util.concurrent.CompletableFuture;
 import java.util.concurrent.CompletionStage;
-import java.util.concurrent.ConcurrentHashMap;
-import java.util.concurrent.ConcurrentMap;
 import java.util.concurrent.Executor;
 import java.util.function.Consumer;
 import java.util.function.Supplier;
@@ -38,10 +36,26 @@ import picocli.AutoComplete;
 public final class CommandMap {
     private static final org.slf4j.Logger LOGGER = org.slf4j.LoggerFactory.getLogger(CommandMap.class);
     private static final int INVALID_UID = Integer.MIN_VALUE;
-    private static final String CONSOLE_ID = "console";
     private static final Parser COMMAND_PARSER = new DefaultParser();
 
-    private record SelectedTarget(int uid, String username) {}
+    record SelectedTarget(int uid, String username) {}
+
+    /** Default target belongs to one command session and is never persisted. */
+    public static final class TargetSession {
+        private volatile SelectedTarget selectedTarget;
+
+        SelectedTarget selectedTarget() {
+            return selectedTarget;
+        }
+
+        void select(int uid, String username) {
+            selectedTarget = new SelectedTarget(uid, username);
+        }
+
+        public void clear() {
+            selectedTarget = null;
+        }
+    }
 
     /** A target identifies a player by UID, account username, or both explicitly. */
     public record TargetSelector(String username, Integer uid) {}
@@ -49,7 +63,7 @@ public final class CommandMap {
     private final Map<String, CommandHandler> commands = new TreeMap<>();
     private final Map<String, CommandHandler> aliases = new TreeMap<>();
     private final Map<String, Command> annotations = new TreeMap<>();
-    private final ConcurrentMap<String, SelectedTarget> selectedTargets = new ConcurrentHashMap<>();
+    private final TargetSession consoleTarget = new TargetSession();
     private final Object picocliLock = new Object();
     private final ServerRunMode runMode;
 
@@ -88,7 +102,7 @@ public final class CommandMap {
 
     /** Console prompt reflects the remembered default target, not a one-command @UID override. */
     public String getConsolePrompt() {
-        SelectedTarget target = selectedTargets.get(CONSOLE_ID);
+        SelectedTarget target = consoleTarget.selectedTarget();
         return target == null ? "asta> " : formatConsolePrompt(target.username(), target.uid());
     }
 
@@ -577,7 +591,7 @@ public final class CommandMap {
     }
 
     private Player getTargetPlayer(
-            String playerId,
+            TargetSession session,
             Player player,
             Player targetPlayer,
             List<String> args,
@@ -587,7 +601,7 @@ public final class CommandMap {
 
         if (targetPlayer != null) return targetPlayer;
 
-        SelectedTarget rememberedTarget = selectedTargets.get(playerId);
+        SelectedTarget rememberedTarget = session.selectedTarget();
         if (rememberedTarget != null) {
             targetPlayer = Grasscutter.getGameServer().getPlayerByUid(rememberedTarget.uid(), true);
             if (targetPlayer == null) {
@@ -600,9 +614,9 @@ public final class CommandMap {
         return player;
     }
 
-    private boolean setPlayerTarget(String playerId, Player player, String selector) {
+    private boolean setPlayerTarget(TargetSession session, Player player, String selector) {
         if (selector.isEmpty() || selector.equals("@")) {
-            selectedTargets.remove(playerId);
+            session.clear();
             CommandOutput.sendTranslatedMessage(player, "commands.execution.clear_target");
             return true;
         }
@@ -616,7 +630,7 @@ public final class CommandMap {
 
         int uid = targetPlayer.getUid();
         String username = targetPlayer.getAccount().getUsername();
-        selectedTargets.put(playerId, new SelectedTarget(uid, username));
+        session.select(uid, username);
         String target = uid + " (" + username + ")";
         CommandOutput.sendTranslatedMessage(player, "commands.execution.set_target", target);
         CommandOutput.sendTranslatedMessage(
@@ -642,12 +656,25 @@ public final class CommandMap {
     /** The output callback follows the command onto its executor when needed. */
     public CompletionStage<CommandResult> execute(
             Player player, Player targetPlayer, String rawMessage, Consumer<String> output) {
+        return executeWithSession(player, targetPlayer, rawMessage, output, consoleTarget);
+    }
+
+    /** Execute with the independent target state of an authenticated Web console session. */
+    public CompletionStage<CommandResult> executeConsole(
+            TargetSession session, String rawMessage, Consumer<String> output) {
+        return executeWithSession(null, null, rawMessage, output, session);
+    }
+
+    private CompletionStage<CommandResult> executeWithSession(
+            Player player, Player targetPlayer, String rawMessage, Consumer<String> output,
+            TargetSession consoleSession) {
         return CommandOutput.withConsoleOutput(
-                output, () -> executeWithOutput(player, targetPlayer, rawMessage, output));
+                output, () -> executeWithOutput(player, targetPlayer, rawMessage, output, consoleSession));
     }
 
     private CompletionStage<CommandResult> executeWithOutput(
-            Player player, Player targetPlayer, String rawMessage, Consumer<String> output) {
+            Player player, Player targetPlayer, String rawMessage, Consumer<String> output,
+            TargetSession consoleSession) {
         var event = new ExecuteCommandEvent(player, targetPlayer, rawMessage);
         if (!event.call()) return CompletableFuture.completedFuture(new CommandResult(1));
 
@@ -688,7 +715,7 @@ public final class CommandMap {
         String rawLabel = tokens.remove(0);
         String label = rawLabel.toLowerCase(Locale.ROOT);
         List<String> args = tokens;
-        String playerId = (player == null) ? CONSOLE_ID : player.getAccount().getId();
+        TargetSession session = player == null ? consoleSession : player.getCommandTarget();
 
         if (runMode == ServerRunMode.DISPATCH_ONLY
                 && (isTargetSelector(rawLabel) || label.equals("target"))) {
@@ -697,7 +724,7 @@ public final class CommandMap {
         }
 
         if (isTargetSelector(rawLabel)) {
-            boolean updated = this.setPlayerTarget(playerId, player, rawLabel);
+            boolean updated = this.setPlayerTarget(session, player, rawLabel);
             return CompletableFuture.completedFuture(new CommandResult(updated ? 0 : 1));
         }
         if (label.equals("target")) {
@@ -706,7 +733,7 @@ public final class CommandMap {
                 return CompletableFuture.completedFuture(new CommandResult(1));
             }
             boolean updated = this.setPlayerTarget(
-                    playerId, player, args.isEmpty() ? "" : normalizeTargetSelector(args.get(0)));
+                    session, player, args.isEmpty() ? "" : normalizeTargetSelector(args.get(0)));
             return CompletableFuture.completedFuture(new CommandResult(updated ? 0 : 1));
         }
 
@@ -763,7 +790,7 @@ public final class CommandMap {
         try {
             targetPlayer =
                     getTargetPlayer(
-                            playerId, player, targetPlayer, args, annotation.inlineTarget());
+                            session, player, targetPlayer, args, annotation.inlineTarget());
         } catch (IllegalArgumentException e) {
             return CompletableFuture.completedFuture(new CommandResult(1));
         }

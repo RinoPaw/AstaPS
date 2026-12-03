@@ -20,7 +20,7 @@ public class DefaultPermissionHandler implements PermissionHandler {
         }
 
         Account account = player.getAccount();
-        if (player != targetPlayer) { // Additional permission required for targeting another player
+        if (targetPlayer != null && player.getUid() != targetPlayer.getUid()) { // Cross-UID permission
             if (!permissionNodeTargeted.isEmpty()
                     && !account.hasPermission(permissionNodeTargeted)) {
                 CommandOutput.sendTranslatedMessage(player, "commands.generic.permission_error");

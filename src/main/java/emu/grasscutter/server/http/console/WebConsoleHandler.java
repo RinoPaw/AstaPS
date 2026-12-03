@@ -142,7 +142,11 @@ public final class WebConsoleHandler implements Router {
     }
 
     private void command(Context ctx) {
-        if (!authorized(ctx)) return;
+        var session = auth.targetSession(ctx.header(TOKEN_HEADER));
+        if (session == null) {
+            json(ctx, 401, Map.of("error", "Not logged in."));
+            return;
+        }
 
         var command = field(ctx, "command");
         if (command == null || command.isBlank()) {
@@ -156,7 +160,7 @@ public final class WebConsoleHandler implements Router {
         final var line = command;
         try {
             var completion = CommandOutputCapture.capture(
-                    output -> Grasscutter.getCommandMap().execute(null, null, line, output));
+                    output -> Grasscutter.getCommandMap().executeConsole(session, line, output));
             ctx.future(() -> completion.handle((captured, failure) -> {
                 if (failure != null) {
                     Grasscutter.getLogger().warn("Web console command failed: {}", line, failure);

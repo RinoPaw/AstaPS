@@ -4,6 +4,7 @@ import emu.grasscutter.Grasscutter;
 
 import dev.morphia.annotations.*;
 import emu.grasscutter.*;
+import emu.grasscutter.command.CommandMap;
 import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.excels.PlayerLevelData;
 import emu.grasscutter.data.excels.world.WeatherData;
@@ -81,6 +82,7 @@ public class Player implements PlayerHook, FieldFetch {
     @Setter private transient Account account;
     @Getter @Setter private transient GameSession session;
     @Transient private String sessionKey;
+    @Transient @Getter private final transient CommandMap.TargetSession commandTarget = new CommandMap.TargetSession();
 
     @Getter private String nickname;
     @Getter private String signature;
@@ -2113,6 +2115,7 @@ public class Player implements PlayerHook, FieldFetch {
     }
 
     public void onLogout() {
+        commandTarget.clear();
         try {
             // Tests and tooling can tear a player down without ever attaching a session. There is
             // no server-side state to clean up then, but the saves below must still run.

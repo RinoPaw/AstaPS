@@ -1,5 +1,6 @@
 package emu.grasscutter.server.http.console;
 
+import emu.grasscutter.command.CommandMap.TargetSession;
 import emu.grasscutter.config.ConfigContainer.WebConsole;
 import java.nio.charset.StandardCharsets;
 import java.security.MessageDigest;
@@ -15,9 +16,10 @@ final class WebConsoleAuth {
     private static final SecureRandom RANDOM = new SecureRandom();
 
     private record Failures(int count, long since) {}
+    private record Session(long expiresAt, TargetSession target) {}
 
     private final WebConsole options;
-    private final Map<String, Long> sessions = new ConcurrentHashMap<>();
+    private final Map<String, Session> sessions = new ConcurrentHashMap<>();
     private final Map<String, Failures> failures = new ConcurrentHashMap<>();
 
     WebConsoleAuth(WebConsole options) {
@@ -57,19 +59,25 @@ final class WebConsoleAuth {
 
         failures.remove(address);
         var token = randomToken(32);
-        sessions.put(token, System.currentTimeMillis() + options.sessionHours * 3_600_000L);
+        long now = System.currentTimeMillis();
+        sessions.entrySet().removeIf(entry -> now > entry.getValue().expiresAt());
+        sessions.put(token, new Session(now + options.sessionHours * 3_600_000L, new TargetSession()));
         return token;
     }
 
     boolean isValid(String token) {
-        if (!options.enabled || options.effectivePassword() == null || token == null) return false;
-        var expiry = sessions.get(token);
-        if (expiry == null) return false;
-        if (System.currentTimeMillis() > expiry) {
-            sessions.remove(token);
-            return false;
+        return targetSession(token) != null;
+    }
+
+    TargetSession targetSession(String token) {
+        if (!options.enabled || options.effectivePassword() == null || token == null) return null;
+        var session = sessions.get(token);
+        if (session == null) return null;
+        if (System.currentTimeMillis() > session.expiresAt()) {
+            sessions.remove(token, session);
+            return null;
         }
-        return true;
+        return session.target();
     }
 
     void logout(String token) {

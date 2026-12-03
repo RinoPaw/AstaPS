@@ -2,6 +2,8 @@ package emu.grasscutter.server.http.console;
 
 import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
+import static org.junit.jupiter.api.Assertions.assertNotSame;
+import static org.junit.jupiter.api.Assertions.assertSame;
 import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
@@ -9,6 +11,22 @@ import emu.grasscutter.config.ConfigContainer.WebConsole;
 import org.junit.jupiter.api.Test;
 
 class WebConsoleAuthTest {
+    @Test
+    void commandTargetsBelongToAuthenticatedSessions() {
+        var auth = auth("secret");
+        var first = auth.login("1.2.3.4", "secret");
+        var second = auth.login("1.2.3.4", "secret");
+        var firstTarget = auth.targetSession(first);
+        var secondTarget = auth.targetSession(second);
+        assertNotNull(firstTarget);
+        assertNotNull(secondTarget);
+        assertNotSame(firstTarget, secondTarget);
+        assertSame(firstTarget, auth.targetSession(first));
+        auth.logout(first);
+        assertNull(auth.targetSession(first));
+        assertSame(secondTarget, auth.targetSession(second));
+    }
+
     private static WebConsoleAuth auth(String password) {
         var options = new WebConsole();
         options.enabled = true;
@@ -92,5 +110,6 @@ class WebConsoleAuthTest {
         long until = System.currentTimeMillis() + 5;
         while (System.currentTimeMillis() <= until) Thread.onSpinWait();
         assertFalse(auth.isValid(token));
+        assertNull(auth.targetSession(token));
     }
 }

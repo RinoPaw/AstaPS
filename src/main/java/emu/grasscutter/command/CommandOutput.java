@@ -55,7 +55,6 @@ public final class CommandOutput {
                 }
                 output.accept(rendered);
             } else Grasscutter.getLogger().info(event.getMessage());
-            CommandOutputCapture.offer(stripAnsi(event.getMessage()));
         } else {
             player.dropMessage(stripAnsi(event.getMessage()).replace("\n\t", "\n\n"));
         }

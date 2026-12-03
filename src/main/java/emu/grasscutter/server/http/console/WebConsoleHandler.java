@@ -154,16 +154,23 @@ public final class WebConsoleHandler implements Router {
 
         Grasscutter.getLogger().info("Web console command from {}: {}", ctx.ip(), command);
         final var line = command;
-        List<String> output;
         try {
-            output =
-                    CommandOutputCapture.capture(
-                            () -> Grasscutter.getCommandMap().invoke(null, null, line));
+            var completion = CommandOutputCapture.capture(
+                    output -> Grasscutter.getCommandMap().execute(null, null, line, output));
+            ctx.future(() -> completion.handle((captured, failure) -> {
+                if (failure != null) {
+                    Grasscutter.getLogger().warn("Web console command failed: {}", line, failure);
+                    json(ctx, 500, Map.of("error", String.valueOf(failure)));
+                } else {
+                    json(ctx, 200, Map.of(
+                            "output", captured.output(),
+                            "exitCode", captured.result().exitCode()));
+                }
+                return (Void) null;
+            }).toCompletableFuture());
         } catch (Exception e) {
             Grasscutter.getLogger().warn("Web console command failed: {}", line, e);
             json(ctx, 500, Map.of("error", String.valueOf(e)));
-            return;
         }
-        json(ctx, 200, Map.of("output", output));
     }
 }

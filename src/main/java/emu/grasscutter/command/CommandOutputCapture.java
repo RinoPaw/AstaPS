@@ -1,34 +1,26 @@
 package emu.grasscutter.command;
 
+import emu.grasscutter.Grasscutter;
 import java.util.ArrayList;
 import java.util.List;
+import java.util.concurrent.CompletionStage;
+import java.util.function.Consumer;
+import java.util.function.Function;
 
-/**
- * Collects the console feedback a command produces on the calling thread.
- *
- * <p>Console feedback normally only reaches the log. The web console runs a command through this so
- * it can hand the command's own output back with the response. A command that runs on its own
- * thread ({@code threading = true}) is not captured; its output still reaches the log.
- */
+/** Collects feedback for one command until its actual completion, including executor-backed work. */
 public final class CommandOutputCapture {
-    private static final ThreadLocal<List<String>> current = new ThreadLocal<>();
-
     private CommandOutputCapture() {}
 
-    public static List<String> capture(Runnable command) {
-        var output = new ArrayList<String>();
-        var previous = current.get();
-        current.set(output);
-        try {
-            command.run();
-        } finally {
-            current.set(previous);
-        }
-        return output;
-    }
+    public record CapturedResult(CommandResult result, List<String> output) {}
 
-    static void offer(String message) {
-        var output = current.get();
-        if (output != null) output.add(message);
+    public static CompletionStage<CapturedResult> capture(
+            Function<Consumer<String>, CompletionStage<CommandResult>> command) {
+        var output = new ArrayList<String>();
+        return command.apply(message -> {
+                    String plain = CommandOutput.stripAnsi(message);
+                    Grasscutter.getLogger().info(plain);
+                    output.add(plain);
+                })
+                .thenApply(result -> new CapturedResult(result, new ArrayList<>(output)));
     }
 }

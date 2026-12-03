@@ -517,8 +517,11 @@
       const response = await api("/console/api/command", { method: "POST", body: JSON.stringify({ command }) });
       const body = await response.json().catch(() => ({}));
       if (!response.ok) termLine("ERROR", t("failed", { e: body.error || response.status }));
-      else if (!body.output || body.output.length === 0) termLine("note", t("noOutput"));
-      else for (const text of body.output) termLine("INFO", text);
+      else {
+        if (!body.output || body.output.length === 0) termLine("note", t("noOutput"));
+        else for (const text of body.output) termLine("INFO", text);
+        if (body.exitCode !== 0) termLine("ERROR", t("failed", { e: body.exitCode }));
+      }
     } catch (e) {
       if (e.message !== "unauthorized") termLine("ERROR", t("unreachable"));
     }

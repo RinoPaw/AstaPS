@@ -22,6 +22,85 @@ import picocli.CommandLine;
 
 public final class CommandMapParsingTest {
     @Test
+    public void queuedCommandsRecheckPermissionsBeforeBusinessExecution() {
+        var queued = new java.util.concurrent.atomic.AtomicReference<Runnable>();
+        var allowed = new AtomicBoolean(true);
+        var checks = new AtomicInteger();
+        var executions = new AtomicInteger();
+        var map = new CommandMap(false, Grasscutter.ServerRunMode.GAME_ONLY, queued::set);
+        var player = new emu.grasscutter.game.player.Player();
+        player.setUid(10001);
+        var account = new emu.grasscutter.game.Account();
+        account.setId("queued-command-account");
+        account.setUsername("queued-command-user");
+        player.setAccount(account);
+        var original = Grasscutter.getPermissionHandler();
+        map.registerCommand("queued-probe", new QueuedProbeCommand(executions));
+        try {
+            Grasscutter.setPermissionHandler(new DefaultPermissionHandler() {
+                @Override
+                public boolean checkPermission(emu.grasscutter.game.player.Player sender,
+                        emu.grasscutter.game.player.Player target, String permission,
+                        String targetedPermission) {
+                    assertSame(player, sender);
+                    assertSame(player, target);
+                    assertEquals("test.queue", permission);
+                    checks.incrementAndGet();
+                    return allowed.get();
+                }
+            });
+
+            var pending = map.execute(player, null, "queued-probe").toCompletableFuture();
+            assertEquals(1, checks.get());
+            assertFalse(pending.isDone());
+            allowed.set(false);
+            queued.getAndSet(null).run();
+            assertEquals(1, pending.join().exitCode());
+            assertEquals(2, checks.get());
+            assertEquals(0, executions.get());
+
+            assertEquals(1, map.execute(player, null, "queued-probe")
+                    .toCompletableFuture().join().exitCode());
+            assertNull(queued.get());
+            assertEquals(3, checks.get());
+
+            allowed.set(true);
+            var successful = map.execute(player, null, "queued-probe").toCompletableFuture();
+            queued.getAndSet(null).run();
+            assertTrue(successful.join().succeeded());
+            assertEquals(5, checks.get());
+            assertEquals(1, executions.get());
+        } finally {
+            Grasscutter.setPermissionHandler(original);
+        }
+    }
+
+    @Command(label = "queued-probe", permission = "test.queue", threading = true,
+            targetRequirement = Command.TargetRequirement.NONE)
+    private static final class QueuedProbeCommand implements CommandHandler {
+        private final AtomicInteger executions;
+
+        private QueuedProbeCommand(AtomicInteger executions) {
+            this.executions = executions;
+        }
+
+        @Override
+        public CommandLine createCommandLine(emu.grasscutter.game.player.Player sender,
+                emu.grasscutter.game.player.Player target) {
+            return new CommandLine(new QueuedProbeArgs(executions));
+        }
+    }
+
+    @CommandLine.Command(name = "queued-probe")
+    private record QueuedProbeArgs(AtomicInteger executions) implements java.util.concurrent.Callable<Integer> {
+        @Override
+        public Integer call() {
+            executions.incrementAndGet();
+            return 0;
+        }
+    }
+
+    @Test
     public void usernameAndUidResolveToTheSameLivePlayer() throws Exception {
         var server = emu.grasscutter.game.systems.TestPlayers.server();
         var player = new emu.grasscutter.game.systems.TestPlayers.TestPlayer(server, 10001);

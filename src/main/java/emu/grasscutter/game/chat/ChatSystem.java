@@ -4,6 +4,7 @@ import emu.grasscutter.Grasscutter;
 
 import emu.grasscutter.GameConstants;
 import emu.grasscutter.command.CommandMap;
+import emu.grasscutter.command.CommandOutput;
 import emu.grasscutter.game.dps.DPSMeter;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo;
@@ -38,8 +39,16 @@ public class ChatSystem implements ChatSystemHandler {
         // The DPS test is prefix-free: sending "dps30" in chat starts it. See DPSMeter.
         if (DPSMeter.handleChat(sender, rawMessage)) return true;
         if (!RE_PREFIXES.matcher(rawMessage.substring(0, 1)).matches()) return false;
-        for (String line : rawMessage.substring(1).split("\n[/!]"))
-            CommandMap.getInstance().invoke(sender, target, line);
+        for (String line : rawMessage.substring(1).split("\n[/!]")) {
+            CommandMap.getInstance()
+                    .execute(sender, target, line)
+                    .whenComplete((result, failure) -> {
+                        if (failure != null) {
+                            Grasscutter.getLogger().error("Game command execution failed.", failure);
+                            CommandOutput.sendMessage(sender, "Command execution failed.");
+                        }
+                    });
+        }
         return true;
     }
 

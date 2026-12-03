@@ -4,7 +4,7 @@ import static org.junit.jupiter.api.Assertions.*;
 
 import com.google.gson.Gson;
 import emu.grasscutter.ServerResourceFixture;
-import emu.grasscutter.command.CommandOutputCapture;
+import emu.grasscutter.command.CommandOutput;
 import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.excels.ItemData;
 import emu.grasscutter.game.inventory.GameItem;
@@ -50,9 +50,11 @@ final class GiveInventoryAdmissionTest {
                         final RecordingInventory inventory = new RecordingInventory(this);
                     };
             var command = new GiveCommand().createCommandLine(null, player);
-            var feedback =
-                    CommandOutputCapture.capture(
-                            () -> assertEquals(0, command.execute("mats", "--amount", "3")));
+            var feedback = new ArrayList<String>();
+            assertEquals(
+                    0,
+                    CommandOutput.withConsoleOutput(
+                            feedback::add, () -> command.execute("mats", "--amount", "3")));
 
             assertEquals(List.of(100012), player.inventory.delivered);
             assertEquals(1, feedback.size());

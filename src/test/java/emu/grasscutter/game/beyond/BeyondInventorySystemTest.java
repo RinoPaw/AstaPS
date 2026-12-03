@@ -5,7 +5,7 @@ import static org.junit.jupiter.api.Assertions.*;
 import com.google.gson.Gson;
 import com.google.protobuf.CodedInputStream;
 import emu.grasscutter.ServerResourceFixture;
-import emu.grasscutter.command.CommandOutputCapture;
+import emu.grasscutter.command.CommandOutput;
 import emu.grasscutter.command.commands.GiveCommand;
 import emu.grasscutter.game.avatar.Avatar;
 import emu.grasscutter.game.player.Player;
@@ -28,13 +28,14 @@ final class BeyondInventorySystemTest {
         var player = new RecordingPlayer();
         player.setUid(1099);
         int oldHead = player.getHeadImage();
-        var output =
-                CommandOutputCapture.capture(() ->
-                        assertEquals(
-                                0,
-                                new GiveCommand()
-                                        .createCommandLine(null, player)
-                                        .execute("beyond", "-n", "7")));
+        var output = new ArrayList<String>();
+        assertEquals(
+                0,
+                CommandOutput.withConsoleOutput(
+                        output::add,
+                        () -> new GiveCommand()
+                                .createCommandLine(null, player)
+                                .execute("beyond", "-n", "7")));
         assertEquals(1, player.saves);
         assertEquals(oldHead, player.getHeadImage());
         assertTrue(output.getFirst().contains("1099"));

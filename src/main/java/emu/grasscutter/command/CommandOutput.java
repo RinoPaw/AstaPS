@@ -15,8 +15,8 @@ public final class CommandOutput {
 
     private CommandOutput() {}
 
-    /** Bind command feedback to a Shell stage, including its pipe/redirection output stream. */
-    static <T> T withConsoleOutput(Consumer<String> output, Supplier<T> action) {
+    /** Bind console feedback to an output sink for the duration of a command action. */
+    public static <T> T withConsoleOutput(Consumer<String> output, Supplier<T> action) {
         if (output == null) return action.get();
         var previous = consoleOutput.get();
         consoleOutput.set(output);

@@ -38,6 +38,7 @@ import picocli.CommandLine.Parameters;
         aliases = {"g"},
         permission = "player.give",
         permissionTargeted = "player.give.others",
+        leadingTargetOnly = true,
         threading = true)
 public final class GiveCommand implements CommandHandler {
     private static final int DEFAULT_LEVEL = 1;

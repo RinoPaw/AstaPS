@@ -17,6 +17,9 @@ public @interface Command {
     /** Whether bare @player arguments on this command line are consumed as the command target. */
     boolean inlineTarget() default true;
 
+    /** Restrict the optional inline target to the first argument of this command. */
+    boolean leadingTargetOnly() default false;
+
     boolean threading() default false;
 
     /** Available without an in-process GameServer. */

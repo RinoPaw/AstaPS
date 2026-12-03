@@ -144,10 +144,12 @@ public final class CommandMap {
                 || isDecimalUid(token.substring(separator + 1));
     }
 
-    static String takeInlineTargetSelector(List<String> args, boolean inlineTarget) {
+    static String takeInlineTargetSelector(
+            List<String> args, boolean inlineTarget, boolean leadingOnly) {
         if (!inlineTarget) return null;
 
-        for (int i = 0; i < args.size(); i++) {
+        int end = leadingOnly ? Math.min(1, args.size()) : args.size();
+        for (int i = 0; i < end; i++) {
             String arg = args.get(i);
             if (isTargetSelector(arg)) return args.remove(i);
         }
@@ -604,8 +606,9 @@ public final class CommandMap {
             Player player,
             Player targetPlayer,
             List<String> args,
-            boolean inlineTarget) {
-        String inlineSelector = takeInlineTargetSelector(args, inlineTarget);
+            Command annotation) {
+        String inlineSelector = takeInlineTargetSelector(
+                args, annotation.inlineTarget(), annotation.leadingTargetOnly());
         if (inlineSelector != null) return resolveTarget(inlineSelector, player);
 
         if (targetPlayer != null) return targetPlayer;
@@ -733,6 +736,10 @@ public final class CommandMap {
         }
 
         if (isTargetSelector(rawLabel)) {
+            if (!args.isEmpty()) {
+                CommandOutput.sendMessage(player, "Usage: target [@UID|username@]");
+                return CompletableFuture.completedFuture(new CommandResult(1));
+            }
             boolean updated = this.setPlayerTarget(session, player, rawLabel);
             return CompletableFuture.completedFuture(new CommandResult(updated ? 0 : 1));
         }
@@ -799,7 +806,7 @@ public final class CommandMap {
         try {
             targetPlayer =
                     getTargetPlayer(
-                            session, player, targetPlayer, args, annotation.inlineTarget());
+                            session, player, targetPlayer, args, annotation);
         } catch (IllegalArgumentException e) {
             return CompletableFuture.completedFuture(new CommandResult(1));
         }

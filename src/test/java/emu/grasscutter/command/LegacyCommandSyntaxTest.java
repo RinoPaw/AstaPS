@@ -53,9 +53,8 @@ class LegacyCommandSyntaxTest {
             args = rerouted.subList(1, rerouted.size());
         }
         args = new ArrayList<>(LegacyCommandSyntax.rewriteArguments(resolved, args));
-        if (handler.getClass().getAnnotation(Command.class).inlineTarget()) {
-            args.removeIf(CommandMap::isTargetSelector);
-        }
+        var annotation = handler.getClass().getAnnotation(Command.class);
+        CommandMap.takeInlineTargetSelector(args, annotation.inlineTarget(), annotation.leadingTargetOnly());
         var out = new ArrayList<String>();
         out.add(resolved);
         out.addAll(args);

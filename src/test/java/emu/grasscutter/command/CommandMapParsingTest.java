@@ -125,6 +125,32 @@ public final class CommandMapParsingTest {
     }
 
     @Test
+    public void giveOnlyConsumesLeadingTargetSelector() {
+        var annotation = emu.grasscutter.command.commands.GiveCommand.class.getAnnotation(Command.class);
+        assertTrue(annotation.leadingTargetOnly());
+        var leading = new ArrayList<>(List.of("@10001", "101", "3"));
+        assertEquals("@10001", CommandMap.takeInlineTargetSelector(
+                leading, annotation.inlineTarget(), annotation.leadingTargetOnly()));
+        assertEquals(List.of("101", "3"), leading);
+        var trailing = new ArrayList<>(List.of("101", "3", "@10001"));
+        assertNull(CommandMap.takeInlineTargetSelector(
+                trailing, annotation.inlineTarget(), annotation.leadingTargetOnly()));
+        assertEquals(List.of("101", "3", "@10001"), trailing);
+    }
+
+    @Test
+    public void bareSelectorWithExtraArgumentsDoesNotChangeSessionTarget() {
+        var map = new CommandMap(false, Grasscutter.ServerRunMode.GAME_ONLY);
+        var session = new CommandMap.TargetSession();
+        session.select(10001, "previous");
+        var output = new ArrayList<String>();
+        assertFalse(map.executeConsole(session, "@10002 give 101", output::add)
+                .toCompletableFuture().join().succeeded());
+        assertEquals(new CommandMap.SelectedTarget(10001, "previous"), session.selectedTarget());
+        assertTrue(output.stream().anyMatch(line -> line.contains("Usage: target")));
+    }
+
+    @Test
     public void targetStateIsIndependentAndResettable() {
         var local = new CommandMap.TargetSession();
         var web = new CommandMap.TargetSession();
@@ -231,11 +257,11 @@ public final class CommandMapParsingTest {
         assertFalse(CommandMap.isTargetSelector("rino@other"));
 
         var inlineArgs = new ArrayList<>(List.of("give", "rino@10001", "someone@example.com"));
-        assertEquals("rino@10001", CommandMap.takeInlineTargetSelector(inlineArgs, true));
+        assertEquals("rino@10001", CommandMap.takeInlineTargetSelector(inlineArgs, true, false));
         assertEquals(List.of("give", "someone@example.com"), inlineArgs);
 
         var localArgs = new ArrayList<>(List.of("coop", "@10001"));
-        assertNull(CommandMap.takeInlineTargetSelector(localArgs, false));
+        assertNull(CommandMap.takeInlineTargetSelector(localArgs, false, false));
         assertEquals(List.of("coop", "@10001"), localArgs);
     }
 

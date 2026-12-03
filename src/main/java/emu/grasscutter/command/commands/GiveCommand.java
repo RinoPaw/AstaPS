@@ -1,8 +1,6 @@
 package emu.grasscutter.command.commands;
 
-import static emu.grasscutter.GameConstants.ILLEGAL_ITEMS;
 import static emu.grasscutter.GameConstants.ILLEGAL_RELICS;
-import static emu.grasscutter.GameConstants.ILLEGAL_WEAPONS;
 
 import emu.grasscutter.command.Command;
 import emu.grasscutter.command.CommandHandler;
@@ -19,7 +17,6 @@ import emu.grasscutter.data.excels.reliquary.ReliquaryAffixData;
 import emu.grasscutter.data.excels.reliquary.ReliquaryMainPropData;
 import emu.grasscutter.game.avatar.Avatar;
 import emu.grasscutter.game.inventory.GameItem;
-import emu.grasscutter.game.inventory.InventoryAddPolicy;
 import emu.grasscutter.game.inventory.ItemType;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.props.ActionReason;
@@ -31,7 +28,6 @@ import emu.grasscutter.server.packet.send.PacketAvatarPropNotify;
 import emu.grasscutter.server.packet.send.PacketSceneEntityAppearNotify;
 import java.util.ArrayList;
 import java.util.List;
-import java.util.Locale;
 import java.util.concurrent.Callable;
 import picocli.CommandLine;
 import picocli.CommandLine.Option;
@@ -44,7 +40,7 @@ import picocli.CommandLine.Parameters;
         permissionTargeted = "player.give.others",
         threading = true)
 public final class GiveCommand implements CommandHandler {
-    private static final int DEFAULT_LEVEL = 100;
+    private static final int DEFAULT_LEVEL = 1;
     private static final int MAX_LEVEL = 100;
 
     @Override
@@ -57,19 +53,19 @@ public final class GiveCommand implements CommandHandler {
         private final Player sender;
         private final Player targetPlayer;
 
-        @Parameters(index = "0", arity = "0..1", paramLabel = "<id|name|all|weapons|mats|avatars|beyond>")
+        @Parameters(index = "0", arity = "0..1", paramLabel = "<id|resource-id|beyond>")
         private String target;
 
-        @Option(names = {"-n", "--amount"}, defaultValue = "1", paramLabel = "<count>")
-        private int amount;
+        @Parameters(index = "1", arity = "0..1", defaultValue = "1", paramLabel = "<count>")
+        private String count;
 
-        @Option(names = {"-l", "--level"}, paramLabel = "<level>")
+        @Option(names = "--level", paramLabel = "<level>")
         private Integer level;
 
-        @Option(names = {"-r", "--refinement"}, defaultValue = "1", paramLabel = "<1-5>")
+        @Option(names = "--refinement", defaultValue = "1", paramLabel = "<1-5>")
         private int refinement;
 
-        @Option(names = {"-c", "--constellation"}, paramLabel = "<0-6>")
+        @Option(names = "--constellation", paramLabel = "<0-6>")
         private Integer constellation;
 
         @Option(names = "--skill-level", paramLabel = "<level>")
@@ -92,11 +88,19 @@ public final class GiveCommand implements CommandHandler {
                 CommandOutput.sendMessage(sender, GiveCommand.this.getUsageString(sender));
                 return 1;
             }
-            if (amount < 1) {
+            final int amount;
+            try {
+                if (!count.matches("[0-9]+")) throw new NumberFormatException();
+                amount = Integer.parseInt(count);
+                if (amount < 1) throw new NumberFormatException();
+            } catch (NumberFormatException invalid) {
                 CommandOutput.sendTranslatedMessage(sender, "commands.generic.invalid.amount");
                 return 1;
             }
-            refinement = Math.max(1, Math.min(5, refinement));
+            if (refinement < 1 || refinement > 5) {
+                CommandOutput.sendMessage(sender, "Refinement must be between 1 and 5.");
+                return 1;
+            }
             if (constellation != null && (constellation < 0 || constellation > 6)) {
                 CommandOutput.sendTranslatedMessage(sender, "commands.setConst.range_error");
                 return 1;
@@ -112,39 +116,21 @@ public final class GiveCommand implements CommandHandler {
             param.skillLevel = skillLevel == null ? 1 : skillLevel;
             param.skillLevelGiven = skillLevel != null;
 
-            switch (target.toLowerCase(Locale.ROOT)) {
-                case "beyond" -> {
-                    var result = emu.grasscutter.game.beyond.BeyondInventorySystem.grantAll(targetPlayer, amount);
-                    CommandOutput.sendMessage(sender,
-                            "千星奇域物品已发放给 " + targetPlayer.getUid() + "："
-                                    + result.definitions() + " 种物品，新增 " + result.uniqueUnlocks()
-                                    + " 项解锁，存入 " + result.stored() + " 个物品。"
-                                    + (result.rejected() > 0 ? "达到上限或未存入：" + result.rejected() + "。" : ""));
-                    return 0;
-                }
-                case "all" -> {
-                    param.constellation = constellation == null ? 6 : constellation;
-                    return reportBulkGrant(sender, giveAll(targetPlayer, param));
-                }
-                case "weapons" -> {
-                    return reportBulkGrant(sender, giveAllWeapons(targetPlayer, param));
-                }
-                case "mats", "materials" -> {
-                    return reportBulkGrant(sender, giveAllMats(targetPlayer, param));
-                }
-                case "avatars", "characters" -> {
-                    param.constellation = constellation == null ? 6 : constellation;
-                    giveAllAvatars(targetPlayer, param);
-                    return reportBulkGrant(sender, 0);
-                }
-                default -> {
-                    if (!resolveTarget(sender, target, param)) return 1;
-                }
+            // The upstream Beyond bulk operation has a separate business contract.
+            if (target.equalsIgnoreCase("beyond")) {
+                var result = emu.grasscutter.game.beyond.BeyondInventorySystem.grantAll(targetPlayer, amount);
+                CommandOutput.sendMessage(sender,
+                        "千星奇域物品已发放给 " + targetPlayer.getUid() + "："
+                                + result.definitions() + " 种物品，新增 " + result.uniqueUnlocks()
+                                + " 项解锁，存入 " + result.stored() + " 个物品。"
+                                + (result.rejected() > 0 ? "达到上限或未存入：" + result.rejected() + "。" : ""));
+                return 0;
             }
+            if (!resolveTarget(sender, target, param)) return 1;
 
             if (param.recipeId > 0) {
                 if (amount != 1) {
-                    CommandOutput.sendMessage(sender, "A cooking recipe is unlocked once; --amount must be 1.");
+                    CommandOutput.sendMessage(sender, "A cooking recipe is unlocked once; count must be 1.");
                     return 1;
                 }
                 if (!targetPlayer.getCookingManager().unlockRecipe(param.recipeId)) {
@@ -157,8 +143,8 @@ public final class GiveCommand implements CommandHandler {
             }
 
             if (param.avatarData != null) {
-                if (target.startsWith("genshin.avatar.") && amount != 1) {
-                    CommandOutput.sendMessage(sender, "An avatar is granted once; --amount must be 1.");
+                if (amount != 1) {
+                    CommandOutput.sendMessage(sender, "An avatar is granted once; count must be 1.");
                     return 1;
                 }
                 Avatar owned = targetPlayer.getAvatars().getAvatarById(param.avatarData.getId());
@@ -258,26 +244,17 @@ public final class GiveCommand implements CommandHandler {
             }
         } else {
             try {
+                if (!input.matches("[0-9]+")) throw new NumberFormatException();
                 param.id = Integer.parseInt(input);
-            } catch (NumberFormatException ignored) {
-                var rest = new ArrayList<String>();
-                param.setPieces = NameIndex.resolveRelicSet(input, rest);
-                if (!param.setPieces.isEmpty()) param.id = param.setPieces.get(0);
-                else param.id = NameIndex.resolveRelic(input, rest);
-                if (param.id == 0) param.id = NameIndex.resolve(input, rest);
-                if (param.id == 0) {
-                    CommandOutput.sendTranslatedMessage(sender, "commands.generic.invalid.itemId");
-                    return false;
-                }
+                if (param.id < 1) throw new NumberFormatException();
+            } catch (NumberFormatException invalid) {
+                CommandOutput.sendTranslatedMessage(sender, "commands.generic.invalid.itemId");
+                return false;
             }
         }
 
         param.data = GameData.getItemDataMap().get(param.id);
-        if (param.id > 10_000_000 && param.id < 12_000_000) {
-            param.avatarData = GameData.getAvatarDataMap().get(param.id);
-        } else if (param.id > 1000 && param.id < 1100) {
-            param.avatarData = GameData.getAvatarDataMap().get(param.id - 1000 + 10_000_000);
-        }
+        param.avatarData = GameData.getAvatarDataMap().get(param.id);
 
         if (param.data != null && param.data.getItemType() == ItemType.ITEM_RELIQUARY) {
             int requested = param.lvlGiven ? param.lvl : 0;
@@ -359,34 +336,6 @@ public final class GiveCommand implements CommandHandler {
         }
     }
 
-    private static void giveAllAvatars(Player player, GiveItemParameters param) {
-        int promoteLevel = Avatar.getMinPromoteLevel(param.lvl);
-        int constellation = param.constellation < 0 ? 6 : param.constellation;
-        for (AvatarData data : GameData.getAvatarDataMap().values()) {
-            int id = data.getId();
-            if (id < 10000002 || id >= 10000901 || "AVATAR_TEST".equals(data.getUseType())) continue;
-            Avatar owned = player.getAvatars().getAvatarById(id);
-            if (owned != null) {
-                GiveItemParameters copy = param.copy();
-                copy.constellation = constellation;
-                copy.constellationGiven = true;
-                copy.lvlGiven = true;
-                copy.skillLevelGiven = true;
-                updateAvatar(player, owned, copy);
-            } else {
-                Avatar avatar = new Avatar(data);
-                avatar.setLevel(param.lvl);
-                avatar.setPromoteLevel(promoteLevel);
-                avatar.getSkillDepot()
-                        .getSkillsAndEnergySkill()
-                        .forEach(skill -> avatar.setSkillLevel(skill, param.skillLevel));
-                avatar.forceConstellationLevel(constellation);
-                avatar.recalcStats(true);
-                player.addAvatar(avatar, false);
-            }
-        }
-    }
-
     private static List<GameItem> makeUnstackableItems(GiveItemParameters param) {
         int promoteLevel = GameItem.getMinPromoteLevel(param.lvl);
         int totalExp = 0;
@@ -462,54 +411,6 @@ public final class GiveCommand implements CommandHandler {
         }
     }
 
-    private static long addItemsChunked(Player player, List<GameItem> items) {
-        long rejected = 0;
-        for (int i = 0; i < items.size(); i += 100) {
-            var result = player.getInventory().addItems(
-                    items.subList(i, Math.min(i + 100, items.size())), null, InventoryAddPolicy.BEST_EFFORT);
-            for (var entry : result.entries()) {
-                rejected += entry.requested() - entry.added();
-            }
-        }
-        return rejected;
-    }
-
-    private static long giveAllMats(Player player, GiveItemParameters param) {
-        List<GameItem> items = new ArrayList<>();
-        for (ItemData data : GameData.getItemDataMap().values()) {
-            int id = data.getId();
-            if (id < 100_000 || ILLEGAL_ITEMS.contains(id) || data.isEquip()) continue;
-            GameItem item = new GameItem(data);
-            item.setCount(param.amount);
-            items.add(item);
-        }
-        return addItemsChunked(player, items);
-    }
-
-    private static long giveAllWeapons(Player player, GiveItemParameters param) {
-        int promoteLevel = GameItem.getMinPromoteLevel(param.lvl);
-        int quantity = Math.min(param.amount, 5);
-        List<GameItem> items = new ArrayList<>();
-        for (ItemData data : GameData.getItemDataMap().values()) {
-            int id = data.getId();
-            if (id < 11100 || id > 16000 || ILLEGAL_WEAPONS.contains(id)) continue;
-            if (!data.isEquip() || data.getItemType() != ItemType.ITEM_WEAPON) continue;
-            for (int i = 0; i < quantity; i++) {
-                GameItem item = new GameItem(data);
-                item.setLevel(param.lvl);
-                item.setPromoteLevel(promoteLevel);
-                item.setRefinement(param.refinement - 1);
-                items.add(item);
-            }
-        }
-        return addItemsChunked(player, items);
-    }
-
-    private static long giveAll(Player player, GiveItemParameters param) {
-        giveAllAvatars(player, param);
-        return giveAllMats(player, param) + giveAllWeapons(player, param);
-    }
-
     private static int giveWholeSet(Player sender, Player targetPlayer, GiveItemParameters param) {
         param.mainPropId = -1;
         param.appendPropIdList = null;
@@ -531,15 +432,6 @@ public final class GiveCommand implements CommandHandler {
         }
         CommandOutput.sendTranslatedMessage(
                 sender, "commands.give.given", items.size(), "artifacts of the set", targetPlayer.getUid());
-        return 0;
-    }
-
-    private static int reportBulkGrant(Player sender, long rejected) {
-        if (rejected > 0) {
-            CommandOutput.sendTranslatedMessage(sender, "commands.give.giveall_partial", rejected);
-        } else {
-            CommandOutput.sendTranslatedMessage(sender, "commands.give.giveall_success");
-        }
         return 0;
     }
 

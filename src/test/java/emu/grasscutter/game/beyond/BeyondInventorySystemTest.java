@@ -35,7 +35,7 @@ final class BeyondInventorySystemTest {
                         output::add,
                         () -> new GiveCommand()
                                 .createCommandLine(null, player)
-                                .execute("beyond", "-n", "7")));
+                                .execute("beyond", "7")));
         assertEquals(1, player.saves);
         assertEquals(oldHead, player.getHeadImage());
         assertTrue(output.getFirst().contains("1099"));

@@ -31,8 +31,6 @@ final class LegacyCommandSyntax {
     private static final Packed LEVEL = packed("l(?:vl?)?(\\d+)", "--level");
     private static final Packed AMOUNT = packed("x(\\d+)|(\\d+)x", "--amount");
     private static final Packed REFINEMENT = packed("r(\\d+)", "--refinement");
-    private static final Packed CONSTELLATION = packed("c(\\d+)", "--constellation");
-    private static final Packed SKILL_LEVEL = packed("sl(\\d+)", "--skill-level");
     private static final Packed STATE = packed("state(\\d+)", "--state");
     private static final Packed AI = packed("ai(\\d+)", "--ai");
     private static final Packed MAX_HP = packed("maxhp(\\d+)", "--max-hp");
@@ -44,8 +42,6 @@ final class LegacyCommandSyntax {
     private static final Packed CONFIG = packed("cfg(\\d+)", "--config");
     private static final Packed RARITY = packed("(\\d+)\\*", "--rarity");
 
-    private static final List<Packed> GIVE =
-            List.of(SKILL_LEVEL, LEVEL, AMOUNT, REFINEMENT, CONSTELLATION);
     private static final List<Packed> SPAWN =
             List.of(STATE, MAX_HP, HP, ATK, DEF, BLOCK, GROUP, CONFIG, AI, LEVEL, AMOUNT);
     private static final List<Packed> ENTITY = List.of(STATE, MAX_HP, HP, ATK, DEF, AI);
@@ -154,7 +150,6 @@ final class LegacyCommandSyntax {
      */
     static List<String> rewriteArguments(String label, List<String> args) {
         return switch (label) {
-            case "give" -> give(args);
             case "spawn" -> spawn(args);
             case "entity" -> unpack(args, ENTITY);
             case "clear" -> unpack(args, CLEAR);
@@ -168,28 +163,6 @@ final class LegacyCommandSyntax {
             case "kill" -> args.size() == 1 && isDigits(args.get(0)) ? List.of() : args;
             default -> args;
         };
-    }
-
-    private static List<String> give(List<String> args) {
-        var unpacked = unpack(args, GIVE);
-        // An artifact's trailing positionals were its main stat, then substats as id[,rolls].
-        var positionals = positionalIndexes(unpacked);
-        if (positionals.size() < 2 || !isDigits(unpacked.get(positionals.get(0)))) return unpacked;
-        var out = new ArrayList<String>(unpacked.size() + positionals.size());
-        int seen = 0;
-        for (int i = 0; i < unpacked.size(); i++) {
-            String token = unpacked.get(i);
-            if (!positionals.contains(i)) {
-                out.add(token);
-                continue;
-            }
-            switch (seen++) {
-                case 0 -> out.add(token);
-                case 1 -> out.add("--main-stat=" + token);
-                default -> out.add("--substat=" + token);
-            }
-        }
-        return out;
     }
 
     private static List<String> spawn(List<String> args) {

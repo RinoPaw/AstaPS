@@ -339,8 +339,8 @@ final class CommandFailureStatusTest {
         assertEquals(1, new TpsCommand().createCommandLine(null, null).execute("ammo", "bogus"));
         assertEquals(1, new TpsCommand().createCommandLine(null, null).execute("ammo", "current", "bogus"));
         assertEquals(1, new GiveCommand().createCommandLine(null, null).execute());
-        assertEquals(1, new GiveCommand().createCommandLine(null, null).execute("1002", "-n", "0"));
-        assertEquals(1, new GiveCommand().createCommandLine(null, null).execute("1002", "-c", "7"));
+        assertEquals(1, new GiveCommand().createCommandLine(null, null).execute("1002", "0"));
+        assertEquals(1, new GiveCommand().createCommandLine(null, null).execute("1002", "--constellation", "7"));
         assertEquals(1, new GiveCommand().createCommandLine(null, null).execute("not-a-real-item-name-xyz"));
         assertEquals(1, new SendMailCommand().createCommandLine(null, null).execute());
         assertEquals(1, new SendMailCommand().createCommandLine(null, null).execute("not-a-uid"));

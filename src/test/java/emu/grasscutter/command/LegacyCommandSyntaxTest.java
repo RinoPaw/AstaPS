@@ -74,15 +74,15 @@ class LegacyCommandSyntaxTest {
     }
 
     @Test
+    void giveUsesCurrentGrammarWithoutPackedArgumentRewrites() {
+        assertParses("give @10001 11509 2 --level=90 --refinement=5");
+        assertParses("give 101 100");
+        assertEquals(List.of("give", "11509", "lv90", "x2"), route("give 11509 lv90 x2"));
+    }
+
+    @Test
     void everyOldFormStillParses() {
         String[] lines = {
-            "give 1001 lv90 c6 sl10",
-            "give 11509 lv90 r5 x2",
-            "give 101 100x",
-            "give @10001 1001 lv90",
-            "give 81234 lv20 15001 501021,2 501031",
-            "item 101 x1",
-            "giveitem 101",
             "spawn 21010101 x5 lv90 hp0 maxhp100 atk10 def10 ai1",
             "drop 101",
             "spawn 70220005 state0 blk1 grp2 cfg3 ~ ~1 ~ 0 90 0",
@@ -211,18 +211,6 @@ class LegacyCommandSyntaxTest {
     @Test
     void grasscutterToolsCommandsParse() {
         String[] lines = {
-            // PageGiveItem / PageGiveWeapon / PageAvatar / PageArtifact / GOOD import
-            "give 1001 lv90 c6 sl10",
-            "give 1001 lv90 c6",
-            "give avatars lv90 c6 sl10",
-            "give avatars lv90 c6",
-            "give weapons x1 lv90 r5",
-            "give 11509 x1 lv90 r5",
-            "give 101 x10 lv1",
-            "give 81234 lv20 15001 501021,2 501031,1",
-            "give 81234 lv20",
-            "give all x9999 lv90 c6 r5 sl10",
-            "give 102 x1880200",
             // PageSpawn
             "spawn 21010101 x5 lv90",
             "spawn 2008 x25",

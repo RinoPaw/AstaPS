@@ -248,8 +248,11 @@ public final class CommandMap {
         if (selector.uid() != null) {
             player = Grasscutter.getGameServer().getPlayerByUid(selector.uid(), true);
         } else {
-            var account = DatabaseHelper.getAccountByName(selector.username());
-            player = account == null ? null : DatabaseHelper.getPlayerByAccount(account, Player.class);
+            var server = Grasscutter.getGameServer();
+            var account = server.getAccountByName(selector.username());
+            if (account == null) return null;
+            var online = server.getPlayerByAccountId(account.getId());
+            player = online != null ? online : DatabaseHelper.getPlayerByAccount(account, Player.class);
         }
         if (player != null && !targetMatches(selector, player.getAccount().getUsername(), player.getUid())) {
             throw new IllegalArgumentException("Account username and UID do not match.");

@@ -66,6 +66,20 @@ final class GiveInventoryAdmissionTest {
                     () -> new GiveCommand().createCommandLine(null, player).execute("100011", "5")));
             assertEquals(List.of(3, 1, 2), player.inventory.delivered);
             assertTrue(feedback.stream().anyMatch(line -> line.contains("Requested 5; granted 0")));
+            for (var failure : List.of(
+                    InventoryAddResult.Status.INVALID_ITEM,
+                    InventoryAddResult.Status.UNSUPPORTED_TYPE,
+                    InventoryAddResult.Status.EFFECT_FAILED,
+                    InventoryAddResult.Status.AUTHORIZATION_FAILED)) {
+                player.inventory.failure = failure;
+                feedback.clear();
+                assertEquals(1, CommandOutput.withConsoleOutput(feedback::add,
+                        () -> new GiveCommand().createCommandLine(null, player).execute("100011", "5")),
+                        failure.name());
+                assertEquals(List.of(3, 1, 2), player.inventory.delivered);
+                assertFalse(feedback.isEmpty());
+                assertFalse(feedback.stream().anyMatch(line -> line.contains("Requested 5; granted 0")));
+            }
         } finally {
             if (previous == null) data.remove(100011);
             else data.put(100011, previous);
@@ -75,6 +89,7 @@ final class GiveInventoryAdmissionTest {
     private static final class RecordingInventory extends Inventory {
         final List<Integer> delivered = new ArrayList<>();
         int remaining = Integer.MAX_VALUE;
+        InventoryAddResult.Status failure;
 
         RecordingInventory(Player player) {
             super(player);
@@ -84,6 +99,7 @@ final class GiveInventoryAdmissionTest {
         public InventoryAddResult addMaterialUpToCapacity(GameItem item, ActionReason reason) {
             assertEquals(100011, item.getItemId());
             assertEquals(ActionReason.SubfieldDrop, reason);
+            if (failure != null) return InventoryAddResult.rejected(List.of(item), failure);
             int added = Math.min(remaining, item.getCount());
             remaining -= added;
             if (added > 0) delivered.add(added);

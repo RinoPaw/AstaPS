@@ -66,6 +66,7 @@ public final class CommandMap {
     private final TargetSession consoleTarget = new TargetSession();
     private final Object picocliLock = new Object();
     private final ServerRunMode runMode;
+    private final Executor commandExecutor;
 
     private volatile CommandLine commandLine = createRootCommandLine();
 
@@ -78,7 +79,12 @@ public final class CommandMap {
     }
 
     CommandMap(boolean scan, ServerRunMode runMode) {
+        this(scan, runMode, Grasscutter.getThreadPool());
+    }
+
+    CommandMap(boolean scan, ServerRunMode runMode, Executor commandExecutor) {
         this.runMode = runMode;
+        this.commandExecutor = commandExecutor;
         if (scan) {
             this.scan();
         }
@@ -818,6 +824,11 @@ public final class CommandMap {
         final Player target = targetPlayer;
         final String[] commandArgs = args.toArray(String[]::new);
         Supplier<CommandResult> action = () -> CommandOutput.withConsoleOutput(output, () -> {
+            // Permissions can change while a threaded command waits in the executor queue.
+            if (annotation.threading() && !Grasscutter.getPermissionHandler().checkPermission(
+                    sender, target, annotation.permission(), annotation.permissionTargeted())) {
+                return new CommandResult(1);
+            }
             // Target selection happened on dispatch; recheck after waiting in an executor queue.
             if (!targetUsable(targetRequirement, target)) {
                 sendUnavailableTarget(sender, targetRequirement);
@@ -836,7 +847,7 @@ public final class CommandMap {
         });
 
         try {
-            return executeCommand(action, annotation.threading(), Grasscutter.getThreadPool());
+            return executeCommand(action, annotation.threading(), commandExecutor);
         } catch (java.util.concurrent.RejectedExecutionException exception) {
             LOGGER.warn(
                     "Command executor rejected " + handler.getLabel() + ".", exception);

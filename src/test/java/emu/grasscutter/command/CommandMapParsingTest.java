@@ -142,7 +142,7 @@ public final class CommandMapParsingTest {
     public void bareSelectorWithExtraArgumentsDoesNotChangeSessionTarget() {
         var map = new CommandMap(false, Grasscutter.ServerRunMode.GAME_ONLY);
         var session = new CommandMap.TargetSession();
-        session.select(10001, "previous");
+        session.select(10001, "previous", null);
         var output = new ArrayList<String>();
         assertFalse(map.executeConsole(session, "@10002 give 101", output::add)
                 .toCompletableFuture().join().succeeded());
@@ -154,13 +154,38 @@ public final class CommandMapParsingTest {
     public void targetStateIsIndependentAndResettable() {
         var local = new CommandMap.TargetSession();
         var web = new CommandMap.TargetSession();
-        local.select(10001, "local");
-        web.select(10002, "web");
+        local.select(10001, "local", null);
+        web.select(10002, "web", null);
         assertEquals(new CommandMap.SelectedTarget(10001, "local"), local.selectedTarget());
         assertEquals(new CommandMap.SelectedTarget(10002, "web"), web.selectedTarget());
         web.clear();
         assertNull(web.selectedTarget());
         assertEquals(new CommandMap.SelectedTarget(10001, "local"), local.selectedTarget());
+    }
+
+    @Test
+    public void rememberedTargetsClearWhenTheirOriginalPlayerDisconnects() {
+        var online = new AtomicBoolean(true);
+        var player = new emu.grasscutter.game.player.Player() {
+            @Override
+            public boolean isOnline() {
+                return online.get();
+            }
+        };
+        var local = new CommandMap.TargetSession();
+        var web = new CommandMap.TargetSession();
+        var other = new CommandMap.TargetSession();
+        local.select(10001, "selected", player);
+        web.select(10001, "selected", player);
+        other.select(10002, "unrelated", null);
+
+        assertEquals(new CommandMap.SelectedTarget(10001, "selected"), local.selectedTarget());
+        assertEquals(new CommandMap.SelectedTarget(10001, "selected"), web.selectedTarget());
+        online.set(false);
+
+        assertNull(local.selectedTarget());
+        assertNull(web.selectedTarget());
+        assertEquals(new CommandMap.SelectedTarget(10002, "unrelated"), other.selectedTarget());
     }
 
     @Test

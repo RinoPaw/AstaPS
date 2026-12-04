@@ -7,6 +7,7 @@ import emu.grasscutter.database.DatabaseHelper;
 import emu.grasscutter.game.Account;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.server.event.game.ExecuteCommandEvent;
+import java.lang.ref.WeakReference;
 import java.lang.reflect.Modifier;
 import java.util.ArrayList;
 import java.util.HashSet;
@@ -42,18 +43,25 @@ public final class CommandMap {
 
     /** Default target belongs to one command session and is never persisted. */
     public static final class TargetSession {
-        private volatile SelectedTarget selectedTarget;
+        private SelectedTarget selectedTarget;
+        private WeakReference<Player> selectedOnlinePlayer;
 
-        SelectedTarget selectedTarget() {
+        synchronized SelectedTarget selectedTarget() {
+            if (selectedOnlinePlayer != null) {
+                Player player = selectedOnlinePlayer.get();
+                if (player == null || !player.isOnline()) clear();
+            }
             return selectedTarget;
         }
 
-        void select(int uid, String username) {
+        synchronized void select(int uid, String username, Player player) {
             selectedTarget = new SelectedTarget(uid, username);
+            selectedOnlinePlayer = player != null && player.isOnline() ? new WeakReference<>(player) : null;
         }
 
-        public void clear() {
+        public synchronized void clear() {
             selectedTarget = null;
+            selectedOnlinePlayer = null;
         }
     }
 
@@ -642,7 +650,7 @@ public final class CommandMap {
 
         int uid = targetPlayer.getUid();
         String username = targetPlayer.getAccount().getUsername();
-        session.select(uid, username);
+        session.select(uid, username, targetPlayer);
         String target = uid + " (" + username + ")";
         CommandOutput.sendTranslatedMessage(player, "commands.execution.set_target", target);
         CommandOutput.sendTranslatedMessage(

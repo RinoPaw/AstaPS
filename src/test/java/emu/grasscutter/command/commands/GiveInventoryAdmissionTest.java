@@ -216,6 +216,46 @@ final class GiveInventoryAdmissionTest {
         }
     }
 
+    @Test
+    void virtualBalanceGrantUsesActualCapacityAndRefusedWritesFail() {
+        int itemId = 202;
+        var data = GameData.getItemDataMap();
+        var previous = data.put(itemId, new Gson().fromJson(
+                "{\"id\":202,\"itemType\":\"ITEM_VIRTUAL\"}", ItemData.class));
+        try {
+            var player = new Player() {
+                boolean refuseBalanceChange;
+
+                @Override
+                public boolean setMora(int value) {
+                    return !refuseBalanceChange && super.setMora(value);
+                }
+            };
+            assertTrue(player.setMora(Integer.MAX_VALUE - 2));
+
+            var feedback = new ArrayList<String>();
+            player.refuseBalanceChange = true;
+            assertEquals(1, CommandOutput.withConsoleOutput(feedback::add,
+                    () -> new GiveCommand().createCommandLine(null, player).execute("202", "5")));
+            assertEquals(Integer.MAX_VALUE - 2, player.getMora());
+
+            player.refuseBalanceChange = false;
+            feedback.clear();
+            assertEquals(0, CommandOutput.withConsoleOutput(feedback::add,
+                    () -> new GiveCommand().createCommandLine(null, player).execute("202", "5")));
+            assertEquals(Integer.MAX_VALUE, player.getMora());
+            assertTrue(feedback.stream().anyMatch(line -> line.contains("Requested 5; granted 2")));
+
+            feedback.clear();
+            assertEquals(0, CommandOutput.withConsoleOutput(feedback::add,
+                    () -> new GiveCommand().createCommandLine(null, player).execute("202", "5")));
+            assertTrue(feedback.stream().anyMatch(line -> line.contains("Requested 5; granted 0")));
+        } finally {
+            if (previous == null) data.remove(itemId);
+            else data.put(itemId, previous);
+        }
+    }
+
     private static final class TestPlayer extends Player {
         final RecordingInventory inventory = new RecordingInventory(this);
 

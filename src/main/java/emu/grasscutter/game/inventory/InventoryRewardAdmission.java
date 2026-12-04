@@ -2,6 +2,7 @@ package emu.grasscutter.game.inventory;
 
 import emu.grasscutter.data.excels.ItemData;
 import emu.grasscutter.game.props.ItemUseOp;
+import emu.grasscutter.game.props.PlayerProperty;
 import emu.grasscutter.utils.WeaponSkinData;
 import java.util.Collection;
 import java.util.Collections;
@@ -21,9 +22,16 @@ final class InventoryRewardAdmission {
 
     private InventoryRewardAdmission() {}
 
-    static boolean isBoundedVirtualBalance(int id) {
-        // Stored player properties use signed 32-bit counters, just like currencies.
-        return id == 106 || id == 107 || id == 201 || id == 202 || id == 203 || id == 204;
+    static PlayerProperty balanceProperty(int itemId) {
+        return switch (itemId) {
+            case 106 -> PlayerProperty.PROP_PLAYER_RESIN;
+            case 107 -> PlayerProperty.PROP_PLAYER_LEGENDARY_KEY;
+            case 201 -> PlayerProperty.PROP_PLAYER_HCOIN;
+            case 202 -> PlayerProperty.PROP_PLAYER_SCOIN;
+            case 203 -> PlayerProperty.PROP_PLAYER_MCOIN;
+            case 204 -> PlayerProperty.PROP_PLAYER_HOME_COIN;
+            default -> null;
+        };
     }
 
     static boolean supportsVirtualItem(int itemId) {
@@ -79,8 +87,14 @@ final class InventoryRewardAdmission {
         if (existing == null && tab.getSize() >= tab.getMaxCapacity()) {
             return InventoryAddResult.rejected(items, InventoryAddResult.Status.CAPACITY_FULL);
         }
-        int requested = item.getCount();
         long remaining = (long) data.getStackLimit() - (existing == null ? 0 : existing.getCount());
+        return grantUpToCapacity(item, remaining, grant);
+    }
+
+    static InventoryAddResult grantUpToCapacity(
+            GameItem item, long remaining, Function<Collection<GameItem>, InventoryAddResult> grant) {
+        var items = List.of(item);
+        int requested = item.getCount();
         int admitted = (int) Math.min(requested, Math.max(0, remaining));
         if (admitted == 0) {
             return InventoryAddResult.rejected(items, InventoryAddResult.Status.STACK_LIMIT);
@@ -157,12 +171,13 @@ final class InventoryRewardAdmission {
                     return InventoryAddResult.Status.UNSUPPORTED_TYPE;
                 }
                 int currencyId = item.getItemId();
-                if (isBoundedVirtualBalance(currencyId)) {
+                PlayerProperty property = balanceProperty(currencyId);
+                if (property != null) {
                     long current =
                             projectedCurrencies.computeIfAbsent(
                                     currencyId, id -> (long) currentBalance.applyAsInt(id));
                     long next = current + item.getCount();
-                    if (current < 0 || next > Integer.MAX_VALUE) {
+                    if (current < property.getMin() || next > property.getMax()) {
                         return InventoryAddResult.Status.STACK_LIMIT;
                     }
                     projectedCurrencies.put(currencyId, next);

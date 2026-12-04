@@ -179,6 +179,20 @@ final class InventoryRewardAdmissionTest {
     }
 
     @Test
+    void rejectsResinThatExceedsItsNativePropertyCapacity() {
+        var result = InventoryRewardAdmission.grantIfAccepted(
+                List.of(item(106, ItemType.ITEM_VIRTUAL, 2, 1)),
+                type -> null,
+                id -> 1999,
+                () -> {
+                    throw new AssertionError("Over-capacity rewards must not authorize payment");
+                },
+                () -> {},
+                InventoryRewardAdmissionTest::accepted);
+        assertEquals(InventoryAddResult.Status.STACK_LIMIT, result.entries().getFirst().status());
+    }
+
+    @Test
     void acceptsCurrencyWithinIntegerCapacity() {
         var result =
                 InventoryRewardAdmission.grantIfAccepted(

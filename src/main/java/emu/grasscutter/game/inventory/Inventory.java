@@ -214,6 +214,18 @@ public class Inventory extends BasePlayerManager implements Iterable<GameItem> {
                 admitted -> addItemsInternal(admitted, reason, true, true, true));
     }
 
+    /** Route virtual items through their native effect or balance and report the amount applied. */
+    public synchronized InventoryAddResult addVirtualItemUpToCapacity(
+            GameItem item, ActionReason reason) {
+        var property = InventoryRewardAdmission.balanceProperty(item.getItemId());
+        if (property == null || item.getCount() <= 0) {
+            return addItemsInternal(List.of(item), reason, true, true, true);
+        }
+        long remaining = (long) property.getMax() - getVirtualItemCount(item.getItemId());
+        return InventoryRewardAdmission.grantUpToCapacity(
+                item, remaining, admitted -> addItemsInternal(admitted, reason, true, true, true));
+    }
+
     /** Construct and grant only the equipment that fits, using the normal batch insertion path. */
     public synchronized InventoryAddResult addEquipmentUpToCapacity(
             ItemType type, long requested, IntFunction<List<GameItem>> createItems, ActionReason reason) {
@@ -287,23 +299,23 @@ public class Inventory extends BasePlayerManager implements Iterable<GameItem> {
         List<InventoryAddResult.Entry> outcome = new ArrayList<>();
 
         for (GameItem item : items) {
+            int requested = item == null ? 0 : item.getCount();
             InsertResult inserted =
                     item != null && !seen.add(item)
                             ? InsertResult.refused(InventoryAddResult.Status.INVALID_ITEM)
                             : putItem(item);
             int itemId = item == null ? 0 : item.getItemId();
-            int requested = item == null ? 0 : item.getCount();
             if (!inserted.accepted()) {
                 outcome.add(new InventoryAddResult.Entry(itemId, requested, 0, inserted.status()));
                 continue;
             }
-            outcome.add(
-                    new InventoryAddResult.Entry(itemId, requested, requested, inserted.status()));
+            int added = item.getCount();
+            outcome.add(new InventoryAddResult.Entry(itemId, requested, added, inserted.status()));
             try {
                 if (persistHistory) {
-                    this.player.getProgressManager().addItemObtainedHistory(itemId, requested);
+                    this.player.getProgressManager().addItemObtainedHistory(itemId, added);
                 } else {
-                    this.player.getProgressManager().recordItemObtainedHistory(itemId, requested);
+                    this.player.getProgressManager().recordItemObtainedHistory(itemId, added);
                 }
             } catch (Exception e) {
                 Grasscutter.getLogger().debug("addItemObtainedHistory failed", e);
@@ -595,13 +607,22 @@ public class Inventory extends BasePlayerManager implements Iterable<GameItem> {
                 if (!InventoryRewardAdmission.supportsVirtualItem(item.getItemId())) {
                     return InsertResult.refused(InventoryAddResult.Status.UNSUPPORTED_TYPE);
                 }
-                if (InventoryRewardAdmission.isBoundedVirtualBalance(item.getItemId())) {
-                    long current = getVirtualItemCount(item.getItemId());
-                    if (current < 0 || current + item.getCount() > Integer.MAX_VALUE) {
-                        return InsertResult.refused(InventoryAddResult.Status.STACK_LIMIT);
-                    }
+                var balance = InventoryRewardAdmission.balanceProperty(item.getItemId());
+                if (balance == null) {
+                    addVirtualItem(item.getItemId(), item.getCount());
+                    return InsertResult.stored(item);
+                }
+
+                int before = getVirtualItemCount(item.getItemId());
+                if (before < balance.getMin() || (long) before + item.getCount() > balance.getMax()) {
+                    return InsertResult.refused(InventoryAddResult.Status.STACK_LIMIT);
                 }
                 addVirtualItem(item.getItemId(), item.getCount());
+                long added = (long) getVirtualItemCount(item.getItemId()) - before;
+                if (added <= 0) {
+                    return InsertResult.refused(InventoryAddResult.Status.EFFECT_FAILED);
+                }
+                item.setCount((int) Math.min(Integer.MAX_VALUE, added));
                 return InsertResult.stored(item);
             case ITEM_NONE:
             case ITEM_DISPLAY:

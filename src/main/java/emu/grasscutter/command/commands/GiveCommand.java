@@ -222,10 +222,14 @@ public final class GiveCommand implements CommandHandler {
                 return 0;
             }
 
-            if (param.data.getItemType() == ItemType.ITEM_MATERIAL && !param.data.isUseOnGain()) {
-                var entry = targetPlayer.getInventory().addMaterialUpToCapacity(
-                        new GameItem(param.data, param.amount), ActionReason.SubfieldDrop)
-                        .entries().getFirst();
+            if ((itemType == ItemType.ITEM_MATERIAL || itemType == ItemType.ITEM_VIRTUAL)
+                    && !param.data.isUseOnGain()) {
+                var inventory = targetPlayer.getInventory();
+                var item = new GameItem(param.data, param.amount);
+                var result = itemType == ItemType.ITEM_MATERIAL
+                        ? inventory.addMaterialUpToCapacity(item, ActionReason.SubfieldDrop)
+                        : inventory.addVirtualItemUpToCapacity(item, ActionReason.SubfieldDrop);
+                var entry = result.entries().getFirst();
                 switch (entry.status()) {
                     case ADDED, CAPACITY_FULL, STACK_LIMIT -> {
                         CommandOutput.sendTranslatedMessage(sender, "commands.give.given",

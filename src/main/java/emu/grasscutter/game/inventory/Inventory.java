@@ -20,6 +20,7 @@ import it.unimi.dsi.fastutil.ints.*;
 import it.unimi.dsi.fastutil.longs.*;
 import java.util.*;
 import java.util.function.BooleanSupplier;
+import java.util.function.IntFunction;
 import javax.annotation.Nullable;
 import lombok.val;
 
@@ -211,6 +212,18 @@ public class Inventory extends BasePlayerManager implements Iterable<GameItem> {
         return InventoryRewardAdmission.grantMaterialUpToCapacity(
                 item, getInventoryTab(ItemType.ITEM_MATERIAL),
                 admitted -> addItemsInternal(admitted, reason, true, true, true));
+    }
+
+    /** Construct and grant only the equipment that fits, using the normal batch insertion path. */
+    public synchronized InventoryAddResult addEquipmentUpToCapacity(
+            ItemType type, long requested, IntFunction<List<GameItem>> createItems, ActionReason reason) {
+        if (!(getInventoryTab(type) instanceof EquipInventoryTab tab)) {
+            throw new IllegalArgumentException("No equipment tab for " + type);
+        }
+        long available = Math.max(0L, (long) tab.getMaxCapacity() - tab.getSize());
+        int count = (int) Math.min(requested, available);
+        if (count == 0) return new InventoryAddResult(List.of());
+        return addItems(createItems.apply(count), reason);
     }
 
     /** Default to complete delivery. Callers must explicitly request partial delivery. */

@@ -7,12 +7,18 @@ import emu.grasscutter.ServerResourceFixture;
 import emu.grasscutter.command.CommandOutput;
 import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.excels.ItemData;
+import emu.grasscutter.data.excels.reliquary.ReliquarySetData;
+import emu.grasscutter.game.inventory.EquipInventoryTab;
+import emu.grasscutter.game.inventory.EquipType;
 import emu.grasscutter.game.inventory.GameItem;
 import emu.grasscutter.game.inventory.Inventory;
 import emu.grasscutter.game.inventory.InventoryAddResult;
+import emu.grasscutter.game.inventory.ItemType;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.props.ActionReason;
 import java.util.ArrayList;
+import java.util.Collection;
+import java.util.HashMap;
 import java.util.List;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
@@ -29,14 +35,7 @@ final class GiveInventoryAdmissionTest {
                 {"id":100011,"itemType":"ITEM_MATERIAL","materialType":"MATERIAL_NONE","stackLimit":99}
                 """, ItemData.class));
         try {
-            var player = new Player() {
-                final RecordingInventory inventory = new RecordingInventory(this);
-
-                @Override
-                public Inventory getInventory() {
-                    return inventory;
-                }
-            };
+            var player = new TestPlayer();
             var feedback = new ArrayList<String>();
             for (String[] args : List.of(new String[]{"100011", "3"}, new String[]{"100011"})) {
                 assertEquals(0, CommandOutput.withConsoleOutput(feedback::add,
@@ -86,13 +85,119 @@ final class GiveInventoryAdmissionTest {
         }
     }
 
+    @Test
+    void weaponGrantConstructsOnlyWhatFitsAndReportsActualQuantity() {
+        int weaponId = 100012;
+        var data = GameData.getItemDataMap();
+        var previous = data.put(weaponId, new Gson().fromJson(
+                """
+                {"id":100012,"itemType":"ITEM_WEAPON","equipType":"EQUIP_WEAPON","rankLevel":1}
+                """, ItemData.class));
+        try {
+            var player = new TestPlayer();
+            player.inventory.createInventoryTab(ItemType.ITEM_WEAPON, new EquipInventoryTab(2));
+            var feedback = new ArrayList<String>();
+            String[] args = {"100012", "2147483647", "--refinement", "3"};
+            player.inventory.failure = InventoryAddResult.Status.INVALID_ITEM;
+            assertEquals(1, CommandOutput.withConsoleOutput(feedback::add,
+                    () -> new GiveCommand().createCommandLine(null, player).execute(args)));
+            assertTrue(player.inventory.equipment.isEmpty());
+            assertFalse(feedback.stream().anyMatch(line -> line.contains("inventory capacity")));
+
+            player.inventory.failure = null;
+            feedback.clear();
+            assertEquals(0, CommandOutput.withConsoleOutput(feedback::add,
+                    () -> new GiveCommand().createCommandLine(null, player).execute(args)));
+            assertEquals(2, player.inventory.equipment.size());
+            assertTrue(player.inventory.equipment.stream()
+                    .allMatch(item -> item.getItemId() == weaponId && item.getRefinement() == 2));
+            assertTrue(feedback.stream().anyMatch(line -> line.contains("Requested 2147483647; granted 2")));
+
+            feedback.clear();
+            assertEquals(0, CommandOutput.withConsoleOutput(feedback::add,
+                    () -> new GiveCommand().createCommandLine(null, player).execute(args)));
+            assertEquals(2, player.inventory.equipment.size());
+            assertTrue(feedback.stream().anyMatch(line -> line.contains("Requested 2147483647; granted 0")));
+        } finally {
+            if (previous == null) data.remove(weaponId);
+            else data.put(weaponId, previous);
+        }
+    }
+
+    @Test
+    void artifactSetFillsCompleteSetsBeforeStartingTheNextSet() {
+        int setId = 10005;
+        var gson = new Gson();
+        var sets = GameData.getReliquarySetDataMap();
+        var previousSet = sets.put(setId, gson.fromJson("{\"setId\":10005}", ReliquarySetData.class));
+        var data = GameData.getItemDataMap();
+        var previousItems = new HashMap<Integer, ItemData>();
+        var slots = List.of(EquipType.EQUIP_BRACER, EquipType.EQUIP_NECKLACE, EquipType.EQUIP_SHOES,
+                EquipType.EQUIP_RING, EquipType.EQUIP_DRESS);
+        try {
+            for (int i = 0; i < slots.size(); i++) {
+                int id = 100020 + i;
+                var piece = gson.fromJson(
+                        """
+                        {"id":%d,"itemType":"ITEM_RELIQUARY","equipType":"%s","setId":%d,
+                         "rankLevel":6,"maxLevel":1}
+                        """.formatted(id, slots.get(i), setId), ItemData.class);
+                previousItems.put(id, data.put(id, piece));
+            }
+            var player = new TestPlayer();
+            player.inventory.createInventoryTab(ItemType.ITEM_RELIQUARY, new EquipInventoryTab(7));
+            var feedback = new ArrayList<String>();
+            assertEquals(0, CommandOutput.withConsoleOutput(feedback::add,
+                    () -> new GiveCommand().createCommandLine(null, player)
+                            .execute("genshin.artifact.berserker", "2147483647")));
+            assertEquals(List.of(100020, 100021, 100022, 100023, 100024, 100020, 100021),
+                    player.inventory.equipment.stream().map(GameItem::getItemId).toList());
+            assertTrue(feedback.stream().anyMatch(line ->
+                    line.contains("granted 1 complete set(s) and 2 extra piece(s)")));
+        } finally {
+            if (previousSet == null) sets.remove(setId);
+            else sets.put(setId, previousSet);
+            previousItems.forEach((id, previous) -> {
+                if (previous == null) data.remove(id.intValue());
+                else data.put(id.intValue(), previous);
+            });
+        }
+    }
+
+    private static final class TestPlayer extends Player {
+        final RecordingInventory inventory = new RecordingInventory(this);
+
+        @Override
+        public Inventory getInventory() {
+            return inventory;
+        }
+    }
+
     private static final class RecordingInventory extends Inventory {
         final List<Integer> delivered = new ArrayList<>();
+        final List<GameItem> equipment = new ArrayList<>();
         int remaining = Integer.MAX_VALUE;
         InventoryAddResult.Status failure;
 
         RecordingInventory(Player player) {
             super(player);
+        }
+
+        @Override
+        public InventoryAddResult addItems(Collection<GameItem> items, ActionReason reason) {
+            assertEquals(ActionReason.SubfieldDrop, reason);
+            if (failure != null) return InventoryAddResult.rejected(items, failure);
+
+            var entries = new ArrayList<InventoryAddResult.Entry>();
+            for (GameItem item : items) {
+                var tab = getInventoryTab(item.getItemType());
+                assertTrue(tab.getSize() < tab.getMaxCapacity());
+                tab.onAddItem(item);
+                equipment.add(item);
+                entries.add(new InventoryAddResult.Entry(
+                        item.getItemId(), 1, 1, InventoryAddResult.Status.ADDED));
+            }
+            return new InventoryAddResult(entries);
         }
 
         @Override

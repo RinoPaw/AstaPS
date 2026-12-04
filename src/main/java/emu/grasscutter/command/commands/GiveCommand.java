@@ -17,6 +17,7 @@ import emu.grasscutter.data.excels.reliquary.ReliquaryAffixData;
 import emu.grasscutter.data.excels.reliquary.ReliquaryMainPropData;
 import emu.grasscutter.game.avatar.Avatar;
 import emu.grasscutter.game.inventory.GameItem;
+import emu.grasscutter.game.inventory.InventoryAddResult;
 import emu.grasscutter.game.inventory.ItemType;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.props.ActionReason;
@@ -29,6 +30,7 @@ import emu.grasscutter.server.packet.send.PacketSceneEntityAppearNotify;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.concurrent.Callable;
+import java.util.function.Supplier;
 import picocli.CommandLine;
 import picocli.CommandLine.Option;
 import picocli.CommandLine.Parameters;
@@ -165,38 +167,44 @@ public final class GiveCommand implements CommandHandler {
                 return 1;
             }
 
-            if (param.data.getItemType() == ItemType.ITEM_RELIQUARY) {
-                configureArtifact(sender, param, mainStat, substats);
-                if (!param.setPieces.isEmpty()) {
-                    return giveWholeSet(sender, targetPlayer, param);
+            ItemType itemType = param.data.getItemType();
+            if (itemType == ItemType.ITEM_RELIQUARY || itemType == ItemType.ITEM_WEAPON) {
+                if (itemType == ItemType.ITEM_RELIQUARY) {
+                    configureArtifact(sender, param, mainStat, substats);
+                    if (!param.setPieces.isEmpty()) {
+                        return giveWholeSet(sender, targetPlayer, param);
+                    }
                 }
-                if (!targetPlayer.getInventory().addItems(makeArtifacts(param), ActionReason.SubfieldDrop).allAccepted()) {
+                var result = targetPlayer.getInventory().addEquipmentUpToCapacity(
+                        itemType, param.amount,
+                        count -> itemType == ItemType.ITEM_WEAPON
+                                ? makeWeapons(param, count)
+                                : makeArtifacts(param, List.of(param.data), count),
+                        ActionReason.SubfieldDrop);
+                if (!result.entries().stream().allMatch(InventoryAddResult.Entry::accepted)) {
                     CommandOutput.sendTranslatedMessage(sender, "commands.give.grant_failed");
                     return 1;
                 }
-                CommandOutput.sendTranslatedMessage(
-                        sender,
-                        "commands.give.given_level",
-                        NameIndex.describe(param.id),
-                        param.lvl,
-                        param.amount,
-                        targetPlayer.getUid());
-                return 0;
-            }
-
-            if (param.data.getItemType() == ItemType.ITEM_WEAPON) {
-                if (!targetPlayer.getInventory().addItems(makeUnstackableItems(param), ActionReason.SubfieldDrop).allAccepted()) {
-                    CommandOutput.sendTranslatedMessage(sender, "commands.give.grant_failed");
-                    return 1;
+                int granted = result.entries().size();
+                if (itemType == ItemType.ITEM_WEAPON) {
+                    CommandOutput.sendTranslatedMessage(
+                            sender,
+                            "commands.give.given_with_level_and_refinement",
+                            NameIndex.describe(param.id),
+                            param.lvl,
+                            param.refinement,
+                            granted,
+                            targetPlayer.getUid());
+                } else {
+                    CommandOutput.sendTranslatedMessage(
+                            sender,
+                            "commands.give.given_level",
+                            NameIndex.describe(param.id),
+                            Math.min(param.lvl, param.data.getMaxLevel()),
+                            granted,
+                            targetPlayer.getUid());
                 }
-                CommandOutput.sendTranslatedMessage(
-                        sender,
-                        "commands.give.given_with_level_and_refinement",
-                        NameIndex.describe(param.id),
-                        param.lvl,
-                        param.refinement,
-                        param.amount,
-                        targetPlayer.getUid());
+                reportCapacity(sender, param.amount, granted);
                 return 0;
             }
 
@@ -208,11 +216,7 @@ public final class GiveCommand implements CommandHandler {
                     case ADDED, CAPACITY_FULL, STACK_LIMIT -> {
                         CommandOutput.sendTranslatedMessage(sender, "commands.give.given",
                                 entry.added(), NameIndex.describe(param.id), targetPlayer.getUid());
-                        if (entry.added() < param.amount) {
-                            CommandOutput.sendMessage(sender,
-                                    "Requested %d; granted %d (inventory capacity)."
-                                            .formatted(param.amount, entry.added()));
-                        }
+                        reportCapacity(sender, param.amount, entry.added());
                         return 0;
                     }
                     default -> {
@@ -359,47 +363,63 @@ public final class GiveCommand implements CommandHandler {
         }
     }
 
-    private static List<GameItem> makeUnstackableItems(GiveItemParameters param) {
+    private static void reportCapacity(Player sender, int requested, int granted) {
+        if (granted < requested) {
+            CommandOutput.sendMessage(sender,
+                    "Requested %d; granted %d (inventory capacity).".formatted(requested, granted));
+        }
+    }
+
+    private static List<GameItem> makeWeapons(GiveItemParameters param, int count) {
         int promoteLevel = GameItem.getMinPromoteLevel(param.lvl);
         int totalExp = 0;
-        if (param.data.getItemType() == ItemType.ITEM_WEAPON) {
-            int rankLevel = param.data.getRankLevel();
-            for (int i = 1; i < param.lvl; i++) totalExp += GameData.getWeaponExpRequired(rankLevel, i);
-        }
-        List<GameItem> items = new ArrayList<>(param.amount);
-        for (int i = 0; i < param.amount; i++) {
+        int rankLevel = param.data.getRankLevel();
+        for (int i = 1; i < param.lvl; i++) totalExp += GameData.getWeaponExpRequired(rankLevel, i);
+
+        List<GameItem> items = new ArrayList<>(count);
+        for (int i = 0; i < count; i++) {
             GameItem item = new GameItem(param.data);
             item.setLevel(param.lvl);
-            if (item.getItemType() == ItemType.ITEM_WEAPON) {
-                item.setPromoteLevel(promoteLevel);
-                item.setTotalExp(totalExp);
-                item.setRefinement(param.refinement - 1);
-            }
+            item.setPromoteLevel(promoteLevel);
+            item.setTotalExp(totalExp);
+            item.setRefinement(param.refinement - 1);
             items.add(item);
         }
         return items;
     }
 
-    private static List<GameItem> makeArtifacts(GiveItemParameters param) {
-        param.lvl = Math.min(param.lvl, param.data.getMaxLevel());
-        int rank = param.data.getRankLevel();
-        int totalExp = 0;
-        for (int i = 1; i < param.lvl; i++) totalExp += GameData.getRelicExpRequired(rank, i);
-        List<GameItem> items = new ArrayList<>(param.amount);
-        for (int i = 0; i < param.amount; i++) {
-            GameItem item = new GameItem(param.data);
-            item.setLevel(param.lvl);
+    private static List<GameItem> makeArtifacts(
+            GiveItemParameters param, List<ItemData> pieces, int count) {
+        List<Supplier<GameItem>> factories = pieces.stream()
+                .map(data -> artifactFactory(param, data))
+                .toList();
+        List<GameItem> items = new ArrayList<>(count);
+        for (int i = 0; i < count; i++) {
+            items.add(factories.get(i % factories.size()).get());
+        }
+        return items;
+    }
+
+    private static Supplier<GameItem> artifactFactory(GiveItemParameters param, ItemData data) {
+        int level = Math.min(param.lvl, data.getMaxLevel());
+        int rank = data.getRankLevel();
+        int accumulatedExp = 0;
+        for (int i = 1; i < level; i++) accumulatedExp += GameData.getRelicExpRequired(rank, i);
+        int totalExp = accumulatedExp;
+        int affixCount = data.getAppendPropNum() + (level - 1) / 4;
+
+        return () -> {
+            GameItem item = new GameItem(data);
+            item.setLevel(level);
             item.setTotalExp(totalExp);
-            int affixCount = param.data.getAppendPropNum() + (param.lvl - 1) / 4;
             if (param.mainPropId > 0) item.setMainPropId(param.mainPropId);
             if (param.appendPropIdList != null) {
                 item.getAppendPropIdList().clear();
                 item.getAppendPropIdList().addAll(param.appendPropIdList);
             }
             item.addAppendProps(affixCount - item.getAppendPropIdList().size());
-            items.add(item);
-        }
-        return items;
+            return item;
+        };
     }
 
     private static int getArtifactMainProp(ItemData itemData, FightProperty prop) {
@@ -437,24 +457,32 @@ public final class GiveCommand implements CommandHandler {
     private static int giveWholeSet(Player sender, Player targetPlayer, GiveItemParameters param) {
         param.mainPropId = -1;
         param.appendPropIdList = null;
-        List<GameItem> items = new ArrayList<>();
+        List<ItemData> pieces = new ArrayList<>(param.setPieces.size());
         for (int piece : param.setPieces) {
             ItemData data = GameData.getItemDataMap().get(piece);
             if (data == null) {
                 CommandOutput.sendTranslatedMessage(sender, "commands.give.grant_failed");
                 return 1;
             }
-            var pieceParam = param.copy();
-            pieceParam.data = data;
-            pieceParam.id = piece;
-            items.addAll(makeArtifacts(pieceParam));
+            pieces.add(data);
         }
-        if (!targetPlayer.getInventory().addItems(items, ActionReason.SubfieldDrop).allAccepted()) {
+
+        int setSize = pieces.size();
+        var result = targetPlayer.getInventory().addEquipmentUpToCapacity(
+                ItemType.ITEM_RELIQUARY, (long) param.amount * setSize,
+                count -> makeArtifacts(param, pieces, count), ActionReason.SubfieldDrop);
+        if (!result.entries().stream().allMatch(InventoryAddResult.Entry::accepted)) {
             CommandOutput.sendTranslatedMessage(sender, "commands.give.grant_failed");
             return 1;
         }
+        int granted = result.entries().size();
         CommandOutput.sendTranslatedMessage(
-                sender, "commands.give.given", items.size(), "artifacts of the set", targetPlayer.getUid());
+                sender, "commands.give.given", granted, "artifacts of the set", targetPlayer.getUid());
+        if (granted / setSize < param.amount) {
+            CommandOutput.sendMessage(sender,
+                    "Requested %d set(s); granted %d complete set(s) and %d extra piece(s) (inventory capacity)."
+                            .formatted(param.amount, granted / setSize, granted % setSize));
+        }
         return 0;
     }
 
@@ -474,24 +502,5 @@ public final class GiveCommand implements CommandHandler {
         private boolean lvlGiven;
         private boolean constellationGiven;
         private boolean skillLevelGiven;
-
-        private GiveItemParameters copy() {
-            GiveItemParameters copy = new GiveItemParameters();
-            copy.id = id;
-            copy.lvl = lvl;
-            copy.amount = amount;
-            copy.refinement = refinement;
-            copy.constellation = constellation;
-            copy.skillLevel = skillLevel;
-            copy.mainPropId = mainPropId;
-            copy.appendPropIdList = appendPropIdList;
-            copy.setPieces = setPieces;
-            copy.data = data;
-            copy.avatarData = avatarData;
-            copy.lvlGiven = lvlGiven;
-            copy.constellationGiven = constellationGiven;
-            copy.skillLevelGiven = skillLevelGiven;
-            return copy;
-        }
     }
 }

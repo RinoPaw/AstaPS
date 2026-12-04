@@ -65,8 +65,8 @@ public final class GiveCommand implements CommandHandler {
         @Option(names = "--level", paramLabel = "<level>")
         private Integer level;
 
-        @Option(names = "--refinement", defaultValue = "1", paramLabel = "<1-5>")
-        private int refinement;
+        @Option(names = "--refinement", paramLabel = "<1-5>")
+        private Integer refinement;
 
         @Option(names = "--constellation", paramLabel = "<0-6>")
         private Integer constellation;
@@ -100,7 +100,7 @@ public final class GiveCommand implements CommandHandler {
                 CommandOutput.sendTranslatedMessage(sender, "commands.generic.invalid.amount");
                 return 1;
             }
-            if (refinement < 1 || refinement > 5) {
+            if (refinement != null && (refinement < 1 || refinement > 5)) {
                 CommandOutput.sendMessage(sender, "Refinement must be between 1 and 5.");
                 return 1;
             }
@@ -111,7 +111,7 @@ public final class GiveCommand implements CommandHandler {
 
             GiveItemParameters param = new GiveItemParameters();
             param.amount = amount;
-            param.refinement = refinement;
+            param.refinement = refinement == null ? 1 : refinement;
             param.lvl = level == null ? DEFAULT_LEVEL : level;
             param.lvlGiven = level != null;
             param.constellation = constellation == null ? -1 : constellation;
@@ -121,6 +121,7 @@ public final class GiveCommand implements CommandHandler {
 
             // The upstream Beyond bulk operation has a separate business contract.
             if (target.equalsIgnoreCase("beyond")) {
+                if (!validateItemOptions(false, null)) return 1;
                 var result = emu.grasscutter.game.beyond.BeyondInventorySystem.grantAll(targetPlayer, amount);
                 CommandOutput.sendMessage(sender,
                         "千星奇域物品已发放给 " + targetPlayer.getUid() + "："
@@ -130,6 +131,8 @@ public final class GiveCommand implements CommandHandler {
                 return 0;
             }
             if (!resolveTarget(sender, target, param)) return 1;
+            ItemType itemType = param.data == null ? null : param.data.getItemType();
+            if (!validateItemOptions(param.avatarData != null, itemType)) return 1;
 
             if (param.recipeId > 0) {
                 if (amount != 1) {
@@ -181,7 +184,6 @@ public final class GiveCommand implements CommandHandler {
                 return 1;
             }
 
-            ItemType itemType = param.data.getItemType();
             if (itemType == ItemType.ITEM_RELIQUARY || itemType == ItemType.ITEM_WEAPON) {
                 if (itemType == ItemType.ITEM_RELIQUARY) {
                     configureArtifact(sender, param, mainStat, substats);
@@ -257,6 +259,28 @@ public final class GiveCommand implements CommandHandler {
                     NameIndex.describe(param.id),
                     targetPlayer.getUid());
             return 0;
+        }
+
+        private boolean validateItemOptions(boolean avatar, ItemType itemType) {
+            boolean weapon = !avatar && itemType == ItemType.ITEM_WEAPON;
+            boolean artifact = !avatar && itemType == ItemType.ITEM_RELIQUARY;
+            if (level != null && !avatar && !weapon && !artifact) {
+                CommandOutput.sendMessage(sender, "--level requires an avatar, weapon, or artifact.");
+                return false;
+            }
+            if (refinement != null && !weapon) {
+                CommandOutput.sendMessage(sender, "--refinement requires a weapon.");
+                return false;
+            }
+            if ((skillLevel != null || constellation != null) && !avatar) {
+                CommandOutput.sendMessage(sender, "--constellation and --skill-level require an avatar.");
+                return false;
+            }
+            if ((mainStat != null || !substats.isEmpty()) && !artifact) {
+                CommandOutput.sendMessage(sender, "--main-stat and --substat require an artifact.");
+                return false;
+            }
+            return true;
         }
     }
 

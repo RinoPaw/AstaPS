@@ -50,7 +50,9 @@ final class GiveInventoryAdmissionTest {
                     new String[]{"100011", "0"}, new String[]{"100011", "+3"},
                     new String[]{"100011", "0x3"}, new String[]{"100011", "2147483648"},
                     new String[]{"100011", "--amount", "3"}, new String[]{"100011", "-n", "3"},
-                    new String[]{"100011", "-l", "1"}, new String[]{"100011", "--refinement", "6"},
+                    new String[]{"100011", "-l", "1"}, new String[]{"100011", "--level", "1"},
+                    new String[]{"100011", "--refinement", "1"}, new String[]{"100011", "--refinement", "6"},
+                    new String[]{"100011", "--main-stat", "atk"}, new String[]{"100011", "--skill-level", "1"},
                     new String[]{"mats"}, new String[]{"materials"}, new String[]{"all"},
                     new String[]{"weapons"}, new String[]{"avatars"}, new String[]{"characters"})) {
                 assertNotEquals(0, new GiveCommand().createCommandLine(null, player).execute(args),
@@ -104,6 +106,9 @@ final class GiveInventoryAdmissionTest {
             assertEquals(1, CommandOutput.withConsoleOutput(feedback::add,
                     () -> new GiveCommand().createCommandLine(null, player)
                             .execute("100012", "--level", "0")));
+            assertEquals(1, CommandOutput.withConsoleOutput(feedback::add,
+                    () -> new GiveCommand().createCommandLine(null, player)
+                            .execute("100012", "--constellation", "0")));
             assertTrue(player.inventory.equipment.isEmpty());
             player.inventory.failure = InventoryAddResult.Status.INVALID_ITEM;
             assertEquals(1, CommandOutput.withConsoleOutput(feedback::add,

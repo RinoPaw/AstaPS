@@ -226,8 +226,9 @@ final class ItemGivingRequestTest {
         var quest =
                 new GameQuest(main, data) {
                     @Override
-                    public void finish() {
+                    public boolean finish() {
                         setState(QuestState.QUEST_STATE_FINISHED);
+                        return true;
                     }
                 };
         quest.setState(QuestState.QUEST_STATE_UNFINISHED);

@@ -32,6 +32,7 @@ public final class ExecRegisterDynamicGroupOnly extends QuestExecHandler {
                             () -> {
                                 if (!scripts.isDestroyed()
                                         && owner.getScene() == scene
+                                        && scene.getHost() == owner
                                         && quest.getState() == state) {
                                     registerGroups(quest, scene, groups);
                                 }

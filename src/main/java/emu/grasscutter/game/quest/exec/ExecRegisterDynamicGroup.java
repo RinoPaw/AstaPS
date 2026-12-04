@@ -15,6 +15,10 @@ public class ExecRegisterDynamicGroup extends QuestExecHandler {
         var sceneId = Integer.parseInt(paramStr[0]);
         var groupId = Integer.parseInt(paramStr[1]);
 
+        var owner = quest.getOwner();
+        var world = owner.getWorld();
+        if (world == null || world.getHost() != owner) return false;
+
         if (AmberFlightExamSupport.ownsGroup(quest, sceneId, groupId)) {
             AmberFlightExamSupport.ensure(quest);
             return true;
@@ -22,7 +26,7 @@ public class ExecRegisterDynamicGroup extends QuestExecHandler {
 
         Grasscutter.getLogger().debug("Registering group {}", groupId);
 
-        var scene = quest.getOwner().getWorld().getSceneById(sceneId);
+        var scene = world.getSceneById(sceneId);
         if (scene == null) return false;
 
         int suiteId = scene.loadDynamicGroup(groupId);

@@ -1713,23 +1713,24 @@ public class Scene {
                 .toList();
     }
 
-    public void loadGroupForQuest(List<QuestGroupSuite> sceneGroupSuite) {
-        if (!scriptManager.isInit()) {
-            return;
-        }
+    /** Restore the host's quest suites on host entry and send the same state to visitors. */
+    public List<QuestGroupSuite> loadGroupForQuest(Player enteringPlayer) {
+        Player host = getHost();
+        if (host == null) return List.of();
 
-        sceneGroupSuite.forEach(i -> {
-                    var group = scriptManager.getGroupById(i.getGroup());
-                    if (group == null) return;
+        var suites = host.getQuestManager().getSceneGroupSuite(getId());
+        if (enteringPlayer != host || !scriptManager.isInit()) return suites;
 
-                    var groupInstance = scriptManager.getGroupInstanceById(i.getGroup());
-                    var suite = group.getSuiteByIndex(i.getSuite());
-                    if (suite == null || groupInstance == null) {
-                        return;
-                    }
+        suites.forEach(suite -> {
+            var group = scriptManager.getGroupById(suite.getGroup());
+            if (group == null) return;
 
-                    scriptManager.refreshGroup(groupInstance, i.getSuite(), false);
-                });
+            var instance = scriptManager.getGroupInstanceById(suite.getGroup());
+            if (instance != null && group.getSuiteByIndex(suite.getSuite()) != null) {
+                scriptManager.refreshGroup(instance, suite.getSuite(), false);
+            }
+        });
+        return suites;
     }
 
     public void unlockForce(int force) {

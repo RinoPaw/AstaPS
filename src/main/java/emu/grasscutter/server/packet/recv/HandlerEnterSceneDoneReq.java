@@ -78,14 +78,9 @@ public class HandlerEnterSceneDoneReq extends PacketHandler {
         player.getScene().loadNpcForPlayerEnter(player);
 
         // notify client to load the npc for quest
-        var questGroupSuites = player.getQuestManager().getSceneGroupSuite(player.getSceneId());
-
-        player.getScene().loadGroupForQuest(questGroupSuites);
+        var questGroupSuites = player.getScene().loadGroupForQuest(player);
         Grasscutter.getLogger()
-                .trace(
-                        "Loaded Scene {} Quest(s) Groupsuite(s): {}",
-                        player.getSceneId(),
-                        questGroupSuites);
+                .trace("Sending quest group suites for scene {}: {}", player.getSceneId(), questGroupSuites);
         session.send(new PacketGroupSuiteNotify(questGroupSuites));
 
         // Commission monsters live in dynamic groups exactly like the quest ones above, and nothing

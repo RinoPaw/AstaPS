@@ -19,7 +19,10 @@ public class ExecRefreshGroupSuiteRandom extends QuestExecHandler {
 
         val sceneId = Integer.parseInt(paramStr[0]);
         val entries = paramStr[1].split(";");
-        val scene = quest.getOwner().getWorld().getSceneById(sceneId);
+        var owner = quest.getOwner();
+        var world = owner.getWorld();
+        if (world == null || world.getHost() != owner) return false;
+        val scene = world.getSceneById(sceneId);
         if (scene == null) {
             return false;
         }

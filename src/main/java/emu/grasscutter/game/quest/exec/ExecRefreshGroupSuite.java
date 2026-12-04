@@ -29,8 +29,9 @@ public class ExecRefreshGroupSuite extends QuestExecHandler {
         } catch (NumberFormatException e) {
             return false;
         }
-        if (sceneId <= 0 || quest.getOwner().getWorld() == null) return false;
-        var world = quest.getOwner().getWorld();
+        var owner = quest.getOwner();
+        var world = owner.getWorld();
+        if (sceneId <= 0 || world == null || world.getHost() != owner) return false;
         var scene = world.getSceneById(sceneId);
         if (scene == null) return false;
         var scripts = scene.getScriptManager();
@@ -94,7 +95,7 @@ public class ExecRefreshGroupSuite extends QuestExecHandler {
     private boolean apply(
             GameQuest quest, String[] params, int sceneId, emu.grasscutter.game.world.Scene scene) {
         var scripts = scene.getScriptManager();
-        if (!scripts.isInit() || scripts.isDestroyed()) return false;
+        if (scene.getHost() != quest.getOwner() || !scripts.isInit() || scripts.isDestroyed()) return false;
         boolean complete = true;
         for (String entry : params[1].split(";")) {
             String[] pair = entry.split(",");

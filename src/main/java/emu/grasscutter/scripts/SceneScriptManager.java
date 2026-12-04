@@ -452,6 +452,7 @@ public class SceneScriptManager {
     }
 
     public boolean refreshGroupSuite(int groupId, int suiteId, GameQuest quest) {
+        if (quest != null && getScene().getHost() != quest.getOwner()) return false;
         var result = refreshGroupSuite(groupId, suiteId);
         if (result && quest != null) {
             boolean changed =

@@ -13,6 +13,9 @@ public class ExecRefreshGroupMonster extends QuestExecHandler {
             GameQuest quest, QuestData.QuestExecParam condition, String... paramStr) {
         var groupId = Integer.parseInt(paramStr[0]);
 
-        return quest.getOwner().getScene().getScriptManager().refreshGroupMonster(groupId);
+        var owner = quest.getOwner();
+        var scene = owner.getScene();
+        return scene != null && scene.getHost() == owner
+                && scene.getScriptManager().refreshGroupMonster(groupId);
     }
 }

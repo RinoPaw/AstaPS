@@ -17,7 +17,7 @@ public class ExecUnregisterDynamicGroup extends QuestExecHandler {
         if (groupId <= 0 || quest == null || quest.getOwner() == null) return false;
         // Native actions may omit the unused second flag, including MQ18000 cleanup.
         val scene = quest.getOwner().getScene();
-        if (scene == null) return false;
+        if (scene == null || scene.getHost() != quest.getOwner()) return false;
 
         Grasscutter.getLogger().debug("Unregistering group {}", groupId);
 

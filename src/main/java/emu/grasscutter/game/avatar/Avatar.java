@@ -1188,7 +1188,7 @@ public class Avatar {
         return this.setSkillLevel(skillId, newLevel);
     }
 
-    private static boolean canSetSkillLevel(int skillId, int level) {
+    public static boolean canSetSkillLevel(int skillId, int level) {
         if (level < 0 || level > 15) return false;
         var validLevels = GameData.getAvatarSkillLevels(skillId);
         return validLevels == null || validLevels.contains(level);

@@ -112,7 +112,7 @@ public final class GiveCommand implements CommandHandler {
             GiveItemParameters param = new GiveItemParameters();
             param.amount = amount;
             param.refinement = refinement;
-            param.lvl = level == null ? DEFAULT_LEVEL : Math.max(1, Math.min(MAX_LEVEL, level));
+            param.lvl = level == null ? DEFAULT_LEVEL : level;
             param.lvlGiven = level != null;
             param.constellation = constellation == null ? -1 : constellation;
             param.constellationGiven = constellation != null;
@@ -150,14 +150,28 @@ public final class GiveCommand implements CommandHandler {
                     CommandOutput.sendMessage(sender, "An avatar is granted once; count must be 1.");
                     return 1;
                 }
-                Avatar owned = targetPlayer.getAvatars().getAvatarById(param.avatarData.getId());
-                if (owned != null) updateAvatar(targetPlayer, owned, param);
-                else targetPlayer.addAvatar(makeAvatar(param));
+                Avatar avatar = targetPlayer.getAvatars().getAvatarById(param.avatarData.getId());
+                boolean newAvatar = avatar == null;
+                if (newAvatar) avatar = new Avatar(param.avatarData);
+                if (param.skillLevelGiven && (param.skillLevel < 1 || avatar.getSkillDepot() == null
+                        || !avatar.getSkillDepot().getSkillsAndEnergySkill()
+                                .allMatch(skill -> Avatar.canSetSkillLevel(skill, param.skillLevel)))) {
+                    CommandOutput.sendTranslatedMessage(sender, "commands.talent.out_of_range");
+                    return 1;
+                }
+                if (newAvatar) {
+                    initializeAvatar(avatar, param);
+                    targetPlayer.addAvatar(avatar);
+                } else if (!updateAvatar(targetPlayer, avatar, param)) {
+                    CommandOutput.sendMessage(sender,
+                            NameIndex.describe(param.id) + " is already owned and unchanged.");
+                    return 0;
+                }
                 CommandOutput.sendTranslatedMessage(
                         sender,
                         "commands.give.given_avatar",
                         NameIndex.describe(param.id),
-                        param.lvl,
+                        avatar.getLevel(),
                         targetPlayer.getUid());
                 return 0;
             }
@@ -285,10 +299,30 @@ public final class GiveCommand implements CommandHandler {
 
         if (param.data != null && param.data.getItemType() == ItemType.ITEM_RELIQUARY) {
             int requested = param.lvlGiven ? param.lvl : 0;
-            param.lvl = Math.max(0, Math.min(20, requested)) + 1;
+            int maxLevel = param.data.getMaxLevel() - 1;
+            for (int piece : param.setPieces) {
+                ItemData data = GameData.getItemDataMap().get(piece);
+                if (data == null) {
+                    CommandOutput.sendTranslatedMessage(sender, "commands.give.grant_failed");
+                    return false;
+                }
+                maxLevel = Math.min(maxLevel, data.getMaxLevel() - 1);
+            }
+            if (requested < 0 || requested > maxLevel) {
+                CommandOutput.sendMessage(sender,
+                        "Artifact level must be between +0 and +%d.".formatted(maxLevel));
+                return false;
+            }
+            param.lvl = requested + 1;
             if (ILLEGAL_RELICS.contains(param.id)) {
                 CommandOutput.sendTranslatedMessage(sender, "commands.give.illegal_relic");
             }
+        } else if ((param.avatarData != null
+                        || param.data != null && param.data.getItemType() == ItemType.ITEM_WEAPON)
+                && (param.lvl < DEFAULT_LEVEL || param.lvl > MAX_LEVEL)) {
+            CommandOutput.sendMessage(sender,
+                    "Level must be between %d and %d.".formatted(DEFAULT_LEVEL, MAX_LEVEL));
+            return false;
         }
         return true;
     }
@@ -320,9 +354,8 @@ public final class GiveCommand implements CommandHandler {
         }
     }
 
-    private static Avatar makeAvatar(GiveItemParameters param) {
+    private static void initializeAvatar(Avatar avatar, GiveItemParameters param) {
         int constellation = param.constellation < 0 ? 0 : param.constellation;
-        Avatar avatar = new Avatar(param.avatarData);
         avatar.setLevel(param.lvl);
         avatar.setPromoteLevel(Avatar.getMinPromoteLevel(param.lvl));
         avatar.getSkillDepot()
@@ -330,30 +363,38 @@ public final class GiveCommand implements CommandHandler {
                 .forEach(id -> avatar.setSkillLevel(id, param.skillLevel));
         avatar.forceConstellationLevel(constellation);
         avatar.recalcStats(true);
-        avatar.save();
-        return avatar;
     }
 
-    private static void updateAvatar(Player player, Avatar avatar, GiveItemParameters param) {
-        if (param.lvlGiven) {
+    private static boolean updateAvatar(Player player, Avatar avatar, GiveItemParameters param) {
+        boolean levelChanged = param.lvlGiven && avatar.getLevel() != param.lvl;
+        if (levelChanged) {
             avatar.setLevel(param.lvl);
             avatar.setPromoteLevel(Avatar.getMinPromoteLevel(param.lvl));
         }
+
+        boolean skillsChanged = false;
         if (param.skillLevelGiven) {
-            avatar.getSkillDepot()
-                    .getSkillsAndEnergySkill()
-                    .forEach(id -> avatar.setSkillLevel(id, param.skillLevel));
+            var currentSkills = avatar.getSkillLevelMap();
+            int[] skills = avatar.getSkillDepot().getSkillsAndEnergySkill().toArray();
+            for (int skill : skills) {
+                if (currentSkills.getOrDefault(skill, 0) != param.skillLevel) {
+                    skillsChanged |= avatar.setSkillLevel(skill, param.skillLevel);
+                }
+            }
         }
-        boolean lowered = false;
-        if (param.constellationGiven) {
-            lowered = param.constellation < avatar.getCoreProudSkillLevel();
+
+        int oldConstellation = avatar.getCoreProudSkillLevel();
+        boolean constellationChanged = param.constellationGiven && oldConstellation != param.constellation;
+        if (constellationChanged) {
             avatar.forceConstellationLevel(param.constellation);
-            avatar.recalcConstellations();
         }
+
+        if (!levelChanged && !skillsChanged && !constellationChanged) return false;
+
         avatar.recalcStats(true);
         avatar.save();
         player.sendPacket(new PacketAvatarPropNotify(avatar));
-        if (lowered) {
+        if (constellationChanged && param.constellation < oldConstellation) {
             World world = player.getWorld();
             Scene scene = player.getScene();
             Position pos = player.getPosition();
@@ -361,6 +402,7 @@ public final class GiveCommand implements CommandHandler {
             world.transferPlayerToScene(player, scene.getId(), pos);
             scene.broadcastPacket(new PacketSceneEntityAppearNotify(player));
         }
+        return true;
     }
 
     private static void reportCapacity(Player sender, int requested, int granted) {

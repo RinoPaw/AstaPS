@@ -7,7 +7,9 @@ import emu.grasscutter.ServerResourceFixture;
 import emu.grasscutter.command.CommandOutput;
 import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.excels.ItemData;
+import emu.grasscutter.data.excels.avatar.AvatarData;
 import emu.grasscutter.data.excels.reliquary.ReliquarySetData;
+import emu.grasscutter.game.avatar.Avatar;
 import emu.grasscutter.game.inventory.EquipInventoryTab;
 import emu.grasscutter.game.inventory.EquipType;
 import emu.grasscutter.game.inventory.GameItem;
@@ -98,6 +100,10 @@ final class GiveInventoryAdmissionTest {
             player.inventory.createInventoryTab(ItemType.ITEM_WEAPON, new EquipInventoryTab(2));
             var feedback = new ArrayList<String>();
             String[] args = {"100012", "2147483647", "--refinement", "3"};
+            assertEquals(1, CommandOutput.withConsoleOutput(feedback::add,
+                    () -> new GiveCommand().createCommandLine(null, player)
+                            .execute("100012", "--level", "0")));
+            assertTrue(player.inventory.equipment.isEmpty());
             player.inventory.failure = InventoryAddResult.Status.INVALID_ITEM;
             assertEquals(1, CommandOutput.withConsoleOutput(feedback::add,
                     () -> new GiveCommand().createCommandLine(null, player).execute(args)));
@@ -147,9 +153,14 @@ final class GiveInventoryAdmissionTest {
             var player = new TestPlayer();
             player.inventory.createInventoryTab(ItemType.ITEM_RELIQUARY, new EquipInventoryTab(7));
             var feedback = new ArrayList<String>();
+            assertEquals(1, CommandOutput.withConsoleOutput(feedback::add,
+                    () -> new GiveCommand().createCommandLine(null, player)
+                            .execute("genshin.artifact.berserker", "--level", "1")));
+            assertTrue(player.inventory.equipment.isEmpty());
             assertEquals(0, CommandOutput.withConsoleOutput(feedback::add,
                     () -> new GiveCommand().createCommandLine(null, player)
-                            .execute("genshin.artifact.berserker", "2147483647")));
+                            .execute("genshin.artifact.berserker", "2147483647", "--level", "0")));
+            assertTrue(player.inventory.equipment.stream().allMatch(item -> item.getLevel() == 1));
             assertEquals(List.of(100020, 100021, 100022, 100023, 100024, 100020, 100021),
                     player.inventory.equipment.stream().map(GameItem::getItemId).toList());
             assertTrue(feedback.stream().anyMatch(line ->
@@ -161,6 +172,47 @@ final class GiveInventoryAdmissionTest {
                 if (previous == null) data.remove(id.intValue());
                 else data.put(id.intValue(), previous);
             });
+        }
+    }
+
+    @Test
+    void givingAnOwnedAvatarWithUnchangedPropertiesHasNoSideEffects() {
+        int avatarId = 10000099;
+        var data = GameData.getAvatarDataMap();
+        var previous = data.put(avatarId, new Gson().fromJson(
+                "{\"id\":10000099}", AvatarData.class));
+        try {
+            var player = new TestPlayer();
+            var owned = new Avatar() {
+                @Override
+                public void recalcStats(boolean forceSendAbilityChange) {
+                    fail("An unchanged avatar must not be recalculated");
+                }
+
+                @Override
+                public void save() {
+                    fail("An unchanged avatar must not be saved");
+                }
+            };
+            owned.setLevel(20);
+            owned.setPromoteLevel(1);
+            player.getAvatars().getAvatars().put(avatarId, owned);
+
+            var feedback = new ArrayList<String>();
+            assertEquals(0, CommandOutput.withConsoleOutput(feedback::add,
+                    () -> new GiveCommand().createCommandLine(null, player).execute("10000099")));
+            assertEquals(0, CommandOutput.withConsoleOutput(feedback::add,
+                    () -> new GiveCommand().createCommandLine(null, player)
+                            .execute("10000099", "--level", "20", "--constellation", "0")));
+            assertEquals(1, CommandOutput.withConsoleOutput(feedback::add,
+                    () -> new GiveCommand().createCommandLine(null, player)
+                            .execute("10000099", "--level", "30", "--skill-level", "0")));
+            assertEquals(20, owned.getLevel());
+            assertEquals(1, owned.getPromoteLevel());
+            assertEquals(2, feedback.stream().filter(line -> line.contains("already owned and unchanged")).count());
+        } finally {
+            if (previous == null) data.remove(avatarId);
+            else data.put(avatarId, previous);
         }
     }
 

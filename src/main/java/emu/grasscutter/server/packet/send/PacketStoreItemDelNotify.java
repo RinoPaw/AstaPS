@@ -1,6 +1,6 @@
 package emu.grasscutter.server.packet.send;
 
-import emu.grasscutter.game.inventory.GameItem;
+import emu.grasscutter.game.inventory.InventoryItem;
 import emu.grasscutter.net.packet.*;
 import emu.grasscutter.net.proto.StoreItemDelNotifyOuterClass.StoreItemDelNotify;
 import emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType;
@@ -12,7 +12,7 @@ public class PacketStoreItemDelNotify extends BasePacket {
         super(PacketOpcodes.StoreItemDelNotify);
     }
 
-    public PacketStoreItemDelNotify(GameItem item) {
+    public PacketStoreItemDelNotify(InventoryItem item) {
         this();
 
         StoreItemDelNotify.Builder proto =
@@ -23,7 +23,7 @@ public class PacketStoreItemDelNotify extends BasePacket {
         this.setData(proto);
     }
 
-    public PacketStoreItemDelNotify(Collection<GameItem> items) {
+    public PacketStoreItemDelNotify(Collection<? extends InventoryItem> items) {
         this();
 
         StoreItemDelNotify.Builder proto =

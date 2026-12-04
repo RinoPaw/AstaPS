@@ -3,11 +3,11 @@ package emu.grasscutter.game.inventory;
 import java.util.*;
 
 public class EquipInventoryTab implements InventoryTab {
-    private final Set<GameItem> items;
+    private final Set<InventoryItem> items;
     private final int maxCapacity;
 
     public EquipInventoryTab(int maxCapacity) {
-        this.items = new HashSet<GameItem>();
+        this.items = new HashSet<>();
         this.maxCapacity = maxCapacity;
     }
 

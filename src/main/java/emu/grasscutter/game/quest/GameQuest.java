@@ -232,21 +232,21 @@ public class GameQuest {
         }
     }
 
-    public void finish() {
-        // Call PlayerCompleteQuestEvent.
+    /** Returns whether this call applied the quest state transition and its completion logic. */
+    public boolean finish() {
         var event = new PlayerCompleteQuestEvent(this.getOwner(), this);
-        if (!event.call()) return;
+        if (!event.call()) return false;
 
         // Check if the quest has been finished.
         synchronized (this) {
             if (this.state == QuestState.QUEST_STATE_FINISHED) {
                 Grasscutter.getLogger()
                         .debug("Quest {} was already finished.", this.getSubQuestId());
-                return;
+                return false;
             }
 
             if (!this.getMainQuest().prepareRewardIndexActions(this.questData.getFinishExec()))
-                return;
+                return false;
 
             this.state = QuestState.QUEST_STATE_FINISHED;
         }
@@ -314,6 +314,7 @@ public class GameQuest {
 
         this.save();
         Grasscutter.getLogger().debug("Quest {} was completed.", subQuestId);
+        return true;
     }
 
     private void executeActions(List<QuestData.QuestExecParam> actions) {

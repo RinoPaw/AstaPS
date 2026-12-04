@@ -3,6 +3,7 @@ package emu.grasscutter.command;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
+import com.google.gson.Gson;
 import emu.grasscutter.Grasscutter;
 import emu.grasscutter.Grasscutter.ServerRunMode;
 import emu.grasscutter.command.commands.AccountCommand;
@@ -51,10 +52,16 @@ import emu.grasscutter.command.commands.WaypointsCommand;
 import emu.grasscutter.command.commands.WeatherCommand;
 import emu.grasscutter.command.commands.WindyCommand;
 import emu.grasscutter.command.commands.seCommand;
+import emu.grasscutter.data.excels.quest.QuestData;
 import emu.grasscutter.game.player.Player;
+import emu.grasscutter.game.quest.GameMainQuest;
+import emu.grasscutter.game.quest.GameQuest;
+import emu.grasscutter.game.quest.QuestManager;
+import emu.grasscutter.game.quest.enums.QuestState;
 import java.io.ByteArrayInputStream;
 import java.io.ByteArrayOutputStream;
 import java.nio.charset.StandardCharsets;
+import java.util.ArrayList;
 import java.util.concurrent.Callable;
 import java.util.concurrent.atomic.AtomicInteger;
 import org.jline.shell.Shell;
@@ -134,6 +141,45 @@ final class CommandFailureStatusTest {
         } finally {
             Grasscutter.setPermissionHandler(original);
         }
+    }
+
+    @Test
+    void questFinishReportsARejectedStateTransition() {
+        var data = new Gson().fromJson(
+                """
+                {"subId":999001,"mainId":999,"finishCond":[],"failCond":[],
+                 "finishExec":[{"type":"QUEST_EXEC_UPDATE_PARENT_QUEST_REWARD_INDEX","param":["bad"]}]}
+                """, QuestData.class);
+        var target = new Player() {
+            private final QuestManager commands = new QuestManager(this) {
+                @Override
+                public GameQuest getQuestById(int questId) {
+                    return questId == 999001 ? quest : null;
+                }
+            };
+            private final GameQuest quest = new GameQuest(new GameMainQuest() {
+                @Override
+                public Player getOwner() {
+                    return targetPlayer();
+                }
+            }, data);
+
+            private Player targetPlayer() {
+                return this;
+            }
+
+            @Override
+            public QuestManager getQuestManager() {
+                return commands;
+            }
+        };
+        target.quest.setState(QuestState.QUEST_STATE_UNFINISHED);
+
+        var messages = new ArrayList<String>();
+        assertEquals(1, CommandOutput.withConsoleOutput(messages::add,
+                () -> new QuestCommand().createCommandLine(null, target).execute("finish", "999001")));
+        assertEquals(QuestState.QUEST_STATE_UNFINISHED, target.quest.getState());
+        assertTrue(messages.stream().anyMatch(line -> line.contains("did not transition to finished")));
     }
 
     @Test

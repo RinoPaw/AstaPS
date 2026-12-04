@@ -173,7 +173,11 @@ public final class QuestCommand implements CommandHandler {
                 CommandOutput.sendMessage(sender, translate(sender, "commands.quest.not_found"));
                 return 1;
             }
-            quest.finish();
+            if (!quest.finish()) {
+                CommandOutput.sendMessage(sender,
+                        "Quest %d did not transition to finished.".formatted(questId.value()));
+                return 1;
+            }
             CommandOutput.sendMessage(
                     sender, translate(sender, "commands.quest.finished", questId.value()));
             return 0;

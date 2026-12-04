@@ -18,6 +18,7 @@ import emu.grasscutter.data.excels.reliquary.ReliquaryMainPropData;
 import emu.grasscutter.game.avatar.Avatar;
 import emu.grasscutter.game.inventory.GameItem;
 import emu.grasscutter.game.inventory.InventoryAddResult;
+import emu.grasscutter.game.inventory.InventoryGrantBuilder;
 import emu.grasscutter.game.inventory.ItemType;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.props.ActionReason;
@@ -30,7 +31,6 @@ import emu.grasscutter.server.packet.send.PacketSceneEntityAppearNotify;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.concurrent.Callable;
-import java.util.function.Supplier;
 import picocli.CommandLine;
 import picocli.CommandLine.Option;
 import picocli.CommandLine.Parameters;
@@ -192,8 +192,9 @@ public final class GiveCommand implements CommandHandler {
                 var result = targetPlayer.getInventory().addEquipmentUpToCapacity(
                         itemType, param.amount,
                         count -> itemType == ItemType.ITEM_WEAPON
-                                ? makeWeapons(param, count)
-                                : makeArtifacts(param, List.of(param.data), count),
+                                ? InventoryGrantBuilder.weapons(param.data, count, param.lvl, param.refinement)
+                                : InventoryGrantBuilder.artifacts(List.of(param.data), count, param.lvl,
+                                        param.mainPropId, param.appendPropIdList),
                         ActionReason.SubfieldDrop);
                 if (!result.entries().stream().allMatch(InventoryAddResult.Entry::accepted)) {
                     CommandOutput.sendTranslatedMessage(sender, "commands.give.grant_failed");
@@ -416,58 +417,6 @@ public final class GiveCommand implements CommandHandler {
         }
     }
 
-    private static List<GameItem> makeWeapons(GiveItemParameters param, int count) {
-        int promoteLevel = GameItem.getMinPromoteLevel(param.lvl);
-        int totalExp = 0;
-        int rankLevel = param.data.getRankLevel();
-        for (int i = 1; i < param.lvl; i++) totalExp += GameData.getWeaponExpRequired(rankLevel, i);
-
-        List<GameItem> items = new ArrayList<>(count);
-        for (int i = 0; i < count; i++) {
-            GameItem item = new GameItem(param.data);
-            item.setLevel(param.lvl);
-            item.setPromoteLevel(promoteLevel);
-            item.setTotalExp(totalExp);
-            item.setRefinement(param.refinement - 1);
-            items.add(item);
-        }
-        return items;
-    }
-
-    private static List<GameItem> makeArtifacts(
-            GiveItemParameters param, List<ItemData> pieces, int count) {
-        List<Supplier<GameItem>> factories = pieces.stream()
-                .map(data -> artifactFactory(param, data))
-                .toList();
-        List<GameItem> items = new ArrayList<>(count);
-        for (int i = 0; i < count; i++) {
-            items.add(factories.get(i % factories.size()).get());
-        }
-        return items;
-    }
-
-    private static Supplier<GameItem> artifactFactory(GiveItemParameters param, ItemData data) {
-        int level = Math.min(param.lvl, data.getMaxLevel());
-        int rank = data.getRankLevel();
-        int accumulatedExp = 0;
-        for (int i = 1; i < level; i++) accumulatedExp += GameData.getRelicExpRequired(rank, i);
-        int totalExp = accumulatedExp;
-        int affixCount = data.getAppendPropNum() + (level - 1) / 4;
-
-        return () -> {
-            GameItem item = new GameItem(data);
-            item.setLevel(level);
-            item.setTotalExp(totalExp);
-            if (param.mainPropId > 0) item.setMainPropId(param.mainPropId);
-            if (param.appendPropIdList != null) {
-                item.getAppendPropIdList().clear();
-                item.getAppendPropIdList().addAll(param.appendPropIdList);
-            }
-            item.addAppendProps(affixCount - item.getAppendPropIdList().size());
-            return item;
-        };
-    }
-
     private static int getArtifactMainProp(ItemData itemData, FightProperty prop) {
         if (prop != FightProperty.FIGHT_PROP_NONE) {
             for (ReliquaryMainPropData data : GameDepot.getRelicMainPropList(itemData.getMainPropDepotId())) {
@@ -501,8 +450,6 @@ public final class GiveCommand implements CommandHandler {
     }
 
     private static int giveWholeSet(Player sender, Player targetPlayer, GiveItemParameters param) {
-        param.mainPropId = -1;
-        param.appendPropIdList = null;
         List<ItemData> pieces = new ArrayList<>(param.setPieces.size());
         for (int piece : param.setPieces) {
             ItemData data = GameData.getItemDataMap().get(piece);
@@ -516,7 +463,8 @@ public final class GiveCommand implements CommandHandler {
         int setSize = pieces.size();
         var result = targetPlayer.getInventory().addEquipmentUpToCapacity(
                 ItemType.ITEM_RELIQUARY, (long) param.amount * setSize,
-                count -> makeArtifacts(param, pieces, count), ActionReason.SubfieldDrop);
+                count -> InventoryGrantBuilder.artifacts(pieces, count, param.lvl, 0, null),
+                ActionReason.SubfieldDrop);
         if (!result.entries().stream().allMatch(InventoryAddResult.Entry::accepted)) {
             CommandOutput.sendTranslatedMessage(sender, "commands.give.grant_failed");
             return 1;

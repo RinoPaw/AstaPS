@@ -18,6 +18,7 @@ import emu.grasscutter.game.inventory.InventoryAddResult;
 import emu.grasscutter.game.inventory.ItemType;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.props.ActionReason;
+import emu.grasscutter.net.packet.BasePacket;
 import java.util.ArrayList;
 import java.util.Collection;
 import java.util.HashMap;
@@ -225,6 +226,9 @@ final class GiveInventoryAdmissionTest {
         try {
             var player = new Player() {
                 boolean refuseBalanceChange;
+
+                @Override
+                public void sendPacket(BasePacket packet) {}
 
                 @Override
                 public boolean setMora(int value) {

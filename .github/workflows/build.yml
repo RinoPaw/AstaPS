@@ -67,6 +67,7 @@ jobs:
           --tests 'emu.grasscutter.server.packet.send.PacketGetSceneAreaRspTest'
           --tests 'emu.grasscutter.game.quest.QuestGroupAuthorityTest'
           --tests 'emu.grasscutter.game.quest.NativeQuestContinuationTest'
+          --tests 'emu.grasscutter.game.quest.exec.ExecNotifyGroupLuaTest'
           --tests 'emu.grasscutter.game.quest.ParentQuestRewardTest'
           --tests 'emu.grasscutter.server.threading.KeyedTaskQueueTest'
           --tests 'emu.grasscutter.scripts.SceneScriptLifecycleTest'

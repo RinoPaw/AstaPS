@@ -178,7 +178,10 @@ public final class QuestSystem extends BaseGameSystem {
         }
 
         if (handler instanceof ExecRefreshGroupSuite refresh) {
-            quest.getOwner().getQuestManager().enqueue(() -> refresh.executeAsync(quest, params)
+            var owner = quest.getOwner();
+            var context = owner.worldContext();
+            var phase = quest.getState();
+            owner.getQuestManager().enqueue(() -> refresh.executeAsync(quest, context, phase, params)
                     .whenComplete((applied, failure) -> {
                         if (failure != null) {
                             Grasscutter.getLogger().warn("Quest {} world refresh failed", quest.getSubQuestId(), failure);

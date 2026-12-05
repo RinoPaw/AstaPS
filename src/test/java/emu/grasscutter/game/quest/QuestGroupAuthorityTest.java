@@ -76,6 +76,8 @@ final class QuestGroupAuthorityTest {
         player.setWorld(other);
         player.setWorld(original);
         assertFalse(player.isCurrent(context));
+        assertFalse(player.withCurrentWorldContext(context,
+                () -> fail("A stale world receipt must not write player state")));
 
         var restored = player.worldContext();
         var session = player.getSession();

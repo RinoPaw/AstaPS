@@ -588,6 +588,13 @@ public class Player implements PlayerHook, FieldFetch {
         }
     }
 
+    public boolean withCurrentWorldContext(
+            WorldContext context, java.util.function.BooleanSupplier mutation) {
+        synchronized (worldContextLock) {
+            return isCurrent(context) && mutation.getAsBoolean();
+        }
+    }
+
     public Scene getScene() {
         return scene;
     }

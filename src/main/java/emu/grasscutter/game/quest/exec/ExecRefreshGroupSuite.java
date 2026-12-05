@@ -1,6 +1,7 @@
 package emu.grasscutter.game.quest.exec;
 
 import emu.grasscutter.Grasscutter;
+import emu.grasscutter.database.DatabaseHelper;
 import emu.grasscutter.data.excels.quest.QuestData;
 import emu.grasscutter.game.quest.GameQuest;
 import emu.grasscutter.game.quest.QuestGroupSuite;
@@ -27,10 +28,11 @@ public class ExecRefreshGroupSuite extends QuestExecHandler {
 
     @Override
     public boolean execute(GameQuest quest, QuestData.QuestExecParam condition, String... params) {
-        return executeAsync(quest, params).getNow(false);
+        return executeAsync(quest, quest.getOwner().worldContext(), quest.getState(), params).getNow(false);
     }
 
-    public CompletableFuture<Boolean> executeAsync(GameQuest quest, String... params) {
+    public CompletableFuture<Boolean> executeAsync(
+            GameQuest quest, Player.WorldContext context, QuestState phase, String... params) {
         if (params == null || params.length < 2) return CompletableFuture.completedFuture(false);
         final int sceneId;
         try {
@@ -39,9 +41,7 @@ public class ExecRefreshGroupSuite extends QuestExecHandler {
             return CompletableFuture.completedFuture(false);
         }
         var owner = quest.getOwner();
-        var context = owner.worldContext();
         var world = context.world();
-        var phase = quest.getState();
         if (sceneId <= 0 || world == null || world.getHost() != owner) {
             return CompletableFuture.completedFuture(false);
         }
@@ -64,7 +64,7 @@ public class ExecRefreshGroupSuite extends QuestExecHandler {
                             return new AppliedSuites(false, List.of());
                         }
                         return apply(quest, params, sceneId, scene, otherOverrides);
-                    }).thenCompose(result -> settle(quest, context, phase, result))
+                    }).thenCompose(result -> settle(quest, context, phase, scene, result))
                     : CompletableFuture.completedFuture(false));
         });
     }
@@ -75,18 +75,26 @@ public class ExecRefreshGroupSuite extends QuestExecHandler {
     }
 
     private static CompletableFuture<Boolean> settle(
-            GameQuest quest, Player.WorldContext context, QuestState phase, AppliedSuites result) {
-        return GameTaskQueues.PLAYER.submit(quest.getOwner().getUid(), () -> {
-            if (!isCurrent(quest, context, phase)) return false;
-            var saved = quest.getMainQuest().getQuestGroupSuites();
-            boolean changed = false;
-            for (var suite : result.suites()) {
-                changed |= SceneScriptManager.rememberQuestGroupSuite(
-                        saved, suite.getScene(), suite.getGroup(), suite.getSuite());
-            }
-            if (changed) quest.save();
-            return result.complete();
-        });
+            GameQuest quest, Player.WorldContext context, QuestState phase, Scene scene, AppliedSuites result) {
+        var owner = quest.getOwner();
+        return GameTaskQueues.PLAYER.submit(owner.getUid(), () ->
+                owner.withCurrentWorldContext(context, () -> {
+                    if (quest.getState() != phase || context.world().getHost() != owner
+                            || context.world().getScenes().get(scene.getId()) != scene
+                            || scene.getScriptManager().isDestroyed()) return false;
+                    if (result.suites().isEmpty()) return false;
+                    return DatabaseHelper.withPlayerWrites(owner.getUid(), () -> {
+                        var saved = quest.getMainQuest().getQuestGroupSuites();
+                        boolean changed = false;
+                        for (var suite : result.suites()) {
+                            changed |= SceneScriptManager.rememberQuestGroupSuite(
+                                    saved, suite.getScene(), suite.getGroup(), suite.getSuite());
+                        }
+                        if (changed) quest.save();
+                        return result.complete();
+                    });
+                }));
+
     }
 
     /** Keep a group visible only while a successful quest suite override owns it. */

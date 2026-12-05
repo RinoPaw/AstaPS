@@ -51,5 +51,5 @@
 - **当前上游差距**：7.2 仍为 JLine 3/Picocli 4，CLI 无真实退出码、控制台/Web 共用目标、异步输出不全；JLine 4 默认 Dispatcher 整数结果仍成功。Quest/World 无 R2/S2。
 - **B1 上游**：EntityAvatar 共享 Avatar 属性 Map；`recalcStats()` 混合数值、Ability、通知。拆分时覆盖队内外及 HP/能量恢复。
 - **S2 上游**：入站包走单一逻辑线程，Tick 走独立 Timer，Ability、Lua、延时传送走线程池，均可改 World。需统一入口，保持 UnionCmd 批次顺序；已有 Tick/Scene 并发回归测试。
-- **实施**：`give`、Quest 事件、个人 Tick 和已迁移的装备/成长请求走 UID 队列；World Tick、战斗/Ability 批次、Lua 事件和延迟传送走 World 队列。普通及随机 group suite 刷新、通用动态组注册和注销按 World 结果确认，UID 阶段再次核对场景和会话。等待 Lua 初始化的同场景操作按登记顺序继续。受支持的个人写入通过同一 UID 队列提交，关键库存操作先预留写入批次，重登录等待旧写入。
+- **实施**：`give`、登录和新建角色、Quest 事件、个人 Tick、装备及成长请求走 UID 队列；World Tick、战斗/Ability 批次、Lua 事件和延迟传送走 World 队列。普通及随机 group suite 刷新、通用动态组注册和注销按 World 结果确认，UID 阶段再次核对场景和会话。等待 Lua 初始化的同场景操作按登记顺序继续。受支持的个人写入通过同一 UID 队列提交，关键库存操作先预留写入批次，重登录等待旧写入。
 - **待完成**：剩余入口归属、混合 Quest Exec 的回执、属性读取的一致性、Gradle 模块边界、Web 并发与会话生命周期，以及 Give 圣遗物显式词条规则。

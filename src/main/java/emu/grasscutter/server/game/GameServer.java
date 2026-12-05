@@ -350,6 +350,7 @@ public final class GameServer extends KcpServer implements Iterable<Player> {
 
             var playerTicks = this.players.values().stream()
                     .map(player -> GameTaskQueues.PLAYER.submit(player.getUid(), () -> {
+                        if (this.players.get(player.getUid()) != player) return;
                         try {
                             player.onTick();
                         } catch (Throwable failure) {

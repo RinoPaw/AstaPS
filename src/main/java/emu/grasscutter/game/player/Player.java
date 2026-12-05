@@ -60,7 +60,6 @@ import emu.grasscutter.scripts.ScriptLoader;
 import emu.grasscutter.scripts.data.SceneRegion;
 import emu.grasscutter.server.event.player.*;
 import emu.grasscutter.server.game.*;
-import emu.grasscutter.server.game.GameSession.SessionState;
 import emu.grasscutter.server.packet.send.*;
 import emu.grasscutter.utils.*;
 import emu.grasscutter.utils.helpers.DateHelper;
@@ -2142,7 +2141,7 @@ public class Player implements PlayerHook, FieldFetch {
 
         this.hasSentLoginPackets = true;
 
-        session.setState(SessionState.ACTIVE);
+        if (!session.activate()) return;
 
         PlayerJoinEvent event = new PlayerJoinEvent(this);
         event.call();

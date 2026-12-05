@@ -57,6 +57,7 @@ public class HandlerPlayerLoginReq extends PacketHandler {
         }
 
         player.onLogin();
+        if (!session.isActive()) return;
 
         // Also on a plain login: a client that dropped mid-intro reconnects with its Traveler
         // already chosen and lands here, while its bootstrap is still waiting on the old

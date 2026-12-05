@@ -337,7 +337,7 @@ public class GameSession implements GameSessionManager.KcpChannel {
         boolean worldPacket = opcode == PacketOpcodes.UnionCmdNotify
                 || opcode == PacketOpcodes.CombatInvocationsNotify
                 || opcode == PacketOpcodes.AbilityInvocationsNotify;
-        if (player != null && isActive() && worldPacket) {
+        if (player != null && player.getSession() == this && isActive() && worldPacket) {
             var context = player.worldContext();
             if (context.world() == null || context.scene() == null) return;
             GameTaskQueues.WORLD.submit(context.world(), () -> {
@@ -351,14 +351,14 @@ public class GameSession implements GameSessionManager.KcpChannel {
             });
             return;
         }
-        if (player != null && isActive() && isPersonalInventoryPacket(opcode)) {
+        if (player != null && isPersonalPacket(opcode)) {
             GameTaskQueues.PLAYER.submit(player.getUid(), () -> {
-                if (player.getSession() == this && isActive()) {
+                if (player.getSession() == this) {
                     getServer().getPacketHandler().handle(this, opcode, header, payload);
                 }
             }).whenComplete((ignored, failure) -> {
                 if (failure != null) {
-                    Grasscutter.getLogger().error("Inventory packet {} failed for uid={}", opcode, player.getUid(), failure);
+                    Grasscutter.getLogger().error("Player packet {} failed for uid={}", opcode, player.getUid(), failure);
                 }
             });
             return;
@@ -366,11 +366,18 @@ public class GameSession implements GameSessionManager.KcpChannel {
         getServer().getPacketHandler().handle(this, opcode, header, payload);
     }
 
-    private static boolean isPersonalInventoryPacket(int opcode) {
+    private static boolean isPersonalPacket(int opcode) {
         return switch (opcode) {
-            case PacketOpcodes.WearEquipReq, PacketOpcodes.TakeoffEquipReq,
+            case PacketOpcodes.PlayerLoginReq, PacketOpcodes.SetPlayerBornDataReq,
+                    PacketOpcodes.WearEquipReq, PacketOpcodes.TakeoffEquipReq,
                     PacketOpcodes.AvatarUpgradeReq, PacketOpcodes.AvatarPromoteReq,
-                    PacketOpcodes.AvatarSkillUpgradeReq, PacketOpcodes.WeaponUpgradeReq -> true;
+                    PacketOpcodes.AvatarSkillUpgradeReq, PacketOpcodes.UnlockAvatarTalentReq,
+                    PacketOpcodes.AvatarFetterLevelRewardReq,
+                    PacketOpcodes.WeaponUpgradeReq, PacketOpcodes.WeaponPromoteReq,
+                    PacketOpcodes.WeaponAwakenReq, PacketOpcodes.ReliquaryUpgradeReq,
+                    PacketOpcodes.ReliquaryDecomposeReq, PacketOpcodes.DestroyMaterialReq,
+                    PacketOpcodes.QuestUpdateQuestVarReq, PacketOpcodes._QuestQuickLaunchReq,
+                    PacketOpcodes.BargainOfferPriceReq -> true;
             default -> false;
         };
     }
@@ -421,6 +428,12 @@ public class GameSession implements GameSessionManager.KcpChannel {
 
     public boolean isActive() {
         return getState() == SessionState.ACTIVE;
+    }
+
+    public synchronized boolean activate() {
+        if (getState() == SessionState.INACTIVE) return false;
+        setState(SessionState.ACTIVE);
+        return true;
     }
 
     /**

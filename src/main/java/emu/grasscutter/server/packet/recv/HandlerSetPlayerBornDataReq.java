@@ -11,7 +11,6 @@ import emu.grasscutter.net.packet.*;
 import emu.grasscutter.net.proto.SetPlayerBornDataReqOuterClass.SetPlayerBornDataReq;
 import emu.grasscutter.server.born.BornIntroGate;
 import emu.grasscutter.server.game.GameSession;
-import emu.grasscutter.server.game.GameSession.SessionState;
 import emu.grasscutter.server.packet.send.*;
 import java.util.Arrays;
 
@@ -76,7 +75,7 @@ public class HandlerSetPlayerBornDataReq extends PacketHandler {
 
         // Normal packets (including the pause-cycle signal below) arrive after 26105, so leave the
         // character-picking router state before returning from this handler.
-        session.setState(SessionState.ACTIVE);
+        if (!session.activate()) return;
         BornIntroGate.arm(session);
 
         Grasscutter.getLogger()

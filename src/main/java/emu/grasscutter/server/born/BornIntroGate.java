@@ -6,6 +6,7 @@ import emu.grasscutter.server.game.GameSession;
 import emu.grasscutter.server.packet.send.PacketEnterScenePeerNotify;
 import emu.grasscutter.server.packet.send.PacketEnterSceneReadyRsp;
 import emu.grasscutter.server.packet.send.PacketPlayerEnterSceneNotify;
+import emu.grasscutter.server.threading.GameTaskQueues;
 import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;
 
@@ -174,7 +175,17 @@ public final class BornIntroGate {
             }
 
             // Cold first login can be slow. Keep packet handling alive while the world is built.
-            Grasscutter.getThreadPool().submit(() -> completeNativeWorldLogin(session, player));
+            GameTaskQueues.PLAYER.submit(player.getUid(), () -> completeNativeWorldLogin(session, player))
+                    .whenComplete((ignored, failure) -> {
+                        if (failure != null) {
+                            synchronized (state) {
+                                state.cutoverStarted = false;
+                            }
+                            Grasscutter.getLogger().error(
+                                    "Failed to schedule world login after native fresh-player intro for uid {}.",
+                                    player.getUid(), failure);
+                        }
+                    });
         } catch (Throwable t) {
             synchronized (state) {
                 state.cutoverStarted = false;
@@ -189,6 +200,7 @@ public final class BornIntroGate {
 
     private static void completeNativeWorldLogin(
             GameSession session, emu.grasscutter.game.player.Player player) {
+        if (player.getSession() != session || !session.isActive()) return;
         State state = stateFor(session);
         if (state == null || state.mode != Mode.NATIVE_INTRO) return;
 
@@ -196,7 +208,7 @@ public final class BornIntroGate {
             synchronized (player) {
                 player.onLogin();
             }
-            markWorldLoginComplete(session);
+            if (session.isActive()) markWorldLoginComplete(session);
         } catch (Throwable t) {
             synchronized (state) {
                 state.cutoverStarted = false;

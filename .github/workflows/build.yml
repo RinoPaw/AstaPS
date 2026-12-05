@@ -74,6 +74,8 @@ jobs:
           --tests 'emu.grasscutter.game.dungeons.DomainEntryInitializationTest'
           --tests 'emu.grasscutter.server.game.GameServerWorldTickConcurrencyTest'
           --tests 'emu.grasscutter.server.game.GameSessionCloseTest'
+          --tests 'emu.grasscutter.server.packet.recv.NativeCharacterBirthTest'
+          --tests 'emu.grasscutter.server.packet.recv.NativeCharacterSelectionTest'
           --tests 'emu.grasscutter.database.DatabaseWriterManagerTest'
           --tests 'emu.grasscutter.command.commands.AccountCreateArgumentsTest'
           jar -PskipHandbook=1 -Dorg.gradle.jvmargs=-Xmx4g

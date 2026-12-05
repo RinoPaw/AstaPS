@@ -31,7 +31,7 @@ public class GameQuest {
 
     @Getter private int subQuestId;
     @Getter private int mainQuestId;
-    @Getter @Setter public QuestState state;
+    @Getter @Setter public volatile QuestState state;
 
     @Getter @Setter private int startTime;
     @Getter @Setter private int acceptTime;

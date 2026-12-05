@@ -129,6 +129,7 @@ final class PlayerProgressManagerOpenStateTest {
     void savedLisaTalkUnlocksStarterBoundaryWithoutStartingHiddenQuest(int talkId)
             throws Exception {
         var previous = new ArrayList<>(GameData.getOpenStateList());
+        var player = new Player();
         try {
             GameData.getOpenStateList().clear();
             var gate =
@@ -136,7 +137,6 @@ final class PlayerProgressManagerOpenStateTest {
                             "{\"id\":47,\"cond\":[{\"cond_type\":\"OPEN_STATE_COND_QUEST\",\"param\":35001},{}]}");
             gate.onLoad();
             var session = new CaptureSession();
-            var player = new Player();
             templeQuest(player, QuestState.QUEST_STATE_FINISHED);
             session.setPlayer(player);
             var parent = new SavedTalkQuest();
@@ -179,13 +179,13 @@ final class PlayerProgressManagerOpenStateTest {
     @Test
     void otherTalksAndOtherParentsCannotUnlockTheStarterBoundary() {
         var previous = new ArrayList<>(GameData.getOpenStateList());
+        var player = new Player();
         try {
             GameData.getOpenStateList().clear();
             var gate =
                     state(
                             "{\"id\":47,\"cond\":[{\"cond_type\":\"OPEN_STATE_COND_QUEST\",\"param\":35001}]}");
             gate.onLoad();
-            var player = new Player();
             var temple = templeQuest(player, QuestState.QUEST_STATE_UNFINISHED);
             var lisa = new SavedTalkQuest();
             lisa.talks.put(30901, new TalkData(30901, ""));

@@ -52,7 +52,7 @@ public class GameSession implements GameSessionManager.KcpChannel {
     // Packet classes already reported as having no 7.0 CmdId, so each is said once.
     private static final java.util.Set<String> missingCmdIdReported =
             java.util.concurrent.ConcurrentHashMap.newKeySet();
-    @Getter @Setter private SessionState state;
+    @Getter @Setter private volatile SessionState state;
     // The last MOTION_LAND_SPEED sample; a landing time of 0 means no fall is pending.
     @Getter @Setter private float landingSpeed;
     @Getter @Setter private long landingTimeMillis;

@@ -8,6 +8,7 @@ import emu.grasscutter.game.quest.conditions.BaseCondition;
 import emu.grasscutter.game.quest.content.BaseContent;
 import emu.grasscutter.game.quest.enums.QuestExec;
 import emu.grasscutter.game.quest.exec.ExecNotifyGroupLua;
+import emu.grasscutter.game.quest.exec.ExecRefreshGroupSuite;
 import emu.grasscutter.game.quest.handlers.QuestExecHandler;
 import emu.grasscutter.server.game.*;
 import it.unimi.dsi.fastutil.ints.*;
@@ -153,6 +154,18 @@ public final class QuestSystem extends BaseGameSystem {
         if (handler == null || quest.getQuestData() == null) {
             Grasscutter.getLogger()
                     .debug("Could not trigger exec {} at {}", type, quest.getQuestData());
+            return;
+        }
+
+        if (handler instanceof ExecRefreshGroupSuite refresh) {
+            quest.getOwner().getQuestManager().enqueue(() -> refresh.executeAsync(quest, params)
+                    .whenComplete((applied, failure) -> {
+                        if (failure != null) {
+                            Grasscutter.getLogger().warn("Quest {} world refresh failed", quest.getSubQuestId(), failure);
+                        } else if (!applied) {
+                            Grasscutter.getLogger().debug("Quest {} world refresh did not settle", quest.getSubQuestId());
+                        }
+                    }));
             return;
         }
 

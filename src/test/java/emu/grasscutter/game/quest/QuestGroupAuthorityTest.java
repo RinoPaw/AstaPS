@@ -3,6 +3,7 @@ package emu.grasscutter.game.quest;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertFalse;
 import static org.junit.jupiter.api.Assertions.fail;
+import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import com.google.gson.Gson;
 import emu.grasscutter.ServerResourceFixture;
@@ -15,6 +16,7 @@ import emu.grasscutter.game.quest.exec.ExecRegisterDynamicGroup;
 import emu.grasscutter.game.systems.TestPlayers;
 import emu.grasscutter.game.world.Scene;
 import emu.grasscutter.game.world.World;
+import emu.grasscutter.server.game.GameSession;
 import java.util.List;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
@@ -58,6 +60,28 @@ final class QuestGroupAuthorityTest {
         assertFalse(new ExecRefreshGroupSuite().execute(quest, null, "3", "133001,2"));
         assertFalse(new ExecRefreshGroupSuiteRandom().execute(quest, null, "3", "133001,2,3"));
         assertFalse(new ExecRegisterDynamicGroup().execute(quest, null, "3", "133001"));
+    }
+
+    @Test
+    void contextCannotBeReusedAfterReturningToTheSameWorldOrSession() {
+        var server = TestPlayers.server();
+        var player = new TestPlayers.TestPlayer(server, 10001);
+        var original = new World(server, player);
+        var other = new World(server, player);
+        player.getSession().setState(GameSession.SessionState.ACTIVE);
+        player.setWorld(original);
+
+        var context = player.worldContext();
+        assertTrue(player.isCurrent(context));
+        player.setWorld(other);
+        player.setWorld(original);
+        assertFalse(player.isCurrent(context));
+
+        var restored = player.worldContext();
+        var session = player.getSession();
+        player.setSession(new GameSession(server));
+        player.setSession(session);
+        assertFalse(player.isCurrent(restored));
     }
 
     private static QuestGroupSuite rememberSuite(Player player, int suite) {

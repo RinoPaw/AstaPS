@@ -7,6 +7,7 @@ import emu.grasscutter.game.home.HomeWorld;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.world.World;
 import emu.grasscutter.server.scheduler.ServerTaskScheduler;
+import emu.grasscutter.server.threading.GameTaskQueues;
 import it.unimi.dsi.fastutil.ints.Int2ObjectMaps;
 import it.unimi.dsi.fastutil.ints.Int2ObjectOpenHashMap;
 import java.lang.reflect.Field;
@@ -148,11 +149,22 @@ public final class GameServerWorldTickConcurrencyTest {
         var server = server();
         var first = world();
         var removed = world();
-        first.tick = () -> server.getWorlds().remove(removed);
+        var snapshotTaken = new CountDownLatch(1);
+        var releaseRemovedWorld = new CountDownLatch(1);
+        first.tick = snapshotTaken::countDown;
         server.registerWorld(first);
         server.registerWorld(removed);
 
-        server.onTick();
+        var holdingRemovedWorld = GameTaskQueues.WORLD.submit(removed, () -> await(releaseRemovedWorld));
+        var ticking = runAsync(server::onTick);
+        try {
+            await(snapshotTaken);
+            server.deregisterWorld(removed);
+        } finally {
+            releaseRemovedWorld.countDown();
+        }
+        holdingRemovedWorld.get(5, TimeUnit.SECONDS);
+        ticking.get(5, TimeUnit.SECONDS);
 
         assertEquals(1, first.ticks.get());
         assertEquals(0, removed.ticks.get());

@@ -238,6 +238,23 @@ public class Inventory extends BasePlayerManager implements Iterable<GameItem> {
         return addItems(createItems.apply(count), reason);
     }
 
+    public synchronized InventoryAddResult addQuestRewards(Collection<GameItem> items, ActionReason reason) {
+        var entries = new ArrayList<InventoryAddResult.Entry>();
+        for (var item : items) {
+            var data = item.getItemData();
+            InventoryAddResult result;
+            if (data.getItemType() == ItemType.ITEM_MATERIAL && !data.isUseOnGain()) {
+                result = addMaterialUpToCapacity(item, reason);
+            } else if (data.getItemType() == ItemType.ITEM_VIRTUAL && !data.isUseOnGain()) {
+                result = addVirtualItemUpToCapacity(item, reason);
+            } else {
+                result = addItems(List.of(item), reason, InventoryAddPolicy.BEST_EFFORT);
+            }
+            entries.addAll(result.entries());
+        }
+        return new InventoryAddResult(entries);
+    }
+
     /** Default to complete delivery. Callers must explicitly request partial delivery. */
     public InventoryAddResult addItems(Collection<GameItem> items) {
         return addItems(items, null, InventoryAddPolicy.ALL_OR_NOTHING);

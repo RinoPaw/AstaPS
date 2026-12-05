@@ -38,6 +38,17 @@ public record InventoryAddResult(List<Entry> entries) {
         return entries.stream().anyMatch(entry -> entry.added() > 0) && !allAccepted();
     }
 
+    public boolean completedWithinCapacity() {
+        return entries.stream().allMatch(entry -> switch (entry.status()) {
+            case ADDED, EFFECT_APPLIED, CAPACITY_FULL, STACK_LIMIT -> true;
+            default -> false;
+        });
+    }
+
+    public long totalAdded() {
+        return entries.stream().mapToLong(Entry::added).sum();
+    }
+
     public static InventoryAddResult rejected(Collection<GameItem> items, Status reason) {
         List<Entry> failures = new ArrayList<>();
         if (items != null) {

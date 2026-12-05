@@ -39,8 +39,10 @@ public class GameMainQuest {
     @Getter private boolean isFinished;
     @Getter private int rewardIndex;
     private Integer completionRewardId;
-    // null 表示旧存档，不能自动补发无法确认是否已领取的奖励。
+    // Set before delivery, so another finish call cannot attempt the same reward.
     @Getter private Boolean completionRewardGranted;
+    @Getter private long completionRewardAdded;
+    private boolean completionRewardSucceeded;
 
     // Completion evidence for MQ1000 rescue plot reports that arrive before acceptance.
     @Getter
@@ -247,7 +249,7 @@ public class GameMainQuest {
                 .get(0);
     }
 
-    public void finish() {
+    public boolean finish() {
         // Avoid recursion from child finish() in GameQuest
         // when auto finishing all child quests with QUEST_STATE_UNFINISHED (below)
         synchronized (this) {
@@ -256,8 +258,7 @@ public class GameMainQuest {
                         .debug(
                                 "Skip main quest {} finishing because it's already finished",
                                 this.getParentQuestId());
-                this.tryGrantCompletionReward();
-                return;
+                return this.completionRewardSucceeded;
             }
 
             this.isFinished = true;
@@ -274,12 +275,12 @@ public class GameMainQuest {
                         QuestContent.QUEST_CONTENT_PARENT_QUEST_STATE_EQUAL,
                         this.getParentQuestId());
 
-        this.getOwner().getSession().send(new PacketFinishedParentQuestUpdateNotify(this));
-        this.getOwner().getSession().send(new PacketCodexDataUpdateNotify(this));
+        this.getOwner().sendPacket(new PacketFinishedParentQuestUpdateNotify(this));
+        this.getOwner().sendPacket(new PacketCodexDataUpdateNotify(this));
 
-        this.tryGrantCompletionReward();
-
+        boolean rewardSucceeded = this.grantCompletionReward();
         this.tryStartFollowingQuests();
+        return rewardSucceeded;
     }
 
     public synchronized boolean updateRewardIndex(String... params) {
@@ -328,64 +329,34 @@ public class GameMainQuest {
         return selected == null || updateRewardIndex(String.valueOf(selected));
     }
 
-    public synchronized boolean tryGrantCompletionReward() {
-        if (!this.isFinished && this.state != ParentQuestState.PARENT_QUEST_STATE_FINISHED)
-            return false;
-        if (!Boolean.FALSE.equals(this.completionRewardGranted)) return true;
+    private synchronized boolean grantCompletionReward() {
+        this.completionRewardGranted = true;
+        this.save();
         try {
-            if (this.completionRewardId == null) {
-                Integer selected = this.resolveCompletionRewardId();
-                if (selected == null) return false;
-                this.completionRewardId = selected;
-                this.save();
-            }
+            if (this.completionRewardId == null) return false;
             var items = new ArrayList<GameItem>();
             if (this.completionRewardId != 0) {
                 RewardData reward = GameData.getRewardDataMap().get((int) this.completionRewardId);
                 if (reward == null) return false;
-                for (var item : reward.getAllRewardItems())
-                    items.addAll(
-                            InventoryGrantBuilder.create(
-                                    GameData.getItemDataMap().get(item.getId()),
-                                    item.getCount(),
-                                    1));
+                for (var item : reward.getAllRewardItems()) {
+                    items.addAll(InventoryGrantBuilder.create(
+                            GameData.getItemDataMap().get(item.getId()), item.getCount(), 1));
+                }
             }
-            Runnable confirm =
-                    () -> {
-                        this.completionRewardGranted = true;
-                        this.save();
-                    };
-            if (items.isEmpty()) {
-                confirm.run();
-                return true;
+            if (!items.isEmpty()) {
+                var result = getOwner().getInventory().addQuestRewards(items, ActionReason.QuestReward);
+                this.completionRewardAdded = result.totalAdded();
+                this.completionRewardSucceeded = result.completedWithinCapacity();
+            } else {
+                this.completionRewardSucceeded = true;
             }
-            var result =
-                    this.getOwner()
-                            .getInventory()
-                            .addItems(
-                                    items,
-                                    ActionReason.QuestReward,
-                                    InventoryAddPolicy.ALL_OR_NOTHING,
-                                    () -> true,
-                                    confirm);
-            if (!result.allAccepted() && Boolean.TRUE.equals(this.completionRewardGranted))
-                Grasscutter.getLogger()
-                        .error(
-                                "Parent quest reward delivery needs inspection uid={} main={}"
-                                        + " reward={}",
-                                this.ownerUid,
-                                this.parentQuestId,
-                                this.completionRewardId);
-            return result.allAccepted();
+            return this.completionRewardSucceeded;
         } catch (RuntimeException failure) {
-            Grasscutter.getLogger()
-                    .warn(
-                            "Parent quest reward failed uid={} main={} reward={}",
-                            this.ownerUid,
-                            this.parentQuestId,
-                            this.completionRewardId,
-                            failure);
+            Grasscutter.getLogger().warn("Parent quest reward failed uid={} main={} reward={}",
+                    ownerUid, parentQuestId, completionRewardId, failure);
             return false;
+        } finally {
+            this.save();
         }
     }
 

@@ -6,6 +6,8 @@ import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.excels.*;
 import emu.grasscutter.data.excels.quest.QuestData;
 import emu.grasscutter.game.dungeons.enums.DungeonPassConditionType;
+import emu.grasscutter.game.inventory.GameItem;
+import emu.grasscutter.game.inventory.InventoryGrantBuilder;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.player.PushTipsManager;
 import emu.grasscutter.game.props.ActionReason;
@@ -256,14 +258,13 @@ public class GameQuest {
 
         this.getOwner().sendPacket(new PacketQuestListUpdateNotify(this));
 
-        if (this.getQuestData().isFinishParent()) {
-            // This quest finishes the questline - the main quest will also save the quest to db, so
-            // we
-            // don't have to call save() here
-            this.getMainQuest().finish();
+        if (!executeFinishActions(this.questData.getFinishExec())) {
+            this.save();
+            return false;
         }
+        boolean parentRewardSucceeded = !this.getQuestData().isFinishParent()
+                || this.getMainQuest().finish();
 
-        this.executeActions(this.questData.getFinishExec());
         // Some subQuests have conditions that subQuests are finished (even from different
         // MainQuests)
         this.getOwner()
@@ -306,15 +307,41 @@ public class GameQuest {
                                     ChapterStateOuterClass.ChapterState.ChapterState_END));
         }
 
-        // Give items for completing the quest.
-        this.getQuestData()
-                .getGainItems()
-                .forEach(item ->
-                        this.getOwner().getInventory().addItem(item, ActionReason.QuestItem));
+        boolean questRewardSucceeded = true;
+        try {
+            var items = new ArrayList<GameItem>();
+            for (var item : this.questData.getGainItems()) {
+                items.addAll(InventoryGrantBuilder.create(
+                        GameData.getItemDataMap().get(item.getId()), item.getCount(), 1));
+            }
+            if (!items.isEmpty()) {
+                var result = getOwner().getInventory().addQuestRewards(items, ActionReason.QuestItem);
+                questRewardSucceeded = result.completedWithinCapacity();
+            }
+        } catch (RuntimeException failure) {
+            Grasscutter.getLogger().warn("Quest {} item rewards failed", subQuestId, failure);
+            questRewardSucceeded = false;
+        }
 
         this.save();
         Grasscutter.getLogger().debug("Quest {} was completed.", subQuestId);
-        return true;
+        return parentRewardSucceeded && questRewardSucceeded;
+    }
+
+    private boolean executeFinishActions(List<QuestData.QuestExecParam> actions) {
+        if (actions == null) return true;
+        boolean succeeded = true;
+        for (var action : actions) {
+            var type = action.getType();
+            if (type == null || type == QuestExec.QUEST_EXEC_UPDATE_PARENT_QUEST_REWARD_INDEX) continue;
+            var system = getOwner().getServer().getQuestSystem();
+            if (QuestSystem.isImmediatePersonalFinish(type)) {
+                if (succeeded) succeeded = system.executePersonalFinish(this, action);
+            } else {
+                system.triggerExec(this, action, action.getParam());
+            }
+        }
+        return succeeded;
     }
 
     private void executeActions(List<QuestData.QuestExecParam> actions) {

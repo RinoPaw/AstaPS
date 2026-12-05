@@ -166,7 +166,7 @@ final class CommandFailureStatusTest {
             assertEquals(1, CommandOutput.withConsoleOutput(messages::add,
                     () -> new QuestCommand().createCommandLine(null, target).execute("finish", "999001")));
             assertEquals(QuestState.QUEST_STATE_UNFINISHED, quest.getState());
-            assertTrue(messages.stream().anyMatch(line -> line.contains("did not transition to finished")));
+            assertTrue(messages.stream().anyMatch(line -> line.contains("did not complete all required actions")));
         } finally {
             if (previous == null) definitions.remove(data.getId());
             else definitions.put(data.getId(), previous);

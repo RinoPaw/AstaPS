@@ -394,7 +394,6 @@ public final class QuestManager extends BasePlayerManager {
     }
 
     public void onLogin() {
-        this.retryPendingCompletionRewards();
         if (this.isQuestingEnabled()) {
             // The sweep is what fills a fresh quest log at login; see questing.triggerAllOnLogin.
             if (Grasscutter.getConfig().server.game.gameOptions.questing.triggerAllOnLogin) {
@@ -449,10 +448,6 @@ public final class QuestManager extends BasePlayerManager {
         if (currentHour == lastGameTimeWindowHour) return;
         lastGameTimeWindowHour = currentHour;
         queueEvent(QuestContent.QUEST_CONTENT_GAME_TIME_TICK);
-    }
-
-    public void retryPendingCompletionRewards() {
-        for (var quest : this.getMainQuests().values()) quest.tryGrantCompletionReward();
     }
 
     /** Scene.getPrevScene() is a dungeon return destination, not this player's origin. */

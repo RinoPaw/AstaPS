@@ -31,7 +31,6 @@ import it.unimi.dsi.fastutil.ints.Int2ObjectOpenHashMap;
 import java.lang.reflect.Field;
 import java.util.*;
 import java.util.concurrent.*;
-import java.util.function.BooleanSupplier;
 import org.bson.Document;
 import org.junit.jupiter.api.*;
 import org.junit.jupiter.api.extension.ExtendWith;
@@ -142,7 +141,6 @@ final class ParentQuestRewardTest {
         assertEquals(Boolean.TRUE, parent.lastSavedGranted);
         assertEquals(1, player.inventory.admissions);
         parent.finish();
-        player.getQuestManager().retryPendingCompletionRewards();
         assertEquals(1, player.inventory.admissions);
     }
 
@@ -204,47 +202,31 @@ final class ParentQuestRewardTest {
     }
 
     @Test
-    void refusedAdmissionKeepsTheCompletedRewardPendingForLoginRetry() {
+    void fullInventoryRecordsZeroAndCompletesWithoutASecondAttempt() {
         parent.updateRewardIndex("2");
         player.inventory.refuse = true;
-        parent.finish();
+        assertTrue(parent.finish());
         assertTrue(parent.isFinished());
-        assertEquals(Boolean.FALSE, parent.getCompletionRewardGranted());
-        assertTrue(player.inventory.grants.isEmpty());
-        player.inventory.refuse = false;
-        player.getQuestManager().retryPendingCompletionRewards();
-        assertEquals(Map.of(OTHER, 9), player.inventory.grants);
         assertEquals(Boolean.TRUE, parent.getCompletionRewardGranted());
-        player.getQuestManager().retryPendingCompletionRewards();
-        assertEquals(Map.of(OTHER, 9), player.inventory.grants);
-    }
+        assertEquals(0, parent.getCompletionRewardAdded());
+        assertTrue(player.inventory.grants.isEmpty());
 
-    @Test
-    void pendingRewardKeepsItsSelectedIdAcrossResourceChanges() {
-        parent.updateRewardIndex("1");
-        player.inventory.refuse = true;
-        parent.finish();
-        GameData.getMainQuestDataMap()
-                .put(
-                        MAIN,
-                        gson.fromJson(
-                                "{id:" + MAIN + ",rewardIdList:[" + THIRD + "," + FIRST + "]}",
-                                MainQuestData.class));
-        assertFalse(parent.updateRewardIndex("0"));
         player.inventory.refuse = false;
-        assertTrue(parent.tryGrantCompletionReward());
-        assertEquals(Map.of(ITEM, 2), player.inventory.grants);
+        assertTrue(parent.finish());
+        assertEquals(1, player.inventory.admissions);
+        assertTrue(player.inventory.grants.isEmpty());
     }
 
     @Test
-    void missingRewardDefinitionCanBeRetriedAfterResourcesAreRepaired() {
+    void missingRewardDefinitionFailsOnceWithoutAnAutomaticReplay() {
         GameData.getRewardDataMap().remove(FIRST);
-        parent.finish();
-        assertEquals(Boolean.FALSE, parent.getCompletionRewardGranted());
+        assertFalse(parent.finish());
+        assertTrue(parent.isFinished());
+        assertEquals(0, parent.getCompletionRewardAdded());
         assertEquals(0, player.inventory.admissions);
         reward(FIRST, ITEM, 1);
-        assertTrue(parent.tryGrantCompletionReward());
-        assertEquals(Map.of(ITEM, 1), player.inventory.grants);
+        assertFalse(parent.finish());
+        assertTrue(player.inventory.grants.isEmpty());
     }
 
     @Test
@@ -268,7 +250,6 @@ final class ParentQuestRewardTest {
         field("completionRewardGranted").set(parent, null);
         field("completionRewardId").set(parent, null);
         player.inventory.refuse = false;
-        player.getQuestManager().retryPendingCompletionRewards();
         parent.finish();
         assertTrue(player.inventory.grants.isEmpty());
         assertNull(parent.getCompletionRewardGranted());
@@ -451,19 +432,12 @@ final class ParentQuestRewardTest {
         }
 
         @Override
-        public synchronized InventoryAddResult addItems(
-                Collection<GameItem> items,
-                ActionReason reason,
-                InventoryAddPolicy policy,
-                BooleanSupplier authorize,
-                Runnable confirmed) {
+        public synchronized InventoryAddResult addQuestRewards(
+                Collection<GameItem> items, ActionReason reason) {
             admissions++;
             assertEquals(ActionReason.QuestReward, reason);
-            assertEquals(InventoryAddPolicy.ALL_OR_NOTHING, policy);
             if (refuse)
                 return InventoryAddResult.rejected(items, InventoryAddResult.Status.CAPACITY_FULL);
-            assertTrue(authorize.getAsBoolean());
-            confirmed.run();
             for (var item : items) grants.merge(item.getItemId(), item.getCount(), Integer::sum);
             return new InventoryAddResult(
                     items.stream()

@@ -117,6 +117,34 @@ public final class QuestSystem extends BaseGameSystem {
         return handler.execute(quest, condition, paramStr, params);
     }
 
+    static boolean isImmediatePersonalFinish(QuestExec type) {
+        return switch (type) {
+            case QUEST_EXEC_SET_QUEST_VAR, QUEST_EXEC_INC_QUEST_VAR, QUEST_EXEC_DEC_QUEST_VAR,
+                    QUEST_EXEC_BATCH_SET_QUEST_VAR, QUEST_EXEC_RANDOM_QUEST_VAR,
+                    QUEST_EXEC_RANDOM_CLOSED_QUEST_VAR, QUEST_EXEC_SET_QUEST_GLOBAL_VAR,
+                    QUEST_EXEC_INC_QUEST_GLOBAL_VAR, QUEST_EXEC_DEC_QUEST_GLOBAL_VAR,
+                    QUEST_EXEC_INIT_TIME_VAR, QUEST_EXEC_CLEAR_TIME_VAR,
+                    QUEST_EXEC_ACTIVE_ITEM_GIVING, QUEST_EXEC_DEACTIVE_ITEM_GIVING,
+                    QUEST_EXEC_DEL_PACK_ITEM, QUEST_EXEC_DEL_PACK_ITEM_BATCH,
+                    QUEST_EXEC_DEL_ALL_SPECIFIC_PACK_ITEM,
+                    QUEST_EXEC_SET_OPEN_STATE, QUEST_EXEC_SET_OPEN_STATE_V2,
+                    QUEST_EXEC_BATCH_SET_OPEN_STATE -> true;
+            default -> false;
+        };
+    }
+
+    boolean executePersonalFinish(GameQuest quest, QuestExecParam action) {
+        var handler = execHandlers.get(action.getType().getValue());
+        if (handler == null) return false;
+        try {
+            return handler.execute(quest, action, action.getParam());
+        } catch (RuntimeException failure) {
+            Grasscutter.getLogger().warn("Quest {} finish action {} failed",
+                    quest.getSubQuestId(), action.getType(), failure);
+            return false;
+        }
+    }
+
     public void triggerExec(GameQuest quest, QuestExecParam execParam, String... params) {
         var type = execParam.getType();
         if (type == null) return;

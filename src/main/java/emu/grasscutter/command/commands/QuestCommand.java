@@ -175,7 +175,7 @@ public final class QuestCommand implements CommandHandler {
             }
             if (!quest.finish()) {
                 CommandOutput.sendMessage(sender,
-                        "Quest %d did not transition to finished.".formatted(questId.value()));
+                        "Quest %d did not complete all required actions.".formatted(questId.value()));
                 return 1;
             }
             CommandOutput.sendMessage(

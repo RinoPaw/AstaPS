@@ -66,7 +66,7 @@ public final class CommandMap {
         }
     }
 
-    /** A target identifies a player by UID, account username, or both explicitly. */
+    /** A target identifies a player by UID or account username. */
     public record TargetSelector(String username, Integer uid) {}
 
     private final Map<String, CommandHandler> commands = new TreeMap<>();

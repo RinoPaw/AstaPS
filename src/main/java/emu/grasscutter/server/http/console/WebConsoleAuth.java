@@ -1,5 +1,6 @@
 package emu.grasscutter.server.http.console;
 
+import emu.grasscutter.Grasscutter;
 import emu.grasscutter.command.CommandMap.TargetSession;
 import emu.grasscutter.config.ConfigContainer.WebConsole;
 import java.nio.charset.StandardCharsets;
@@ -7,7 +8,12 @@ import java.security.MessageDigest;
 import java.security.SecureRandom;
 import java.util.Base64;
 import java.util.Map;
+import java.util.Optional;
+import java.util.concurrent.CompletableFuture;
+import java.util.concurrent.CompletionStage;
 import java.util.concurrent.ConcurrentHashMap;
+import java.util.function.Function;
+import java.util.function.Supplier;
 
 /** Password check, session tokens, and a lockout for repeated wrong passwords from one address. */
 final class WebConsoleAuth {
@@ -16,7 +22,28 @@ final class WebConsoleAuth {
     private static final SecureRandom RANDOM = new SecureRandom();
 
     private record Failures(int count, long since) {}
-    private record Session(long expiresAt, TargetSession target) {}
+
+    private static final class Session {
+        private final long expiresAt;
+        private final TargetSession target = new TargetSession();
+        private CompletableFuture<Void> tail = CompletableFuture.completedFuture(null);
+
+        private Session(long expiresAt) {
+            this.expiresAt = expiresAt;
+        }
+
+        private <T> CompletionStage<T> enqueue(Supplier<CompletionStage<T>> command) {
+            var next = new CompletableFuture<Void>();
+            final CompletableFuture<Void> previous;
+            synchronized (this) {
+                previous = tail;
+                tail = next;
+            }
+            var result = previous.thenComposeAsync(ignored -> command.get(), Grasscutter.getThreadPool());
+            result.whenComplete((ignored, failure) -> next.complete(null));
+            return result.minimalCompletionStage();
+        }
+    }
 
     private final WebConsole options;
     private final Map<String, Session> sessions = new ConcurrentHashMap<>();
@@ -60,24 +87,34 @@ final class WebConsoleAuth {
         failures.remove(address);
         var token = randomToken(32);
         long now = System.currentTimeMillis();
-        sessions.entrySet().removeIf(entry -> now > entry.getValue().expiresAt());
-        sessions.put(token, new Session(now + options.sessionHours * 3_600_000L, new TargetSession()));
+        sessions.entrySet().removeIf(entry -> now > entry.getValue().expiresAt);
+        sessions.put(token, new Session(now + options.sessionHours * 3_600_000L));
         return token;
     }
 
     boolean isValid(String token) {
-        return targetSession(token) != null;
+        return session(token) != null;
     }
 
-    TargetSession targetSession(String token) {
+    <T> CompletionStage<Optional<T>> runCommand(
+            String token, Function<TargetSession, CompletionStage<T>> command) {
+        var session = session(token);
+        if (session == null) return CompletableFuture.completedFuture(Optional.empty());
+        return session.enqueue(() -> {
+            if (session(token) != session) return CompletableFuture.completedFuture(Optional.empty());
+            return command.apply(session.target).thenApply(Optional::of);
+        });
+    }
+
+    private Session session(String token) {
         if (!options.enabled || options.effectivePassword() == null || token == null) return null;
         var session = sessions.get(token);
         if (session == null) return null;
-        if (System.currentTimeMillis() > session.expiresAt()) {
+        if (System.currentTimeMillis() > session.expiresAt) {
             sessions.remove(token, session);
             return null;
         }
-        return session.target();
+        return session;
     }
 
     void logout(String token) {

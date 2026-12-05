@@ -142,11 +142,8 @@ public final class WebConsoleHandler implements Router {
     }
 
     private void command(Context ctx) {
-        var session = auth.targetSession(ctx.header(TOKEN_HEADER));
-        if (session == null) {
-            json(ctx, 401, Map.of("error", "Not logged in."));
-            return;
-        }
+        var token = ctx.header(TOKEN_HEADER);
+        if (!authorized(ctx)) return;
 
         var command = field(ctx, "command");
         if (command == null || command.isBlank()) {
@@ -156,16 +153,22 @@ public final class WebConsoleHandler implements Router {
         command = command.trim();
         if (command.startsWith("/")) command = command.substring(1);
 
-        Grasscutter.getLogger().info("Web console command from {}: {}", ctx.ip(), command);
+        var address = ctx.ip();
         final var line = command;
         try {
-            var completion = CommandOutputCapture.capture(
-                    output -> Grasscutter.getCommandMap().executeConsole(session, line, output));
-            ctx.future(() -> completion.handle((captured, failure) -> {
+            var completion = auth.runCommand(token, target -> {
+                Grasscutter.getLogger().info("Web console command from {}: {}", address, line);
+                return CommandOutputCapture.capture(
+                        output -> Grasscutter.getCommandMap().executeConsole(target, line, output));
+            });
+            ctx.future(() -> completion.handle((result, failure) -> {
                 if (failure != null) {
                     Grasscutter.getLogger().warn("Web console command failed: {}", line, failure);
                     json(ctx, 500, Map.of("error", String.valueOf(failure)));
+                } else if (result.isEmpty()) {
+                    json(ctx, 401, Map.of("error", "Not logged in."));
                 } else {
+                    var captured = result.get();
                     json(ctx, 200, Map.of(
                             "output", captured.output(),
                             "exitCode", captured.result().exitCode()));

@@ -1,6 +1,8 @@
 package emu.grasscutter.server.http.console;
 
 import static org.junit.jupiter.api.Assertions.assertFalse;
+import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertNotNull;
 import static org.junit.jupiter.api.Assertions.assertNotSame;
 import static org.junit.jupiter.api.Assertions.assertSame;
@@ -8,23 +10,70 @@ import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import emu.grasscutter.config.ConfigContainer.WebConsole;
+import emu.grasscutter.command.CommandMap.TargetSession;
+import java.util.concurrent.CompletableFuture;
+import java.util.concurrent.ExecutionException;
+import java.util.concurrent.TimeUnit;
 import org.junit.jupiter.api.Test;
 
 class WebConsoleAuthTest {
     @Test
-    void commandTargetsBelongToAuthenticatedSessions() {
+    void commandTargetsBelongToAuthenticatedSessions() throws Exception {
         var auth = auth("secret");
         var first = auth.login("1.2.3.4", "secret");
         var second = auth.login("1.2.3.4", "secret");
-        var firstTarget = auth.targetSession(first);
-        var secondTarget = auth.targetSession(second);
+        var firstTarget = commandTarget(auth, first);
+        var secondTarget = commandTarget(auth, second);
         assertNotNull(firstTarget);
         assertNotNull(secondTarget);
         assertNotSame(firstTarget, secondTarget);
-        assertSame(firstTarget, auth.targetSession(first));
+        assertSame(firstTarget, commandTarget(auth, first));
         auth.logout(first);
-        assertNull(auth.targetSession(first));
-        assertSame(secondTarget, auth.targetSession(second));
+        assertNull(commandTarget(auth, first));
+        assertSame(secondTarget, commandTarget(auth, second));
+    }
+
+    @Test
+    void oneSessionWaitsForCompletionAndOtherSessionsRunIndependently() throws Exception {
+        var auth = auth("secret");
+        var first = auth.login("1.2.3.4", "secret");
+        var second = auth.login("1.2.3.4", "secret");
+        var running = new CompletableFuture<String>();
+        var firstResult = auth.runCommand(first, target -> running).toCompletableFuture();
+        var queued = auth.runCommand(first, target -> CompletableFuture.completedFuture("next"))
+                .toCompletableFuture();
+
+        assertNotNull(commandTarget(auth, second));
+        assertFalse(queued.isDone());
+        running.completeExceptionally(new IllegalStateException("test"));
+
+        assertThrows(ExecutionException.class, () -> firstResult.get(5, TimeUnit.SECONDS));
+        assertEquals("next", queued.get(5, TimeUnit.SECONDS).orElseThrow());
+    }
+
+    @Test
+    void logoutSkipsQueuedCommandsThatHaveNotStarted() throws Exception {
+        var auth = auth("secret");
+        var token = auth.login("1.2.3.4", "secret");
+        var started = new CompletableFuture<Void>();
+        var running = new CompletableFuture<String>();
+        var first = auth.runCommand(token, target -> {
+            started.complete(null);
+            return running;
+        }).toCompletableFuture();
+        started.get(5, TimeUnit.SECONDS);
+        var queued = auth.runCommand(token, target -> CompletableFuture.completedFuture("unexpected"))
+                .toCompletableFuture();
+        auth.logout(token);
+        running.complete("done");
+
+        assertEquals("done", first.get(5, TimeUnit.SECONDS).orElseThrow());
+        assertTrue(queued.get(5, TimeUnit.SECONDS).isEmpty());
+    }
+
+    private static TargetSession commandTarget(WebConsoleAuth auth, String token) throws Exception {
+        return auth.runCommand(token, CompletableFuture::completedFuture).toCompletableFuture()
+                .get(5, TimeUnit.SECONDS).orElse(null);
     }
 
     private static WebConsoleAuth auth(String password) {
@@ -110,6 +159,5 @@ class WebConsoleAuthTest {
         long until = System.currentTimeMillis() + 5;
         while (System.currentTimeMillis() <= until) Thread.onSpinWait();
         assertFalse(auth.isValid(token));
-        assertNull(auth.targetSession(token));
     }
 }

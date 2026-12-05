@@ -2,6 +2,7 @@ package emu.grasscutter.command;
 
 import emu.grasscutter.Grasscutter;
 import java.util.ArrayList;
+import java.util.Collections;
 import java.util.List;
 import java.util.concurrent.CompletionStage;
 import java.util.function.Consumer;
@@ -15,7 +16,7 @@ public final class CommandOutputCapture {
 
     public static CompletionStage<CapturedResult> capture(
             Function<Consumer<String>, CompletionStage<CommandResult>> command) {
-        var output = new ArrayList<String>();
+        var output = Collections.synchronizedList(new ArrayList<String>());
         return command.apply(message -> {
                     String plain = CommandOutput.stripAnsi(message);
                     Grasscutter.getLogger().info(plain);

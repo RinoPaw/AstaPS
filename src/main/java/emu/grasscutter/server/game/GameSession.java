@@ -1,6 +1,7 @@
 package emu.grasscutter.server.game;
 
 import emu.grasscutter.server.threading.GameTaskQueues;
+import java.util.concurrent.CompletableFuture;
 import static emu.grasscutter.utils.lang.Language.translate;
 
 import emu.grasscutter.Grasscutter;
@@ -48,6 +49,7 @@ public class GameSession implements GameSessionManager.KcpChannel {
 
     // Both shutdown and the transport's close callback close a session; only the first counts.
     private boolean closeHandled;
+    private CompletableFuture<Void> logout;
 
     // Packet classes already reported as having no 7.0 CmdId, so each is said once.
     private static final java.util.Set<String> missingCmdIdReported =
@@ -349,7 +351,38 @@ public class GameSession implements GameSessionManager.KcpChannel {
             });
             return;
         }
+        if (player != null && isActive() && isPersonalInventoryPacket(opcode)) {
+            GameTaskQueues.PLAYER.submit(player.getUid(), () -> {
+                if (player.getSession() == this && isActive()) {
+                    getServer().getPacketHandler().handle(this, opcode, header, payload);
+                }
+            }).whenComplete((ignored, failure) -> {
+                if (failure != null) {
+                    Grasscutter.getLogger().error("Inventory packet {} failed for uid={}", opcode, player.getUid(), failure);
+                }
+            });
+            return;
+        }
         getServer().getPacketHandler().handle(this, opcode, header, payload);
+    }
+
+    private static boolean isPersonalInventoryPacket(int opcode) {
+        return switch (opcode) {
+            case PacketOpcodes.WearEquipReq, PacketOpcodes.TakeoffEquipReq,
+                    PacketOpcodes.AvatarUpgradeReq, PacketOpcodes.AvatarPromoteReq,
+                    PacketOpcodes.AvatarSkillUpgradeReq, PacketOpcodes.WeaponUpgradeReq -> true;
+            default -> false;
+        };
+    }
+
+    public synchronized CompletableFuture<Void> finishLogout() {
+        if (logout == null) {
+            setState(SessionState.INACTIVE);
+            var player = getPlayer();
+            logout = player == null ? CompletableFuture.completedFuture(null)
+                    : GameTaskQueues.PLAYER.submit(player.getUid(), player::onLogout);
+        }
+        return logout;
     }
 
     @Override
@@ -362,9 +395,11 @@ public class GameSession implements GameSessionManager.KcpChannel {
                 .info(translate("messages.game.disconnect", String.valueOf(this.getAddress())));
 
         try {
-            if (this.isLoggedIn()) {
-                getPlayer().onLogout();
-            }
+            finishLogout().whenComplete((ignored, failure) -> {
+                if (failure != null) {
+                    Grasscutter.getLogger().error("Player logout failed for {}", getAddress(), failure);
+                }
+            });
         } finally {
             try {
                 send(new BasePacket(PacketOpcodes.ServerDisconnectClientNotify));

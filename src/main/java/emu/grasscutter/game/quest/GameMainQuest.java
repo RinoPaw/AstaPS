@@ -250,6 +250,10 @@ public class GameMainQuest {
     }
 
     public boolean finish() {
+        return DatabaseHelper.withPlayerWrites(ownerUid, this::finishReserved);
+    }
+
+    private boolean finishReserved() {
         // Avoid recursion from child finish() in GameQuest
         // when auto finishing all child quests with QUEST_STATE_UNFINISHED (below)
         synchronized (this) {

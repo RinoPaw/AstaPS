@@ -44,6 +44,7 @@ public final class DatabaseWriterManager {
 
     /** Only queued successors count; heads go straight to their pool, which bounds them. */
     private int orderedOutstanding;
+    private int reservationsOutstanding;
 
     private int synchronousActive;
     private boolean accepting = true;
@@ -92,7 +93,16 @@ public final class DatabaseWriterManager {
 
     private void submit(
             ExecutorService executor, Object entityKey, boolean capped, Runnable runnable) {
-        Objects.requireNonNull(runnable, "task");
+        enqueue(executor, entityKey, capped, Objects.requireNonNull(runnable, "task"), false);
+    }
+
+    /** Reserve a place in a key's write order before applying a business mutation. */
+    WriteReservation reserveOrdered(ExecutorService executor, Object entityKey) {
+        return new WriteReservation(enqueue(executor, Objects.requireNonNull(entityKey), false, null, true));
+    }
+
+    private WriteTask enqueue(ExecutorService executor, Object entityKey, boolean capped,
+            Runnable runnable, boolean reserved) {
         WriteTask task;
         boolean dispatch;
         lifecycle.lock();
@@ -101,14 +111,14 @@ public final class DatabaseWriterManager {
             if (!pools.containsValue(executor) || executor.isShutdown()) {
                 throw new RejectedExecutionException("Database writer is unavailable");
             }
-            if (capped
-                    && entityKey != null
-                    && ordered.containsKey(entityKey)
-                    && orderedOutstanding >= orderedCapacity) {
+            if ((reserved && reservationsOutstanding >= orderedCapacity)
+                    || (capped && entityKey != null && ordered.containsKey(entityKey)
+                            && orderedOutstanding >= orderedCapacity)) {
                 throw new RejectedExecutionException("Ordered database write capacity is full");
             }
-            task = new WriteTask(executor, entityKey, runnable);
+            task = new WriteTask(executor, entityKey, runnable, reserved);
             outstanding.add(task);
+            if (reserved) reservationsOutstanding++;
             if (entityKey == null) {
                 dispatch = true;
             } else {
@@ -120,7 +130,31 @@ public final class DatabaseWriterManager {
         } finally {
             lifecycle.unlock();
         }
-        if (dispatch) dispatch(task);
+        if (dispatch && !reserved) dispatch(task);
+        return task;
+    }
+
+    final class WriteReservation {
+        private final WriteTask task;
+
+        private WriteReservation(WriteTask task) {
+            this.task = task;
+        }
+
+        void commit(Runnable operation) {
+            Objects.requireNonNull(operation, "operation");
+            boolean head;
+            lifecycle.lock();
+            try {
+                if (task.cancelled) throw new RejectedExecutionException("Database write reservation was cancelled");
+                if (task.operation != null) throw new IllegalStateException("Write reservation already committed");
+                task.operation = operation;
+                head = ordered.get(task.entityKey).getFirst() == task;
+            } finally {
+                lifecycle.unlock();
+            }
+            if (head) dispatch(task);
+        }
     }
 
     private void requireAdmission() {
@@ -273,7 +307,7 @@ public final class DatabaseWriterManager {
             try {
                 // An inline executor may propagate the operation's exception after it finished.
                 if (task.running || !outstanding.contains(task)) throw rejection;
-                unavailable = forceStopping || task.executor.isShutdown();
+                unavailable = forceStopping || task.executor.isShutdown() || task.reserved;
                 if (unavailable) next = cancelWaiting(task);
             } finally {
                 lifecycle.unlock();
@@ -324,14 +358,16 @@ public final class DatabaseWriterManager {
     private final class WriteTask implements Runnable {
         private final ExecutorService executor;
         private final Object entityKey;
-        private final Runnable operation;
+        private Runnable operation;
+        private final boolean reserved;
         private boolean running;
         private boolean cancelled;
 
-        private WriteTask(ExecutorService executor, Object entityKey, Runnable operation) {
+        private WriteTask(ExecutorService executor, Object entityKey, Runnable operation, boolean reserved) {
             this.executor = executor;
             this.entityKey = entityKey;
             this.operation = operation;
+            this.reserved = reserved;
         }
 
         @Override
@@ -356,12 +392,13 @@ public final class DatabaseWriterManager {
                 lifecycle.lock();
                 try {
                     outstanding.remove(this);
+                    if (reserved) reservationsOutstanding--;
                     if (entityKey != null) {
                         var queue = ordered.get(entityKey);
                         if (queue.size() > 1) orderedOutstanding--;
                         queue.removeFirst();
                         if (queue.isEmpty()) ordered.remove(entityKey);
-                        else next = queue.getFirst();
+                        else if (queue.getFirst().operation != null) next = queue.getFirst();
                     }
                     changed.signalAll();
                 } finally {
@@ -385,13 +422,14 @@ public final class DatabaseWriterManager {
         WriteTask next = null;
         task.cancelled = true;
         outstanding.remove(task);
+        if (task.reserved) reservationsOutstanding--;
         if (task.entityKey != null) {
             var queue = ordered.get(task.entityKey);
             if (queue.size() > 1) orderedOutstanding--;
             boolean wasHead = queue.getFirst() == task;
             queue.remove(task);
             if (queue.isEmpty()) ordered.remove(task.entityKey);
-            else if (wasHead && !forceStopping) next = queue.getFirst();
+            else if (wasHead && !forceStopping && queue.getFirst().operation != null) next = queue.getFirst();
         }
         changed.signalAll();
         return next;

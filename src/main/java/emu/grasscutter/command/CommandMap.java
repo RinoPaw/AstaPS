@@ -812,6 +812,10 @@ public final class CommandMap {
             try {
                 CommandLine cli = configureCommandLine(
                         handler.createCommandLine(sender, target), sender, handler);
+                if (handler instanceof emu.grasscutter.command.commands.GiveCommand) {
+                    return DatabaseHelper.withPlayerWrites(target.getUid(),
+                            () -> new CommandResult(cli.execute(commandArgs)));
+                }
                 return new CommandResult(cli.execute(commandArgs));
             } catch (RuntimeException exception) {
                 LOGGER.error(

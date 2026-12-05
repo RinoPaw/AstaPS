@@ -523,21 +523,19 @@ public final class GameServer extends KcpServer implements Iterable<Player> {
                 "Server stop event",
                 () -> new ServerStopEvent(ServerEvent.Type.GAME, OffsetDateTime.now()).call());
 
-        // Log players out on the logic thread, which owns their state; the writer drain saves them.
         boolean interrupted = false;
         var logicThread = GameSessionManager.getLogicThread();
         try {
-            logicThread
-                    .submit(() -> {
-                        var sessions =
-                                this.getPlayers().values().stream()
-                                        .map(Player::getSession)
-                                        .filter(Objects::nonNull)
-                                        .toList();
-                        sessions.forEach(session ->
-                                Utils.runAll("Logout", session::close, session::handleClose));
+            var logouts = logicThread.submit(() -> List.copyOf(this.getPlayers().values()).stream()
+                    .map(Player::getSession)
+                    .filter(Objects::nonNull)
+                    .map(session -> {
+                        var logout = session.finishLogout();
+                        Utils.runAll("Logout", session::close, session::handleClose);
+                        return logout;
                     })
-                    .get(5, TimeUnit.SECONDS);
+                    .toArray(CompletableFuture[]::new)).get(5, TimeUnit.SECONDS);
+            CompletableFuture.allOf(logouts).get(5, TimeUnit.SECONDS);
         } catch (InterruptedException e) {
             interrupted = true;
         } catch (ExecutionException | TimeoutException e) {

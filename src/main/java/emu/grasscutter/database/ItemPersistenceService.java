@@ -23,19 +23,24 @@ final class ItemPersistenceService {
     }
 
     void save(GameItem item) {
-        var id = item.ensurePersistenceId();
-        writers.submitOrdered(
-                executor,
-                id,
-                () -> {
-                    // A pending save observes mutable item state. Never upsert a consumed item.
-                    if (item.getCount() > 0 && item.getOwnerId() > 0) save.accept(item);
-                    else delete.accept(item);
-                });
+        writers.submitOrdered(executor, item.ensurePersistenceId(), prepareSave(item));
+    }
+
+    Runnable prepareSave(GameItem item) {
+        item.ensurePersistenceId();
+        return () -> {
+            // A pending save observes mutable item state. Never upsert a consumed item.
+            if (item.getCount() > 0 && item.getOwnerId() > 0) save.accept(item);
+            else delete.accept(item);
+        };
     }
 
     void delete(GameItem item) {
-        var id = item.ensurePersistenceId();
-        writers.submitOrdered(executor, id, () -> delete.accept(item));
+        writers.submitOrdered(executor, item.ensurePersistenceId(), prepareDelete(item));
+    }
+
+    Runnable prepareDelete(GameItem item) {
+        item.ensurePersistenceId();
+        return () -> delete.accept(item);
     }
 }

@@ -69,6 +69,9 @@ jobs:
           --tests 'emu.grasscutter.game.quest.ParentQuestRewardTest'
           --tests 'emu.grasscutter.server.threading.KeyedTaskQueueTest'
           --tests 'emu.grasscutter.server.game.GameServerWorldTickConcurrencyTest'
+          --tests 'emu.grasscutter.server.game.GameSessionCloseTest'
+          --tests 'emu.grasscutter.database.DatabaseWriterManagerTest'
+          --tests 'emu.grasscutter.command.commands.AccountCreateArgumentsTest'
           jar -PskipHandbook=1 -Dorg.gradle.jvmargs=-Xmx4g
 
       - name: Verify CLI without server resources

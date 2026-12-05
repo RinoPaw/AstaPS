@@ -5,6 +5,7 @@ import emu.grasscutter.*;
 import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.excels.*;
 import emu.grasscutter.data.excels.quest.QuestData;
+import emu.grasscutter.database.DatabaseHelper;
 import emu.grasscutter.game.dungeons.enums.DungeonPassConditionType;
 import emu.grasscutter.game.inventory.GameItem;
 import emu.grasscutter.game.inventory.InventoryGrantBuilder;
@@ -236,6 +237,10 @@ public class GameQuest {
 
     /** Returns whether this call applied the quest state transition and its completion logic. */
     public boolean finish() {
+        return DatabaseHelper.withPlayerWrites(getOwner().getUid(), this::finishReserved);
+    }
+
+    private boolean finishReserved() {
         var event = new PlayerCompleteQuestEvent(this.getOwner(), this);
         if (!event.call()) return false;
 

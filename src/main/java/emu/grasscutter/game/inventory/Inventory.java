@@ -239,6 +239,11 @@ public class Inventory extends BasePlayerManager implements Iterable<GameItem> {
     }
 
     public synchronized InventoryAddResult addQuestRewards(Collection<GameItem> items, ActionReason reason) {
+        return writeBatch(() -> insertQuestRewards(items, reason),
+                InventoryAddResult.rejected(items, InventoryAddResult.Status.AUTHORIZATION_FAILED));
+    }
+
+    private InventoryAddResult insertQuestRewards(Collection<GameItem> items, ActionReason reason) {
         var entries = new ArrayList<InventoryAddResult.Entry>();
         for (var item : items) {
             var data = item.getItemData();
@@ -288,13 +293,10 @@ public class Inventory extends BasePlayerManager implements Iterable<GameItem> {
         }
         Objects.requireNonNull(authorize, "authorize");
         Objects.requireNonNull(confirmed, "confirmed");
-        return InventoryRewardAdmission.grantIfAccepted(
-                items,
-                this::getInventoryTab,
-                this::getVirtualItemCount,
-                authorize,
-                confirmed,
-                accepted -> addItemsInternal(accepted, reason, false, false, true));
+        return writeBatch(() -> InventoryRewardAdmission.grantIfAccepted(
+                items, this::getInventoryTab, this::getVirtualItemCount, authorize, confirmed,
+                accepted -> addItemsInternal(accepted, reason, false, false, true)),
+                InventoryAddResult.rejected(items, InventoryAddResult.Status.AUTHORIZATION_FAILED));
     }
 
     /**
@@ -307,6 +309,20 @@ public class Inventory extends BasePlayerManager implements Iterable<GameItem> {
             boolean notifyAvatarCard,
             boolean allowCurrencyFallback,
             boolean persistHistory) {
+        return writeBatch(() -> insertItems(items, reason, notifyAvatarCard, allowCurrencyFallback, persistHistory),
+                InventoryAddResult.rejected(items, InventoryAddResult.Status.AUTHORIZATION_FAILED));
+    }
+
+    private <T> T writeBatch(java.util.function.Supplier<T> operation, T refused) {
+        try {
+            return DatabaseHelper.withPlayerWrites(player.getUid(), operation);
+        } catch (java.util.concurrent.RejectedExecutionException rejected) {
+            return refused;
+        }
+    }
+
+    private InventoryAddResult insertItems(Collection<GameItem> items, ActionReason reason,
+            boolean notifyAvatarCard, boolean allowCurrencyFallback, boolean persistHistory) {
         if (items == null || items.isEmpty()) {
             return new InventoryAddResult(List.of());
         }
@@ -801,8 +817,10 @@ public class Inventory extends BasePlayerManager implements Iterable<GameItem> {
         if (id <= 0 || count < 0) return false;
         if (count == 0) return true;
         if (this.getVirtualItemCount(id) < count) return false;
-        this.payVirtualItem(id, count);
-        return true;
+        return writeBatch(() -> {
+            this.payVirtualItem(id, count);
+            return true;
+        }, false);
     }
 
     public boolean payItem(ItemParamData costItem) {
@@ -855,10 +873,12 @@ public class Inventory extends BasePlayerManager implements Iterable<GameItem> {
         if (totals == null || !canPayQuote(totals)) {
             return false;
         }
-        for (var cost : totals.entrySet()) {
-            payVirtualItem(cost.getKey(), cost.getValue());
-        }
-        return true;
+        return writeBatch(() -> {
+            for (var cost : totals.entrySet()) {
+                payVirtualItem(cost.getKey(), cost.getValue());
+            }
+            return true;
+        }, false);
     }
 
     /** Removes the entire stock of each configured material after validating the whole list. */

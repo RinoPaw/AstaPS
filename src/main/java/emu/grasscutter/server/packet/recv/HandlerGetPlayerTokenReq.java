@@ -18,6 +18,7 @@ import emu.grasscutter.utils.helpers.ByteHelper;
 import java.nio.ByteBuffer;
 import java.security.Signature;
 import java.util.concurrent.ThreadPoolExecutor;
+import java.util.concurrent.TimeUnit;
 import javax.crypto.Cipher;
 
 @Opcodes(PacketOpcodes.GetPlayerTokenReq)
@@ -160,35 +161,52 @@ public class HandlerGetPlayerTokenReq extends PacketHandler {
         var session = login.session();
         session.setAccount(account);
 
-        boolean kicked = false;
         var exists = Grasscutter.getGameServer().getPlayerByAccountId(login.accountId());
-        if (exists != null) {
-            var existsSession = exists.getSession();
-            if (existsSession != session) {
-                exists.onLogout();
-                existsSession.close();
-                Grasscutter.getLogger()
-                        .warn(
-                                "Player {} was kicked due to duplicated login",
+        if (exists != null && exists.getSession() != session) {
+            var oldSession = exists.getSession();
+            oldSession.finishLogout().whenComplete((ignored, failure) ->
+                    GameSessionManager.getLogicThread().execute(() -> login.guarded(() -> {
+                        oldSession.close();
+                        if (failure != null) {
+                            throw new IllegalStateException("Previous player session could not log out", failure);
+                        }
+                        Grasscutter.getLogger().warn("Player {} was kicked due to duplicated login",
                                 account.getUsername());
-                kicked = true;
-            }
+                        beginPlayerLookup(login);
+                    })));
+            return;
         }
 
-        if (!kicked) {
-
-            if (Grasscutter.getConfig().account.maxPlayer > -1
+        if (Grasscutter.getConfig().account.maxPlayer > -1
                 && Grasscutter.getGameServer().getPlayers().size() >= Grasscutter.getConfig().account.maxPlayer) {
-                login.close();
-                return;
-            }
+            login.close();
+            return;
         }
+        beginPlayerLookup(login);
+    }
 
-        var event = new PlayerCreationEvent(session, Player.class);
+    private static void beginPlayerLookup(Login login) {
+        var event = new PlayerCreationEvent(login.session(), Player.class);
         event.call();
-
         var playerClass = event.getPlayerClass();
-        login.offLogic(() -> findPlayer(login, playerClass));
+        login.offLogic(() -> awaitPreviousWrites(login, playerClass));
+    }
+
+    private static void awaitPreviousWrites(Login login, Class<? extends Player> playerClass) {
+        var account = login.session().getAccount();
+        var previous = DatabaseHelper.getPlayerByAccount(account, playerClass);
+        if (previous == null) {
+            findPlayer(login, playerClass);
+            return;
+        }
+        DatabaseHelper.playerWritesFinished(previous.getUid()).orTimeout(10, TimeUnit.SECONDS)
+                .whenComplete((ignored, failure) -> LOGIN_EXECUTOR.execute(() ->
+                        login.guarded(() -> {
+                            if (failure != null) {
+                                throw new IllegalStateException("Previous player writes did not finish", failure);
+                            }
+                            findPlayer(login, playerClass);
+                        })));
     }
 
     /** Database: finds or creates the player and applies an IP ban. */

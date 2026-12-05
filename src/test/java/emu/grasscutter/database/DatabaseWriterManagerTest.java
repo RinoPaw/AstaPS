@@ -11,6 +11,30 @@ import org.junit.jupiter.api.Test;
 
 class DatabaseWriterManagerTest {
     @Test
+    void reservationsHoldPlayerOrderAndBoundNewAdmissionBeforeMutation() throws Exception {
+        try (var worker = Executors.newFixedThreadPool(2)) {
+            var manager = new DatabaseWriterManager(Map.of("player", worker), 2);
+            var first = manager.reserveOrdered(worker, 1);
+            var second = manager.reserveOrdered(worker, 1);
+            assertThrows(RejectedExecutionException.class, () -> manager.reserveOrdered(worker, 2));
+
+            var order = new CopyOnWriteArrayList<Integer>();
+            second.commit(() -> order.add(2));
+            var unrelated = new CompletableFuture<Void>();
+            manager.submitOrderedUncapped(worker, 2, () -> unrelated.complete(null));
+            unrelated.get(3, TimeUnit.SECONDS);
+            assertTrue(order.isEmpty());
+
+            first.commit(() -> order.add(1));
+            var drained = new CompletableFuture<Void>();
+            manager.submitOrderedUncapped(worker, 1, () -> drained.complete(null));
+            drained.get(3, TimeUnit.SECONDS);
+            assertEquals(List.of(1, 2), order);
+            assertTrue(manager.shutdown(Duration.ofSeconds(3)).completed());
+        }
+    }
+
+    @Test
     void shutdownDrainsAllFourWritersBeforeReportingSuccess() throws Exception {
         var fixture = new Fixture();
         var started = new CountDownLatch(4);

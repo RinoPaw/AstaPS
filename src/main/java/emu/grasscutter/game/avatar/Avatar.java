@@ -503,6 +503,10 @@ public class Avatar {
         }
         if (getEquipBySlot(itemEquipType) == item) return true;
 
+        return DatabaseHelper.withPlayerWrites(getOwnerId(), () -> equipReserved(item, itemEquipType, shouldRecalc));
+    }
+
+    private boolean equipReserved(GameItem item, EquipType itemEquipType, boolean shouldRecalc) {
         // Check if other avatars have this item equipped
         Avatar otherAvatar = getPlayer().getAvatars().getAvatarById(item.getEquipCharacter());
         if (otherAvatar != null) {

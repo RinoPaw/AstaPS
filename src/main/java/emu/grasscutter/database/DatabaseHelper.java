@@ -223,13 +223,25 @@ public final class DatabaseHelper {
                     databaseThreadFactory("database-group"),
                     new ThreadPoolExecutor.AbortPolicy());
 
+    private static final ExecutorService playerWriteExecutor =
+            Executors.newFixedThreadPool(coreThreads(2), databaseThreadFactory("database-player"));
+
+    private record PlayerWriteKey(int uid) {}
+
+    private record PlayerWriteBatch(int uid, List<Runnable> writes) {}
+
+    private static final ThreadLocal<PlayerWriteBatch> playerWriteBatch = new ThreadLocal<>();
+
     private static final DatabaseWriterManager databaseWriters =
             new DatabaseWriterManager(
                     Map.of(
                             "default", eventExecutor,
                             "account", eventExecutorAccount,
                             "item", eventExecutorItem,
-                            "group", eventExecutorGroup));
+                            "group", eventExecutorGroup,
+                            "player", playerWriteExecutor),
+                    DEFAULT_QUEUE_CAPACITY + ACCOUNT_QUEUE_CAPACITY + ITEM_QUEUE_CAPACITY
+                            + GROUP_QUEUE_CAPACITY);
 
     private static final ItemPersistenceService itemWrites =
             new ItemPersistenceService(
@@ -237,6 +249,48 @@ public final class DatabaseHelper {
                     eventExecutorItem,
                     DatabaseHelper::saveWithRetry,
                     item -> DatabaseManager.getGameDatastore().delete(item));
+
+    /**
+     * Reserve the complete write batch before the caller mutates player state. Nested writes for
+     * the same owner are captured in program order and dispatched as one asynchronous operation.
+     */
+    public static <T> T withPlayerWrites(int uid, Supplier<T> change) {
+        if (uid <= 0) return change.get();
+        var previous = playerWriteBatch.get();
+        if (previous != null && previous.uid() == uid) return change.get();
+        var reservation = databaseWriters.reserveOrdered(playerWriteExecutor, new PlayerWriteKey(uid));
+        var batch = new PlayerWriteBatch(uid, new ArrayList<>());
+        playerWriteBatch.set(batch);
+        try {
+            return change.get();
+        } finally {
+            if (previous == null) playerWriteBatch.remove();
+            else playerWriteBatch.set(previous);
+            reservation.commit(() -> {
+                for (var write : batch.writes()) {
+                    try {
+                        write.run();
+                    } catch (RuntimeException failure) {
+                        Grasscutter.getLogger().error("Player database write failed for uid={}", uid, failure);
+                    }
+                }
+            });
+        }
+    }
+
+    private static void submitPlayerWrite(int uid, Runnable write) {
+        withPlayerWrites(uid, () -> {
+            playerWriteBatch.get().writes().add(write);
+            return null;
+        });
+    }
+
+    public static CompletableFuture<Void> playerWritesFinished(int uid) {
+        var completed = new CompletableFuture<Void>();
+        databaseWriters.submitOrderedUncapped(
+                playerWriteExecutor, new PlayerWriteKey(uid), () -> completed.complete(null));
+        return completed;
+    }
 
     static DatabaseWriterManager getWriterManager() {
         return databaseWriters;
@@ -454,7 +508,17 @@ public final class DatabaseHelper {
 
         // The three types are unrelated, so the order of these tests carries no meaning.
         if (object instanceof GameItem gameItem) {
-            itemWrites.save(gameItem);
+            if (gameItem.getOwnerId() > 0) {
+                submitPlayerWrite(gameItem.getOwnerId(), itemWrites.prepareSave(gameItem));
+            } else {
+                itemWrites.save(gameItem);
+            }
+        } else if (object instanceof Player player && player.getUid() > 0) {
+            submitPlayerWrite(player.getUid(), () -> saveWithRetry(player));
+        } else if (object instanceof Avatar avatar && avatar.getOwnerId() > 0) {
+            submitPlayerWrite(avatar.getOwnerId(), () -> saveWithRetry(avatar));
+        } else if (object instanceof GameMainQuest quest && quest.getOwnerUid() > 0) {
+            submitPlayerWrite(quest.getOwnerUid(), () -> saveWithRetry(quest));
         } else if (object instanceof SceneGroupInstance groupInstance) {
             submitGroupSave(groupInstance);
         } else if (object instanceof Account account) {
@@ -836,7 +900,11 @@ public final class DatabaseHelper {
     }
 
     public static void deleteItem(GameItem item) {
-        itemWrites.delete(item);
+        if (item.getOwnerId() > 0) {
+            submitPlayerWrite(item.getOwnerId(), itemWrites.prepareDelete(item));
+        } else {
+            itemWrites.delete(item);
+        }
     }
 
     /**
@@ -951,7 +1019,9 @@ public final class DatabaseHelper {
     }
 
     public static void deleteQuest(GameMainQuest quest) {
-        DatabaseHelper.asyncOperation(() -> DatabaseManager.getGameDatastore().delete(quest));
+        Runnable delete = () -> DatabaseManager.getGameDatastore().delete(quest);
+        if (quest.getOwnerUid() > 0) submitPlayerWrite(quest.getOwnerUid(), delete);
+        else DatabaseHelper.asyncOperation(delete);
     }
 
     public static GameHome getHomeByUid(int id) {

@@ -14,7 +14,10 @@ class GameSessionCloseTest {
         var session = new RecordingSession(player);
         session.onConnected(new FakeTunnel());
 
-        assertThrows(IllegalStateException.class, session::handleClose);
+        session.handleClose();
+        var failure = assertThrows(java.util.concurrent.CompletionException.class,
+                () -> session.finishLogout().join());
+        assertInstanceOf(IllegalStateException.class, failure.getCause());
         assertEquals(1, session.sent);
         assertFalse(session.isConnected());
 

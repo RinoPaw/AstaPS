@@ -6,12 +6,14 @@ import emu.grasscutter.data.common.ItemParamData;
 import emu.grasscutter.data.excels.ItemData;
 import emu.grasscutter.data.excels.avatar.*;
 import emu.grasscutter.data.excels.weapon.WeaponPromoteData;
+import emu.grasscutter.database.DatabaseHelper;
 import emu.grasscutter.game.avatar.Avatar;
 import emu.grasscutter.game.inventory.*;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.props.*;
 import emu.grasscutter.game.props.ItemUseAction.*;
 import emu.grasscutter.game.quest.enums.QuestContent;
+import emu.grasscutter.net.packet.BasePacket;
 import emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam;
 import emu.grasscutter.net.proto.MaterilaInfoOuterClass.MaterilaInfo;
 import emu.grasscutter.net.proto.RetcodeOuterClass.Retcode;
@@ -21,6 +23,8 @@ import emu.grasscutter.server.packet.send.*;
 import emu.grasscutter.utils.Utils;
 import it.unimi.dsi.fastutil.ints.*;
 import java.util.*;
+import java.util.concurrent.RejectedExecutionException;
+import java.util.function.Supplier;
 import lombok.val;
 
 public class InventorySystem extends BaseGameSystem {
@@ -48,6 +52,17 @@ public class InventorySystem extends BaseGameSystem {
 
     public InventorySystem(GameServer server) {
         super(server);
+    }
+
+    private static void applyPlayerWrites(Player player, Runnable change, Supplier<BasePacket> refused) {
+        try {
+            DatabaseHelper.withPlayerWrites(player.getUid(), () -> {
+                change.run();
+                return null;
+            });
+        } catch (RejectedExecutionException overloaded) {
+            player.sendPacket(refused.get());
+        }
     }
 
     /**
@@ -159,7 +174,9 @@ public class InventorySystem extends BaseGameSystem {
         var inventory = player.getInventory();
         synchronized (player) {
             synchronized (inventory) {
-                upgradeRelic(player, inventory, targetGuid, foodRelicList, list);
+                applyPlayerWrites(player,
+                        () -> upgradeRelic(player, inventory, targetGuid, foodRelicList, list),
+                        () -> new PacketReliquaryUpgradeRsp(targetGuid, Retcode.RET_FAIL));
             }
         }
     }
@@ -395,7 +412,9 @@ public class InventorySystem extends BaseGameSystem {
             List<ItemParam> itemParamList) {
         var inventory = player.getInventory();
         synchronized (inventory) {
-            upgradeWeapon(player, inventory, targetGuid, foodWeaponGuidList, itemParamList);
+            applyPlayerWrites(player,
+                    () -> upgradeWeapon(player, inventory, targetGuid, foodWeaponGuidList, itemParamList),
+                    () -> new PacketWeaponUpgradeRsp(targetGuid, Retcode.RET_FAIL));
         }
     }
 
@@ -468,7 +487,8 @@ public class InventorySystem extends BaseGameSystem {
     public void refineWeapon(Player player, long targetGuid, long feedGuid) {
         var inventory = player.getInventory();
         synchronized (inventory) {
-            refineWeapon(player, inventory, targetGuid, feedGuid);
+            applyPlayerWrites(player, () -> refineWeapon(player, inventory, targetGuid, feedGuid),
+                    () -> new PacketWeaponAwakenRsp(targetGuid, Retcode.RET_FAIL));
         }
     }
 
@@ -547,6 +567,11 @@ public class InventorySystem extends BaseGameSystem {
     }
 
     public void promoteWeapon(Player player, long targetGuid) {
+        applyPlayerWrites(player, () -> promoteWeaponReserved(player, targetGuid),
+                () -> new PacketWeaponPromoteRsp(targetGuid, Retcode.RET_FAIL));
+    }
+
+    private void promoteWeaponReserved(Player player, long targetGuid) {
         GameItem weapon = player.getInventory().getItemByGuid(targetGuid);
 
         if (weapon == null || weapon.getItemType() != ItemType.ITEM_WEAPON) {
@@ -604,6 +629,11 @@ public class InventorySystem extends BaseGameSystem {
     }
 
     public void promoteAvatar(Player player, long guid) {
+        applyPlayerWrites(player, () -> promoteAvatarReserved(player, guid),
+                () -> new PacketAvatarPromoteRsp(guid, Retcode.RET_FAIL));
+    }
+
+    private void promoteAvatarReserved(Player player, long guid) {
         Avatar avatar = player.getAvatars().getAvatarByGuid(guid);
 
         // Sanity checks
@@ -733,6 +763,11 @@ public class InventorySystem extends BaseGameSystem {
 
     // New Upgrade UI in 4.5
     public void upgradeAvatar(Player player, long guid, List<ItemParam> itemParamList) {
+        applyPlayerWrites(player, () -> upgradeAvatarReserved(player, guid, itemParamList),
+                () -> new PacketAvatarUpgradeRsp(guid, Retcode.RET_FAIL));
+    }
+
+    private void upgradeAvatarReserved(Player player, long guid, List<ItemParam> itemParamList) {
         Avatar avatar = player.getAvatars().getAvatarByGuid(guid);
 
         // Sanity checks
@@ -893,7 +928,8 @@ public class InventorySystem extends BaseGameSystem {
         var inventory = player.getInventory();
         synchronized (player) {
             synchronized (inventory) {
-                destroyMaterial(player, inventory, list);
+                applyPlayerWrites(player, () -> destroyMaterial(player, inventory, list),
+                        () -> new PacketDestroyMaterialRsp(Retcode.RET_FAIL));
             }
         }
     }

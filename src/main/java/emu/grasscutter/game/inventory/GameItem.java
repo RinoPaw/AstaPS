@@ -184,6 +184,15 @@ public class GameItem implements InventoryItem {
         return copy;
     }
 
+    /** Capture the stored item state for an ordered database write. */
+    public GameItem snapshotForPersistence() {
+        var snapshot = copyForGrant();
+        snapshot.id = ensurePersistenceId();
+        snapshot.ownerId = this.ownerId;
+        snapshot.equipCharacter = this.equipCharacter;
+        return snapshot;
+    }
+
     public int getOwnerId() {
         return ownerId;
     }

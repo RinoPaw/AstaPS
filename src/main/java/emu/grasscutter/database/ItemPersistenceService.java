@@ -27,12 +27,10 @@ final class ItemPersistenceService {
     }
 
     Runnable prepareSave(GameItem item) {
-        item.ensurePersistenceId();
-        return () -> {
-            // A pending save observes mutable item state. Never upsert a consumed item.
-            if (item.getCount() > 0 && item.getOwnerId() > 0) save.accept(item);
-            else delete.accept(item);
-        };
+        var snapshot = item.snapshotForPersistence();
+        return snapshot.getCount() > 0 && snapshot.getOwnerId() > 0
+                ? () -> save.accept(snapshot)
+                : () -> delete.accept(snapshot);
     }
 
     void delete(GameItem item) {

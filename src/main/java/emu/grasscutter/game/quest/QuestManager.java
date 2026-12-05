@@ -14,7 +14,7 @@ import emu.grasscutter.game.world.Position;
 import emu.grasscutter.net.proto.GivingRecordOuterClass.GivingRecord;
 import emu.grasscutter.server.packet.send.*;
 import emu.grasscutter.utils.ConversionUtils;
-import io.netty.util.concurrent.FastThreadLocalThread;
+import emu.grasscutter.server.threading.GameTaskQueues;
 import it.unimi.dsi.fastutil.ints.*;
 import java.util.*;
 import java.util.concurrent.*;
@@ -36,16 +36,15 @@ public final class QuestManager extends BasePlayerManager {
     private transient long nextRangeCheckTime;
     private int lastReadySceneId;
 
-    // One thread, not four: quest events mutate shared quest state and racing them corrupted it.
-    public static final ExecutorService eventExecutor =
-            new ThreadPoolExecutor(
-                    1,
-                    1,
-                    60,
-                    TimeUnit.SECONDS,
-                    new LinkedBlockingDeque<>(1000),
-                    FastThreadLocalThread::new,
-                    new ThreadPoolExecutor.CallerRunsPolicy());
+    public CompletableFuture<Void> enqueue(Runnable action) {
+        var result = GameTaskQueues.PLAYER.submit(player.getUid(), action);
+        result.whenComplete((ignored, failure) -> {
+            if (failure != null) {
+                Grasscutter.getLogger().error("Quest work failed for uid={}", player.getUid(), failure);
+            }
+        });
+        return result;
+    }
 
     public static long getQuestKey(int mainQuestId) {
         QuestEncryptionKey questEncryptionKey =
@@ -391,7 +390,7 @@ public final class QuestManager extends BasePlayerManager {
      */
     public void onActivitiesReady() {
         if (isQuestingActive())
-            eventExecutor.submit(() -> LiyueActFourEntrySupport.resumeNextChapter(this));
+            enqueue(() -> LiyueActFourEntrySupport.resumeNextChapter(this));
     }
 
     public void onLogin() {
@@ -422,8 +421,8 @@ public final class QuestManager extends BasePlayerManager {
 
         if (isQuestingActive()) {
             this.resumeMainQuestHandoffs();
-            eventExecutor.submit(() -> LiyueDainsleifEntrySupport.resumeOnLogin(this));
-            eventExecutor.submit(() -> MondstadtStoryQuestSupport.resumeOnLogin(this));
+            enqueue(() -> LiyueDainsleifEntrySupport.resumeOnLogin(this));
+            enqueue(() -> MondstadtStoryQuestSupport.resumeOnLogin(this));
             // The next chapter after Liyue Act IV waits for onActivitiesReady.
         }
 
@@ -757,11 +756,11 @@ public final class QuestManager extends BasePlayerManager {
     }
 
     public void queueEvent(QuestContent condType, String paramStr, int... params) {
-        eventExecutor.submit(() -> triggerEvent(condType, paramStr, params));
+        enqueue(() -> triggerEvent(condType, paramStr, params));
     }
 
     public void queueEvent(QuestCond condType, String paramStr, int... params) {
-        eventExecutor.submit(() -> triggerEvent(condType, paramStr, params));
+        enqueue(() -> triggerEvent(condType, paramStr, params));
     }
 
     public void triggerEvent(QuestCond condType, String paramStr, int... params) {
@@ -889,7 +888,7 @@ public final class QuestManager extends BasePlayerManager {
                 .forEach(type -> queueEvent(type));
         if (isQuestingActive()) LiyueRescuePlotRecovery.replayReportedCompletion(quest);
         // Keep replay checks on the quest event queue, after any queued begin actions.
-        eventExecutor.submit(() -> conditions.forEach(this::recheckWithEventParams));
+        enqueue(() -> conditions.forEach(this::recheckWithEventParams));
     }
 
     private static boolean recheckWithoutEventParams(QuestContent type) {

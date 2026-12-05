@@ -92,7 +92,7 @@ final class ParentQuestRewardTest {
 
     @AfterEach
     void restore() throws Exception {
-        QuestManager.eventExecutor.submit(() -> {}).get(5, TimeUnit.SECONDS);
+        player.getQuestManager().enqueue(() -> {}).get(5, TimeUnit.SECONDS);
         GameData.setConfigGlobalCombat(oldCombat);
         if (oldMain == null) GameData.getMainQuestDataMap().remove(MAIN);
         else GameData.getMainQuestDataMap().put(MAIN, oldMain);

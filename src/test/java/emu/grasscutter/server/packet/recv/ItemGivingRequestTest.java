@@ -14,7 +14,6 @@ import emu.grasscutter.game.inventory.ItemType;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.quest.GameMainQuest;
 import emu.grasscutter.game.quest.GameQuest;
-import emu.grasscutter.game.quest.QuestManager;
 import emu.grasscutter.game.quest.QuestSystem;
 import emu.grasscutter.game.quest.enums.ParentQuestState;
 import emu.grasscutter.game.quest.enums.QuestState;
@@ -260,8 +259,8 @@ final class ItemGivingRequestTest {
         return ItemGivingRsp.parseFrom(packet.getData());
     }
 
-    private static void awaitEvents() throws Exception {
-        QuestManager.eventExecutor.submit(() -> {}).get(5, TimeUnit.SECONDS);
+    private void awaitEvents() throws Exception {
+        player.getQuestManager().enqueue(() -> {}).get(5, TimeUnit.SECONDS);
     }
 
     private static void assertCounts(

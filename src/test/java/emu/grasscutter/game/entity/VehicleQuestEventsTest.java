@@ -105,7 +105,7 @@ final class VehicleQuestEventsTest {
         var system = new QuestSystem(null);
         var differentVehicle = exitAction("\"45007001\"");
         system.triggerExec(quest, differentVehicle, differentVehicle.getParam());
-        awaitQuestQueue();
+        awaitQuestQueue(guest);
         assertEquals(List.of(ownerMember, guestMember), vehicle.getVehicleMembers());
         assertTrue(guest.vehiclePackets.isEmpty());
 
@@ -113,7 +113,7 @@ final class VehicleQuestEventsTest {
         assertEquals(QuestExec.QUEST_EXEC_EXIT_VEHICLE, action.getType());
         system.triggerExec(quest, action, action.getParam());
         system.triggerExec(quest, action, action.getParam());
-        awaitQuestQueue();
+        awaitQuestQueue(guest);
 
         assertEquals(List.of(ownerMember), vehicle.getVehicleMembers());
         assertSame(vehicle, scene.getEntities().get(vehicle.getId()));
@@ -183,9 +183,9 @@ final class VehicleQuestEventsTest {
                 QuestData.QuestExecParam.class);
     }
 
-    private static void awaitQuestQueue() throws Exception {
-        QuestManager.eventExecutor.submit(() -> {}).get(5, TimeUnit.SECONDS);
-        QuestManager.eventExecutor.submit(() -> {}).get(5, TimeUnit.SECONDS);
+    private static void awaitQuestQueue(Player player) throws Exception {
+        player.getQuestManager().enqueue(() -> {}).get(5, TimeUnit.SECONDS);
+        player.getQuestManager().enqueue(() -> {}).get(5, TimeUnit.SECONDS);
     }
 
     @Test

@@ -29,7 +29,6 @@ import emu.grasscutter.server.event.player.PlayerTeleportEvent.TeleportType;
 import emu.grasscutter.server.game.GameServer;
 import emu.grasscutter.server.packet.send.*;
 import emu.grasscutter.utils.ConversionUtils;
-import io.netty.util.concurrent.FastThreadLocalThread;
 import it.unimi.dsi.fastutil.ints.Int2ObjectMap;
 import it.unimi.dsi.fastutil.ints.Int2ObjectMaps;
 import it.unimi.dsi.fastutil.ints.Int2ObjectOpenHashMap;
@@ -37,11 +36,10 @@ import java.util.ArrayList;
 import java.util.Collections;
 import java.util.Iterator;
 import java.util.List;
-import java.util.concurrent.ExecutorService;
+import emu.grasscutter.server.threading.GameTaskQueues;
+import java.util.concurrent.CompletableFuture;
 import java.util.concurrent.Future;
 import java.util.concurrent.FutureTask;
-import java.util.concurrent.LinkedBlockingDeque;
-import java.util.concurrent.ThreadPoolExecutor;
 import java.util.concurrent.TimeUnit;
 import javax.annotation.Nullable;
 import lombok.Getter;
@@ -69,16 +67,6 @@ public class World implements Iterable<Player> {
     @Getter protected int tickCount = 0;
     @Getter private boolean isPaused = false;
     @Getter private long currentWorldTime;
-
-    private static final ExecutorService eventExecutor =
-            new ThreadPoolExecutor(
-                    4,
-                    4,
-                    60,
-                    TimeUnit.SECONDS,
-                    new LinkedBlockingDeque<>(1000),
-                    FastThreadLocalThread::new,
-                    new ThreadPoolExecutor.AbortPolicy());
 
     public World(Player player) {
         this(player, false);
@@ -363,13 +351,6 @@ public class World implements Iterable<Player> {
                     @Override
                     public void run() {
                         if (isCancelled()) return;
-                        try {
-                            Thread.sleep(delayMs);
-                        } catch (InterruptedException interrupted) {
-                            cancel(false);
-                            Thread.currentThread().interrupt();
-                            return;
-                        }
                         synchronized (player) {
                             if (player.getQueuedTeleport() != this) {
                                 cancel(false);
@@ -390,7 +371,8 @@ public class World implements Iterable<Player> {
             var previous = player.getQueuedTeleport();
             if (previous != null) previous.cancel(true);
             player.setQueuedTeleport(transfer);
-            eventExecutor.execute(transfer);
+            CompletableFuture.delayedExecutor(Math.max(0, delayMs), TimeUnit.MILLISECONDS)
+                    .execute(() -> GameTaskQueues.WORLD.submit(this, transfer));
         }
         return transfer;
     }

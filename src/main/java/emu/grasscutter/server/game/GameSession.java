@@ -1,5 +1,6 @@
 package emu.grasscutter.server.game;
 
+import emu.grasscutter.server.threading.GameTaskQueues;
 import static emu.grasscutter.utils.lang.Language.translate;
 
 import emu.grasscutter.Grasscutter;
@@ -311,7 +312,7 @@ public class GameSession implements GameSessionManager.KcpChannel {
                 prevPayloadLen = payloadLength;
                 prevStart = pktStart;
 
-                getServer().getPacketHandler().handle(this, opcode, header, payload);
+                handlePacket(opcode, header, payload);
             }
         } catch (Throwable e) {
             // The rest of this datagram is lost either way, but printed to the console it never
@@ -327,6 +328,28 @@ public class GameSession implements GameSessionManager.KcpChannel {
 
             packet.release();
         }
+    }
+
+    private void handlePacket(int opcode, byte[] header, byte[] payload) {
+        var player = getPlayer();
+        boolean worldPacket = opcode == PacketOpcodes.UnionCmdNotify
+                || opcode == PacketOpcodes.CombatInvocationsNotify
+                || opcode == PacketOpcodes.AbilityInvocationsNotify;
+        if (player != null && isActive() && worldPacket) {
+            var context = player.worldContext();
+            if (context.world() == null || context.scene() == null) return;
+            GameTaskQueues.WORLD.submit(context.world(), () -> {
+                if (player.isCurrent(context)) {
+                    getServer().getPacketHandler().handle(this, opcode, header, payload);
+                }
+            }).whenComplete((ignored, failure) -> {
+                if (failure != null) {
+                    Grasscutter.getLogger().error("World packet {} failed for uid={}", opcode, player.getUid(), failure);
+                }
+            });
+            return;
+        }
+        getServer().getPacketHandler().handle(this, opcode, header, payload);
     }
 
     @Override

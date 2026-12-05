@@ -170,7 +170,7 @@ final class PlayerProgressManagerOpenStateTest {
             assertEquals(1, player.getProgressManager().getOpenState(47));
             assertEquals(1, parent.saves);
         } finally {
-            awaitQuestEvents();
+            awaitQuestEvents(player);
             GameData.getOpenStateList().clear();
             GameData.getOpenStateList().addAll(previous);
         }
@@ -206,16 +206,15 @@ final class PlayerProgressManagerOpenStateTest {
             player.getProgressManager().tryUnlockOpenStates(false);
             assertEquals(0, player.getProgressManager().getOpenState(47));
         } finally {
-            awaitQuestEvents();
+            awaitQuestEvents(player);
             GameData.getOpenStateList().clear();
             GameData.getOpenStateList().addAll(previous);
         }
     }
 
-    private static void awaitQuestEvents() {
+    private static void awaitQuestEvents(Player player) {
         try {
-            emu.grasscutter.game.quest.QuestManager.eventExecutor
-                    .submit(() -> {})
+            player.getQuestManager().enqueue(() -> {})
                     .get(5, java.util.concurrent.TimeUnit.SECONDS);
         } catch (InterruptedException exception) {
             Thread.currentThread().interrupt();

@@ -14,7 +14,6 @@ import emu.grasscutter.database.MorphiaDocuments;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.player.PlayerProgress;
 import emu.grasscutter.game.quest.GameQuest;
-import emu.grasscutter.game.quest.QuestManager;
 import emu.grasscutter.game.quest.QuestSystem;
 import emu.grasscutter.game.quest.enums.QuestExec;
 import emu.grasscutter.net.packet.BasePacket;
@@ -162,7 +161,7 @@ final class ExecSetMapLayerUnlockStateTest {
         var action = action(layers, state);
         assertEquals(QuestExec.QUEST_EXEC_SET_MAP_LAYER_UNLOCK_STATE, action.getType());
         questSystem.triggerExec(quest, action, action.getParam());
-        QuestManager.eventExecutor.submit(() -> {}).get(5, TimeUnit.SECONDS);
+        player.getQuestManager().enqueue(() -> {}).get(5, TimeUnit.SECONDS);
     }
 
     private static QuestData.QuestExecParam action(String layers, String state) {

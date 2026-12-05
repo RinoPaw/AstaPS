@@ -47,6 +47,7 @@ import it.unimi.dsi.fastutil.ints.*;
 import java.net.*;
 import java.time.*;
 import java.util.*;
+import emu.grasscutter.server.threading.GameTaskQueues;
 import java.util.concurrent.*;
 import kcp.highway.*;
 import lombok.*;
@@ -334,27 +335,29 @@ public final class GameServer extends KcpServer implements Iterable<Player> {
             synchronized (this.worlds) {
                 worldSnapshot = new ArrayList<>(this.worlds);
             }
+            var worldTicks = new ArrayList<CompletableFuture<Void>>();
             for (World world : worldSnapshot) {
-                if (!this.worlds.contains(world)) continue;
-                try {
-                    if (world.onTick()) {
-                        this.removeWorldIfEmpty(world);
+                worldTicks.add(GameTaskQueues.WORLD.submit(world, () -> {
+                    if (!this.worlds.contains(world)) return;
+                    try {
+                        if (world.onTick()) this.removeWorldIfEmpty(world);
+                    } catch (Throwable failure) {
+                        Grasscutter.getLogger().error("A world threw while ticking.", failure);
                     }
-                } catch (Throwable e) {
-                    Grasscutter.getLogger().error("A world threw while ticking.", e);
-                }
+                }));
             }
+            CompletableFuture.allOf(worldTicks.toArray(CompletableFuture[]::new)).join();
 
-            this.players
-                    .values()
-                    .forEach(player -> {
+            var playerTicks = this.players.values().stream()
+                    .map(player -> GameTaskQueues.PLAYER.submit(player.getUid(), () -> {
                         try {
                             player.onTick();
-                        } catch (Throwable e) {
-                            Grasscutter.getLogger()
-                                    .error("Player {} threw while ticking.", player.getUid(), e);
+                        } catch (Throwable failure) {
+                            Grasscutter.getLogger().error("Player {} threw while ticking.", player.getUid(), failure);
                         }
-                    });
+                    }))
+                    .toArray(CompletableFuture[]::new);
+            CompletableFuture.allOf(playerTicks).join();
 
             try {
                 this.getScheduler().runTasks();

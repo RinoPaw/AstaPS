@@ -9,7 +9,6 @@ import emu.grasscutter.data.excels.quest.QuestData;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.quest.GameMainQuest;
 import emu.grasscutter.game.quest.GameQuest;
-import emu.grasscutter.game.quest.QuestManager;
 import emu.grasscutter.game.quest.QuestSystem;
 import emu.grasscutter.game.quest.enums.QuestExec;
 import emu.grasscutter.net.packet.BasePacket;
@@ -102,8 +101,8 @@ final class ExecRandomQuestVarTest {
                         QuestData.QuestExecParam.class);
         assertEquals(type, action.getType());
         new QuestSystem(null).triggerExec(quest, action, action.getParam());
-        QuestManager.eventExecutor.submit(() -> {}).get(5, TimeUnit.SECONDS);
-        QuestManager.eventExecutor.submit(() -> {}).get(5, TimeUnit.SECONDS);
+        quest.getOwner().getQuestManager().enqueue(() -> {}).get(5, TimeUnit.SECONDS);
+        quest.getOwner().getQuestManager().enqueue(() -> {}).get(5, TimeUnit.SECONDS);
     }
 
     private static final class RecordingMainQuest extends GameMainQuest {

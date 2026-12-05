@@ -3,6 +3,7 @@ package emu.grasscutter.command.commands;
 import static org.junit.jupiter.api.Assertions.*;
 
 import emu.grasscutter.command.Command;
+import emu.grasscutter.command.CommandMap;
 import java.util.List;
 import org.junit.jupiter.api.Test;
 import picocli.CommandLine;

@@ -7,7 +7,6 @@ import emu.grasscutter.data.excels.giving.GivingData.GiveType;
 import emu.grasscutter.game.inventory.Inventory;
 import emu.grasscutter.game.inventory.ItemType;
 import emu.grasscutter.game.props.ActionReason;
-import emu.grasscutter.game.quest.QuestManager;
 import emu.grasscutter.net.packet.*;
 import emu.grasscutter.net.proto.ItemGivingReqOuterClass.ItemGivingReq;
 import emu.grasscutter.server.game.GameSession;
@@ -25,7 +24,7 @@ public final class HandlerItemGivingReq extends PacketHandler {
         if (player == null) return;
 
         // Run alongside quest transitions so a retry observes updated objective progress.
-        QuestManager.eventExecutor.execute(() -> {
+        player.getQuestManager().enqueue(() -> {
             if (session.getState() == GameSession.SessionState.INACTIVE
                     || player.getSession() != session) return;
             int givingId = req.getGivingId();

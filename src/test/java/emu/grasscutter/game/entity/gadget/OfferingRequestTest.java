@@ -115,8 +115,7 @@ final class OfferingRequestTest {
         var chainField = OfferingHelper.class.getDeclaredField("gadgetChains");
         chainField.setAccessible(true);
         chainField.set(null, previousChains);
-        emu.grasscutter.game.quest.QuestManager.eventExecutor
-                .submit(() -> {})
+        player.getQuestManager().enqueue(() -> {})
                 .get(5, TimeUnit.SECONDS);
         cache("LEVELS").remove(UID);
         cache("TAKEN").remove(UID);

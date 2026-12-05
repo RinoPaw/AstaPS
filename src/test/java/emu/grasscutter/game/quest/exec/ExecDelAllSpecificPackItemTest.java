@@ -10,7 +10,6 @@ import emu.grasscutter.game.inventory.GameItem;
 import emu.grasscutter.game.inventory.ItemType;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.quest.GameQuest;
-import emu.grasscutter.game.quest.QuestManager;
 import emu.grasscutter.game.quest.QuestSystem;
 import emu.grasscutter.game.quest.enums.QuestExec;
 import emu.grasscutter.game.quest.enums.QuestState;
@@ -147,10 +146,10 @@ final class ExecDelAllSpecificPackItemTest {
         return item;
     }
 
-    private static void drainQuestEvents() throws Exception {
+    private void drainQuestEvents() throws Exception {
         // The first barrier waits for the action, which queues item-count conditions of its own.
-        QuestManager.eventExecutor.submit(() -> {}).get(5, TimeUnit.SECONDS);
-        QuestManager.eventExecutor.submit(() -> {}).get(5, TimeUnit.SECONDS);
+        player.getQuestManager().enqueue(() -> {}).get(5, TimeUnit.SECONDS);
+        player.getQuestManager().enqueue(() -> {}).get(5, TimeUnit.SECONDS);
     }
 
     private static final class StoredItem extends GameItem {

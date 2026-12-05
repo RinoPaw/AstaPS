@@ -7,6 +7,7 @@ import emu.grasscutter.database.DatabaseHelper;
 import emu.grasscutter.game.Account;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.server.event.game.ExecuteCommandEvent;
+import emu.grasscutter.server.threading.GameTaskQueues;
 import java.lang.ref.WeakReference;
 import java.lang.reflect.Modifier;
 import java.util.ArrayList;
@@ -794,9 +795,12 @@ public final class CommandMap {
         final Player sender = player;
         final Player target = targetPlayer;
         final String[] commandArgs = args.toArray(String[]::new);
+        boolean playerCommand = target != null
+                && (handler instanceof emu.grasscutter.command.commands.GiveCommand
+                        || handler instanceof emu.grasscutter.command.commands.QuestCommand);
         Supplier<CommandResult> action = () -> CommandOutput.withConsoleOutput(output, () -> {
             // Permissions can change while a threaded command waits in the executor queue.
-            if (annotation.threading() && !Grasscutter.getPermissionHandler().checkPermission(
+            if ((playerCommand || annotation.threading()) && !Grasscutter.getPermissionHandler().checkPermission(
                     sender, target, annotation.permission(), annotation.permissionTargeted())) {
                 return new CommandResult(1);
             }
@@ -818,6 +822,12 @@ public final class CommandMap {
         });
 
         try {
+            if (playerCommand) {
+                int uid = target.getUid();
+                return GameTaskQueues.PLAYER.isCurrent(uid)
+                        ? CompletableFuture.completedFuture(action.get())
+                        : GameTaskQueues.PLAYER.submit(uid, action);
+            }
             return executeCommand(action, annotation.threading(), commandExecutor);
         } catch (java.util.concurrent.RejectedExecutionException exception) {
             LOGGER.warn(

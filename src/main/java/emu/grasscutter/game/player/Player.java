@@ -80,7 +80,9 @@ public class Player implements PlayerHook, FieldFetch {
     private String accountId;
 
     @Setter private transient Account account;
-    @Getter @Setter private transient GameSession session;
+    @Getter private transient volatile GameSession session;
+    private final transient Object worldContextLock = new Object();
+    private transient long worldContextVersion;
     @Transient private String sessionKey;
     @Transient @Getter private final transient CommandMap.TargetSession commandTarget = new CommandMap.TargetSession();
 
@@ -555,7 +557,35 @@ public class Player implements PlayerHook, FieldFetch {
     }
 
     public void setWorld(World world) {
-        this.world = world;
+        synchronized (worldContextLock) {
+            if (this.world != world) worldContextVersion++;
+            this.world = world;
+        }
+    }
+
+    public void setSession(GameSession session) {
+        synchronized (worldContextLock) {
+            if (this.session != session) worldContextVersion++;
+            this.session = session;
+        }
+    }
+
+    public record WorldContext(World world, Scene scene, GameSession session, long version) {}
+
+    public WorldContext worldContext() {
+        synchronized (worldContextLock) {
+            return new WorldContext(world, scene, session, worldContextVersion);
+        }
+    }
+
+    public boolean isCurrent(WorldContext context) {
+        synchronized (worldContextLock) {
+            return context.version() == worldContextVersion
+                    && context.world() == world
+                    && context.scene() == scene
+                    && context.session() == session
+                    && session != null && session.isActive();
+        }
     }
 
     public Scene getScene() {
@@ -596,7 +626,10 @@ public class Player implements PlayerHook, FieldFetch {
     }
 
     public void setScene(Scene scene) {
-        this.scene = scene;
+        synchronized (worldContextLock) {
+            if (this.scene != scene) worldContextVersion++;
+            this.scene = scene;
+        }
     }
 
     public synchronized void setClimate(ClimateType climate) {

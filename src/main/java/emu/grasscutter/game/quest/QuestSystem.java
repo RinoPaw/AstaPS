@@ -147,7 +147,7 @@ public final class QuestSystem extends BaseGameSystem {
         if (type == QuestExec.QUEST_EXEC_MODIFY_DUNGEON_EXIT_POINT) {
             execute.run();
         } else {
-            QuestManager.eventExecutor.submit(execute);
+            quest.getOwner().getQuestManager().enqueue(execute);
         }
     }
 }

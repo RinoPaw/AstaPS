@@ -42,7 +42,7 @@ public final class QuestEventRecorder {
 
     private void await() {
         try {
-            QuestManager.eventExecutor.submit(() -> {}).get(5, TimeUnit.SECONDS);
+            manager.enqueue(() -> {}).get(5, TimeUnit.SECONDS);
         } catch (InterruptedException e) {
             Thread.currentThread().interrupt();
             throw new AssertionError(e);

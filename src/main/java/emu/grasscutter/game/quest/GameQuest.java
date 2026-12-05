@@ -334,19 +334,11 @@ public class GameQuest {
     }
 
     private boolean executeFinishActions(List<QuestData.QuestExecParam> actions) {
-        if (actions == null) return true;
-        boolean succeeded = true;
-        for (var action : actions) {
-            var type = action.getType();
-            if (type == null || type == QuestExec.QUEST_EXEC_UPDATE_PARENT_QUEST_REWARD_INDEX) continue;
-            var system = getOwner().getServer().getQuestSystem();
-            if (QuestSystem.isImmediatePersonalFinish(type)) {
-                if (succeeded) succeeded = system.executePersonalFinish(this, action);
-            } else {
-                system.triggerExec(this, action, action.getParam());
-            }
+        if (actions == null || actions.stream().noneMatch(action ->
+                action.getType() != null && action.getType() != QuestExec.QUEST_EXEC_UPDATE_PARENT_QUEST_REWARD_INDEX)) {
+            return true;
         }
-        return succeeded;
+        return getOwner().getServer().getQuestSystem().executeFinishActions(this, actions);
     }
 
     private void executeActions(List<QuestData.QuestExecParam> actions) {

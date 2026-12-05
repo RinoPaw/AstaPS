@@ -12,7 +12,6 @@ public final class ExecSetFlyable extends QuestExecHandler {
     public boolean execute(
             GameQuest quest, QuestData.QuestExecParam condition, String... paramStr) {
         var canFly = Integer.parseInt(paramStr[0]);
-        quest.getOwner().setProperty(PlayerProperty.PROP_IS_FLYABLE, canFly);
-        return true;
+        return quest.getOwner().setProperty(PlayerProperty.PROP_IS_FLYABLE, canFly);
     }
 }

@@ -14,8 +14,11 @@ public class ExecSetQuestVar extends QuestExecHandler {
             GameQuest quest, QuestData.QuestExecParam condition, String... paramStr) {
         if (condition.getType() == QuestExec.QUEST_EXEC_UPDATE_PARENT_QUEST_REWARD_INDEX)
             return quest.getMainQuest().updateRewardIndex(paramStr);
-        quest.getMainQuest()
-                .setQuestVar(Integer.parseInt(paramStr[0]), Integer.parseInt(paramStr[1]));
+        if (paramStr == null || paramStr.length != 2) return false;
+        int index = Integer.parseInt(paramStr[0]);
+        var main = quest.getMainQuest();
+        if (!main.hasQuestVarSlot(index)) return false;
+        main.setQuestVar(index, Integer.parseInt(paramStr[1]));
         return true;
     }
 }

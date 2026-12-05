@@ -108,6 +108,23 @@ final class ParentQuestRewardTest {
     }
 
     @Test
+    void firstFailedPersonalFinishActionStopsLaterActionsWithoutUndoingPriorChanges() {
+        var first = new QuestData.QuestExecParam();
+        first.setType(QuestExec.QUEST_EXEC_SET_QUEST_VAR);
+        first.setParam(new String[] {"0", "7"});
+        var invalid = new QuestData.QuestExecParam();
+        invalid.setType(QuestExec.QUEST_EXEC_SET_QUEST_VAR);
+        invalid.setParam(new String[] {"999", "99"});
+        var skipped = new QuestData.QuestExecParam();
+        skipped.setType(QuestExec.QUEST_EXEC_SET_QUEST_VAR);
+        skipped.setParam(new String[] {"1", "8"});
+
+        assertFalse(new QuestSystem(null).executeFinishActions(child(), List.of(first, invalid, skipped)));
+        assertEquals(7, parent.getQuestVars()[0]);
+        assertEquals(0, parent.getQuestVars()[1]);
+    }
+
+    @Test
     void rewardSelectorUsesTheRegisteredMainQuestStateHandler() {
         var handlers = new Int2ObjectOpenHashMap<QuestExecHandler>();
         new QuestSystem(null).registerHandler(handlers, ExecSetQuestVar.class);

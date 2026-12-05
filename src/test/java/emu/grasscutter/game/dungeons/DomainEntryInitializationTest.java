@@ -21,9 +21,6 @@ import emu.grasscutter.server.game.GameSession;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
-import java.util.concurrent.CountDownLatch;
-import java.util.concurrent.Future;
-import java.util.concurrent.ThreadPoolExecutor;
 import java.util.concurrent.TimeUnit;
 import java.util.function.Consumer;
 import org.junit.jupiter.api.AfterEach;
@@ -160,30 +157,9 @@ final class DomainEntryInitializationTest {
         scene.getPlayers().add(entrant);
     }
 
-    /**
-     * The script pool is FIFO with a fixed worker count. Once every worker holds one of these
-     * barriers, all previously submitted callbacks have completed.
-     */
-    private static void drainScriptEvents() throws Exception {
-        var pool = (ThreadPoolExecutor) SceneScriptManager.eventExecutor;
-        int workers = pool.getCorePoolSize();
-        var arrived = new CountDownLatch(workers);
-        var release = new CountDownLatch(1);
-        List<Future<?>> barriers = new ArrayList<>(workers);
-        try {
-            for (int worker = 0; worker < workers; worker++) {
-                barriers.add(
-                        pool.submit(() -> {
-                            arrived.countDown();
-                            assertTrue(release.await(5, TimeUnit.SECONDS));
-                            return null;
-                        }));
-            }
-            assertTrue(arrived.await(5, TimeUnit.SECONDS));
-        } finally {
-            release.countDown();
-        }
-        for (var barrier : barriers) barrier.get(5, TimeUnit.SECONDS);
+    private void drainScriptEvents() throws Exception {
+        emu.grasscutter.server.threading.GameTaskQueues.WORLD
+                .submit(world, () -> {}).get(5, TimeUnit.SECONDS);
     }
 
     private static final class DomainPlayer extends Player {

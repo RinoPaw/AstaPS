@@ -85,7 +85,7 @@ final class SceneScriptLifecycleTest {
     }
 
     @Test
-    void offeringEventsWaitForTheirOwnGroupWithoutBlockingOtherGroups() throws Exception {
+    void eventsInDifferentGroupsOfTheSameWorldWaitInSubmissionOrder() throws Exception {
         var entered = new java.util.concurrent.CountDownLatch(1);
         var release = new java.util.concurrent.CountDownLatch(1);
         var visits = new AtomicInteger();
@@ -110,13 +110,14 @@ final class SceneScriptLifecycleTest {
             assertTrue(entered.await(5, java.util.concurrent.TimeUnit.SECONDS));
             var second =
                     manager.callEvent(new ScriptArgs(7, EventType.EVENT_OFFERING_LEVELUP, 1, 3));
-            manager.callEvent(new ScriptArgs(8, EventType.EVENT_OFFERING_LEVELUP, 5, 1))
-                    .get(5, java.util.concurrent.TimeUnit.SECONDS);
-            assertEquals(2, visits.get());
+            var third = manager.callEvent(new ScriptArgs(8, EventType.EVENT_OFFERING_LEVELUP, 5, 1));
+            assertEquals(1, visits.get());
             assertFalse(second.isDone());
+            assertFalse(third.isDone());
             release.countDown();
             first.get(5, java.util.concurrent.TimeUnit.SECONDS);
             second.get(5, java.util.concurrent.TimeUnit.SECONDS);
+            third.get(5, java.util.concurrent.TimeUnit.SECONDS);
             assertEquals(3, visits.get());
         } finally {
             release.countDown();

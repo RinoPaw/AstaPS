@@ -129,9 +129,29 @@ public final class QuestSystem extends BaseGameSystem {
                     QUEST_EXEC_DEL_PACK_ITEM, QUEST_EXEC_DEL_PACK_ITEM_BATCH,
                     QUEST_EXEC_DEL_ALL_SPECIFIC_PACK_ITEM,
                     QUEST_EXEC_SET_OPEN_STATE, QUEST_EXEC_SET_OPEN_STATE_V2,
-                    QUEST_EXEC_BATCH_SET_OPEN_STATE -> true;
+                    QUEST_EXEC_BATCH_SET_OPEN_STATE, QUEST_EXEC_ADD_QUEST_PROGRESS,
+                    QUEST_EXEC_SET_MAP_LAYER_UNLOCK_STATE, QUEST_EXEC_CHANGE_MAP_AREA_STATE,
+                    QUEST_EXEC_SET_IS_FLYABLE, QUEST_EXEC_LOCK_POINT,
+                    QUEST_EXEC_HIDE_SCENE_POINT, QUEST_EXEC_UNHIDE_SCENE_POINT,
+                    QUEST_EXEC_UNLOCK_AREA, QUEST_EXEC_UNLOCK_PLAYER_WORLD_SCENE,
+                    QUEST_EXEC_ADD_SCENE_TAG, QUEST_EXEC_DEL_SCENE_TAG,
+                    QUEST_EXEC_START_BARGAIN, QUEST_EXEC_STOP_BARGAIN -> true;
             default -> false;
         };
+    }
+
+    boolean executeFinishActions(GameQuest quest, java.util.List<QuestExecParam> actions) {
+        boolean succeeded = true;
+        for (var action : actions) {
+            var type = action.getType();
+            if (type == null || type == QuestExec.QUEST_EXEC_UPDATE_PARENT_QUEST_REWARD_INDEX) continue;
+            if (isImmediatePersonalFinish(type)) {
+                if (succeeded) succeeded = executePersonalFinish(quest, action);
+            } else {
+                triggerExec(quest, action, action.getParam());
+            }
+        }
+        return succeeded;
     }
 
     boolean executePersonalFinish(GameQuest quest, QuestExecParam action) {

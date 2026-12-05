@@ -20,7 +20,7 @@ import emu.grasscutter.scripts.service.*;
 import emu.grasscutter.server.event.game.SceneMetaLoadEvent;
 import emu.grasscutter.server.packet.send.PacketGroupSuiteNotify;
 import emu.grasscutter.utils.*;
-import io.netty.util.concurrent.FastThreadLocalThread;
+import emu.grasscutter.server.threading.GameTaskQueues;
 import it.unimi.dsi.fastutil.ints.*;
 import java.io.*;
 import java.nio.file.Files;
@@ -64,11 +64,8 @@ public class SceneScriptManager {
     private final Map<String, Set<SceneTrigger>> triggersByGroupScene;
     private final Map<Integer, Set<Pair<String, Integer>>> activeGroupTimers;
     private final LiyueCloudDungeonTimers liyueDungeonTimers = new LiyueCloudDungeonTimers(this);
-    private CompletableFuture<Void> liyueFireEvents = CompletableFuture.completedFuture(null);
-    private final Map<Integer, CompletableFuture<Void>> amberQuestEvents = new HashMap<>();
 
     /** Native ley-line Lua events for the same Group execute in emission order. */
-    private final Map<Integer, CompletableFuture<Void>> sequencedGroupEvents = new HashMap<>();
 
     private final Map<String, AtomicInteger> triggerInvocations;
     private final Map<Integer, EntityRegion> regions; // <EntityId-Region>
@@ -86,20 +83,6 @@ public class SceneScriptManager {
     private static final Int2ObjectMap<List<Grid>> groupGridsCache =
             Int2ObjectMaps.synchronize(
                     new Int2ObjectOpenHashMap<>()); // scenes init on their own threads
-    public static final ExecutorService eventExecutor;
-
-    static {
-        eventExecutor =
-                new ThreadPoolExecutor(
-                        4,
-                        4,
-                        60,
-                        TimeUnit.SECONDS,
-                        new LinkedBlockingDeque<>(10000),
-                        FastThreadLocalThread::new,
-                        new ThreadPoolExecutor.AbortPolicy());
-    }
-
     public SceneScriptManager(Scene scene) {
         this.scene = scene;
         this.sealBattleManager = new SealBattleManager(this);
@@ -1123,78 +1106,8 @@ public class SceneScriptManager {
         if (this.destroyed) {
             return CompletableFuture.completedFuture(null);
         }
-        /**
-         * We use ThreadLocal to trans SceneScriptManager context to ScriptLib, to avoid eval script
-         * for every groups' trigger in every scene instances. But when callEvent is called in a
-         * ScriptLib func, it may cause NPE because the inner call cleans the ThreadLocal so that
-         * outer call could not get it. e.g. CallEvent -> set -> ScriptLib.xxx -> CallEvent -> set
-         * -> remove -> NPE -> (remove) So we use thread pool to clean the stack to avoid this new
-         * issue.
-         */
-        if (emu.grasscutter.game.quest.AmberFlightExamSupport.isFlightGroup(
-                        getScene(), params.getGroupId())
-                || emu.grasscutter.game.quest.MondstadtStoryQuestSupport.isAmberWaterGroup(
-                        getScene(), params.getGroupId())) {
-            return enqueueAmberQuestEvent(params);
-        }
-        if (LiyueCloudDungeonSupport.isFireLinkGroup(getScene(), params.getGroupId())) {
-            return enqueueLiyueFireEvent(params);
-        }
-        // Same-group offering updates and time-axis markers must reach Lua in order.
-        if (params.type == EventType.EVENT_OFFERING_LEVELUP
-                || params.type == EventType.EVENT_TIME_AXIS_PASS) {
-            return enqueueGroupEvent(params);
-        }
-        var activeScene = getScene();
-        if (activeScene.getSceneType() == SceneType.SCENE_WORLD
-                && activeScene.getBlossomManager() != null
-                && activeScene.getBlossomManager().isNativeCampGroup(params.getGroupId())) {
-            return enqueueGroupEvent(params);
-        }
-        return eventExecutor.submit(() -> this.realCallEvent(params));
-    }
-
-    private synchronized Future<?> enqueueGroupEvent(ScriptArgs params) {
-        var previous =
-                sequencedGroupEvents.getOrDefault(
-                        params.getGroupId(), CompletableFuture.completedFuture(null));
-        var next =
-                previous.handleAsync(
-                        (ignored, failure) -> {
-                            realCallEvent(params);
-                            return (Void) null;
-                        },
-                        eventExecutor);
-        sequencedGroupEvents.put(params.getGroupId(), next);
-        return next;
-    }
-
-    private synchronized Future<?> enqueueAmberQuestEvent(ScriptArgs params) {
-        // Coin batches and the two water switches update shared Lua counters; preserve event order.
-        var previous =
-                amberQuestEvents.getOrDefault(
-                        params.getGroupId(), CompletableFuture.completedFuture(null));
-        var next =
-                previous.handleAsync(
-                        (ignored, failure) -> {
-                            realCallEvent(params);
-                            return (Void) null;
-                        },
-                        eventExecutor);
-        amberQuestEvents.put(params.getGroupId(), next);
-        return next;
-    }
-
-    private synchronized Future<?> enqueueLiyueFireEvent(ScriptArgs params) {
-        // Lua changes enqueue further state/variable events. Keep their guard flags in FIFO order.
-        liyueFireEvents =
-                liyueFireEvents.handleAsync(
-                        (ignored, failure) -> {
-                            realCallEvent(params);
-                            return null;
-                        },
-                        eventExecutor);
-        return liyueFireEvents;
+        // Enqueue nested Lua events as new tasks to keep the outer ScriptLib context installed.
+        return GameTaskQueues.WORLD.submit(getScene().getWorld(), () -> this.realCallEvent(params));
     }
 
     private void realCallEvent(@Nonnull ScriptArgs params) {

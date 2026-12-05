@@ -43,6 +43,7 @@ import emu.grasscutter.game.world.Position;
 import emu.grasscutter.game.world.Scene;
 import emu.grasscutter.game.world.data.TeleportProperties;
 import emu.grasscutter.scripts.SceneScriptManager;
+import emu.grasscutter.server.threading.GameTaskQueues;
 import emu.grasscutter.scripts.data.SceneConfig;
 import emu.grasscutter.server.game.GameServerPacketHandler;
 import emu.grasscutter.server.game.GameSession;
@@ -274,7 +275,7 @@ public final class DomainDungeonHelper {
         syncPlayerClientSceneId(player);
         scripts.whenInitialized(ready -> {
             if (ready) {
-                SceneScriptManager.eventExecutor.execute(
+                GameTaskQueues.WORLD.submit(scene.getWorld(),
                         () -> finishDomainEnterDeferred(player, scene, dungeon, scripts));
             }
         });

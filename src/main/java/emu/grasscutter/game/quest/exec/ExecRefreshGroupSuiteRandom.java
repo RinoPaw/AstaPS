@@ -2,48 +2,25 @@ package emu.grasscutter.game.quest.exec;
 
 import static emu.grasscutter.utils.Utils.random;
 
-import emu.grasscutter.data.excels.quest.QuestData;
-import emu.grasscutter.game.quest.*;
+import emu.grasscutter.game.quest.GameQuest;
+import emu.grasscutter.game.quest.QuestValueExec;
 import emu.grasscutter.game.quest.enums.QuestExec;
-import emu.grasscutter.game.quest.handlers.QuestExecHandler;
-import lombok.val;
+import java.util.StringJoiner;
+import java.util.concurrent.CompletableFuture;
 
 @QuestValueExec(QuestExec.QUEST_EXEC_REFRESH_GROUP_SUITE_RANDOM)
-public class ExecRefreshGroupSuiteRandom extends QuestExecHandler {
+public class ExecRefreshGroupSuiteRandom extends ExecRefreshGroupSuite {
     @Override
-    public boolean execute(
-            GameQuest quest, QuestData.QuestExecParam condition, String... paramStr) {
-        if (paramStr == null || paramStr.length < 2) {
-            return false;
-        }
-
-        val sceneId = Integer.parseInt(paramStr[0]);
-        val entries = paramStr[1].split(";");
-        var owner = quest.getOwner();
-        var world = owner.getWorld();
-        if (world == null || world.getHost() != owner) return false;
-        val scene = world.getSceneById(sceneId);
-        if (scene == null) {
-            return false;
-        }
-
-        val scriptManager = scene.getScriptManager();
-        boolean result = true;
-
-        for (var entry : entries) {
-            val entryArray = entry.split(",");
-            val groupId = Integer.parseInt(entryArray[0]);
-
-            // Pick a random suite ID from index 1 onwards
-            if (entryArray.length > 1) {
-                val randomSuiteIndex = random.nextInt(1, entryArray.length);
-                val suiteId = Integer.parseInt(entryArray[randomSuiteIndex]);
-
-                if (!scriptManager.refreshGroupSuite(groupId, suiteId, quest)) {
-                    result = false;
-                }
+    public CompletableFuture<Boolean> executeAsync(GameQuest quest, String... params) {
+        if (params == null || params.length < 2) return CompletableFuture.completedFuture(false);
+        var suites = new StringJoiner(";");
+        for (String candidate : params[1].split(";")) {
+            var options = candidate.split(",");
+            if (options.length > 1) {
+                suites.add(options[0] + "," + options[random.nextInt(1, options.length)]);
             }
         }
-        return result;
+        return suites.length() == 0 ? CompletableFuture.completedFuture(true)
+                : super.executeAsync(quest, params[0], suites.toString());
     }
 }

@@ -68,6 +68,8 @@ jobs:
           --tests 'emu.grasscutter.game.quest.QuestGroupAuthorityTest'
           --tests 'emu.grasscutter.game.quest.ParentQuestRewardTest'
           --tests 'emu.grasscutter.server.threading.KeyedTaskQueueTest'
+          --tests 'emu.grasscutter.scripts.SceneScriptLifecycleTest'
+          --tests 'emu.grasscutter.game.dungeons.DomainEntryInitializationTest'
           --tests 'emu.grasscutter.server.game.GameServerWorldTickConcurrencyTest'
           --tests 'emu.grasscutter.server.game.GameSessionCloseTest'
           --tests 'emu.grasscutter.database.DatabaseWriterManagerTest'

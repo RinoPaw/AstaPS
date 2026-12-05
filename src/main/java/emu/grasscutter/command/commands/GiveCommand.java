@@ -29,7 +29,9 @@ import emu.grasscutter.game.world.World;
 import emu.grasscutter.server.packet.send.PacketAvatarPropNotify;
 import emu.grasscutter.server.packet.send.PacketSceneEntityAppearNotify;
 import java.util.ArrayList;
+import java.util.LinkedHashMap;
 import java.util.List;
+import java.util.Map;
 import java.util.concurrent.Callable;
 import picocli.CommandLine;
 import picocli.CommandLine.Option;
@@ -71,8 +73,20 @@ public final class GiveCommand implements CommandHandler {
         @Option(names = "--constellation", paramLabel = "<0-6>")
         private Integer constellation;
 
+        @Option(names = "--ascension", paramLabel = "<0-6>")
+        private Integer ascension;
+
         @Option(names = "--skill-level", paramLabel = "<level>")
         private Integer skillLevel;
+
+        @Option(names = "--normal-attack-level", paramLabel = "<level>")
+        private Integer normalAttackLevel;
+
+        @Option(names = "--elemental-skill-level", paramLabel = "<level>")
+        private Integer elementalSkillLevel;
+
+        @Option(names = "--elemental-burst-level", paramLabel = "<level>")
+        private Integer elementalBurstLevel;
 
         @Option(names = "--main-stat", paramLabel = "<id|stat>")
         private String mainStat;
@@ -116,8 +130,6 @@ public final class GiveCommand implements CommandHandler {
             param.lvlGiven = level != null;
             param.constellation = constellation == null ? -1 : constellation;
             param.constellationGiven = constellation != null;
-            param.skillLevel = skillLevel == null ? 1 : skillLevel;
-            param.skillLevelGiven = skillLevel != null;
 
             // The upstream Beyond bulk operation has a separate business contract.
             if (target.equalsIgnoreCase("beyond")) {
@@ -156,16 +168,16 @@ public final class GiveCommand implements CommandHandler {
                 Avatar avatar = targetPlayer.getAvatars().getAvatarById(param.avatarData.getId());
                 boolean newAvatar = avatar == null;
                 if (newAvatar) avatar = new Avatar(param.avatarData);
-                if (param.skillLevelGiven && (param.skillLevel < 1 || avatar.getSkillDepot() == null
-                        || !avatar.getSkillDepot().getSkillsAndEnergySkill()
-                                .allMatch(skill -> Avatar.canSetSkillLevel(skill, param.skillLevel)))) {
-                    CommandOutput.sendTranslatedMessage(sender, "commands.talent.out_of_range");
+                final boolean changed;
+                try {
+                    changed = applyAvatarOptions(avatar, param, newAvatar);
+                } catch (IllegalArgumentException invalid) {
+                    CommandOutput.sendMessage(sender, invalid.getMessage());
                     return 1;
                 }
                 if (newAvatar) {
-                    initializeAvatar(avatar, param);
                     targetPlayer.addAvatar(avatar);
-                } else if (!updateAvatar(targetPlayer, avatar, param)) {
+                } else if (!changed) {
                     CommandOutput.sendMessage(sender,
                             NameIndex.describe(param.id) + " is already owned and unchanged.");
                     return 0;
@@ -272,8 +284,8 @@ public final class GiveCommand implements CommandHandler {
                 CommandOutput.sendMessage(sender, "--refinement requires a weapon.");
                 return false;
             }
-            if ((skillLevel != null || constellation != null) && !avatar) {
-                CommandOutput.sendMessage(sender, "--constellation and --skill-level require an avatar.");
+            if (!avatar && (ascension != null || constellation != null || hasTalentOptions())) {
+                CommandOutput.sendMessage(sender, "Ascension, constellation, and talent options require an avatar.");
                 return false;
             }
             if ((mainStat != null || !substats.isEmpty()) && !artifact) {
@@ -281,6 +293,83 @@ public final class GiveCommand implements CommandHandler {
                 return false;
             }
             return true;
+        }
+
+        private boolean hasTalentOptions() {
+            return skillLevel != null || normalAttackLevel != null
+                    || elementalSkillLevel != null || elementalBurstLevel != null;
+        }
+
+        private boolean applyAvatarOptions(Avatar avatar, GiveItemParameters param, boolean newAvatar) {
+            int nextLevel = param.lvlGiven ? param.lvl : avatar.getLevel();
+            int nextAscension = avatar.getPromoteLevel();
+            if (ascension != null) {
+                if (ascension < 0 || ascension > 6) {
+                    throw new IllegalArgumentException("Ascension must be between 0 and 6.");
+                }
+                int min = ascension == 0 ? DEFAULT_LEVEL : ascensionCap(param.avatarData, ascension - 1);
+                int max = ascensionCap(param.avatarData, ascension);
+                nextLevel = Math.clamp(nextLevel, min, max);
+                nextAscension = ascension;
+            } else if (nextLevel != avatar.getLevel()) {
+                nextAscension = Avatar.getMinPromoteLevel(nextLevel);
+            }
+
+            Map<Integer, Integer> talents = requestedTalents(avatar);
+            int oldConstellation = avatar.getCoreProudSkillLevel();
+            boolean constellationChanged = param.constellationGiven && oldConstellation != param.constellation;
+            boolean levelChanged = nextLevel != avatar.getLevel()
+                    || nextAscension != avatar.getPromoteLevel();
+            if (levelChanged) {
+                avatar.setLevel(nextLevel);
+                avatar.setPromoteLevel(nextAscension);
+            }
+            boolean talentsChanged = false;
+            if (!talents.isEmpty()) {
+                var current = avatar.getSkillLevelMap();
+                for (var talent : talents.entrySet()) {
+                    if (!talent.getValue().equals(current.get(talent.getKey()))) {
+                        talentsChanged |= avatar.setSkillLevel(talent.getKey(), talent.getValue());
+                    }
+                }
+            }
+            if (constellationChanged) avatar.forceConstellationLevel(param.constellation);
+            if (!levelChanged && !talentsChanged && !constellationChanged) return false;
+
+            avatar.recalcStats(true);
+            if (!newAvatar) {
+                avatar.save();
+                targetPlayer.sendPacket(new PacketAvatarPropNotify(avatar));
+                if (constellationChanged && param.constellation < oldConstellation) {
+                    refreshConstellation(targetPlayer);
+                }
+            }
+            return true;
+        }
+
+        private Map<Integer, Integer> requestedTalents(Avatar avatar) {
+            if (!hasTalentOptions()) return Map.of();
+            if (skillLevel != null && (skillLevel < 1 || skillLevel > 15)) {
+                throw new IllegalArgumentException("Talent levels must be between 1 and 15.");
+            }
+            var depot = avatar.getSkillDepot();
+            if (depot == null) throw new IllegalArgumentException("This avatar has no talent data.");
+            var skills = depot.getSkills();
+            Map<Integer, Integer> talents = new LinkedHashMap<>();
+            addTalent(talents, skills.isEmpty() ? 0 : skills.getFirst(), normalAttackLevel);
+            addTalent(talents, skills.size() < 2 ? 0 : skills.get(1), elementalSkillLevel);
+            addTalent(talents, depot.getEnergySkill(), elementalBurstLevel);
+            if (talents.isEmpty()) throw new IllegalArgumentException("This avatar has no matching talents.");
+            return talents;
+        }
+
+        private void addTalent(Map<Integer, Integer> talents, int skill, Integer override) {
+            Integer requested = override == null ? skillLevel : override;
+            if (requested == null || skill <= 0 && override == null) return;
+            if (skill <= 0 || requested < 1 || !Avatar.canSetSkillLevel(skill, requested)) {
+                throw new IllegalArgumentException("This avatar does not support the requested talent level.");
+            }
+            talents.put(skill, requested);
         }
     }
 
@@ -383,55 +472,22 @@ public final class GiveCommand implements CommandHandler {
         }
     }
 
-    private static void initializeAvatar(Avatar avatar, GiveItemParameters param) {
-        int constellation = param.constellation < 0 ? 0 : param.constellation;
-        avatar.setLevel(param.lvl);
-        avatar.setPromoteLevel(Avatar.getMinPromoteLevel(param.lvl));
-        avatar.getSkillDepot()
-                .getSkillsAndEnergySkill()
-                .forEach(id -> avatar.setSkillLevel(id, param.skillLevel));
-        avatar.forceConstellationLevel(constellation);
-        avatar.recalcStats(true);
+    private static int ascensionCap(AvatarData avatar, int tier) {
+        var row = GameData.getAvatarPromoteData(avatar.getAvatarPromoteId(), tier);
+        return row == null ? switch (tier) {
+            case 0 -> 20;
+            case 1 -> 40;
+            default -> 30 + tier * 10;
+        } : row.getUnlockMaxLevel();
     }
 
-    private static boolean updateAvatar(Player player, Avatar avatar, GiveItemParameters param) {
-        boolean levelChanged = param.lvlGiven && avatar.getLevel() != param.lvl;
-        if (levelChanged) {
-            avatar.setLevel(param.lvl);
-            avatar.setPromoteLevel(Avatar.getMinPromoteLevel(param.lvl));
-        }
-
-        boolean skillsChanged = false;
-        if (param.skillLevelGiven) {
-            var currentSkills = avatar.getSkillLevelMap();
-            int[] skills = avatar.getSkillDepot().getSkillsAndEnergySkill().toArray();
-            for (int skill : skills) {
-                if (currentSkills.getOrDefault(skill, 0) != param.skillLevel) {
-                    skillsChanged |= avatar.setSkillLevel(skill, param.skillLevel);
-                }
-            }
-        }
-
-        int oldConstellation = avatar.getCoreProudSkillLevel();
-        boolean constellationChanged = param.constellationGiven && oldConstellation != param.constellation;
-        if (constellationChanged) {
-            avatar.forceConstellationLevel(param.constellation);
-        }
-
-        if (!levelChanged && !skillsChanged && !constellationChanged) return false;
-
-        avatar.recalcStats(true);
-        avatar.save();
-        player.sendPacket(new PacketAvatarPropNotify(avatar));
-        if (constellationChanged && param.constellation < oldConstellation) {
-            World world = player.getWorld();
-            Scene scene = player.getScene();
-            Position pos = player.getPosition();
-            world.transferPlayerToScene(player, 1, pos);
-            world.transferPlayerToScene(player, scene.getId(), pos);
-            scene.broadcastPacket(new PacketSceneEntityAppearNotify(player));
-        }
-        return true;
+    private static void refreshConstellation(Player player) {
+        World world = player.getWorld();
+        Scene scene = player.getScene();
+        Position pos = player.getPosition();
+        world.transferPlayerToScene(player, 1, pos);
+        world.transferPlayerToScene(player, scene.getId(), pos);
+        scene.broadcastPacket(new PacketSceneEntityAppearNotify(player));
     }
 
     private static void reportCapacity(Player sender, int requested, int granted) {
@@ -510,7 +566,6 @@ public final class GiveCommand implements CommandHandler {
         private int amount = 1;
         private int refinement = 1;
         private int constellation = -1;
-        private int skillLevel = 1;
         private int mainPropId = -1;
         private List<Integer> appendPropIdList;
         private List<Integer> setPieces = List.of();
@@ -519,6 +574,5 @@ public final class GiveCommand implements CommandHandler {
         private int recipeId;
         private boolean lvlGiven;
         private boolean constellationGiven;
-        private boolean skillLevelGiven;
     }
 }

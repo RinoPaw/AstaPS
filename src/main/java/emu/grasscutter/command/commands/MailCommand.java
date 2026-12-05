@@ -44,7 +44,7 @@ public final class MailCommand implements CommandHandler {
                 value -> {
                     if (value.equalsIgnoreCase("all")) return new Recipient(null);
                     try {
-                        return new Recipient(CommandMap.parseExplicitTargetSelector(value));
+                        return new Recipient(CommandMap.parseTargetSelector(value));
                     } catch (IllegalArgumentException invalid) {
                         throw new CommandLine.TypeConversionException(invalid.getMessage());
                     }

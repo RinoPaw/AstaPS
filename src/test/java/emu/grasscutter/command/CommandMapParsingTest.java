@@ -117,8 +117,6 @@ public final class CommandMapParsingTest {
             assertSame(player, CommandMap.findPlayer(CommandMap.parseTargetSelector("@10001")));
             assertSame(player, CommandMap.findPlayer(
                     CommandMap.parseTargetSelector("command-target-user@")));
-            assertSame(player, CommandMap.findPlayer(
-                    CommandMap.parseTargetSelector("command-target-user@10001")));
         } finally {
             field.set(null, previous);
         }
@@ -220,36 +218,20 @@ public final class CommandMapParsingTest {
     }
 
     @Test
-    public void explicitTargetSelectorsDistinguishUidUsernameAndBoth() {
+    public void explicitTargetSelectorsDistinguishUidAndUsername() {
         assertEquals(new CommandMap.TargetSelector(null, 10001),
                 CommandMap.parseTargetSelector("@10001"));
         assertEquals(new CommandMap.TargetSelector("rino", null),
                 CommandMap.parseTargetSelector("rino@"));
-        assertEquals(new CommandMap.TargetSelector("rino", 10001),
-                CommandMap.parseTargetSelector("rino@10001"));
         assertEquals(new CommandMap.TargetSelector("20261010", null),
                 CommandMap.parseTargetSelector("20261010@"));
-        assertEquals(new CommandMap.TargetSelector("20261010", 10001),
-                CommandMap.parseTargetSelector("20261010@10001"));
-        assertEquals(new CommandMap.TargetSelector(null, 10001),
-                CommandMap.parseTargetSelector("10001"));
-        assertEquals(new CommandMap.TargetSelector(null, 10001),
-                CommandMap.parseTargetSelector(CommandMap.normalizeTargetSelector("@10001")));
-        assertTrue(CommandMap.targetMatches(
-                CommandMap.parseTargetSelector("rino@10001"), "rino", 10001));
-        assertFalse(CommandMap.targetMatches(
-                CommandMap.parseTargetSelector("rino@10001"), "alice", 10001));
-        assertFalse(CommandMap.targetMatches(
-                CommandMap.parseTargetSelector("rino@10001"), "rino", 10002));
-        assertTrue(CommandMap.targetMatches(
-                CommandMap.parseTargetSelector("20261010@"), "20261010", 10002));
     }
 
     @Test
     public void malformedTargetsNeverResolveViaAnotherInterpretation() {
         for (String bad : new String[] {
                 "", "@", "@rino", "rino", "@0", "@-1", "rino@0",
-                "rino@abc", "rino@@10001", "@2147483648", "name:20261010",
+                "10001", "rino@10001", "20261010@10001", "rino@abc", "rino@@10001", "@2147483648", "name:20261010",
                 "@+123", "rino@+123"
         }) {
             assertThrows(IllegalArgumentException.class,
@@ -258,31 +240,17 @@ public final class CommandMapParsingTest {
     }
 
     @Test
-    public void explicitSelectorsRejectBareNamesAndUids() {
-        assertEquals(new CommandMap.TargetSelector(null, 10001),
-                CommandMap.parseExplicitTargetSelector("@10001"));
-        assertEquals(new CommandMap.TargetSelector("rino", null),
-                CommandMap.parseExplicitTargetSelector("rino@"));
-        assertEquals(new CommandMap.TargetSelector("20261010", 10001),
-                CommandMap.parseExplicitTargetSelector("20261010@10001"));
-        for (String invalid : List.of("rino", "10001", "someone@example.com", "@")) {
-            assertThrows(IllegalArgumentException.class,
-                    () -> CommandMap.parseExplicitTargetSelector(invalid), invalid);
-        }
-    }
-
-    @Test
     public void inlineSelectorRecognitionDoesNotConsumeEmailArguments() {
         assertTrue(CommandMap.isTargetSelector("@10001"));
         assertTrue(CommandMap.isTargetSelector("rino@"));
-        assertTrue(CommandMap.isTargetSelector("rino@10001"));
-        assertTrue(CommandMap.isTargetSelector("@"));
+        assertFalse(CommandMap.isTargetSelector("rino@10001"));
+        assertFalse(CommandMap.isTargetSelector("@"));
         assertFalse(CommandMap.isTargetSelector("rino"));
         assertFalse(CommandMap.isTargetSelector("someone@example.com"));
         assertFalse(CommandMap.isTargetSelector("rino@other"));
 
-        var inlineArgs = new ArrayList<>(List.of("give", "rino@10001", "someone@example.com"));
-        assertEquals("rino@10001", CommandMap.takeInlineTargetSelector(inlineArgs, true, false));
+        var inlineArgs = new ArrayList<>(List.of("give", "rino@", "someone@example.com"));
+        assertEquals("rino@", CommandMap.takeInlineTargetSelector(inlineArgs, true, false));
         assertEquals(List.of("give", "someone@example.com"), inlineArgs);
 
         var localArgs = new ArrayList<>(List.of("coop", "@10001"));

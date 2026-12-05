@@ -3,7 +3,6 @@ package emu.grasscutter.command.commands;
 import static org.junit.jupiter.api.Assertions.*;
 
 import emu.grasscutter.command.Command;
-import emu.grasscutter.command.CommandMap;
 import java.util.List;
 import org.junit.jupiter.api.Test;
 import picocli.CommandLine;
@@ -27,9 +26,6 @@ public final class SayCommandTest {
     void directedMessagesRequireExplicitLeadingSelector() {
         assertEquals(10001, SayToCommand.parseRecipient("@10001").uid());
         assertEquals("alice", SayToCommand.parseRecipient("alice@").username());
-        CommandMap.TargetSelector both = SayToCommand.parseRecipient("alice@10001");
-        assertEquals("alice", both.username());
-        assertEquals(10001, both.uid());
         for (String invalid :
                 List.of(
                         "alice",
@@ -37,6 +33,7 @@ public final class SayCommandTest {
                         "@",
                         "@0",
                         "@invalid",
+                        "alice@10001",
                         "alice@0",
                         "alice@999999999999999")) {
             assertThrows(

@@ -24,7 +24,7 @@ public final class PlayerCommand implements CommandHandler {
                 CommandMap.TargetSelector.class,
                 value -> {
                     try {
-                        return CommandMap.parseExplicitTargetSelector(value);
+                        return CommandMap.parseTargetSelector(value);
                     } catch (IllegalArgumentException invalid) {
                         throw new CommandLine.TypeConversionException(invalid.getMessage());
                     }
@@ -57,7 +57,7 @@ public final class PlayerCommand implements CommandHandler {
 
     @CommandLine.Command(
             name = "info",
-            description = "Inspect a player by @UID, username@, or username@UID.")
+            description = "Inspect a player by @UID or username@.")
     private static final class InfoPlayer implements java.util.concurrent.Callable<Integer> {
         private final Player sender;
 

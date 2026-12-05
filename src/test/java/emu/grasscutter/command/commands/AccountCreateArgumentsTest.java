@@ -52,7 +52,7 @@ public final class AccountCreateArgumentsTest {
     @Test
     void cloneUsesExplicitSourceAndSeparateOptionalUid() {
         var command = new AccountCommand();
-        for (String source : List.of("@10001", "alice@", "alice@10001")) {
+        for (String source : List.of("@10001", "alice@")) {
             assertDoesNotThrow(
                     () -> command.createCommandLine(null, null).parseArgs("clone", source, "bob"),
                     source);
@@ -106,7 +106,7 @@ public final class AccountCreateArgumentsTest {
     @Test
     void deleteAndResetPasswordContinueToRequireSelectors() {
         var command = new AccountCommand();
-        for (String existing : List.of("@10001", "alice@", "alice@10001")) {
+        for (String existing : List.of("@10001", "alice@")) {
             assertDoesNotThrow(
                     () -> command.createCommandLine(null, null).parseArgs("delete", existing));
             assertDoesNotThrow(() ->
@@ -150,6 +150,6 @@ public final class AccountCreateArgumentsTest {
         assertThrows(
                 CommandLine.ParameterException.class,
                 () -> cli.parseArgs("resetpass", "alice@", "newpass"));
-        assertEquals("alice", CommandMap.parseExplicitTargetSelector("alice@").username());
+        assertEquals("alice", CommandMap.parseTargetSelector("alice@").username());
     }
 }

@@ -55,7 +55,7 @@ public final class AccountCommand implements CommandHandler {
                 CommandMap.TargetSelector.class,
                 value -> {
                     try {
-                        return CommandMap.parseExplicitTargetSelector(value);
+                        return CommandMap.parseTargetSelector(value);
                     } catch (IllegalArgumentException invalid) {
                         throw new CommandLine.TypeConversionException(invalid.getMessage());
                     }

@@ -138,18 +138,12 @@ public final class CommandMap {
                         .words());
     }
 
-    static String normalizeTargetSelector(String selector) {
-        return selector.startsWith("@") ? selector.substring(1) : selector;
-    }
-
-    /** Recognize only explicit selector tokens; do not steal ordinary email arguments. */
+    /** Recognize selector syntax without consuming ordinary email arguments. */
     static boolean isTargetSelector(String token) {
-        if (token == null) return false;
+        if (token == null || token.length() < 2) return false;
         int separator = token.indexOf('@');
-        if (separator < 0) return false;
-        return separator == 0
-                || separator == token.length() - 1
-                || isDecimalUid(token.substring(separator + 1));
+        return (separator == 0 && isDecimalUid(token.substring(1)))
+                || separator == token.length() - 1;
     }
 
     static String takeInlineTargetSelector(
@@ -208,33 +202,15 @@ public final class CommandMap {
         return normalizedAliases;
     }
 
-    /** The separators make numeric usernames unambiguous: 20261010@ is a name. */
+    /** The separators make numeric usernames unambiguous. */
     public static TargetSelector parseTargetSelector(String selector) {
-        if (selector == null || selector.isEmpty() || selector.equals("@")) {
-            throw new IllegalArgumentException("Use @UID, username@, or username@UID.");
-        }
-
-        int separator = selector.indexOf('@');
-        if (separator < 0) {
-            // Legacy 'target 10001' is an explicit UID; no bare username lookup.
-            return new TargetSelector(null, parsePositiveUid(selector));
-        }
-        if (separator != selector.lastIndexOf('@')) {
-            throw new IllegalArgumentException("Use @UID, username@, or username@UID.");
-        }
-
-        String username = separator == 0 ? null : selector.substring(0, separator);
-        String uidText = selector.substring(separator + 1);
-        Integer uid = uidText.isEmpty() ? null : parsePositiveUid(uidText);
-        return new TargetSelector(username, uid);
-    }
-
-    /** Positional player references must spell their intent with an @ separator. */
-    public static TargetSelector parseExplicitTargetSelector(String selector) {
         if (!isTargetSelector(selector)) {
-            throw new IllegalArgumentException("Use @UID, username@, or username@UID.");
+            throw new IllegalArgumentException("Use @UID or username@.");
         }
-        return parseTargetSelector(selector);
+        if (selector.charAt(0) == '@') {
+            return new TargetSelector(null, parsePositiveUid(selector.substring(1)));
+        }
+        return new TargetSelector(selector.substring(0, selector.length() - 1), null);
     }
 
     private static boolean isDecimalUid(String text) {
@@ -253,27 +229,13 @@ public final class CommandMap {
         throw new IllegalArgumentException("Invalid player UID: " + text);
     }
 
-    public static boolean targetMatches(TargetSelector selector, String username, int uid) {
-        return (selector.uid() == null || selector.uid() == uid)
-                && (selector.username() == null || selector.username().equals(username));
-    }
-
-    /** Resolve the same explicit player identity for commands and positional arguments. */
     public static Player findPlayer(TargetSelector selector) {
-        final Player player;
-        if (selector.uid() != null) {
-            player = Grasscutter.getGameServer().getPlayerByUid(selector.uid(), true);
-        } else {
-            var server = Grasscutter.getGameServer();
-            var account = server.getAccountByName(selector.username());
-            if (account == null) return null;
-            var online = server.getPlayerByAccountId(account.getId());
-            player = online != null ? online : DatabaseHelper.getPlayerByAccount(account, Player.class);
-        }
-        if (player != null && !targetMatches(selector, player.getAccount().getUsername(), player.getUid())) {
-            throw new IllegalArgumentException("Account username and UID do not match.");
-        }
-        return player;
+        var server = Grasscutter.getGameServer();
+        if (selector.uid() != null) return server.getPlayerByUid(selector.uid(), true);
+        var account = server.getAccountByName(selector.username());
+        if (account == null) return null;
+        var online = server.getPlayerByAccountId(account.getId());
+        return online != null ? online : DatabaseHelper.getPlayerByAccount(account, Player.class);
     }
 
     /** Unlike a player, an account may exist with just a reserved UID. */
@@ -303,13 +265,7 @@ public final class CommandMap {
             throw invalid;
         }
 
-        final Player target;
-        try {
-            target = findPlayer(parsed);
-        } catch (IllegalArgumentException mismatch) {
-            CommandOutput.sendMessage(sender, mismatch.getMessage());
-            throw mismatch;
-        }
+        Player target = findPlayer(parsed);
         if (target == null) {
             CommandOutput.sendTranslatedMessage(sender, "commands.execution.player_exist_error");
             throw new IllegalArgumentException("Player not found");
@@ -635,7 +591,7 @@ public final class CommandMap {
     }
 
     private boolean setPlayerTarget(TargetSession session, Player player, String selector) {
-        if (selector.isEmpty() || selector.equals("@")) {
+        if (selector.isEmpty()) {
             session.clear();
             CommandOutput.sendTranslatedMessage(player, "commands.execution.clear_target");
             return true;
@@ -753,11 +709,11 @@ public final class CommandMap {
         }
         if (label.equals("target")) {
             if (args.size() > 1) {
-                CommandOutput.sendMessage(player, "Usage: target [UID|@UID|username@|username@UID]");
+                CommandOutput.sendMessage(player, "Usage: target [@UID|username@]");
                 return CompletableFuture.completedFuture(new CommandResult(1));
             }
             boolean updated = this.setPlayerTarget(
-                    session, player, args.isEmpty() ? "" : normalizeTargetSelector(args.get(0)));
+                    session, player, args.isEmpty() ? "" : args.get(0));
             return CompletableFuture.completedFuture(new CommandResult(updated ? 0 : 1));
         }
 

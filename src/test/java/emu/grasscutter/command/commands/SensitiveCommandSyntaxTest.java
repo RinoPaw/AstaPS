@@ -68,7 +68,7 @@ public final class SensitiveCommandSyntaxTest {
     @Test
     void explicitBanSelectorsAndOptionalReason() {
         for (String target :
-                List.of("@10001", "rino@", "rino@10001", "20261010@", "123.123.123.123")) {
+                List.of("@10001", "rino@", "20261010@", "123.123.123.123")) {
             assertDoesNotThrow(
                     () -> new BanCommand().createCommandLine(null, null).parseArgs(target));
             assertDoesNotThrow(() -> BanCommand.parseBanArguments(target, List.of()));
@@ -77,8 +77,8 @@ public final class SensitiveCommandSyntaxTest {
         assertEquals("@10001", BanCommand.parseTarget("@10001").value());
         assertEquals(BanCommand.TargetType.IPV4, BanCommand.parseTarget("123.123.123.123").type());
         assertEquals(BanCommand.TargetType.PLAYER, BanCommand.parseTarget("rino@").type());
-        assertEquals(BanCommand.TargetType.PLAYER, BanCommand.parseTarget("20261010@10001").type());
-        assertEquals("rino@10001", BanCommand.parseTarget("rino@10001").value());
+        assertThrows(IllegalArgumentException.class, () -> BanCommand.parseTarget("20261010@10001"));
+        assertThrows(IllegalArgumentException.class, () -> BanCommand.parseTarget("rino@10001"));
         assertThrows(IllegalArgumentException.class, () -> BanCommand.parseTarget("@legacy"));
 
         var timed =
@@ -191,7 +191,7 @@ public final class SensitiveCommandSyntaxTest {
         assertTrue(players.getSubcommands().containsKey("list"));
         assertTrue(players.getSubcommands().containsKey("info"));
         assertDoesNotThrow(() -> players.parseArgs("list"));
-        for (String selector : List.of("@10001", "alice@", "alice@10001")) {
+        for (String selector : List.of("@10001", "alice@")) {
             assertDoesNotThrow(
                     () ->
                             new PlayerCommand()
@@ -228,7 +228,7 @@ public final class SensitiveCommandSyntaxTest {
 
     @Test
     void coopAndMailUseIdenticalExplicitPlayerSelectors() {
-        for (String selector : List.of("@10001", "rino@", "20261010@", "rino@10001")) {
+        for (String selector : List.of("@10001", "rino@", "20261010@")) {
             var coop = new CoopCommand().createCommandLine(null, null);
             assertDoesNotThrow(() -> coop.parseArgs(selector), selector);
             assertDoesNotThrow(() -> coop.parseArgs("@10002", selector), selector);
@@ -281,15 +281,15 @@ public final class SensitiveCommandSyntaxTest {
 
         var one =
                 CoopCommand.splitSelectors(
-                List.of(CommandMap.parseExplicitTargetSelector("@10002")));
+                List.of(CommandMap.parseTargetSelector("@10002")));
         assertNull(one.guest());
         assertEquals(10002, one.host().uid());
 
         var two =
                 CoopCommand.splitSelectors(
                         List.of(
-                CommandMap.parseExplicitTargetSelector("@10001"),
-                CommandMap.parseExplicitTargetSelector("@10002")));
+                CommandMap.parseTargetSelector("@10001"),
+                CommandMap.parseTargetSelector("@10002")));
         assertEquals(10001, two.guest().uid());
         assertEquals(10002, two.host().uid());
 
@@ -304,7 +304,7 @@ public final class SensitiveCommandSyntaxTest {
         var unban = new UnbanCommand().createCommandLine(null, null);
         var kick = new KickCommand().createCommandLine(null, null);
         assertTrue(kick.getCommandSpec().userObject() instanceof java.util.concurrent.Callable<?>);
-        for (String selector : List.of("@10001", "rino@", "rino@10001", "20261010@")) {
+        for (String selector : List.of("@10001", "rino@", "20261010@")) {
             assertDoesNotThrow(() -> unban.parseArgs(selector), selector);
             assertDoesNotThrow(() -> kick.parseArgs(selector), selector);
             assertEquals(
@@ -328,7 +328,7 @@ public final class SensitiveCommandSyntaxTest {
         assertThrows(CommandLine.ParameterException.class, () -> kick.parseArgs());
         assertThrows(
                 IllegalArgumentException.class,
-                () -> CommandMap.parseExplicitTargetSelector("keystorePassword"));
+                () -> CommandMap.parseTargetSelector("keystorePassword"));
 
         var map = new CommandMap(false);
         map.registerCommand("kick", new KickCommand());

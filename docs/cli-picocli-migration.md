@@ -75,7 +75,7 @@ The Picocli command tree keeps one route for each operation:
 - `ban <playerSelector> [endTime] [reason...]` bans an account; `ban <IPv4> [endTime] [reason...]` bans an IP. For IP bans, `endTime` is a future Unix timestamp; omitting it (or using `0`) preserves an indefinite ban, and linked account bans expire with the IP ban. `unban <playerSelector|IPv4>` uses the same parser without subcommands or a keystore key. Account ban/unban requires `server.ban` and, for another account, `server.ban.others`; IP ban/unban requires `server.banip`.
 - `kick <playerSelector>` disconnects an online player. It requires `server.kick`, does not accept a keystore key, and no longer has the misleading `restart` alias.
 - `announce send <content...>` is the only direct-send route; bare `announce <content...>` is removed. `announce template <templateId>` is the canonical template route; `announce tpl` remains an alias.
-- `say <message...>` broadcasts the full literal message to every online player, even if its final word resembles `@UID` or `username@`. `sayto <playerSelector> <message...>` sends only to an online player selected by `@UID`, `username@`, or `username@UID`; targeting someone else checks `server.sendmessage.others`. Both use `server.sendmessage`, neither consumes inline command targets, and Picocli @file expansion remains disabled. The old trailing-selector behavior is removed. The obsolete `sendMessage`, `sendservmsg`, `sendservermessage`, `b`, and `broadcast` aliases remain removed.
+- `say <message...>` broadcasts the full literal message to every online player, even if its final word resembles `@UID` or `username@`. `sayto <playerSelector> <message...>` sends only to an online player selected by `@UID` or `username@`; targeting someone else checks `server.sendmessage.others`. Both use `server.sendmessage`, neither consumes inline command targets, and Picocli @file expansion remains disabled. The old trailing-selector behavior is removed. The obsolete `sendMessage`, `sendservmsg`, `sendservermessage`, `b`, and `broadcast` aliases remain removed.
 - `player list` replaces `list [uid]` and `players`; it displays online players’ nicknames and UIDs. `player info <playerSelector>` also shows account, rank, world level and online state, plus scene/coordinates when online. The console can inspect any player; an in-game user needs `server.playerinfo` to inspect another player. The `--uid` option is not supported.
 - `account resetpassword <accountSelector> <new-password>` replaces `account resetpass`; `account passwd` is its sole shortcut. `account delete` and `account clone` also use an explicit selector for the existing account.
 - `info` has no `troubleshoot` or `helpme` aliases.
@@ -173,7 +173,7 @@ commands are removed rather than kept as duplicate aliases. Other uses of
 
 The JLine prompt is `asta> ` when the console has no remembered target.
 After selecting `rino@` (or `target rino@`), it displays the account name and UID,
-e.g. `rino@10001> `. Entering `@` (or `target`) clears the selection and
+e.g. `rino@10001> `. Entering `target` clears the selection and
 restores `asta> `. The prompt uses the same target state as command execution;
 per-command inline target overrides do not change that remembered target.
 The account name is cached when selecting the target, so rendering the prompt
@@ -181,8 +181,7 @@ never loads offline players or queries the database.
 
 ### Player selectors
 
-**`playerSelector`:** `@UID` (player UID), `username@` (exact account username), or
-`username@UID` (both must match).
+**`playerSelector`:** `@UID` (player UID) or `username@` (exact account username).
 
 Use `playerSelector` for general command targets, `coop` guests and hosts, `ban` / `unban` accounts,
 `kick` targets, and `mail send` recipients. The `ban` and `unban` commands also accept IPv4 addresses;
@@ -191,7 +190,7 @@ broadcasts to all players. `@` clears the remembered target, and
 `target 10001` selects UID 10001.
 
 In `account create` and `account clone`, a separate trailing `@UID` argument reserves
-an optional UID for the new account. Existing account selectors use `@UID`, `username@`, or `username@UID`,
+an optional UID for the new account. Existing account selectors use `@UID` or `username@`,
 including accounts with a reserved UID but no character save. Username/UID matching
 is exact.
 

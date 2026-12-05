@@ -8,6 +8,7 @@ import emu.grasscutter.command.CommandOutput;
 import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.excels.ItemData;
 import emu.grasscutter.data.excels.avatar.AvatarData;
+import emu.grasscutter.data.excels.avatar.AvatarSkillDepotData;
 import emu.grasscutter.data.excels.reliquary.ReliquarySetData;
 import emu.grasscutter.game.avatar.Avatar;
 import emu.grasscutter.game.inventory.EquipInventoryTab;
@@ -262,6 +263,59 @@ final class GiveInventoryAdmissionTest {
         } finally {
             if (previous == null) data.remove(itemId);
             else data.put(itemId, previous);
+        }
+    }
+
+    @Test
+    void avatarAscensionClampsLevelAndIndividualTalentsOverrideTheCommonLevel() {
+        var gson = new Gson();
+        int avatarId = 10000099;
+        var data = GameData.getAvatarDataMap();
+        var previous = data.put(avatarId, gson.fromJson("{\"id\":10000099}", AvatarData.class));
+        try {
+            var depot = gson.fromJson(
+                    "{\"skills\":[999991,999992],\"energySkill\":999993,\"talents\":[]}",
+                    AvatarSkillDepotData.class);
+            var talents = new HashMap<Integer, Integer>();
+            var avatar = new Avatar() {
+                @Override
+                public AvatarSkillDepotData getSkillDepot() {
+                    return depot;
+                }
+
+                @Override
+                public java.util.Map<Integer, Integer> getSkillLevelMap() {
+                    return talents;
+                }
+
+                @Override
+                public boolean setSkillLevel(int skillId, int level) {
+                    talents.put(skillId, level);
+                    return true;
+                }
+
+                @Override
+                public void recalcStats(boolean forceSendAbilityChange) {}
+
+                @Override
+                public void save() {}
+            };
+            var player = new Player() {
+                @Override
+                public void sendPacket(BasePacket packet) {}
+            };
+            player.getAvatars().getAvatars().put(avatarId, avatar);
+            var feedback = new ArrayList<String>();
+            assertEquals(0, CommandOutput.withConsoleOutput(feedback::add,
+                    () -> new GiveCommand().createCommandLine(null, player)
+                            .execute("10000099", "--level", "90", "--ascension", "2",
+                                    "--skill-level", "5", "--elemental-skill-level", "8")));
+            assertEquals(2, avatar.getPromoteLevel());
+            assertEquals(50, avatar.getLevel());
+            assertEquals(java.util.Map.of(999991, 5, 999992, 8, 999993, 5), talents);
+        } finally {
+            if (previous == null) data.remove(avatarId);
+            else data.put(avatarId, previous);
         }
     }
 

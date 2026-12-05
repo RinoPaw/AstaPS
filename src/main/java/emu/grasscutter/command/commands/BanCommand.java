@@ -37,7 +37,7 @@ public final class BanCommand implements CommandHandler {
             throw new IllegalArgumentException("Specify <playerSelector|IPv4>. See help " + commandName + ".");
         }
         if (value.contains("@")) {
-            CommandMap.parseExplicitTargetSelector(value);
+            CommandMap.parseTargetSelector(value);
             return new BanTarget(TargetType.PLAYER, value);
         }
         // Only a complete IPv4 address may omit the explicit player-selector suffix.
@@ -84,7 +84,7 @@ public final class BanCommand implements CommandHandler {
     }
 
     @CommandLine.Command(name = "ban",
-            description = "playerSelector: @UID (UID), username@ (account), username@UID (both match).",
+            description = "playerSelector: @UID (UID), username@ (account).",
             customSynopsis = "ban <playerSelector|IPv4> [endTime] [reason...]")
     private static final class BanTargetCommand implements java.util.concurrent.Callable<Integer> {
         private final Player sender;
@@ -123,7 +123,7 @@ public final class BanCommand implements CommandHandler {
             final Account account;
             try {
                 account = CommandMap.findAccount(
-                        CommandMap.parseExplicitTargetSelector(args.target().value()));
+                        CommandMap.parseTargetSelector(args.target().value()));
             } catch (IllegalArgumentException mismatch) {
                 CommandOutput.sendMessage(sender, mismatch.getMessage());
                 return 1;

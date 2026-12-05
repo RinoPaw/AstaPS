@@ -34,7 +34,7 @@ public final class CoopCommand implements CommandHandler {
                 CommandMap.TargetSelector.class,
                 value -> {
                     try {
-                        return CommandMap.parseExplicitTargetSelector(value);
+                        return CommandMap.parseTargetSelector(value);
                     } catch (IllegalArgumentException invalid) {
                         throw new CommandLine.TypeConversionException(invalid.getMessage());
                     }
@@ -44,7 +44,7 @@ public final class CoopCommand implements CommandHandler {
 
     @CommandLine.Command(
             name = "coop",
-            description = "guestSelector and hostSelector: @UID, username@, or username@UID. "
+            description = "guestSelector and hostSelector: @UID or username@. "
                     + "Omitting guestSelector uses the current command target.",
             customSynopsis = "coop [guestSelector] <hostSelector>")
     private static final class Args implements Callable<Integer> {

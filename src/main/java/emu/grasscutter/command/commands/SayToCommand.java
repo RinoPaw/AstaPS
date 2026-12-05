@@ -19,7 +19,7 @@ import picocli.CommandLine.Parameters;
         inlineTarget = false)
 public final class SayToCommand implements CommandHandler {
     static CommandMap.TargetSelector parseRecipient(String selector) {
-        return CommandMap.parseExplicitTargetSelector(selector);
+        return CommandMap.parseTargetSelector(selector);
     }
 
     @Override
@@ -32,7 +32,7 @@ public final class SayToCommand implements CommandHandler {
     @CommandLine.Command(
             name = "sayto",
             customSynopsis = "sayto <playerSelector> <message...>",
-            description = "Send a server message to one online player: @UID, username@ or username@UID.")
+            description = "Send a server message to one online player: @UID or username@.")
     private static final class Args implements java.util.concurrent.Callable<Integer> {
         private final Player sender;
 

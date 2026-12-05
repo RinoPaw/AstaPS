@@ -23,7 +23,7 @@ public final class UnbanCommand implements CommandHandler {
     @CommandLine.Command(
             name = "unban",
             description =
-                    "playerSelector: @UID (UID), username@ (account), username@UID (both match).",
+                    "playerSelector: @UID (UID), username@ (account).",
             customSynopsis = "unban <playerSelector|IPv4>")
     private static final class Args implements Callable<Integer> {
         private final Player sender;
@@ -54,7 +54,7 @@ public final class UnbanCommand implements CommandHandler {
         private int unbanPlayer(String selector) {
             final Account account;
             try {
-                account = CommandMap.findAccount(CommandMap.parseExplicitTargetSelector(selector));
+                account = CommandMap.findAccount(CommandMap.parseTargetSelector(selector));
             } catch (IllegalArgumentException invalid) {
                 CommandOutput.sendMessage(sender, invalid.getMessage());
                 return 1;

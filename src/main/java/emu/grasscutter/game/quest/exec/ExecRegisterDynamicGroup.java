@@ -1,48 +1,37 @@
 package emu.grasscutter.game.quest.exec;
 
-import emu.grasscutter.Grasscutter;
-import emu.grasscutter.data.excels.quest.QuestData;
-import emu.grasscutter.game.quest.*;
+import emu.grasscutter.game.player.Player;
+import emu.grasscutter.game.quest.AmberFlightExamSupport;
+import emu.grasscutter.game.quest.GameQuest;
+import emu.grasscutter.game.quest.QuestValueExec;
 import emu.grasscutter.game.quest.enums.QuestExec;
-import emu.grasscutter.game.quest.handlers.QuestExecHandler;
+import emu.grasscutter.game.quest.enums.QuestState;
+import java.util.concurrent.CompletableFuture;
 
 @QuestValueExec(QuestExec.QUEST_EXEC_REGISTER_DYNAMIC_GROUP)
-public class ExecRegisterDynamicGroup extends QuestExecHandler {
-
+public class ExecRegisterDynamicGroup extends QuestSceneExec {
     @Override
-    public boolean execute(
-            GameQuest quest, QuestData.QuestExecParam condition, String... paramStr) {
-        var sceneId = Integer.parseInt(paramStr[0]);
-        var groupId = Integer.parseInt(paramStr[1]);
+    public CompletableFuture<Boolean> executeAsync(
+            GameQuest quest, Player.WorldContext context, QuestState phase, String... params) {
+        if (params == null || params.length < 2) return CompletableFuture.completedFuture(false);
+        final int sceneId, groupId;
+        try {
+            sceneId = Integer.parseInt(params[0]);
+            groupId = Integer.parseInt(params[1]);
+        } catch (NumberFormatException invalid) {
+            return CompletableFuture.completedFuture(false);
+        }
+        if (groupId <= 0) return CompletableFuture.completedFuture(false);
 
         var owner = quest.getOwner();
-        var world = owner.getWorld();
-        if (world == null || world.getHost() != owner) return false;
-
         if (AmberFlightExamSupport.ownsGroup(quest, sceneId, groupId)) {
-            AmberFlightExamSupport.ensure(quest);
-            return true;
+            if (context.world() != null && context.world().getHost() == owner
+                    && owner.isCurrent(context) && quest.getState() == phase) {
+                AmberFlightExamSupport.ensure(quest);
+            }
+            return CompletableFuture.completedFuture(false);
         }
-
-        Grasscutter.getLogger().debug("Registering group {}", groupId);
-
-        var scene = world.getSceneById(sceneId);
-        if (scene == null) return false;
-
-        int suiteId = scene.loadDynamicGroup(groupId);
-        if (suiteId == -1) return false;
-
-        quest.getMainQuest()
-                .getQuestGroupSuites()
-                .add(QuestGroupSuite.of().scene(sceneId).group(groupId).suite(suiteId).build());
-
-        Grasscutter.getLogger()
-                .debug(
-                        "Registered group {}, suite {} in scene {}",
-                        groupId,
-                        suiteId,
-                        scene.getId());
-
-        return true;
+        return applyToScene(quest, context, phase, sceneId,
+                scene -> ExecRegisterDynamicGroupOnly.registerGroups(quest, scene, groupId));
     }
 }

@@ -11,12 +11,18 @@ import emu.grasscutter.game.props.SceneType;
 import emu.grasscutter.game.quest.content.ContentAddQuestProgress;
 import emu.grasscutter.game.quest.enums.QuestExec;
 import emu.grasscutter.game.quest.exec.ExecRegisterDynamicGroupOnly;
+import emu.grasscutter.game.quest.exec.ExecUnregisterDynamicGroup;
+import emu.grasscutter.game.systems.TestPlayers;
 import emu.grasscutter.game.world.TestWorld;
+import emu.grasscutter.game.world.World;
 import emu.grasscutter.net.packet.BasePacket;
 import emu.grasscutter.scripts.SceneScriptManager;
+import emu.grasscutter.server.game.GameSession;
+import emu.grasscutter.server.threading.GameTaskQueues;
 import emu.grasscutter.utils.JsonUtils;
 import java.util.ArrayList;
 import java.util.List;
+import java.util.concurrent.TimeUnit;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 
@@ -57,24 +63,50 @@ final class NativeQuestContinuationTest {
         var parents = GameData.getMainQuestDataMap();
         var oldParent = parents.put(3003, JsonUtils.decode("{subQuests:[]}", MainQuestData.class));
         try {
-            var world = TestWorld.create(player);
+            var server = TestPlayers.server();
+            var session = new GameSession(server);
+            session.setState(GameSession.SessionState.ACTIVE);
+            player.setSession(session);
+            var world = new World(server, player);
+            player.setWorld(world);
             var groups = new ArrayList<Integer>();
             var scene =
                     new TestWorld.TestScene(world, 3, SceneType.SCENE_WORLD) {
                         @Override
                         public int loadDynamicGroup(int groupId) {
+                            assertTrue(GameTaskQueues.WORLD.isCurrent(world));
                             groups.add(groupId);
+                            if (groupId == 133302059) {
+                                player.setScene(null);
+                                player.setScene(this);
+                                return 1;
+                            }
                             return groupId == 133302057 ? 1 : -1;
                         }
+
+                        @Override
+                        public boolean unregisterDynamicGroup(int groupId) {
+                            assertTrue(GameTaskQueues.WORLD.isCurrent(world));
+                            return groupId == 133302057;
+                        }
                     };
+            world.registerScene(scene);
             player.setScene(scene);
-            var readyField = SceneScriptManager.class.getDeclaredField("isInit");
+            var readyField = SceneScriptManager.class.getDeclaredField("initialization");
             readyField.setAccessible(true);
-            readyField.setBoolean(scene.getScriptManager(), true);
+            var gateType = readyField.getType();
+            var constructor = gateType.getDeclaredConstructor();
+            constructor.setAccessible(true);
+            var gate = constructor.newInstance();
+            var complete = gateType.getDeclaredMethod("complete", boolean.class);
+            complete.setAccessible(true);
+            complete.invoke(gate, true);
+            readyField.set(scene.getScriptManager(), gate);
             var parent =
                     new GameMainQuest(player, 3003) {
                         @Override
                         public void save() {
+                            assertTrue(GameTaskQueues.PLAYER.isCurrent(player.getUid()));
                             player.saves++;
                         }
                     };
@@ -88,18 +120,33 @@ final class NativeQuestContinuationTest {
                     new it.unimi.dsi.fastutil.ints.Int2ObjectOpenHashMap<
                             emu.grasscutter.game.quest.handlers.QuestExecHandler>();
             new QuestSystem(null).registerHandler(actions, ExecRegisterDynamicGroupOnly.class);
-            var action = actions.get(QuestExec.QUEST_EXEC_REGISTER_DYNAMIC_GROUP_ONLY.getValue());
+            var action = assertInstanceOf(ExecRegisterDynamicGroupOnly.class,
+                    actions.get(QuestExec.QUEST_EXEC_REGISTER_DYNAMIC_GROUP_ONLY.getValue()));
 
-            assertTrue(action.execute(quest, null, "133302057"));
+            assertTrue(action.executeAsync(quest, player.worldContext(), quest.getState(), "133302057")
+                    .get(5, TimeUnit.SECONDS));
             assertEquals(List.of(133302057), groups);
             var registered = parent.getQuestGroupSuites().getFirst();
             assertEquals(1, registered.getSuite());
             assertEquals(1, player.saves);
             registered.setSuite(2);
-            assertTrue(action.execute(quest, null, "133302057"));
+            assertFalse(action.executeAsync(quest, player.worldContext(), quest.getState(),
+                    "133302057,133302058").get(5, TimeUnit.SECONDS));
             assertEquals(1, parent.getQuestGroupSuites().size());
             assertEquals(2, registered.getSuite());
             assertEquals(1, player.saves);
+
+            assertFalse(action.executeAsync(quest, player.worldContext(), quest.getState(),
+                    "133302059").get(5, TimeUnit.SECONDS));
+            assertTrue(groups.contains(133302059));
+            assertEquals(List.of(registered), parent.getQuestGroupSuites());
+            assertEquals(1, player.saves);
+
+            var unregister = new ExecUnregisterDynamicGroup();
+            assertTrue(unregister.executeAsync(quest, player.worldContext(), quest.getState(),
+                    "133302057").get(5, TimeUnit.SECONDS));
+            assertTrue(parent.getQuestGroupSuites().isEmpty());
+            assertEquals(2, player.saves);
         } finally {
             GameData.setConfigGlobalCombat(previousCombat);
             if (oldParent == null) parents.remove(3003);

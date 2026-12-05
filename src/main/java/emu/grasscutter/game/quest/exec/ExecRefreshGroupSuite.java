@@ -1,8 +1,6 @@
 package emu.grasscutter.game.quest.exec;
 
 import emu.grasscutter.Grasscutter;
-import emu.grasscutter.database.DatabaseHelper;
-import emu.grasscutter.data.excels.quest.QuestData;
 import emu.grasscutter.game.quest.GameQuest;
 import emu.grasscutter.game.quest.QuestGroupSuite;
 import emu.grasscutter.game.quest.QuestValueExec;
@@ -10,9 +8,7 @@ import emu.grasscutter.game.quest.enums.QuestState;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.world.Scene;
 import emu.grasscutter.scripts.SceneScriptManager;
-import emu.grasscutter.server.threading.GameTaskQueues;
 import emu.grasscutter.game.quest.enums.QuestExec;
-import emu.grasscutter.game.quest.handlers.QuestExecHandler;
 import emu.grasscutter.scripts.data.SceneGroup;
 import java.util.ArrayList;
 import java.util.List;
@@ -23,14 +19,10 @@ import java.util.function.BooleanSupplier;
 
 /** Apply native group-suite actions after scene scripts initialize, without timed polling. */
 @QuestValueExec(QuestExec.QUEST_EXEC_REFRESH_GROUP_SUITE)
-public class ExecRefreshGroupSuite extends QuestExecHandler {
+public class ExecRefreshGroupSuite extends QuestSceneExec {
     private record AppliedSuites(boolean complete, List<QuestGroupSuite> suites) {}
 
     @Override
-    public boolean execute(GameQuest quest, QuestData.QuestExecParam condition, String... params) {
-        return executeAsync(quest, quest.getOwner().worldContext(), quest.getState(), params).getNow(false);
-    }
-
     public CompletableFuture<Boolean> executeAsync(
             GameQuest quest, Player.WorldContext context, QuestState phase, String... params) {
         if (params == null || params.length < 2) return CompletableFuture.completedFuture(false);
@@ -41,8 +33,7 @@ public class ExecRefreshGroupSuite extends QuestExecHandler {
             return CompletableFuture.completedFuture(false);
         }
         var owner = quest.getOwner();
-        var world = context.world();
-        if (sceneId <= 0 || world == null || world.getHost() != owner) {
+        if (sceneId <= 0 || context.world() == null || context.world().getHost() != owner) {
             return CompletableFuture.completedFuture(false);
         }
 
@@ -51,50 +42,20 @@ public class ExecRefreshGroupSuite extends QuestExecHandler {
                 .filter(suite -> ownSuites.stream().noneMatch(own -> own == suite))
                 .map(QuestGroupSuite::getGroup)
                 .collect(Collectors.toSet());
-        return GameTaskQueues.WORLD.submit(world, () -> {
-            if (!isCurrent(quest, context, phase)) return null;
-            return world.getSceneById(sceneId);
-        }).thenCompose(scene -> {
-            if (scene == null) return CompletableFuture.completedFuture(false);
-            var ready = new CompletableFuture<Boolean>();
-            scene.getScriptManager().whenInitialized(ready::complete);
-            return ready.thenCompose(initialized -> initialized
-                    ? GameTaskQueues.WORLD.submit(world, () -> {
-                        if (!isCurrent(quest, context, phase) || world.getScenes().get(sceneId) != scene) {
-                            return new AppliedSuites(false, List.of());
-                        }
-                        return apply(quest, params, sceneId, scene, otherOverrides);
-                    }).thenCompose(result -> settle(quest, context, phase, scene, result))
-                    : CompletableFuture.completedFuture(false));
+        return applyToScene(quest, context, phase, sceneId, scene -> {
+            var result = apply(quest, params, sceneId, scene, otherOverrides);
+            if (result.suites().isEmpty()) return null;
+            return () -> {
+                var saved = quest.getMainQuest().getQuestGroupSuites();
+                boolean changed = false;
+                for (var suite : result.suites()) {
+                    changed |= SceneScriptManager.rememberQuestGroupSuite(
+                            saved, suite.getScene(), suite.getGroup(), suite.getSuite());
+                }
+                if (changed) quest.save();
+                return result.complete();
+            };
         });
-    }
-
-    private static boolean isCurrent(GameQuest quest, Player.WorldContext context, QuestState phase) {
-        var owner = quest.getOwner();
-        return owner.isCurrent(context) && quest.getState() == phase && context.world().getHost() == owner;
-    }
-
-    private static CompletableFuture<Boolean> settle(
-            GameQuest quest, Player.WorldContext context, QuestState phase, Scene scene, AppliedSuites result) {
-        var owner = quest.getOwner();
-        return GameTaskQueues.PLAYER.submit(owner.getUid(), () ->
-                owner.withCurrentWorldContext(context, () -> {
-                    if (quest.getState() != phase || context.world().getHost() != owner
-                            || context.world().getScenes().get(scene.getId()) != scene
-                            || scene.getScriptManager().isDestroyed()) return false;
-                    if (result.suites().isEmpty()) return false;
-                    return DatabaseHelper.withPlayerWrites(owner.getUid(), () -> {
-                        var saved = quest.getMainQuest().getQuestGroupSuites();
-                        boolean changed = false;
-                        for (var suite : result.suites()) {
-                            changed |= SceneScriptManager.rememberQuestGroupSuite(
-                                    saved, suite.getScene(), suite.getGroup(), suite.getSuite());
-                        }
-                        if (changed) quest.save();
-                        return result.complete();
-                    });
-                }));
-
     }
 
     /** Keep a group visible only while a successful quest suite override owns it. */

@@ -1,45 +1,29 @@
 package emu.grasscutter.game.quest.exec;
 
-import emu.grasscutter.data.excels.quest.QuestData;
+import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.quest.GameQuest;
 import emu.grasscutter.game.quest.QuestGroupSuite;
 import emu.grasscutter.game.quest.QuestValueExec;
 import emu.grasscutter.game.quest.enums.QuestExec;
-import emu.grasscutter.game.quest.handlers.QuestExecHandler;
+import emu.grasscutter.game.quest.enums.QuestState;
 import emu.grasscutter.game.world.Scene;
+import java.util.ArrayList;
 import java.util.Arrays;
+import java.util.concurrent.CompletableFuture;
+import java.util.function.BooleanSupplier;
 
 /** Register the resource's dynamic groups in the quest owner's current scene. */
 @QuestValueExec(QuestExec.QUEST_EXEC_REGISTER_DYNAMIC_GROUP_ONLY)
-public final class ExecRegisterDynamicGroupOnly extends QuestExecHandler {
+public final class ExecRegisterDynamicGroupOnly extends QuestSceneExec {
     @Override
-    public boolean execute(GameQuest quest, QuestData.QuestExecParam condition, String... params) {
+    public CompletableFuture<Boolean> executeAsync(
+            GameQuest quest, Player.WorldContext context, QuestState phase, String... params) {
         int[] groups = parseGroupIds(params);
-        if (groups.length == 0) return false;
+        var scene = context.scene();
+        if (groups.length == 0 || scene == null) return CompletableFuture.completedFuture(false);
 
-        var owner = quest.getOwner();
-        var scene = owner.getScene();
-        if (scene == null || scene.getWorld().getHost() != owner) return false;
-        var scripts = scene.getScriptManager();
-        if (scripts.isDestroyed()) return false;
-        if (scripts.isInit()) return registerGroups(quest, scene, groups);
-
-        var state = quest.getState();
-        scripts.whenInitialized(ready -> {
-            if (!ready) return;
-            scene.getScheduler()
-                    .scheduleDelayedTask(
-                            () -> {
-                                if (!scripts.isDestroyed()
-                                        && owner.getScene() == scene
-                                        && scene.getHost() == owner
-                                        && quest.getState() == state) {
-                                    registerGroups(quest, scene, groups);
-                                }
-                            },
-                            1);
-        });
-        return true;
+        return applyToScene(quest, context, phase, scene.getId(),
+                target -> target == scene ? registerGroups(quest, target, groups) : null);
     }
 
     static int[] parseGroupIds(String... params) {
@@ -57,25 +41,22 @@ public final class ExecRegisterDynamicGroupOnly extends QuestExecHandler {
         }
     }
 
-    static boolean registerGroups(GameQuest quest, Scene scene, int... groups) {
-        var parent = quest.getMainQuest();
-        boolean success = true;
-        boolean changed = false;
+    static BooleanSupplier registerGroups(GameQuest quest, Scene scene, int... groups) {
+        var registered = new ArrayList<QuestGroupSuite>();
         for (int group : groups) {
             int initialSuite = scene.loadDynamicGroup(group);
-            if (initialSuite < 0) {
-                success = false;
-                continue;
-            }
-            changed |=
-                    parent.rememberRegisteredGroup(
-                            QuestGroupSuite.of()
-                                    .scene(scene.getId())
-                                    .group(group)
-                                    .suite(initialSuite)
-                                    .build());
+            if (initialSuite < 0) continue;
+            registered.add(QuestGroupSuite.of()
+                    .scene(scene.getId()).group(group).suite(initialSuite).build());
         }
-        if (changed) parent.save();
-        return success;
+        if (registered.isEmpty()) return null;
+
+        return () -> {
+            var parent = quest.getMainQuest();
+            boolean changed = false;
+            for (var suite : registered) changed |= parent.rememberRegisteredGroup(suite);
+            if (changed) parent.save();
+            return registered.size() == groups.length;
+        };
     }
 }

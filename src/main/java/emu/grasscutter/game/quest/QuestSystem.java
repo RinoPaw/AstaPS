@@ -8,7 +8,7 @@ import emu.grasscutter.game.quest.conditions.BaseCondition;
 import emu.grasscutter.game.quest.content.BaseContent;
 import emu.grasscutter.game.quest.enums.QuestExec;
 import emu.grasscutter.game.quest.exec.ExecNotifyGroupLua;
-import emu.grasscutter.game.quest.exec.ExecRefreshGroupSuite;
+import emu.grasscutter.game.quest.exec.QuestSceneExec;
 import emu.grasscutter.game.quest.handlers.QuestExecHandler;
 import emu.grasscutter.server.game.*;
 import it.unimi.dsi.fastutil.ints.*;
@@ -177,16 +177,16 @@ public final class QuestSystem extends BaseGameSystem {
             return;
         }
 
-        if (handler instanceof ExecRefreshGroupSuite refresh) {
+        if (handler instanceof QuestSceneExec sceneAction) {
             var owner = quest.getOwner();
             var context = owner.worldContext();
             var phase = quest.getState();
-            owner.getQuestManager().enqueue(() -> refresh.executeAsync(quest, context, phase, params)
+            owner.getQuestManager().enqueue(() -> sceneAction.executeAsync(quest, context, phase, params)
                     .whenComplete((applied, failure) -> {
                         if (failure != null) {
-                            Grasscutter.getLogger().warn("Quest {} world refresh failed", quest.getSubQuestId(), failure);
+                            Grasscutter.getLogger().warn("Quest {} world action {} failed", quest.getSubQuestId(), type, failure);
                         } else if (!applied) {
-                            Grasscutter.getLogger().debug("Quest {} world refresh did not settle", quest.getSubQuestId());
+                            Grasscutter.getLogger().debug("Quest {} world action {} did not settle", quest.getSubQuestId(), type);
                         }
                     }));
             return;

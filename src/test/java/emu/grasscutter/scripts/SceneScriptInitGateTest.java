@@ -35,4 +35,19 @@ final class SceneScriptInitGateTest {
         gate.whenComplete(seen::add);
         assertEquals(List.of(true), seen);
     }
+
+    @Test
+    void listenersRunInRegistrationOrderIncludingListenersAddedDuringDelivery() {
+        var gate = new SceneScriptInitGate();
+        var seen = new ArrayList<Integer>();
+        gate.whenComplete(ready -> {
+            seen.add(1);
+            gate.whenComplete(alsoReady -> seen.add(3));
+        });
+        gate.whenComplete(ready -> seen.add(2));
+
+        gate.complete(true);
+
+        assertEquals(List.of(1, 2, 3), seen);
+    }
 }

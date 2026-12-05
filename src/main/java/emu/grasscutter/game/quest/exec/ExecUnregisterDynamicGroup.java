@@ -1,38 +1,34 @@
 package emu.grasscutter.game.quest.exec;
 
-import emu.grasscutter.Grasscutter;
-import emu.grasscutter.data.excels.quest.QuestData;
-import emu.grasscutter.game.quest.*;
+import emu.grasscutter.game.player.Player;
+import emu.grasscutter.game.quest.GameQuest;
+import emu.grasscutter.game.quest.QuestValueExec;
 import emu.grasscutter.game.quest.enums.QuestExec;
-import emu.grasscutter.game.quest.handlers.QuestExecHandler;
-import lombok.val;
+import emu.grasscutter.game.quest.enums.QuestState;
+import java.util.concurrent.CompletableFuture;
 
 @QuestValueExec(QuestExec.QUEST_EXEC_UNREGISTER_DYNAMIC_GROUP)
-public class ExecUnregisterDynamicGroup extends QuestExecHandler {
+public class ExecUnregisterDynamicGroup extends QuestSceneExec {
 
     @Override
-    public boolean execute(
-            GameQuest quest, QuestData.QuestExecParam condition, String... paramStr) {
-        int groupId = parseGroupId(paramStr);
-        if (groupId <= 0 || quest == null || quest.getOwner() == null) return false;
+    public CompletableFuture<Boolean> executeAsync(
+            GameQuest quest, Player.WorldContext context, QuestState phase, String... params) {
         // Native actions may omit the unused second flag, including MQ18000 cleanup.
-        val scene = quest.getOwner().getScene();
-        if (scene == null || scene.getHost() != quest.getOwner()) return false;
+        int groupId = parseGroupId(params);
+        var scene = context.scene();
+        if (groupId <= 0 || scene == null) return CompletableFuture.completedFuture(false);
 
-        Grasscutter.getLogger().debug("Unregistering group {}", groupId);
-
-        if (!scene.unregisterDynamicGroup(groupId)) {
-            return false;
-        }
-
-        // Remove suites if they are registered
-        quest.getMainQuest()
-                .getQuestGroupSuites()
-                .removeIf(gs -> gs.getGroup() == groupId && gs.getScene() == scene.getId());
-
-        Grasscutter.getLogger().debug("Unregistered group {} in scene {}", groupId, scene.getId());
-
-        return true;
+        return applyToScene(quest, context, phase, scene.getId(), target -> {
+            if (target != scene || !scene.unregisterDynamicGroup(groupId)) return null;
+            return () -> {
+                var parent = quest.getMainQuest();
+                if (parent.getQuestGroupSuites()
+                        .removeIf(suite -> suite.getGroup() == groupId && suite.getScene() == scene.getId())) {
+                    parent.save();
+                }
+                return true;
+            };
+        });
     }
 
     static int parseGroupId(String... params) {

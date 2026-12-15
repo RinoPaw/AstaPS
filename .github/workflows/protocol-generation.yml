@@ -70,10 +70,3 @@ jobs:
           git diff --stat --exit-code -- src/generated/java
           echo "$(find src/generated/java -name '*.java' | wc -l | tr -d '[:space:]') protocol Java files match src/main/proto."
 
-      - name: Upload jar
-        if: success()
-        uses: actions/upload-artifact@v7
-        with:
-          name: protocol-grasscutter-${{ matrix.os }}
-          path: grasscutter.jar
-          retention-days: 14

@@ -1,13 +1,9 @@
 name: Build
 
 on:
-  # Every in-repo branch is covered here, and GitHub attaches these runs to any PR opened from one,
-  # so a pull_request trigger would only build the same commit a second time.
   push:
     branches:
       - "**"
-      # main is covered by the release workflow, which builds the same way.
-      - "!main"
   workflow_dispatch:
 
 concurrency:
@@ -43,9 +39,3 @@ jobs:
       - name: Resource collapse regression test
         run: ./gradlew test --tests 'emu.grasscutter.data.excels.ResourceCollapseGuardTest' --tests 'emu.grasscutter.data.excels.ResourceFieldMapping72Test' --tests 'emu.grasscutter.game.player.ReplaceCostumeGrantTest' -PexcludeTags=integration -PskipHandbook=1 -Dorg.gradle.jvmargs=-Xmx4g
 
-      - name: Upload jar
-        uses: actions/upload-artifact@v4
-        with:
-          name: grasscutter
-          path: grasscutter-7.2.0.jar
-          retention-days: 14

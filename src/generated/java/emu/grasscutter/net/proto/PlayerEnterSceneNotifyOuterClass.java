@@ -180,7 +180,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
     emu.grasscutter.net.proto.MKCENPDADHAOuterClass.MKCENPDADHAOrBuilder getHBCAHGNHINMOrBuilder();
 
     /**
-     * <code>uint32 prev_scene_id = 941;</code>
+     * <code>uint32 prev_scene_id = 5;</code>
      * @return The prevSceneId.
      */
     int getPrevSceneId();
@@ -240,7 +240,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
     boolean getDGILMKBJBMH();
 
     /**
-     * <code>uint32 _dungeon_difficulty_type = 5;</code>
+     * <code>uint32 _dungeon_difficulty_type = 941;</code>
      * @return The dungeonDifficultyType.
      */
     int getDungeonDifficultyType();
@@ -603,10 +603,10 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
       return hBCAHGNHINM_ == null ? emu.grasscutter.net.proto.MKCENPDADHAOuterClass.MKCENPDADHA.getDefaultInstance() : hBCAHGNHINM_;
     }
 
-    public static final int PREV_SCENE_ID_FIELD_NUMBER = 941;
+    public static final int PREV_SCENE_ID_FIELD_NUMBER = 5;
     private int prevSceneId_ = 0;
     /**
-     * <code>uint32 prev_scene_id = 941;</code>
+     * <code>uint32 prev_scene_id = 5;</code>
      * @return The prevSceneId.
      */
     @java.lang.Override
@@ -713,10 +713,10 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
       return dGILMKBJBMH_;
     }
 
-    public static final int _DUNGEON_DIFFICULTY_TYPE_FIELD_NUMBER = 5;
+    public static final int _DUNGEON_DIFFICULTY_TYPE_FIELD_NUMBER = 941;
     private int DungeonDifficultyType_ = 0;
     /**
-     * <code>uint32 _dungeon_difficulty_type = 5;</code>
+     * <code>uint32 _dungeon_difficulty_type = 941;</code>
      * @return The dungeonDifficultyType.
      */
     @java.lang.Override
@@ -807,8 +807,8 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
       if (worldLevel_ != 0) {
         output.writeUInt32(2, worldLevel_);
       }
-      if (DungeonDifficultyType_ != 0) {
-        output.writeUInt32(5, DungeonDifficultyType_);
+      if (prevSceneId_ != 0) {
+        output.writeUInt32(5, prevSceneId_);
       }
       if (sceneBeginTime_ != 0L) {
         output.writeUInt64(6, sceneBeginTime_);
@@ -850,8 +850,8 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
       if (((bitField0_ & 0x00000004) != 0)) {
         output.writeMessage(739, getLimitedRegionInfo());
       }
-      if (prevSceneId_ != 0) {
-        output.writeUInt32(941, prevSceneId_);
+      if (DungeonDifficultyType_ != 0) {
+        output.writeUInt32(941, DungeonDifficultyType_);
       }
       if (createPlayerUid_ != 0) {
         output.writeUInt32(957, createPlayerUid_);
@@ -895,9 +895,9 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(2, worldLevel_);
       }
-      if (DungeonDifficultyType_ != 0) {
+      if (prevSceneId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, DungeonDifficultyType_);
+          .computeUInt32Size(5, prevSceneId_);
       }
       if (sceneBeginTime_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
@@ -956,9 +956,9 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(739, getLimitedRegionInfo());
       }
-      if (prevSceneId_ != 0) {
+      if (DungeonDifficultyType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(941, prevSceneId_);
+          .computeUInt32Size(941, DungeonDifficultyType_);
       }
       if (createPlayerUid_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -1660,8 +1660,8 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
                 break;
               } // case 16
               case 40: {
-                DungeonDifficultyType_ = input.readUInt32();
-                bitField0_ |= 0x00100000;
+                prevSceneId_ = input.readUInt32();
+                bitField0_ |= 0x00000400;
                 break;
               } // case 40
               case 48: {
@@ -1742,8 +1742,8 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
                 break;
               } // case 5914
               case 7528: {
-                prevSceneId_ = input.readUInt32();
-                bitField0_ |= 0x00000400;
+                DungeonDifficultyType_ = input.readUInt32();
+                bitField0_ |= 0x00100000;
                 break;
               } // case 7528
               case 7656: {
@@ -2933,7 +2933,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
 
       private int prevSceneId_ ;
       /**
-       * <code>uint32 prev_scene_id = 941;</code>
+       * <code>uint32 prev_scene_id = 5;</code>
        * @return The prevSceneId.
        */
       @java.lang.Override
@@ -2941,7 +2941,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
         return prevSceneId_;
       }
       /**
-       * <code>uint32 prev_scene_id = 941;</code>
+       * <code>uint32 prev_scene_id = 5;</code>
        * @param value The prevSceneId to set.
        * @return This builder for chaining.
        */
@@ -2953,7 +2953,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>uint32 prev_scene_id = 941;</code>
+       * <code>uint32 prev_scene_id = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearPrevSceneId() {
@@ -3253,7 +3253,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
 
       private int DungeonDifficultyType_ ;
       /**
-       * <code>uint32 _dungeon_difficulty_type = 5;</code>
+       * <code>uint32 _dungeon_difficulty_type = 941;</code>
        * @return The dungeonDifficultyType.
        */
       @java.lang.Override
@@ -3261,7 +3261,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
         return DungeonDifficultyType_;
       }
       /**
-       * <code>uint32 _dungeon_difficulty_type = 5;</code>
+       * <code>uint32 _dungeon_difficulty_type = 941;</code>
        * @param value The dungeonDifficultyType to set.
        * @return This builder for chaining.
        */
@@ -3273,7 +3273,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>uint32 _dungeon_difficulty_type = 5;</code>
+       * <code>uint32 _dungeon_difficulty_type = 941;</code>
        * @return This builder for chaining.
        */
       public Builder clearDungeonDifficultyType() {
@@ -3542,13 +3542,13 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
       "\014.PIJIEDJBGCN\022\024\n\003pos\030\016 \001(\0132\007.Vector\022\031\n\021s" +
       "cene_tag_id_list\030\r \003(\r\022\036\n\013ALLIIBMKFLN\030\241\234" +
       "\001 \001(\0132\007.Vector\022#\n\013HBCAHGNHINM\030\242\234\001 \001(\0132\014." +
-      "MKCENPDADHA\022\026\n\rprev_scene_id\030\255\007 \001(\r\022\025\n\013B" +
-      "GICEPHCGEO\030\243\234\001 \001(\r\022\031\n\021enter_scene_token\030" +
-      "\n \001(\r\022\032\n\021create_player_uid\030\275\007 \001(\r\022\035\n\024_te" +
-      "mplate_loading_id\030\330\017 \001(\r\022\023\n\013world_level\030" +
-      "\002 \001(\r\022\023\n\nworld_type\030\235\001 \001(\r\022\022\n\ntarget_uid" +
-      "\030\013 \001(\r\022\023\n\013FKICGIHNPOI\030\014 \001(\010\022\024\n\013DGILMKBJB" +
-      "MH\030\301\n \001(\010\022 \n\030_dungeon_difficulty_type\030\005 " +
+      "MKCENPDADHA\022\025\n\rprev_scene_id\030\005 \001(\r\022\025\n\013BG" +
+      "ICEPHCGEO\030\243\234\001 \001(\r\022\031\n\021enter_scene_token\030\n" +
+      " \001(\r\022\032\n\021create_player_uid\030\275\007 \001(\r\022\035\n\024_tem" +
+      "plate_loading_id\030\330\017 \001(\r\022\023\n\013world_level\030\002" +
+      " \001(\r\022\023\n\nworld_type\030\235\001 \001(\r\022\022\n\ntarget_uid\030" +
+      "\013 \001(\r\022\023\n\013FKICGIHNPOI\030\014 \001(\010\022\024\n\013DGILMKBJBM" +
+      "H\030\301\n \001(\010\022!\n\030_dungeon_difficulty_type\030\255\007 " +
       "\001(\r\022\030\n\004type\030\010 \001(\0162\n.EnterType\022\020\n\010scene_i" +
       "d\030\007 \001(\r\022\022\n\ndungeon_id\030\001 \001(\r\022\025\n\014enter_rea" +
       "son\030\257\014 \001(\r\022\030\n\020scene_begin_time\030\006 \001(\004B\033\n\031" +

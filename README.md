@@ -122,6 +122,12 @@ Command Prompt run `chcp 65001` before launching Java. Log files are written as 
 4. Start it again. The dispatch server listens on `8088` and the game server on `22101` by default.
 5. Point the client at the dispatch server: [GrasscutterTools](https://github.com/jie65535/GrasscutterCommandGenerator) has a built-in proxy, or use Fiddler, mitmproxy or a client patch.
 
+New configurations enable quests by default. For an existing installation with an empty quest log,
+check `server.game.gameOptions.questing.enabled` and `server.game.enableScriptInBigWorld` in
+`config.json`; both must be `true`. Docker uses `docker_volumes/astaps-run/config.json`.
+Explicitly disabled settings are preserved on upgrade. Keep `questing.triggerAllOnLogin` at
+`false` unless you want the bulk quest-acceptance sweep when logging in. Restart after editing.
+
 ## Commands
 
 In-game commands use `/`; the server console omits it. Use `help` to list commands, or `help <command> [subcommand...]` for syntax and aliases. The console supports Tab completion; invalid arguments show the matching syntax.

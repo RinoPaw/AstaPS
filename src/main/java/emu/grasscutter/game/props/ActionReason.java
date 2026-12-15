@@ -1,7 +1,6 @@
 package emu.grasscutter.game.props;
 
 import it.unimi.dsi.fastutil.ints.*;
-
 import java.util.*;
 import java.util.stream.Stream;
 
@@ -189,11 +188,10 @@ public enum ActionReason {
 
     static {
         Stream.of(values())
-                .forEach(
-                        e -> {
-                            map.put(e.getValue(), e);
-                            stringMap.put(e.name(), e);
-                        });
+                .forEach(e -> {
+                    map.put(e.getValue(), e);
+                    stringMap.put(e.name(), e);
+                });
     }
 
     private final int value;

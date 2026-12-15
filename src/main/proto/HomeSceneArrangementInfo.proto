@@ -16,7 +16,7 @@ message HomeSceneArrangementInfo {
   repeated HomeFurnitureData door_list = 20003;
   Vector born_pos = 5;
   Vector djinn_pos = 14;
-  repeated HomeBlockPlaceInfo block_place_pos_list = 20004;
+  repeated HomeBlockPlaceInfo block_place_pos_list = 1093;
   repeated HomeBlockArrangementInfo block_arrangement_info_list = 15;
   uint32 scene_id = 1;
   uint32 bgm_id = 13;

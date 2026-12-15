@@ -31,33 +31,33 @@ public final class FAAOMPMEBKIOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 avatar_id_list = 14;</code>
+     * <code>uint32 difficulty = 6;</code>
+     * @return The difficulty.
+     */
+    int getDifficulty();
+
+    /**
+     * <code>repeated uint32 avatar_id_list = 7;</code>
      * @return A list containing the avatarIdList.
      */
     java.util.List<java.lang.Integer> getAvatarIdListList();
     /**
-     * <code>repeated uint32 avatar_id_list = 14;</code>
+     * <code>repeated uint32 avatar_id_list = 7;</code>
      * @return The count of avatarIdList.
      */
     int getAvatarIdListCount();
     /**
-     * <code>repeated uint32 avatar_id_list = 14;</code>
+     * <code>repeated uint32 avatar_id_list = 7;</code>
      * @param index The index of the element to return.
      * @return The avatarIdList at the given index.
      */
     int getAvatarIdList(int index);
 
     /**
-     * <code>uint32 AAKAOLKKNGC = 15;</code>
+     * <code>uint32 AAKAOLKKNGC = 14;</code>
      * @return The aAKAOLKKNGC.
      */
     int getAAKAOLKKNGC();
-
-    /**
-     * <code>uint32 difficulty = 13;</code>
-     * @return The difficulty.
-     */
-    int getDifficulty();
   }
   /**
    * Protobuf type {@code FAAOMPMEBKI}
@@ -102,12 +102,23 @@ public final class FAAOMPMEBKIOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.FAAOMPMEBKIOuterClass.FAAOMPMEBKI.class, emu.grasscutter.net.proto.FAAOMPMEBKIOuterClass.FAAOMPMEBKI.Builder.class);
     }
 
-    public static final int AVATAR_ID_LIST_FIELD_NUMBER = 14;
+    public static final int DIFFICULTY_FIELD_NUMBER = 6;
+    private int difficulty_ = 0;
+    /**
+     * <code>uint32 difficulty = 6;</code>
+     * @return The difficulty.
+     */
+    @java.lang.Override
+    public int getDifficulty() {
+      return difficulty_;
+    }
+
+    public static final int AVATAR_ID_LIST_FIELD_NUMBER = 7;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList avatarIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 avatar_id_list = 14;</code>
+     * <code>repeated uint32 avatar_id_list = 7;</code>
      * @return A list containing the avatarIdList.
      */
     @java.lang.Override
@@ -116,14 +127,14 @@ public final class FAAOMPMEBKIOuterClass extends com.google.protobuf.GeneratedFi
       return avatarIdList_;
     }
     /**
-     * <code>repeated uint32 avatar_id_list = 14;</code>
+     * <code>repeated uint32 avatar_id_list = 7;</code>
      * @return The count of avatarIdList.
      */
     public int getAvatarIdListCount() {
       return avatarIdList_.size();
     }
     /**
-     * <code>repeated uint32 avatar_id_list = 14;</code>
+     * <code>repeated uint32 avatar_id_list = 7;</code>
      * @param index The index of the element to return.
      * @return The avatarIdList at the given index.
      */
@@ -132,26 +143,15 @@ public final class FAAOMPMEBKIOuterClass extends com.google.protobuf.GeneratedFi
     }
     private int avatarIdListMemoizedSerializedSize = -1;
 
-    public static final int AAKAOLKKNGC_FIELD_NUMBER = 15;
+    public static final int AAKAOLKKNGC_FIELD_NUMBER = 14;
     private int aAKAOLKKNGC_ = 0;
     /**
-     * <code>uint32 AAKAOLKKNGC = 15;</code>
+     * <code>uint32 AAKAOLKKNGC = 14;</code>
      * @return The aAKAOLKKNGC.
      */
     @java.lang.Override
     public int getAAKAOLKKNGC() {
       return aAKAOLKKNGC_;
-    }
-
-    public static final int DIFFICULTY_FIELD_NUMBER = 13;
-    private int difficulty_ = 0;
-    /**
-     * <code>uint32 difficulty = 13;</code>
-     * @return The difficulty.
-     */
-    @java.lang.Override
-    public int getDifficulty() {
-      return difficulty_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -170,17 +170,17 @@ public final class FAAOMPMEBKIOuterClass extends com.google.protobuf.GeneratedFi
                         throws java.io.IOException {
       getSerializedSize();
       if (difficulty_ != 0) {
-        output.writeUInt32(13, difficulty_);
+        output.writeUInt32(6, difficulty_);
       }
       if (getAvatarIdListList().size() > 0) {
-        output.writeUInt32NoTag(114);
+        output.writeUInt32NoTag(58);
         output.writeUInt32NoTag(avatarIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < avatarIdList_.size(); i++) {
         output.writeUInt32NoTag(avatarIdList_.getInt(i));
       }
       if (aAKAOLKKNGC_ != 0) {
-        output.writeUInt32(15, aAKAOLKKNGC_);
+        output.writeUInt32(14, aAKAOLKKNGC_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -188,7 +188,7 @@ public final class FAAOMPMEBKIOuterClass extends com.google.protobuf.GeneratedFi
       int size = 0;
       if (difficulty_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, difficulty_);
+          .computeUInt32Size(6, difficulty_);
       }
       {
         int dataSize = 0;
@@ -206,7 +206,7 @@ public final class FAAOMPMEBKIOuterClass extends com.google.protobuf.GeneratedFi
       }
       if (aAKAOLKKNGC_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, aAKAOLKKNGC_);
+          .computeUInt32Size(14, aAKAOLKKNGC_);
       }
       return size;
     }
@@ -232,12 +232,12 @@ public final class FAAOMPMEBKIOuterClass extends com.google.protobuf.GeneratedFi
       }
       emu.grasscutter.net.proto.FAAOMPMEBKIOuterClass.FAAOMPMEBKI other = (emu.grasscutter.net.proto.FAAOMPMEBKIOuterClass.FAAOMPMEBKI) obj;
 
+      if (getDifficulty()
+          != other.getDifficulty()) return false;
       if (!getAvatarIdListList()
           .equals(other.getAvatarIdListList())) return false;
       if (getAAKAOLKKNGC()
           != other.getAAKAOLKKNGC()) return false;
-      if (getDifficulty()
-          != other.getDifficulty()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -249,14 +249,14 @@ public final class FAAOMPMEBKIOuterClass extends com.google.protobuf.GeneratedFi
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + DIFFICULTY_FIELD_NUMBER;
+      hash = (53 * hash) + getDifficulty();
       if (getAvatarIdListCount() > 0) {
         hash = (37 * hash) + AVATAR_ID_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getAvatarIdListList().hashCode();
       }
       hash = (37 * hash) + AAKAOLKKNGC_FIELD_NUMBER;
       hash = (53 * hash) + getAAKAOLKKNGC();
-      hash = (37 * hash) + DIFFICULTY_FIELD_NUMBER;
-      hash = (53 * hash) + getDifficulty();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -388,9 +388,9 @@ public final class FAAOMPMEBKIOuterClass extends com.google.protobuf.GeneratedFi
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        difficulty_ = 0;
         avatarIdList_ = emptyIntList();
         aAKAOLKKNGC_ = 0;
-        difficulty_ = 0;
         return this;
       }
 
@@ -425,14 +425,14 @@ public final class FAAOMPMEBKIOuterClass extends com.google.protobuf.GeneratedFi
       private void buildPartial0(emu.grasscutter.net.proto.FAAOMPMEBKIOuterClass.FAAOMPMEBKI result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.difficulty_ = difficulty_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           avatarIdList_.makeImmutable();
           result.avatarIdList_ = avatarIdList_;
         }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.aAKAOLKKNGC_ = aAKAOLKKNGC_;
-        }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.difficulty_ = difficulty_;
+          result.aAKAOLKKNGC_ = aAKAOLKKNGC_;
         }
       }
 
@@ -448,11 +448,14 @@ public final class FAAOMPMEBKIOuterClass extends com.google.protobuf.GeneratedFi
 
       public Builder mergeFrom(emu.grasscutter.net.proto.FAAOMPMEBKIOuterClass.FAAOMPMEBKI other) {
         if (other == emu.grasscutter.net.proto.FAAOMPMEBKIOuterClass.FAAOMPMEBKI.getDefaultInstance()) return this;
+        if (other.getDifficulty() != 0) {
+          setDifficulty(other.getDifficulty());
+        }
         if (!other.avatarIdList_.isEmpty()) {
           if (avatarIdList_.isEmpty()) {
             avatarIdList_ = other.avatarIdList_;
             avatarIdList_.makeImmutable();
-            bitField0_ |= 0x00000001;
+            bitField0_ |= 0x00000002;
           } else {
             ensureAvatarIdListIsMutable();
             avatarIdList_.addAll(other.avatarIdList_);
@@ -461,9 +464,6 @@ public final class FAAOMPMEBKIOuterClass extends com.google.protobuf.GeneratedFi
         }
         if (other.getAAKAOLKKNGC() != 0) {
           setAAKAOLKKNGC(other.getAAKAOLKKNGC());
-        }
-        if (other.getDifficulty() != 0) {
-          setDifficulty(other.getDifficulty());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -489,18 +489,18 @@ public final class FAAOMPMEBKIOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 104: {
+              case 48: {
                 difficulty_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000001;
                 break;
-              } // case 104
-              case 112: {
+              } // case 48
+              case 56: {
                 int v = input.readUInt32();
                 ensureAvatarIdListIsMutable();
                 avatarIdList_.addInt(v);
                 break;
-              } // case 112
-              case 114: {
+              } // case 56
+              case 58: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureAvatarIdListIsMutable();
@@ -509,12 +509,12 @@ public final class FAAOMPMEBKIOuterClass extends com.google.protobuf.GeneratedFi
                 }
                 input.popLimit(limit);
                 break;
-              } // case 114
-              case 120: {
+              } // case 58
+              case 112: {
                 aAKAOLKKNGC_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000004;
                 break;
-              } // case 120
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -532,15 +532,47 @@ public final class FAAOMPMEBKIOuterClass extends com.google.protobuf.GeneratedFi
       }
       private int bitField0_;
 
+      private int difficulty_ ;
+      /**
+       * <code>uint32 difficulty = 6;</code>
+       * @return The difficulty.
+       */
+      @java.lang.Override
+      public int getDifficulty() {
+        return difficulty_;
+      }
+      /**
+       * <code>uint32 difficulty = 6;</code>
+       * @param value The difficulty to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDifficulty(int value) {
+
+        difficulty_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 difficulty = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDifficulty() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        difficulty_ = 0;
+        onChanged();
+        return this;
+      }
+
       private com.google.protobuf.Internal.IntList avatarIdList_ = emptyIntList();
       private void ensureAvatarIdListIsMutable() {
         if (!avatarIdList_.isModifiable()) {
           avatarIdList_ = makeMutableCopy(avatarIdList_);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 avatar_id_list = 14;</code>
+       * <code>repeated uint32 avatar_id_list = 7;</code>
        * @return A list containing the avatarIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -549,14 +581,14 @@ public final class FAAOMPMEBKIOuterClass extends com.google.protobuf.GeneratedFi
         return avatarIdList_;
       }
       /**
-       * <code>repeated uint32 avatar_id_list = 14;</code>
+       * <code>repeated uint32 avatar_id_list = 7;</code>
        * @return The count of avatarIdList.
        */
       public int getAvatarIdListCount() {
         return avatarIdList_.size();
       }
       /**
-       * <code>repeated uint32 avatar_id_list = 14;</code>
+       * <code>repeated uint32 avatar_id_list = 7;</code>
        * @param index The index of the element to return.
        * @return The avatarIdList at the given index.
        */
@@ -564,7 +596,7 @@ public final class FAAOMPMEBKIOuterClass extends com.google.protobuf.GeneratedFi
         return avatarIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 avatar_id_list = 14;</code>
+       * <code>repeated uint32 avatar_id_list = 7;</code>
        * @param index The index to set the value at.
        * @param value The avatarIdList to set.
        * @return This builder for chaining.
@@ -574,12 +606,12 @@ public final class FAAOMPMEBKIOuterClass extends com.google.protobuf.GeneratedFi
 
         ensureAvatarIdListIsMutable();
         avatarIdList_.setInt(index, value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 avatar_id_list = 14;</code>
+       * <code>repeated uint32 avatar_id_list = 7;</code>
        * @param value The avatarIdList to add.
        * @return This builder for chaining.
        */
@@ -587,12 +619,12 @@ public final class FAAOMPMEBKIOuterClass extends com.google.protobuf.GeneratedFi
 
         ensureAvatarIdListIsMutable();
         avatarIdList_.addInt(value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 avatar_id_list = 14;</code>
+       * <code>repeated uint32 avatar_id_list = 7;</code>
        * @param values The avatarIdList to add.
        * @return This builder for chaining.
        */
@@ -601,24 +633,24 @@ public final class FAAOMPMEBKIOuterClass extends com.google.protobuf.GeneratedFi
         ensureAvatarIdListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, avatarIdList_);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 avatar_id_list = 14;</code>
+       * <code>repeated uint32 avatar_id_list = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarIdList() {
         avatarIdList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
 
       private int aAKAOLKKNGC_ ;
       /**
-       * <code>uint32 AAKAOLKKNGC = 15;</code>
+       * <code>uint32 AAKAOLKKNGC = 14;</code>
        * @return The aAKAOLKKNGC.
        */
       @java.lang.Override
@@ -626,56 +658,24 @@ public final class FAAOMPMEBKIOuterClass extends com.google.protobuf.GeneratedFi
         return aAKAOLKKNGC_;
       }
       /**
-       * <code>uint32 AAKAOLKKNGC = 15;</code>
+       * <code>uint32 AAKAOLKKNGC = 14;</code>
        * @param value The aAKAOLKKNGC to set.
        * @return This builder for chaining.
        */
       public Builder setAAKAOLKKNGC(int value) {
 
         aAKAOLKKNGC_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 AAKAOLKKNGC = 15;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearAAKAOLKKNGC() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        aAKAOLKKNGC_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int difficulty_ ;
-      /**
-       * <code>uint32 difficulty = 13;</code>
-       * @return The difficulty.
-       */
-      @java.lang.Override
-      public int getDifficulty() {
-        return difficulty_;
-      }
-      /**
-       * <code>uint32 difficulty = 13;</code>
-       * @param value The difficulty to set.
-       * @return This builder for chaining.
-       */
-      public Builder setDifficulty(int value) {
-
-        difficulty_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 difficulty = 13;</code>
+       * <code>uint32 AAKAOLKKNGC = 14;</code>
        * @return This builder for chaining.
        */
-      public Builder clearDifficulty() {
+      public Builder clearAAKAOLKKNGC() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        difficulty_ = 0;
+        aAKAOLKKNGC_ = 0;
         onChanged();
         return this;
       }
@@ -745,9 +745,9 @@ public final class FAAOMPMEBKIOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021FAAOMPMEBKI.proto\"N\n\013FAAOMPMEBKI\022\026\n\016av" +
-      "atar_id_list\030\016 \003(\r\022\023\n\013AAKAOLKKNGC\030\017 \001(\r\022" +
-      "\022\n\ndifficulty\030\r \001(\rB\033\n\031emu.grasscutter.n" +
+      "\n\021FAAOMPMEBKI.proto\"N\n\013FAAOMPMEBKI\022\022\n\ndi" +
+      "fficulty\030\006 \001(\r\022\026\n\016avatar_id_list\030\007 \003(\r\022\023" +
+      "\n\013AAKAOLKKNGC\030\016 \001(\rB\033\n\031emu.grasscutter.n" +
       "et.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -759,7 +759,7 @@ public final class FAAOMPMEBKIOuterClass extends com.google.protobuf.GeneratedFi
     internal_static_FAAOMPMEBKI_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_FAAOMPMEBKI_descriptor,
-        new java.lang.String[] { "AvatarIdList", "AAKAOLKKNGC", "Difficulty", });
+        new java.lang.String[] { "Difficulty", "AvatarIdList", "AAKAOLKKNGC", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

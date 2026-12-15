@@ -78,7 +78,7 @@ public final class GadgetInteractReqOuterClass extends com.google.protobuf.Gener
     emu.grasscutter.net.proto.InterOpTypeOuterClass.InterOpType getOpType();
 
     /**
-     * <code>uint32 EBEELPIEKEL = 20006;</code>
+     * <code>uint32 EBEELPIEKEL = 1;</code>
      * @return The eBEELPIEKEL.
      */
     int getEBEELPIEKEL();
@@ -246,10 +246,10 @@ public final class GadgetInteractReqOuterClass extends com.google.protobuf.Gener
       return result == null ? emu.grasscutter.net.proto.InterOpTypeOuterClass.InterOpType.UNRECOGNIZED : result;
     }
 
-    public static final int EBEELPIEKEL_FIELD_NUMBER = 20006;
+    public static final int EBEELPIEKEL_FIELD_NUMBER = 1;
     private int eBEELPIEKEL_ = 0;
     /**
-     * <code>uint32 EBEELPIEKEL = 20006;</code>
+     * <code>uint32 EBEELPIEKEL = 1;</code>
      * @return The eBEELPIEKEL.
      */
     @java.lang.Override
@@ -333,6 +333,9 @@ public final class GadgetInteractReqOuterClass extends com.google.protobuf.Gener
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (eBEELPIEKEL_ != 0) {
+        output.writeUInt32(1, eBEELPIEKEL_);
+      }
       if (opType_ != emu.grasscutter.net.proto.InterOpTypeOuterClass.InterOpType.InterOpType_INTER_OP_FINISH.getNumber()) {
         output.writeEnum(5, opType_);
       }
@@ -369,13 +372,14 @@ public final class GadgetInteractReqOuterClass extends com.google.protobuf.Gener
       if (hDJABIODGCI_ != false) {
         output.writeBool(20005, hDJABIODGCI_);
       }
-      if (eBEELPIEKEL_ != 0) {
-        output.writeUInt32(20006, eBEELPIEKEL_);
-      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (eBEELPIEKEL_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(1, eBEELPIEKEL_);
+      }
       if (opType_ != emu.grasscutter.net.proto.InterOpTypeOuterClass.InterOpType.InterOpType_INTER_OP_FINISH.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
           .computeEnumSize(5, opType_);
@@ -423,10 +427,6 @@ public final class GadgetInteractReqOuterClass extends com.google.protobuf.Gener
       if (hDJABIODGCI_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(20005, hDJABIODGCI_);
-      }
-      if (eBEELPIEKEL_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20006, eBEELPIEKEL_);
       }
       return size;
     }
@@ -812,6 +812,11 @@ public final class GadgetInteractReqOuterClass extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
+              case 8: {
+                eBEELPIEKEL_ = input.readUInt32();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 8
               case 40: {
                 opType_ = input.readEnum();
                 bitField0_ |= 0x00000040;
@@ -872,11 +877,6 @@ public final class GadgetInteractReqOuterClass extends com.google.protobuf.Gener
                 bitField0_ |= 0x00000020;
                 break;
               } // case 160040
-              case 160048: {
-                eBEELPIEKEL_ = input.readUInt32();
-                bitField0_ |= 0x00000080;
-                break;
-              } // case 160048
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1140,7 +1140,7 @@ public final class GadgetInteractReqOuterClass extends com.google.protobuf.Gener
 
       private int eBEELPIEKEL_ ;
       /**
-       * <code>uint32 EBEELPIEKEL = 20006;</code>
+       * <code>uint32 EBEELPIEKEL = 1;</code>
        * @return The eBEELPIEKEL.
        */
       @java.lang.Override
@@ -1148,7 +1148,7 @@ public final class GadgetInteractReqOuterClass extends com.google.protobuf.Gener
         return eBEELPIEKEL_;
       }
       /**
-       * <code>uint32 EBEELPIEKEL = 20006;</code>
+       * <code>uint32 EBEELPIEKEL = 1;</code>
        * @param value The eBEELPIEKEL to set.
        * @return This builder for chaining.
        */
@@ -1160,7 +1160,7 @@ public final class GadgetInteractReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 EBEELPIEKEL = 20006;</code>
+       * <code>uint32 EBEELPIEKEL = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearEBEELPIEKEL() {
@@ -1416,17 +1416,16 @@ public final class GadgetInteractReqOuterClass extends com.google.protobuf.Gener
   static {
     java.lang.String[] descriptorData = {
       "\n\027GadgetInteractReq.proto\032\021InterOpType.p" +
-      "roto\032\023ResinCostType.proto\"\321\002\n\021GadgetInte" +
+      "roto\032\023ResinCostType.proto\"\317\002\n\021GadgetInte" +
       "ractReq\022\025\n\013DOGHJJCHDLF\030\240\234\001 \001(\010\022\025\n\013IKMNHO" +
       "HNBKJ\030\241\234\001 \001(\010\022\025\n\013LPCDPGNKGFL\030\242\234\001 \001(\010\022\025\n\013" +
       "IKDIFBEOEKM\030\243\234\001 \001(\010\022\023\n\013AJDBEGMCGKD\030\010 \001(\010" +
       "\022\025\n\013HDJABIODGCI\030\245\234\001 \001(\010\022\035\n\007op_type\030\005 \001(\016" +
-      "2\014.InterOpType\022\025\n\013EBEELPIEKEL\030\246\234\001 \001(\r\022\'\n" +
-      "\017resin_cost_type\030\006 \001(\0162\016.ResinCostType\022\021" +
-      "\n\tgadget_id\030\007 \001(\r\022\023\n\013ALLPOOBNNPH\030\017 \001(\r\022\030" +
-      "\n\020gadget_entity_id\030\013 \001(\r\022\023\n\013CJIPKAIPCIB\030" +
-      "\014 \001(\rB\033\n\031emu.grasscutter.net.protob\006prot" +
-      "o3"
+      "2\014.InterOpType\022\023\n\013EBEELPIEKEL\030\001 \001(\r\022\'\n\017r" +
+      "esin_cost_type\030\006 \001(\0162\016.ResinCostType\022\021\n\t" +
+      "gadget_id\030\007 \001(\r\022\023\n\013ALLPOOBNNPH\030\017 \001(\r\022\030\n\020" +
+      "gadget_entity_id\030\013 \001(\r\022\023\n\013CJIPKAIPCIB\030\014 " +
+      "\001(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

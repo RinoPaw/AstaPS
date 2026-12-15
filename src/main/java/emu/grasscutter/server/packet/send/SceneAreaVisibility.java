@@ -4,7 +4,6 @@ import static emu.grasscutter.config.Configuration.GAME_OPTIONS;
 
 import emu.grasscutter.data.GameData;
 import emu.grasscutter.game.player.Player;
-
 import java.util.Collection;
 import java.util.LinkedHashSet;
 

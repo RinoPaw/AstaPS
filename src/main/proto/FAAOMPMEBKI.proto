@@ -3,7 +3,7 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message FAAOMPMEBKI {
-  repeated uint32 avatar_id_list = 14;
-  uint32 AAKAOLKKNGC = 15;
-  uint32 difficulty = 13;
+  uint32 difficulty = 6;
+  repeated uint32 avatar_id_list = 7;
+  uint32 AAKAOLKKNGC = 14;
 }

@@ -70,7 +70,7 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
     boolean getIsInEditMode();
 
     /**
-     * <code>uint32 home_owner_uid = 3;</code>
+     * <code>uint32 home_owner_uid = 13;</code>
      * @return The homeOwnerUid.
      */
     int getHomeOwnerUid();
@@ -82,7 +82,7 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
     int getLevel();
 
     /**
-     * <code>uint32 cur_module_id = 13;</code>
+     * <code>uint32 cur_module_id = 3;</code>
      * @return The curModuleId.
      */
     int getCurModuleId();
@@ -230,10 +230,10 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
       return isInEditMode_;
     }
 
-    public static final int HOME_OWNER_UID_FIELD_NUMBER = 3;
+    public static final int HOME_OWNER_UID_FIELD_NUMBER = 13;
     private int homeOwnerUid_ = 0;
     /**
-     * <code>uint32 home_owner_uid = 3;</code>
+     * <code>uint32 home_owner_uid = 13;</code>
      * @return The homeOwnerUid.
      */
     @java.lang.Override
@@ -252,10 +252,10 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
       return level_;
     }
 
-    public static final int CUR_MODULE_ID_FIELD_NUMBER = 13;
+    public static final int CUR_MODULE_ID_FIELD_NUMBER = 3;
     private int curModuleId_ = 0;
     /**
-     * <code>uint32 cur_module_id = 13;</code>
+     * <code>uint32 cur_module_id = 3;</code>
      * @return The curModuleId.
      */
     @java.lang.Override
@@ -305,8 +305,8 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
       if (exp_ != 0L) {
         output.writeUInt64(2, exp_);
       }
-      if (homeOwnerUid_ != 0) {
-        output.writeUInt32(3, homeOwnerUid_);
+      if (curModuleId_ != 0) {
+        output.writeUInt32(3, curModuleId_);
       }
       if (isInEditMode_ != false) {
         output.writeBool(5, isInEditMode_);
@@ -320,8 +320,8 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
       if (jDHBFLPNNFK_ != 0) {
         output.writeUInt32(12, jDHBFLPNNFK_);
       }
-      if (curModuleId_ != 0) {
-        output.writeUInt32(13, curModuleId_);
+      if (homeOwnerUid_ != 0) {
+        output.writeUInt32(13, homeOwnerUid_);
       }
       if (curRoomSceneId_ != 0) {
         output.writeUInt32(15, curRoomSceneId_);
@@ -338,9 +338,9 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
         size += com.google.protobuf.CodedOutputStream
           .computeUInt64Size(2, exp_);
       }
-      if (homeOwnerUid_ != 0) {
+      if (curModuleId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, homeOwnerUid_);
+          .computeUInt32Size(3, curModuleId_);
       }
       if (isInEditMode_ != false) {
         size += com.google.protobuf.CodedOutputStream
@@ -357,9 +357,9 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(12, jDHBFLPNNFK_);
       }
-      if (curModuleId_ != 0) {
+      if (homeOwnerUid_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, curModuleId_);
+          .computeUInt32Size(13, homeOwnerUid_);
       }
       if (curRoomSceneId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -738,8 +738,8 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
                 break;
               } // case 16
               case 24: {
-                homeOwnerUid_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                curModuleId_ = input.readUInt32();
+                bitField0_ |= 0x00000040;
                 break;
               } // case 24
               case 40: {
@@ -763,8 +763,8 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
                 break;
               } // case 96
               case 104: {
-                curModuleId_ = input.readUInt32();
-                bitField0_ |= 0x00000040;
+                homeOwnerUid_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
                 break;
               } // case 104
               case 120: {
@@ -1046,7 +1046,7 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
 
       private int homeOwnerUid_ ;
       /**
-       * <code>uint32 home_owner_uid = 3;</code>
+       * <code>uint32 home_owner_uid = 13;</code>
        * @return The homeOwnerUid.
        */
       @java.lang.Override
@@ -1054,7 +1054,7 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
         return homeOwnerUid_;
       }
       /**
-       * <code>uint32 home_owner_uid = 3;</code>
+       * <code>uint32 home_owner_uid = 13;</code>
        * @param value The homeOwnerUid to set.
        * @return This builder for chaining.
        */
@@ -1066,7 +1066,7 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>uint32 home_owner_uid = 3;</code>
+       * <code>uint32 home_owner_uid = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearHomeOwnerUid() {
@@ -1110,7 +1110,7 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
 
       private int curModuleId_ ;
       /**
-       * <code>uint32 cur_module_id = 13;</code>
+       * <code>uint32 cur_module_id = 3;</code>
        * @return The curModuleId.
        */
       @java.lang.Override
@@ -1118,7 +1118,7 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
         return curModuleId_;
       }
       /**
-       * <code>uint32 cur_module_id = 13;</code>
+       * <code>uint32 cur_module_id = 3;</code>
        * @param value The curModuleId to set.
        * @return This builder for chaining.
        */
@@ -1130,7 +1130,7 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>uint32 cur_module_id = 13;</code>
+       * <code>uint32 cur_module_id = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearCurModuleId() {
@@ -1274,8 +1274,8 @@ public final class HomeBasicInfoOuterClass extends com.google.protobuf.Generated
       "_name\030\t \001(\t\022/\n\021limited_shop_info\030\001 \001(\0132\024" +
       ".HomeLimitedShopInfo\022\023\n\013JDHBFLPNNFK\030\014 \001(" +
       "\r\022\027\n\017is_in_edit_mode\030\005 \001(\010\022\026\n\016home_owner" +
-      "_uid\030\003 \001(\r\022\r\n\005level\030\n \001(\r\022\025\n\rcur_module_" +
-      "id\030\r \001(\r\022\031\n\021cur_room_scene_id\030\017 \001(\r\022\013\n\003e" +
+      "_uid\030\r \001(\r\022\r\n\005level\030\n \001(\r\022\025\n\rcur_module_" +
+      "id\030\003 \001(\r\022\031\n\021cur_room_scene_id\030\017 \001(\r\022\013\n\003e" +
       "xp\030\002 \001(\004B\033\n\031emu.grasscutter.net.protob\006p" +
       "roto3"
     };

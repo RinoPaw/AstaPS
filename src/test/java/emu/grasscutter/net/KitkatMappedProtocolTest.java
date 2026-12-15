@@ -9,29 +9,38 @@ import emu.grasscutter.net.proto.SceneEntityDrownReqOuterClass.SceneEntityDrownR
 import java.util.HexFormat;
 import org.junit.jupiter.api.Test;
 
-/** Messages mapped from kitkat-multiverse/genshin-protocol 7.1.0 with their 7.1 field numbers. */
+/** Previously mapped messages, with current 7.2 bindings and the remaining unbound routes. */
 final class KitkatMappedProtocolTest {
     @Test
     void opcodesAreMapped() {
-        assertEquals(0, PacketOpcodes.SceneEntityDrownReq);
+        assertEquals(1724, PacketOpcodes.SceneEntityDrownReq);
         assertEquals(0, PacketOpcodes.SceneEntityDrownRsp);
+        assertEquals(21369, PacketOpcodes.WorldPlayerReviveReq);
+        assertEquals(0, PacketOpcodes.WorldPlayerReviveRsp);
         assertEquals(27218, PacketOpcodes.DungeonWayPointActivateReq);
         assertEquals(25477, PacketOpcodes.HomeSceneJumpReq);
-        assertEquals(0, PacketOpcodes.SetPlayerHeadImageReq);
+        // Verified 7.2 portrait/frame Use-button requests; keep these enabled on migration.
+        assertEquals(22526, PacketOpcodes.SetPlayerHeadImageReq);
+        assertEquals(29096, PacketOpcodes.SetPlayerProfileFrameReq);
     }
 
     @Test
     void requestsUseCurrentFieldsAndRetainTheUnboundDrownDescriptor() throws Exception {
-        // entity_id 5 on field 15, way_point_id 7 on field 3, is_enter_room_scene on field 8.
-        assertEquals(5, SceneEntityDrownReq.parseFrom(HexFormat.of().parseHex("7805")).getEntityId());
-        assertEquals(7, DungeonWayPointActivateReq.parseFrom(HexFormat.of().parseHex("7007")).getWayPointId());
-        assertTrue(HomeSceneJumpReq.parseFrom(HexFormat.of().parseHex("4801")).getIsEnterRoomScene());
+        // entity_id 5 on field 4, way_point_id 7 on field 14, is_enter_room_scene on field 9.
+        assertEquals(
+                5, SceneEntityDrownReq.parseFrom(HexFormat.of().parseHex("2005")).getEntityId());
+        assertEquals(
+                7,
+                DungeonWayPointActivateReq.parseFrom(HexFormat.of().parseHex("7007"))
+                        .getWayPointId());
+        assertTrue(
+                HomeSceneJumpReq.parseFrom(HexFormat.of().parseHex("4801")).getIsEnterRoomScene());
     }
 
     @Test
     void onlyVerifiedCurrentEmptyQueriesAreEnabled() {
-        // 世界信息仍缺回包字段；地图提示已有 7.2 原生调用链确认。
-        assertEquals(0, PacketOpcodes.GetWorldMpInfoReq);
+        // 这两条空请求均已核对 7.2 原生发包链。
+        assertEquals(3966, PacketOpcodes.GetWorldMpInfoReq);
         assertEquals(20856, PacketOpcodes.GetMapMarkTipsReq);
     }
 }

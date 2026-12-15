@@ -1,12 +1,10 @@
 package emu.grasscutter.server.packet.recv;
 
 import com.google.protobuf.CodedInputStream;
-
 import emu.grasscutter.net.packet.*;
 import emu.grasscutter.net.proto.TakeAchievementGoalRewardReqOuterClass.TakeAchievementGoalRewardReq;
 import emu.grasscutter.server.game.GameSession;
 import emu.grasscutter.server.packet.send.PacketTakeAchievementGoalRewardRsp;
-
 import java.io.IOException;
 import java.util.ArrayList;
 import java.util.HashSet;
@@ -78,7 +76,8 @@ public class HandlerTakeAchievementGoalRewardReq extends PacketHandler {
         }
     }
 
-    // readRawVarint64 silently drops bits beyond 64; accept at most ten bytes, the last only 0 or 1.
+    // readRawVarint64 silently drops bits beyond 64; accept at most ten bytes, the last only 0 or
+    // 1.
     private static void skipVarint64(CodedInputStream input) throws IOException {
         for (int i = 0; i < 10; i++) {
             int next = input.readRawByte() & 0xff;
@@ -99,7 +98,8 @@ public class HandlerTakeAchievementGoalRewardReq extends PacketHandler {
         throw new IOException("Overlong achievement goal ID");
     }
 
-    private static void addId(List<Integer> ids, HashSet<Integer> unique, long value) throws IOException {
+    private static void addId(List<Integer> ids, HashSet<Integer> unique, long value)
+            throws IOException {
         if (value <= 0 || value > Integer.MAX_VALUE || ids.size() >= 64)
             throw new IOException("Invalid achievement goal ID");
         int id = (int) value;

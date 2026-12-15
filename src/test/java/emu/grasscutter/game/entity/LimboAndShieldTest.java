@@ -41,7 +41,6 @@ class LimboAndShieldTest {
         assertEquals(0.2f, entity.getFallingDamageMultiplier(), 0.0001f);
     }
 
-
     /** Just enough of an entity to exercise the limbo and shield bookkeeping. */
     private static final class StubEntity extends GameEntity {
         private final Int2FloatMap props = new Int2FloatOpenHashMap();
@@ -50,12 +49,33 @@ class LimboAndShieldTest {
             super(null);
         }
 
-        @Override public void initAbilities() {}
-        @Override public int getEntityTypeId() { return 0; }
-        @Override public Int2FloatMap getFightProperties() { return props; }
-        @Override public Position getPosition() { return new Position(); }
-        @Override public Position getRotation() { return new Position(); }
-        @Override public SceneEntityInfo toProto() { return SceneEntityInfo.getDefaultInstance(); }
+        @Override
+        public void initAbilities() {}
+
+        @Override
+        public int getEntityTypeId() {
+            return 0;
+        }
+
+        @Override
+        public Int2FloatMap getFightProperties() {
+            return props;
+        }
+
+        @Override
+        public Position getPosition() {
+            return new Position();
+        }
+
+        @Override
+        public Position getRotation() {
+            return new Position();
+        }
+
+        @Override
+        public SceneEntityInfo toProto() {
+            return SceneEntityInfo.getDefaultInstance();
+        }
     }
 
     private static AbilityModifier limboModifier() {
@@ -109,8 +129,10 @@ class LimboAndShieldTest {
     @Test
     void breakingTheStackClearsOnlyTheStackModifiersOwnMarkers() {
         var stack = new AbilityModifier();
-        stack.onAdded = new AbilityModifierAction[] {setGlobalValue("_MONSTER_Boss_HasMultiShield")};
-        stack.onRemoved = new AbilityModifierAction[] {setGlobalValue("_MONSTER_Boss_HasMultiShield")};
+        stack.onAdded =
+                new AbilityModifierAction[] {setGlobalValue("_MONSTER_Boss_HasMultiShield")};
+        stack.onRemoved =
+                new AbilityModifierAction[] {setGlobalValue("_MONSTER_Boss_HasMultiShield")};
         // Raised but never reset by the stack modifier itself: not a phase marker of the stack.
         var other = new AbilityModifier();
         other.onAdded = new AbilityModifierAction[] {setGlobalValue("_MONSTER_Boss_Phase")};
@@ -127,11 +149,15 @@ class LimboAndShieldTest {
         entity.getGlobalAbilityValues().put("_MONSTER_Boss_HasMultiShield", 1f);
         entity.getGlobalAbilityValues().put("_MONSTER_Boss_Phase", 1f);
 
-        assertTrue(MultiShieldHelper.clearPhaseMarkers(entity, new MultiShieldHelper.Setup(ability, 0.02f)));
+        assertTrue(
+                MultiShieldHelper.clearPhaseMarkers(
+                        entity, new MultiShieldHelper.Setup(ability, 0.02f)));
         assertEquals(0f, entity.getGlobalAbilityValues().get("_MONSTER_Boss_HasMultiShield"));
         assertEquals(1f, entity.getGlobalAbilityValues().get("_MONSTER_Boss_Phase"));
 
         // Already cleared: nothing changes the second time.
-        assertFalse(MultiShieldHelper.clearPhaseMarkers(entity, new MultiShieldHelper.Setup(ability, 0.02f)));
+        assertFalse(
+                MultiShieldHelper.clearPhaseMarkers(
+                        entity, new MultiShieldHelper.Setup(ability, 0.02f)));
     }
 }

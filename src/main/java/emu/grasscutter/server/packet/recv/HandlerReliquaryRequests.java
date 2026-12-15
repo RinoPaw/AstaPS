@@ -1,7 +1,6 @@
 package emu.grasscutter.server.packet.recv;
 
 import com.google.protobuf.InvalidProtocolBufferException;
-
 import emu.grasscutter.game.systems.ReliquarySystem;
 import emu.grasscutter.net.packet.PacketHandler;
 import emu.grasscutter.net.proto.PacketHeadOuterClass.PacketHead;

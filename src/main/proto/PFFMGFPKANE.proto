@@ -5,11 +5,11 @@ option java_package = "emu.grasscutter.net.proto";
 import "ProfilePicture.proto";
 
 message PFFMGFPKANE {
-  string _xbox_gamertag = 15;
-  ProfilePicture profile_picture = 11;
-  string nickname = 12;
-  string online_id = 9;
-  uint32 HLDCINAFEAJ = 5;
-  bool NDJCMBBPOKH = 1;
-  uint32 uid = 6;
+  string _xbox_gamertag = 1;
+  string online_id = 3;
+  ProfilePicture profile_picture = 5;
+  string nickname = 11;
+  bool NDJCMBBPOKH = 12;
+  uint32 uid = 13;
+  uint32 HLDCINAFEAJ = 14;
 }

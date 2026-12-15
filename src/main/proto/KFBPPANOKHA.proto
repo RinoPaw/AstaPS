@@ -5,5 +5,5 @@ option java_package = "emu.grasscutter.net.proto";
 import "ShowAvatarInfo.proto";
 
 message KFBPPANOKHA {
-  repeated ShowAvatarInfo avatar_info_list = 8;
+  repeated ShowAvatarInfo avatar_info_list = 3;
 }

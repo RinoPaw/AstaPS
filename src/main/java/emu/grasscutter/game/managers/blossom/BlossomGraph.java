@@ -22,8 +22,8 @@ final class BlossomGraph {
         final Map<Integer, CampNode> nodes = new HashMap<>();
         final List<CampNode> initialCamps;
 
-        CityGraph(int cityId, Collection<BlossomCampData> authored,
-                Collection<Integer> nativeTypes) {
+        CityGraph(
+                int cityId, Collection<BlossomCampData> authored, Collection<Integer> nativeTypes) {
             this.cityId = cityId;
             var sections = new HashMap<Integer, CampNode>();
 
@@ -34,8 +34,7 @@ final class BlossomGraph {
 
                 if (data.getRefreshTypeVec() == null
                         || !data.getRefreshTypeVec().containsAll(nativeTypes)) continue;
-                sections.merge(data.getSectionId(), node,
-                        (a, b) -> a.campId < b.campId ? a : b);
+                sections.merge(data.getSectionId(), node, (a, b) -> a.campId < b.campId ? a : b);
             }
 
             for (var data : authored) {

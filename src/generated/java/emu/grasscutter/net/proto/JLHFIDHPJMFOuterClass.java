@@ -31,40 +31,40 @@ public final class JLHFIDHPJMFOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .SocialShowAvatarInfo avatar_info_list = 15;</code>
+     * <code>repeated .SocialShowAvatarInfo avatar_info_list = 6;</code>
      */
     java.util.List<emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo> 
         getAvatarInfoListList();
     /**
-     * <code>repeated .SocialShowAvatarInfo avatar_info_list = 15;</code>
+     * <code>repeated .SocialShowAvatarInfo avatar_info_list = 6;</code>
      */
     emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo getAvatarInfoList(int index);
     /**
-     * <code>repeated .SocialShowAvatarInfo avatar_info_list = 15;</code>
+     * <code>repeated .SocialShowAvatarInfo avatar_info_list = 6;</code>
      */
     int getAvatarInfoListCount();
     /**
-     * <code>repeated .SocialShowAvatarInfo avatar_info_list = 15;</code>
+     * <code>repeated .SocialShowAvatarInfo avatar_info_list = 6;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfoOrBuilder> 
         getAvatarInfoListOrBuilderList();
     /**
-     * <code>repeated .SocialShowAvatarInfo avatar_info_list = 15;</code>
+     * <code>repeated .SocialShowAvatarInfo avatar_info_list = 6;</code>
      */
     emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfoOrBuilder getAvatarInfoListOrBuilder(
         int index);
-
-    /**
-     * <code>bool NDJCMBBPOKH = 9;</code>
-     * @return The nDJCMBBPOKH.
-     */
-    boolean getNDJCMBBPOKH();
 
     /**
      * <code>uint32 uid = 13;</code>
      * @return The uid.
      */
     int getUid();
+
+    /**
+     * <code>bool NDJCMBBPOKH = 15;</code>
+     * @return The nDJCMBBPOKH.
+     */
+    boolean getNDJCMBBPOKH();
   }
   /**
    * Protobuf type {@code JLHFIDHPJMF}
@@ -109,18 +109,18 @@ public final class JLHFIDHPJMFOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.JLHFIDHPJMFOuterClass.JLHFIDHPJMF.class, emu.grasscutter.net.proto.JLHFIDHPJMFOuterClass.JLHFIDHPJMF.Builder.class);
     }
 
-    public static final int AVATAR_INFO_LIST_FIELD_NUMBER = 15;
+    public static final int AVATAR_INFO_LIST_FIELD_NUMBER = 6;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo> avatarInfoList_;
     /**
-     * <code>repeated .SocialShowAvatarInfo avatar_info_list = 15;</code>
+     * <code>repeated .SocialShowAvatarInfo avatar_info_list = 6;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo> getAvatarInfoListList() {
       return avatarInfoList_;
     }
     /**
-     * <code>repeated .SocialShowAvatarInfo avatar_info_list = 15;</code>
+     * <code>repeated .SocialShowAvatarInfo avatar_info_list = 6;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfoOrBuilder> 
@@ -128,37 +128,26 @@ public final class JLHFIDHPJMFOuterClass extends com.google.protobuf.GeneratedFi
       return avatarInfoList_;
     }
     /**
-     * <code>repeated .SocialShowAvatarInfo avatar_info_list = 15;</code>
+     * <code>repeated .SocialShowAvatarInfo avatar_info_list = 6;</code>
      */
     @java.lang.Override
     public int getAvatarInfoListCount() {
       return avatarInfoList_.size();
     }
     /**
-     * <code>repeated .SocialShowAvatarInfo avatar_info_list = 15;</code>
+     * <code>repeated .SocialShowAvatarInfo avatar_info_list = 6;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo getAvatarInfoList(int index) {
       return avatarInfoList_.get(index);
     }
     /**
-     * <code>repeated .SocialShowAvatarInfo avatar_info_list = 15;</code>
+     * <code>repeated .SocialShowAvatarInfo avatar_info_list = 6;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfoOrBuilder getAvatarInfoListOrBuilder(
         int index) {
       return avatarInfoList_.get(index);
-    }
-
-    public static final int NDJCMBBPOKH_FIELD_NUMBER = 9;
-    private boolean nDJCMBBPOKH_ = false;
-    /**
-     * <code>bool NDJCMBBPOKH = 9;</code>
-     * @return The nDJCMBBPOKH.
-     */
-    @java.lang.Override
-    public boolean getNDJCMBBPOKH() {
-      return nDJCMBBPOKH_;
     }
 
     public static final int UID_FIELD_NUMBER = 13;
@@ -170,6 +159,17 @@ public final class JLHFIDHPJMFOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public int getUid() {
       return uid_;
+    }
+
+    public static final int NDJCMBBPOKH_FIELD_NUMBER = 15;
+    private boolean nDJCMBBPOKH_ = false;
+    /**
+     * <code>bool NDJCMBBPOKH = 15;</code>
+     * @return The nDJCMBBPOKH.
+     */
+    @java.lang.Override
+    public boolean getNDJCMBBPOKH() {
+      return nDJCMBBPOKH_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -186,27 +186,19 @@ public final class JLHFIDHPJMFOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (nDJCMBBPOKH_ != false) {
-        output.writeBool(9, nDJCMBBPOKH_);
+      for (int i = 0; i < avatarInfoList_.size(); i++) {
+        output.writeMessage(6, avatarInfoList_.get(i));
       }
       if (uid_ != 0) {
         output.writeUInt32(13, uid_);
       }
-      for (int i = 0; i < avatarInfoList_.size(); i++) {
-        output.writeMessage(15, avatarInfoList_.get(i));
+      if (nDJCMBBPOKH_ != false) {
+        output.writeBool(15, nDJCMBBPOKH_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (nDJCMBBPOKH_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(9, nDJCMBBPOKH_);
-      }
-      if (uid_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, uid_);
-      }
 
           {
             final int count = avatarInfoList_.size();
@@ -216,6 +208,14 @@ public final class JLHFIDHPJMFOuterClass extends com.google.protobuf.GeneratedFi
             }
             size += 1 * count;
           }
+      if (uid_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(13, uid_);
+      }
+      if (nDJCMBBPOKH_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(15, nDJCMBBPOKH_);
+      }
       return size;
     }
     @java.lang.Override
@@ -242,10 +242,10 @@ public final class JLHFIDHPJMFOuterClass extends com.google.protobuf.GeneratedFi
 
       if (!getAvatarInfoListList()
           .equals(other.getAvatarInfoListList())) return false;
-      if (getNDJCMBBPOKH()
-          != other.getNDJCMBBPOKH()) return false;
       if (getUid()
           != other.getUid()) return false;
+      if (getNDJCMBBPOKH()
+          != other.getNDJCMBBPOKH()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -261,11 +261,11 @@ public final class JLHFIDHPJMFOuterClass extends com.google.protobuf.GeneratedFi
         hash = (37 * hash) + AVATAR_INFO_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getAvatarInfoListList().hashCode();
       }
+      hash = (37 * hash) + UID_FIELD_NUMBER;
+      hash = (53 * hash) + getUid();
       hash = (37 * hash) + NDJCMBBPOKH_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getNDJCMBBPOKH());
-      hash = (37 * hash) + UID_FIELD_NUMBER;
-      hash = (53 * hash) + getUid();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -404,8 +404,8 @@ public final class JLHFIDHPJMFOuterClass extends com.google.protobuf.GeneratedFi
           avatarInfoListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);
-        nDJCMBBPOKH_ = false;
         uid_ = 0;
+        nDJCMBBPOKH_ = false;
         return this;
       }
 
@@ -453,10 +453,10 @@ public final class JLHFIDHPJMFOuterClass extends com.google.protobuf.GeneratedFi
       private void buildPartial0(emu.grasscutter.net.proto.JLHFIDHPJMFOuterClass.JLHFIDHPJMF result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.nDJCMBBPOKH_ = nDJCMBBPOKH_;
+          result.uid_ = uid_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.uid_ = uid_;
+          result.nDJCMBBPOKH_ = nDJCMBBPOKH_;
         }
       }
 
@@ -498,11 +498,11 @@ public final class JLHFIDHPJMFOuterClass extends com.google.protobuf.GeneratedFi
             }
           }
         }
-        if (other.getNDJCMBBPOKH() != false) {
-          setNDJCMBBPOKH(other.getNDJCMBBPOKH());
-        }
         if (other.getUid() != 0) {
           setUid(other.getUid());
+        }
+        if (other.getNDJCMBBPOKH() != false) {
+          setNDJCMBBPOKH(other.getNDJCMBBPOKH());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -528,17 +528,7 @@ public final class JLHFIDHPJMFOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 72: {
-                nDJCMBBPOKH_ = input.readBool();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 72
-              case 104: {
-                uid_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 104
-              case 122: {
+              case 50: {
                 emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo.parser(),
@@ -550,7 +540,17 @@ public final class JLHFIDHPJMFOuterClass extends com.google.protobuf.GeneratedFi
                   avatarInfoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 122
+              } // case 50
+              case 104: {
+                uid_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 104
+              case 120: {
+                nDJCMBBPOKH_ = input.readBool();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -581,7 +581,7 @@ public final class JLHFIDHPJMFOuterClass extends com.google.protobuf.GeneratedFi
           emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo, emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo.Builder, emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfoOrBuilder> avatarInfoListBuilder_;
 
       /**
-       * <code>repeated .SocialShowAvatarInfo avatar_info_list = 15;</code>
+       * <code>repeated .SocialShowAvatarInfo avatar_info_list = 6;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo> getAvatarInfoListList() {
         if (avatarInfoListBuilder_ == null) {
@@ -591,7 +591,7 @@ public final class JLHFIDHPJMFOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .SocialShowAvatarInfo avatar_info_list = 15;</code>
+       * <code>repeated .SocialShowAvatarInfo avatar_info_list = 6;</code>
        */
       public int getAvatarInfoListCount() {
         if (avatarInfoListBuilder_ == null) {
@@ -601,7 +601,7 @@ public final class JLHFIDHPJMFOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .SocialShowAvatarInfo avatar_info_list = 15;</code>
+       * <code>repeated .SocialShowAvatarInfo avatar_info_list = 6;</code>
        */
       public emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo getAvatarInfoList(int index) {
         if (avatarInfoListBuilder_ == null) {
@@ -611,7 +611,7 @@ public final class JLHFIDHPJMFOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .SocialShowAvatarInfo avatar_info_list = 15;</code>
+       * <code>repeated .SocialShowAvatarInfo avatar_info_list = 6;</code>
        */
       public Builder setAvatarInfoList(
           int index, emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo value) {
@@ -626,7 +626,7 @@ public final class JLHFIDHPJMFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .SocialShowAvatarInfo avatar_info_list = 15;</code>
+       * <code>repeated .SocialShowAvatarInfo avatar_info_list = 6;</code>
        */
       public Builder setAvatarInfoList(
           int index, emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo.Builder builderForValue) {
@@ -640,7 +640,7 @@ public final class JLHFIDHPJMFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .SocialShowAvatarInfo avatar_info_list = 15;</code>
+       * <code>repeated .SocialShowAvatarInfo avatar_info_list = 6;</code>
        */
       public Builder addAvatarInfoList(emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo value) {
         if (avatarInfoListBuilder_ == null) {
@@ -654,7 +654,7 @@ public final class JLHFIDHPJMFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .SocialShowAvatarInfo avatar_info_list = 15;</code>
+       * <code>repeated .SocialShowAvatarInfo avatar_info_list = 6;</code>
        */
       public Builder addAvatarInfoList(
           int index, emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo value) {
@@ -669,7 +669,7 @@ public final class JLHFIDHPJMFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .SocialShowAvatarInfo avatar_info_list = 15;</code>
+       * <code>repeated .SocialShowAvatarInfo avatar_info_list = 6;</code>
        */
       public Builder addAvatarInfoList(
           emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo.Builder builderForValue) {
@@ -683,7 +683,7 @@ public final class JLHFIDHPJMFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .SocialShowAvatarInfo avatar_info_list = 15;</code>
+       * <code>repeated .SocialShowAvatarInfo avatar_info_list = 6;</code>
        */
       public Builder addAvatarInfoList(
           int index, emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo.Builder builderForValue) {
@@ -697,7 +697,7 @@ public final class JLHFIDHPJMFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .SocialShowAvatarInfo avatar_info_list = 15;</code>
+       * <code>repeated .SocialShowAvatarInfo avatar_info_list = 6;</code>
        */
       public Builder addAllAvatarInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo> values) {
@@ -712,7 +712,7 @@ public final class JLHFIDHPJMFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .SocialShowAvatarInfo avatar_info_list = 15;</code>
+       * <code>repeated .SocialShowAvatarInfo avatar_info_list = 6;</code>
        */
       public Builder clearAvatarInfoList() {
         if (avatarInfoListBuilder_ == null) {
@@ -725,7 +725,7 @@ public final class JLHFIDHPJMFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .SocialShowAvatarInfo avatar_info_list = 15;</code>
+       * <code>repeated .SocialShowAvatarInfo avatar_info_list = 6;</code>
        */
       public Builder removeAvatarInfoList(int index) {
         if (avatarInfoListBuilder_ == null) {
@@ -738,14 +738,14 @@ public final class JLHFIDHPJMFOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated .SocialShowAvatarInfo avatar_info_list = 15;</code>
+       * <code>repeated .SocialShowAvatarInfo avatar_info_list = 6;</code>
        */
       public emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo.Builder getAvatarInfoListBuilder(
           int index) {
         return internalGetAvatarInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .SocialShowAvatarInfo avatar_info_list = 15;</code>
+       * <code>repeated .SocialShowAvatarInfo avatar_info_list = 6;</code>
        */
       public emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfoOrBuilder getAvatarInfoListOrBuilder(
           int index) {
@@ -755,7 +755,7 @@ public final class JLHFIDHPJMFOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .SocialShowAvatarInfo avatar_info_list = 15;</code>
+       * <code>repeated .SocialShowAvatarInfo avatar_info_list = 6;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfoOrBuilder> 
            getAvatarInfoListOrBuilderList() {
@@ -766,14 +766,14 @@ public final class JLHFIDHPJMFOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated .SocialShowAvatarInfo avatar_info_list = 15;</code>
+       * <code>repeated .SocialShowAvatarInfo avatar_info_list = 6;</code>
        */
       public emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo.Builder addAvatarInfoListBuilder() {
         return internalGetAvatarInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .SocialShowAvatarInfo avatar_info_list = 15;</code>
+       * <code>repeated .SocialShowAvatarInfo avatar_info_list = 6;</code>
        */
       public emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo.Builder addAvatarInfoListBuilder(
           int index) {
@@ -781,7 +781,7 @@ public final class JLHFIDHPJMFOuterClass extends com.google.protobuf.GeneratedFi
             index, emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .SocialShowAvatarInfo avatar_info_list = 15;</code>
+       * <code>repeated .SocialShowAvatarInfo avatar_info_list = 6;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo.Builder> 
            getAvatarInfoListBuilderList() {
@@ -802,38 +802,6 @@ public final class JLHFIDHPJMFOuterClass extends com.google.protobuf.GeneratedFi
         return avatarInfoListBuilder_;
       }
 
-      private boolean nDJCMBBPOKH_ ;
-      /**
-       * <code>bool NDJCMBBPOKH = 9;</code>
-       * @return The nDJCMBBPOKH.
-       */
-      @java.lang.Override
-      public boolean getNDJCMBBPOKH() {
-        return nDJCMBBPOKH_;
-      }
-      /**
-       * <code>bool NDJCMBBPOKH = 9;</code>
-       * @param value The nDJCMBBPOKH to set.
-       * @return This builder for chaining.
-       */
-      public Builder setNDJCMBBPOKH(boolean value) {
-
-        nDJCMBBPOKH_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool NDJCMBBPOKH = 9;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearNDJCMBBPOKH() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        nDJCMBBPOKH_ = false;
-        onChanged();
-        return this;
-      }
-
       private int uid_ ;
       /**
        * <code>uint32 uid = 13;</code>
@@ -851,7 +819,7 @@ public final class JLHFIDHPJMFOuterClass extends com.google.protobuf.GeneratedFi
       public Builder setUid(int value) {
 
         uid_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -860,8 +828,40 @@ public final class JLHFIDHPJMFOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearUid() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000002);
         uid_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean nDJCMBBPOKH_ ;
+      /**
+       * <code>bool NDJCMBBPOKH = 15;</code>
+       * @return The nDJCMBBPOKH.
+       */
+      @java.lang.Override
+      public boolean getNDJCMBBPOKH() {
+        return nDJCMBBPOKH_;
+      }
+      /**
+       * <code>bool NDJCMBBPOKH = 15;</code>
+       * @param value The nDJCMBBPOKH to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNDJCMBBPOKH(boolean value) {
+
+        nDJCMBBPOKH_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool NDJCMBBPOKH = 15;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearNDJCMBBPOKH() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        nDJCMBBPOKH_ = false;
         onChanged();
         return this;
       }
@@ -933,8 +933,8 @@ public final class JLHFIDHPJMFOuterClass extends com.google.protobuf.GeneratedFi
     java.lang.String[] descriptorData = {
       "\n\021JLHFIDHPJMF.proto\032\032SocialShowAvatarInf" +
       "o.proto\"`\n\013JLHFIDHPJMF\022/\n\020avatar_info_li" +
-      "st\030\017 \003(\0132\025.SocialShowAvatarInfo\022\023\n\013NDJCM" +
-      "BBPOKH\030\t \001(\010\022\013\n\003uid\030\r \001(\rB\033\n\031emu.grasscu" +
+      "st\030\006 \003(\0132\025.SocialShowAvatarInfo\022\013\n\003uid\030\r" +
+      " \001(\r\022\023\n\013NDJCMBBPOKH\030\017 \001(\010B\033\n\031emu.grasscu" +
       "tter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -947,7 +947,7 @@ public final class JLHFIDHPJMFOuterClass extends com.google.protobuf.GeneratedFi
     internal_static_JLHFIDHPJMF_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_JLHFIDHPJMF_descriptor,
-        new java.lang.String[] { "AvatarInfoList", "NDJCMBBPOKH", "Uid", });
+        new java.lang.String[] { "AvatarInfoList", "Uid", "NDJCMBBPOKH", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.getDescriptor();
   }

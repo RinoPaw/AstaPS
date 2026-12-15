@@ -7,19 +7,20 @@ import emu.grasscutter.command.CommandHandler;
 import emu.grasscutter.command.CommandOutput;
 import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.common.PointData;
+import emu.grasscutter.game.home.HomeMapUnlocks;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.player.PlayerProgressManager;
+import emu.grasscutter.game.world.MapAreaStates;
 import emu.grasscutter.server.packet.send.PacketAvatarDataNotify;
+import emu.grasscutter.server.packet.send.PacketMapAreaChangeNotify;
 import emu.grasscutter.server.packet.send.PacketOpenStateUpdateNotify;
 import emu.grasscutter.server.packet.send.PacketSceneAreaUnlockNotify;
 import emu.grasscutter.server.packet.send.PacketScenePointUnlockNotify;
 import emu.grasscutter.server.packet.send.SceneAreaVisibility;
-
-import picocli.CommandLine;
-import picocli.CommandLine.Option;
-
 import java.util.ArrayList;
 import java.util.List;
+import picocli.CommandLine;
+import picocli.CommandLine.Option;
 
 @Command(
         label = "unlock",
@@ -78,14 +79,16 @@ public final class UnlockAllCommand implements CommandHandler {
             targetPlayer.sendPacket(new PacketOpenStateUpdateNotify(targetPlayer));
 
             unlockMap(targetPlayer, false);
+            HomeMapUnlocks.unlock(targetPlayer);
 
             int currentScene = targetPlayer.getSceneId();
             targetPlayer.sendPacket(
                     new PacketScenePointUnlockNotify(
-                            currentScene, targetPlayer.getUnlockedScenePoints(currentScene)));
+                            targetPlayer, currentScene, targetPlayer.getUnlockedScenePoints(currentScene)));
             targetPlayer.sendPacket(
                     new PacketSceneAreaUnlockNotify(
                             currentScene, targetPlayer.getUnlockedSceneAreas(currentScene)));
+            targetPlayer.sendPacket(new PacketMapAreaChangeNotify(MapAreaStates.forPlayer(targetPlayer)));
 
             GameData.getAvatarFlycloakDataMap()
                     .keySet()
@@ -179,7 +182,9 @@ public final class UnlockAllCommand implements CommandHandler {
                 if (unlockedAreas.add(area)) areaFlags++;
             }
         }
-        if (player.getSotsManager() != null) player.getSotsManager().refreshNearbyStatueInteractions();
+        MapAreaStates.clearWaypointFog(player);
+        if (player.getSotsManager() != null)
+            player.getSotsManager().refreshNearbyStatueInteractions();
         return new MapUnlockResult(waypoints, statues, otherPoints, areaFlags);
     }
 
@@ -199,15 +204,17 @@ public final class UnlockAllCommand implements CommandHandler {
         @Override
         public void run() {
             MapUnlockResult result = unlockMap(targetPlayer, force);
+            HomeMapUnlocks.unlock(targetPlayer);
             for (int sceneId : GameData.getScenePointsPerScene().keySet()) {
                 targetPlayer.sendPacket(
                         new PacketScenePointUnlockNotify(
-                                sceneId, targetPlayer.getUnlockedScenePoints(sceneId)));
+                                targetPlayer, sceneId, targetPlayer.getUnlockedScenePoints(sceneId)));
                 targetPlayer.sendPacket(
                         new PacketSceneAreaUnlockNotify(
                                 sceneId, targetPlayer.getUnlockedSceneAreas(sceneId)));
             }
             targetPlayer.save();
+            targetPlayer.sendPacket(new PacketMapAreaChangeNotify(MapAreaStates.forPlayer(targetPlayer)));
             CommandOutput.sendMessage(
                     sender,
                     "Unlocked "

@@ -8,9 +8,7 @@ import emu.grasscutter.net.packet.*;
 import emu.grasscutter.net.proto.AvatarFetterLevelRewardReqOuterClass.AvatarFetterLevelRewardReq;
 import emu.grasscutter.server.game.GameSession;
 import emu.grasscutter.server.packet.send.*;
-
 import it.unimi.dsi.fastutil.ints.Int2IntMap;
-
 import java.util.*;
 
 @Opcodes(PacketOpcodes.AvatarFetterLevelRewardReq)
@@ -18,16 +16,15 @@ public class HandlerAvatarFetterLevelRewardReq extends PacketHandler {
     static Map<Integer, Integer> selectRewards(
             Int2IntMap configured, int currentLevel, int requestedLevel, Set<Integer> claimed) {
         var rewards = new TreeMap<Integer, Integer>();
-        configured.forEach(
-                (level, rewardId) -> {
-                    if (level > 0
-                            && level <= currentLevel
-                            && rewardId > 0
-                            && (requestedLevel == 0 || requestedLevel == level)
-                            && (claimed == null || !claimed.contains(level))) {
-                        rewards.put(level, rewardId);
-                    }
-                });
+        configured.forEach((level, rewardId) -> {
+            if (level > 0
+                    && level <= currentLevel
+                    && rewardId > 0
+                    && (requestedLevel == 0 || requestedLevel == level)
+                    && (claimed == null || !claimed.contains(level))) {
+                rewards.put(level, rewardId);
+            }
+        });
         return rewards;
     }
 

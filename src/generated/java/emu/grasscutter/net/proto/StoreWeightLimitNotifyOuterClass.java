@@ -31,34 +31,44 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 CDHAIJGOKFC = 20000;</code>
-     * @return The cDHAIJGOKFC.
+     * <pre>
+     * Verified native 7.2 fields. Per-category semantic names remain unresolved.
+     * </pre>
+     *
+     * <code>uint32 PHDOBIIMHLB = 1;</code>
+     * @return The pHDOBIIMHLB.
      */
-    int getCDHAIJGOKFC();
+    int getPHDOBIIMHLB();
 
     /**
-     * <code>uint32 DKIEKFJMMIH = 20001;</code>
-     * @return The dKIEKFJMMIH.
+     * <code>uint32 ADCHFHMCOJG = 4;</code>
+     * @return The aDCHFHMCOJG.
      */
-    int getDKIEKFJMMIH();
+    int getADCHFHMCOJG();
 
     /**
-     * <code>uint32 OAJHCKBKFPP = 20002;</code>
-     * @return The oAJHCKBKFPP.
+     * <code>uint32 NAEDDJBKCFC = 5;</code>
+     * @return The nAEDDJBKCFC.
      */
-    int getOAJHCKBKFPP();
+    int getNAEDDJBKCFC();
 
     /**
-     * <code>uint32 reliquary_count_limit = 20003;</code>
-     * @return The reliquaryCountLimit.
+     * <code>uint32 DECHDEGPBOE = 7;</code>
+     * @return The dECHDEGPBOE.
      */
-    int getReliquaryCountLimit();
+    int getDECHDEGPBOE();
 
     /**
-     * <code>uint32 KADABCKKMGA = 20004;</code>
-     * @return The kADABCKKMGA.
+     * <code>uint32 CKHIAGMBNCC = 9;</code>
+     * @return The cKHIAGMBNCC.
      */
-    int getKADABCKKMGA();
+    int getCKHIAGMBNCC();
+
+    /**
+     * <code>uint32 GGGJAGOKMCI = 14;</code>
+     * @return The gGGJAGOKMCI.
+     */
+    int getGGGJAGOKMCI();
 
     /**
      * <code>.StoreType store_type = 6;</code>
@@ -70,12 +80,6 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
      * @return The storeType.
      */
     emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType getStoreType();
-
-    /**
-     * <code>uint32 _beyond_hall_facility_count_limit = 20005;</code>
-     * @return The beyondHallFacilityCountLimit.
-     */
-    int getBeyondHallFacilityCountLimit();
 
     /**
      * <code>uint32 weight_limit = 2;</code>
@@ -126,59 +130,74 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
               emu.grasscutter.net.proto.StoreWeightLimitNotifyOuterClass.StoreWeightLimitNotify.class, emu.grasscutter.net.proto.StoreWeightLimitNotifyOuterClass.StoreWeightLimitNotify.Builder.class);
     }
 
-    public static final int CDHAIJGOKFC_FIELD_NUMBER = 20000;
-    private int cDHAIJGOKFC_ = 0;
+    public static final int PHDOBIIMHLB_FIELD_NUMBER = 1;
+    private int pHDOBIIMHLB_ = 0;
     /**
-     * <code>uint32 CDHAIJGOKFC = 20000;</code>
-     * @return The cDHAIJGOKFC.
+     * <pre>
+     * Verified native 7.2 fields. Per-category semantic names remain unresolved.
+     * </pre>
+     *
+     * <code>uint32 PHDOBIIMHLB = 1;</code>
+     * @return The pHDOBIIMHLB.
      */
     @java.lang.Override
-    public int getCDHAIJGOKFC() {
-      return cDHAIJGOKFC_;
+    public int getPHDOBIIMHLB() {
+      return pHDOBIIMHLB_;
     }
 
-    public static final int DKIEKFJMMIH_FIELD_NUMBER = 20001;
-    private int dKIEKFJMMIH_ = 0;
+    public static final int ADCHFHMCOJG_FIELD_NUMBER = 4;
+    private int aDCHFHMCOJG_ = 0;
     /**
-     * <code>uint32 DKIEKFJMMIH = 20001;</code>
-     * @return The dKIEKFJMMIH.
+     * <code>uint32 ADCHFHMCOJG = 4;</code>
+     * @return The aDCHFHMCOJG.
      */
     @java.lang.Override
-    public int getDKIEKFJMMIH() {
-      return dKIEKFJMMIH_;
+    public int getADCHFHMCOJG() {
+      return aDCHFHMCOJG_;
     }
 
-    public static final int OAJHCKBKFPP_FIELD_NUMBER = 20002;
-    private int oAJHCKBKFPP_ = 0;
+    public static final int NAEDDJBKCFC_FIELD_NUMBER = 5;
+    private int nAEDDJBKCFC_ = 0;
     /**
-     * <code>uint32 OAJHCKBKFPP = 20002;</code>
-     * @return The oAJHCKBKFPP.
+     * <code>uint32 NAEDDJBKCFC = 5;</code>
+     * @return The nAEDDJBKCFC.
      */
     @java.lang.Override
-    public int getOAJHCKBKFPP() {
-      return oAJHCKBKFPP_;
+    public int getNAEDDJBKCFC() {
+      return nAEDDJBKCFC_;
     }
 
-    public static final int RELIQUARY_COUNT_LIMIT_FIELD_NUMBER = 20003;
-    private int reliquaryCountLimit_ = 0;
+    public static final int DECHDEGPBOE_FIELD_NUMBER = 7;
+    private int dECHDEGPBOE_ = 0;
     /**
-     * <code>uint32 reliquary_count_limit = 20003;</code>
-     * @return The reliquaryCountLimit.
+     * <code>uint32 DECHDEGPBOE = 7;</code>
+     * @return The dECHDEGPBOE.
      */
     @java.lang.Override
-    public int getReliquaryCountLimit() {
-      return reliquaryCountLimit_;
+    public int getDECHDEGPBOE() {
+      return dECHDEGPBOE_;
     }
 
-    public static final int KADABCKKMGA_FIELD_NUMBER = 20004;
-    private int kADABCKKMGA_ = 0;
+    public static final int CKHIAGMBNCC_FIELD_NUMBER = 9;
+    private int cKHIAGMBNCC_ = 0;
     /**
-     * <code>uint32 KADABCKKMGA = 20004;</code>
-     * @return The kADABCKKMGA.
+     * <code>uint32 CKHIAGMBNCC = 9;</code>
+     * @return The cKHIAGMBNCC.
      */
     @java.lang.Override
-    public int getKADABCKKMGA() {
-      return kADABCKKMGA_;
+    public int getCKHIAGMBNCC() {
+      return cKHIAGMBNCC_;
+    }
+
+    public static final int GGGJAGOKMCI_FIELD_NUMBER = 14;
+    private int gGGJAGOKMCI_ = 0;
+    /**
+     * <code>uint32 GGGJAGOKMCI = 14;</code>
+     * @return The gGGJAGOKMCI.
+     */
+    @java.lang.Override
+    public int getGGGJAGOKMCI() {
+      return gGGJAGOKMCI_;
     }
 
     public static final int STORE_TYPE_FIELD_NUMBER = 6;
@@ -197,17 +216,6 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
     @java.lang.Override public emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType getStoreType() {
       emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType result = emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType.forNumber(storeType_);
       return result == null ? emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType.UNRECOGNIZED : result;
-    }
-
-    public static final int _BEYOND_HALL_FACILITY_COUNT_LIMIT_FIELD_NUMBER = 20005;
-    private int BeyondHallFacilityCountLimit_ = 0;
-    /**
-     * <code>uint32 _beyond_hall_facility_count_limit = 20005;</code>
-     * @return The beyondHallFacilityCountLimit.
-     */
-    @java.lang.Override
-    public int getBeyondHallFacilityCountLimit() {
-      return BeyondHallFacilityCountLimit_;
     }
 
     public static final int WEIGHT_LIMIT_FIELD_NUMBER = 2;
@@ -235,65 +243,65 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (pHDOBIIMHLB_ != 0) {
+        output.writeUInt32(1, pHDOBIIMHLB_);
+      }
       if (weightLimit_ != 0) {
         output.writeUInt32(2, weightLimit_);
+      }
+      if (aDCHFHMCOJG_ != 0) {
+        output.writeUInt32(4, aDCHFHMCOJG_);
+      }
+      if (nAEDDJBKCFC_ != 0) {
+        output.writeUInt32(5, nAEDDJBKCFC_);
       }
       if (storeType_ != emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType.StoreType_STORE_NONE.getNumber()) {
         output.writeEnum(6, storeType_);
       }
-      if (cDHAIJGOKFC_ != 0) {
-        output.writeUInt32(20000, cDHAIJGOKFC_);
+      if (dECHDEGPBOE_ != 0) {
+        output.writeUInt32(7, dECHDEGPBOE_);
       }
-      if (dKIEKFJMMIH_ != 0) {
-        output.writeUInt32(20001, dKIEKFJMMIH_);
+      if (cKHIAGMBNCC_ != 0) {
+        output.writeUInt32(9, cKHIAGMBNCC_);
       }
-      if (oAJHCKBKFPP_ != 0) {
-        output.writeUInt32(20002, oAJHCKBKFPP_);
-      }
-      if (reliquaryCountLimit_ != 0) {
-        output.writeUInt32(20003, reliquaryCountLimit_);
-      }
-      if (kADABCKKMGA_ != 0) {
-        output.writeUInt32(20004, kADABCKKMGA_);
-      }
-      if (BeyondHallFacilityCountLimit_ != 0) {
-        output.writeUInt32(20005, BeyondHallFacilityCountLimit_);
+      if (gGGJAGOKMCI_ != 0) {
+        output.writeUInt32(14, gGGJAGOKMCI_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (pHDOBIIMHLB_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(1, pHDOBIIMHLB_);
+      }
       if (weightLimit_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(2, weightLimit_);
+      }
+      if (aDCHFHMCOJG_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(4, aDCHFHMCOJG_);
+      }
+      if (nAEDDJBKCFC_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(5, nAEDDJBKCFC_);
       }
       if (storeType_ != emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType.StoreType_STORE_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
           .computeEnumSize(6, storeType_);
       }
-      if (cDHAIJGOKFC_ != 0) {
+      if (dECHDEGPBOE_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, cDHAIJGOKFC_);
+          .computeUInt32Size(7, dECHDEGPBOE_);
       }
-      if (dKIEKFJMMIH_ != 0) {
+      if (cKHIAGMBNCC_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, dKIEKFJMMIH_);
+          .computeUInt32Size(9, cKHIAGMBNCC_);
       }
-      if (oAJHCKBKFPP_ != 0) {
+      if (gGGJAGOKMCI_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20002, oAJHCKBKFPP_);
-      }
-      if (reliquaryCountLimit_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20003, reliquaryCountLimit_);
-      }
-      if (kADABCKKMGA_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20004, kADABCKKMGA_);
-      }
-      if (BeyondHallFacilityCountLimit_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20005, BeyondHallFacilityCountLimit_);
+          .computeUInt32Size(14, gGGJAGOKMCI_);
       }
       return size;
     }
@@ -319,19 +327,19 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
       }
       emu.grasscutter.net.proto.StoreWeightLimitNotifyOuterClass.StoreWeightLimitNotify other = (emu.grasscutter.net.proto.StoreWeightLimitNotifyOuterClass.StoreWeightLimitNotify) obj;
 
-      if (getCDHAIJGOKFC()
-          != other.getCDHAIJGOKFC()) return false;
-      if (getDKIEKFJMMIH()
-          != other.getDKIEKFJMMIH()) return false;
-      if (getOAJHCKBKFPP()
-          != other.getOAJHCKBKFPP()) return false;
-      if (getReliquaryCountLimit()
-          != other.getReliquaryCountLimit()) return false;
-      if (getKADABCKKMGA()
-          != other.getKADABCKKMGA()) return false;
+      if (getPHDOBIIMHLB()
+          != other.getPHDOBIIMHLB()) return false;
+      if (getADCHFHMCOJG()
+          != other.getADCHFHMCOJG()) return false;
+      if (getNAEDDJBKCFC()
+          != other.getNAEDDJBKCFC()) return false;
+      if (getDECHDEGPBOE()
+          != other.getDECHDEGPBOE()) return false;
+      if (getCKHIAGMBNCC()
+          != other.getCKHIAGMBNCC()) return false;
+      if (getGGGJAGOKMCI()
+          != other.getGGGJAGOKMCI()) return false;
       if (storeType_ != other.storeType_) return false;
-      if (getBeyondHallFacilityCountLimit()
-          != other.getBeyondHallFacilityCountLimit()) return false;
       if (getWeightLimit()
           != other.getWeightLimit()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -345,20 +353,20 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + CDHAIJGOKFC_FIELD_NUMBER;
-      hash = (53 * hash) + getCDHAIJGOKFC();
-      hash = (37 * hash) + DKIEKFJMMIH_FIELD_NUMBER;
-      hash = (53 * hash) + getDKIEKFJMMIH();
-      hash = (37 * hash) + OAJHCKBKFPP_FIELD_NUMBER;
-      hash = (53 * hash) + getOAJHCKBKFPP();
-      hash = (37 * hash) + RELIQUARY_COUNT_LIMIT_FIELD_NUMBER;
-      hash = (53 * hash) + getReliquaryCountLimit();
-      hash = (37 * hash) + KADABCKKMGA_FIELD_NUMBER;
-      hash = (53 * hash) + getKADABCKKMGA();
+      hash = (37 * hash) + PHDOBIIMHLB_FIELD_NUMBER;
+      hash = (53 * hash) + getPHDOBIIMHLB();
+      hash = (37 * hash) + ADCHFHMCOJG_FIELD_NUMBER;
+      hash = (53 * hash) + getADCHFHMCOJG();
+      hash = (37 * hash) + NAEDDJBKCFC_FIELD_NUMBER;
+      hash = (53 * hash) + getNAEDDJBKCFC();
+      hash = (37 * hash) + DECHDEGPBOE_FIELD_NUMBER;
+      hash = (53 * hash) + getDECHDEGPBOE();
+      hash = (37 * hash) + CKHIAGMBNCC_FIELD_NUMBER;
+      hash = (53 * hash) + getCKHIAGMBNCC();
+      hash = (37 * hash) + GGGJAGOKMCI_FIELD_NUMBER;
+      hash = (53 * hash) + getGGGJAGOKMCI();
       hash = (37 * hash) + STORE_TYPE_FIELD_NUMBER;
       hash = (53 * hash) + storeType_;
-      hash = (37 * hash) + _BEYOND_HALL_FACILITY_COUNT_LIMIT_FIELD_NUMBER;
-      hash = (53 * hash) + getBeyondHallFacilityCountLimit();
       hash = (37 * hash) + WEIGHT_LIMIT_FIELD_NUMBER;
       hash = (53 * hash) + getWeightLimit();
       hash = (29 * hash) + getUnknownFields().hashCode();
@@ -492,13 +500,13 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        cDHAIJGOKFC_ = 0;
-        dKIEKFJMMIH_ = 0;
-        oAJHCKBKFPP_ = 0;
-        reliquaryCountLimit_ = 0;
-        kADABCKKMGA_ = 0;
+        pHDOBIIMHLB_ = 0;
+        aDCHFHMCOJG_ = 0;
+        nAEDDJBKCFC_ = 0;
+        dECHDEGPBOE_ = 0;
+        cKHIAGMBNCC_ = 0;
+        gGGJAGOKMCI_ = 0;
         storeType_ = 0;
-        BeyondHallFacilityCountLimit_ = 0;
         weightLimit_ = 0;
         return this;
       }
@@ -534,25 +542,25 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
       private void buildPartial0(emu.grasscutter.net.proto.StoreWeightLimitNotifyOuterClass.StoreWeightLimitNotify result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.cDHAIJGOKFC_ = cDHAIJGOKFC_;
+          result.pHDOBIIMHLB_ = pHDOBIIMHLB_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.dKIEKFJMMIH_ = dKIEKFJMMIH_;
+          result.aDCHFHMCOJG_ = aDCHFHMCOJG_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.oAJHCKBKFPP_ = oAJHCKBKFPP_;
+          result.nAEDDJBKCFC_ = nAEDDJBKCFC_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.reliquaryCountLimit_ = reliquaryCountLimit_;
+          result.dECHDEGPBOE_ = dECHDEGPBOE_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.kADABCKKMGA_ = kADABCKKMGA_;
+          result.cKHIAGMBNCC_ = cKHIAGMBNCC_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.storeType_ = storeType_;
+          result.gGGJAGOKMCI_ = gGGJAGOKMCI_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.BeyondHallFacilityCountLimit_ = BeyondHallFacilityCountLimit_;
+          result.storeType_ = storeType_;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
           result.weightLimit_ = weightLimit_;
@@ -571,26 +579,26 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
 
       public Builder mergeFrom(emu.grasscutter.net.proto.StoreWeightLimitNotifyOuterClass.StoreWeightLimitNotify other) {
         if (other == emu.grasscutter.net.proto.StoreWeightLimitNotifyOuterClass.StoreWeightLimitNotify.getDefaultInstance()) return this;
-        if (other.getCDHAIJGOKFC() != 0) {
-          setCDHAIJGOKFC(other.getCDHAIJGOKFC());
+        if (other.getPHDOBIIMHLB() != 0) {
+          setPHDOBIIMHLB(other.getPHDOBIIMHLB());
         }
-        if (other.getDKIEKFJMMIH() != 0) {
-          setDKIEKFJMMIH(other.getDKIEKFJMMIH());
+        if (other.getADCHFHMCOJG() != 0) {
+          setADCHFHMCOJG(other.getADCHFHMCOJG());
         }
-        if (other.getOAJHCKBKFPP() != 0) {
-          setOAJHCKBKFPP(other.getOAJHCKBKFPP());
+        if (other.getNAEDDJBKCFC() != 0) {
+          setNAEDDJBKCFC(other.getNAEDDJBKCFC());
         }
-        if (other.getReliquaryCountLimit() != 0) {
-          setReliquaryCountLimit(other.getReliquaryCountLimit());
+        if (other.getDECHDEGPBOE() != 0) {
+          setDECHDEGPBOE(other.getDECHDEGPBOE());
         }
-        if (other.getKADABCKKMGA() != 0) {
-          setKADABCKKMGA(other.getKADABCKKMGA());
+        if (other.getCKHIAGMBNCC() != 0) {
+          setCKHIAGMBNCC(other.getCKHIAGMBNCC());
+        }
+        if (other.getGGGJAGOKMCI() != 0) {
+          setGGGJAGOKMCI(other.getGGGJAGOKMCI());
         }
         if (other.storeType_ != 0) {
           setStoreTypeValue(other.getStoreTypeValue());
-        }
-        if (other.getBeyondHallFacilityCountLimit() != 0) {
-          setBeyondHallFacilityCountLimit(other.getBeyondHallFacilityCountLimit());
         }
         if (other.getWeightLimit() != 0) {
           setWeightLimit(other.getWeightLimit());
@@ -619,46 +627,46 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
               case 0:
                 done = true;
                 break;
+              case 8: {
+                pHDOBIIMHLB_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
               case 16: {
                 weightLimit_ = input.readUInt32();
                 bitField0_ |= 0x00000080;
                 break;
               } // case 16
-              case 48: {
-                storeType_ = input.readEnum();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 48
-              case 160000: {
-                cDHAIJGOKFC_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 160000
-              case 160008: {
-                dKIEKFJMMIH_ = input.readUInt32();
+              case 32: {
+                aDCHFHMCOJG_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 160008
-              case 160016: {
-                oAJHCKBKFPP_ = input.readUInt32();
+              } // case 32
+              case 40: {
+                nAEDDJBKCFC_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 160016
-              case 160024: {
-                reliquaryCountLimit_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 160024
-              case 160032: {
-                kADABCKKMGA_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 160032
-              case 160040: {
-                BeyondHallFacilityCountLimit_ = input.readUInt32();
+              } // case 40
+              case 48: {
+                storeType_ = input.readEnum();
                 bitField0_ |= 0x00000040;
                 break;
-              } // case 160040
+              } // case 48
+              case 56: {
+                dECHDEGPBOE_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 56
+              case 72: {
+                cKHIAGMBNCC_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 72
+              case 112: {
+                gGGJAGOKMCI_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -676,162 +684,206 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
       }
       private int bitField0_;
 
-      private int cDHAIJGOKFC_ ;
+      private int pHDOBIIMHLB_ ;
       /**
-       * <code>uint32 CDHAIJGOKFC = 20000;</code>
-       * @return The cDHAIJGOKFC.
+       * <pre>
+       * Verified native 7.2 fields. Per-category semantic names remain unresolved.
+       * </pre>
+       *
+       * <code>uint32 PHDOBIIMHLB = 1;</code>
+       * @return The pHDOBIIMHLB.
        */
       @java.lang.Override
-      public int getCDHAIJGOKFC() {
-        return cDHAIJGOKFC_;
+      public int getPHDOBIIMHLB() {
+        return pHDOBIIMHLB_;
       }
       /**
-       * <code>uint32 CDHAIJGOKFC = 20000;</code>
-       * @param value The cDHAIJGOKFC to set.
+       * <pre>
+       * Verified native 7.2 fields. Per-category semantic names remain unresolved.
+       * </pre>
+       *
+       * <code>uint32 PHDOBIIMHLB = 1;</code>
+       * @param value The pHDOBIIMHLB to set.
        * @return This builder for chaining.
        */
-      public Builder setCDHAIJGOKFC(int value) {
+      public Builder setPHDOBIIMHLB(int value) {
 
-        cDHAIJGOKFC_ = value;
+        pHDOBIIMHLB_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 CDHAIJGOKFC = 20000;</code>
+       * <pre>
+       * Verified native 7.2 fields. Per-category semantic names remain unresolved.
+       * </pre>
+       *
+       * <code>uint32 PHDOBIIMHLB = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCDHAIJGOKFC() {
+      public Builder clearPHDOBIIMHLB() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        cDHAIJGOKFC_ = 0;
+        pHDOBIIMHLB_ = 0;
         onChanged();
         return this;
       }
 
-      private int dKIEKFJMMIH_ ;
+      private int aDCHFHMCOJG_ ;
       /**
-       * <code>uint32 DKIEKFJMMIH = 20001;</code>
-       * @return The dKIEKFJMMIH.
+       * <code>uint32 ADCHFHMCOJG = 4;</code>
+       * @return The aDCHFHMCOJG.
        */
       @java.lang.Override
-      public int getDKIEKFJMMIH() {
-        return dKIEKFJMMIH_;
+      public int getADCHFHMCOJG() {
+        return aDCHFHMCOJG_;
       }
       /**
-       * <code>uint32 DKIEKFJMMIH = 20001;</code>
-       * @param value The dKIEKFJMMIH to set.
+       * <code>uint32 ADCHFHMCOJG = 4;</code>
+       * @param value The aDCHFHMCOJG to set.
        * @return This builder for chaining.
        */
-      public Builder setDKIEKFJMMIH(int value) {
+      public Builder setADCHFHMCOJG(int value) {
 
-        dKIEKFJMMIH_ = value;
+        aDCHFHMCOJG_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 DKIEKFJMMIH = 20001;</code>
+       * <code>uint32 ADCHFHMCOJG = 4;</code>
        * @return This builder for chaining.
        */
-      public Builder clearDKIEKFJMMIH() {
+      public Builder clearADCHFHMCOJG() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        dKIEKFJMMIH_ = 0;
+        aDCHFHMCOJG_ = 0;
         onChanged();
         return this;
       }
 
-      private int oAJHCKBKFPP_ ;
+      private int nAEDDJBKCFC_ ;
       /**
-       * <code>uint32 OAJHCKBKFPP = 20002;</code>
-       * @return The oAJHCKBKFPP.
+       * <code>uint32 NAEDDJBKCFC = 5;</code>
+       * @return The nAEDDJBKCFC.
        */
       @java.lang.Override
-      public int getOAJHCKBKFPP() {
-        return oAJHCKBKFPP_;
+      public int getNAEDDJBKCFC() {
+        return nAEDDJBKCFC_;
       }
       /**
-       * <code>uint32 OAJHCKBKFPP = 20002;</code>
-       * @param value The oAJHCKBKFPP to set.
+       * <code>uint32 NAEDDJBKCFC = 5;</code>
+       * @param value The nAEDDJBKCFC to set.
        * @return This builder for chaining.
        */
-      public Builder setOAJHCKBKFPP(int value) {
+      public Builder setNAEDDJBKCFC(int value) {
 
-        oAJHCKBKFPP_ = value;
+        nAEDDJBKCFC_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 OAJHCKBKFPP = 20002;</code>
+       * <code>uint32 NAEDDJBKCFC = 5;</code>
        * @return This builder for chaining.
        */
-      public Builder clearOAJHCKBKFPP() {
+      public Builder clearNAEDDJBKCFC() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        oAJHCKBKFPP_ = 0;
+        nAEDDJBKCFC_ = 0;
         onChanged();
         return this;
       }
 
-      private int reliquaryCountLimit_ ;
+      private int dECHDEGPBOE_ ;
       /**
-       * <code>uint32 reliquary_count_limit = 20003;</code>
-       * @return The reliquaryCountLimit.
+       * <code>uint32 DECHDEGPBOE = 7;</code>
+       * @return The dECHDEGPBOE.
        */
       @java.lang.Override
-      public int getReliquaryCountLimit() {
-        return reliquaryCountLimit_;
+      public int getDECHDEGPBOE() {
+        return dECHDEGPBOE_;
       }
       /**
-       * <code>uint32 reliquary_count_limit = 20003;</code>
-       * @param value The reliquaryCountLimit to set.
+       * <code>uint32 DECHDEGPBOE = 7;</code>
+       * @param value The dECHDEGPBOE to set.
        * @return This builder for chaining.
        */
-      public Builder setReliquaryCountLimit(int value) {
+      public Builder setDECHDEGPBOE(int value) {
 
-        reliquaryCountLimit_ = value;
+        dECHDEGPBOE_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 reliquary_count_limit = 20003;</code>
+       * <code>uint32 DECHDEGPBOE = 7;</code>
        * @return This builder for chaining.
        */
-      public Builder clearReliquaryCountLimit() {
+      public Builder clearDECHDEGPBOE() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        reliquaryCountLimit_ = 0;
+        dECHDEGPBOE_ = 0;
         onChanged();
         return this;
       }
 
-      private int kADABCKKMGA_ ;
+      private int cKHIAGMBNCC_ ;
       /**
-       * <code>uint32 KADABCKKMGA = 20004;</code>
-       * @return The kADABCKKMGA.
+       * <code>uint32 CKHIAGMBNCC = 9;</code>
+       * @return The cKHIAGMBNCC.
        */
       @java.lang.Override
-      public int getKADABCKKMGA() {
-        return kADABCKKMGA_;
+      public int getCKHIAGMBNCC() {
+        return cKHIAGMBNCC_;
       }
       /**
-       * <code>uint32 KADABCKKMGA = 20004;</code>
-       * @param value The kADABCKKMGA to set.
+       * <code>uint32 CKHIAGMBNCC = 9;</code>
+       * @param value The cKHIAGMBNCC to set.
        * @return This builder for chaining.
        */
-      public Builder setKADABCKKMGA(int value) {
+      public Builder setCKHIAGMBNCC(int value) {
 
-        kADABCKKMGA_ = value;
+        cKHIAGMBNCC_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 KADABCKKMGA = 20004;</code>
+       * <code>uint32 CKHIAGMBNCC = 9;</code>
        * @return This builder for chaining.
        */
-      public Builder clearKADABCKKMGA() {
+      public Builder clearCKHIAGMBNCC() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        kADABCKKMGA_ = 0;
+        cKHIAGMBNCC_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int gGGJAGOKMCI_ ;
+      /**
+       * <code>uint32 GGGJAGOKMCI = 14;</code>
+       * @return The gGGJAGOKMCI.
+       */
+      @java.lang.Override
+      public int getGGGJAGOKMCI() {
+        return gGGJAGOKMCI_;
+      }
+      /**
+       * <code>uint32 GGGJAGOKMCI = 14;</code>
+       * @param value The gGGJAGOKMCI to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGGGJAGOKMCI(int value) {
+
+        gGGJAGOKMCI_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 GGGJAGOKMCI = 14;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGGGJAGOKMCI() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        gGGJAGOKMCI_ = 0;
         onChanged();
         return this;
       }
@@ -851,7 +903,7 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
        */
       public Builder setStoreTypeValue(int value) {
         storeType_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -872,7 +924,7 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
        */
       public Builder setStoreType(emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType value) {
         java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000040;
         storeType_ = value.getNumber();
         onChanged();
         return this;
@@ -882,40 +934,8 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearStoreType() {
-        bitField0_ = (bitField0_ & ~0x00000020);
-        storeType_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int BeyondHallFacilityCountLimit_ ;
-      /**
-       * <code>uint32 _beyond_hall_facility_count_limit = 20005;</code>
-       * @return The beyondHallFacilityCountLimit.
-       */
-      @java.lang.Override
-      public int getBeyondHallFacilityCountLimit() {
-        return BeyondHallFacilityCountLimit_;
-      }
-      /**
-       * <code>uint32 _beyond_hall_facility_count_limit = 20005;</code>
-       * @param value The beyondHallFacilityCountLimit to set.
-       * @return This builder for chaining.
-       */
-      public Builder setBeyondHallFacilityCountLimit(int value) {
-
-        BeyondHallFacilityCountLimit_ = value;
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 _beyond_hall_facility_count_limit = 20005;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearBeyondHallFacilityCountLimit() {
         bitField0_ = (bitField0_ & ~0x00000040);
-        BeyondHallFacilityCountLimit_ = 0;
+        storeType_ = 0;
         onChanged();
         return this;
       }
@@ -1018,14 +1038,13 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
   static {
     java.lang.String[] descriptorData = {
       "\n\034StoreWeightLimitNotify.proto\032\017StoreTyp" +
-      "e.proto\"\370\001\n\026StoreWeightLimitNotify\022\025\n\013CD" +
-      "HAIJGOKFC\030\240\234\001 \001(\r\022\025\n\013DKIEKFJMMIH\030\241\234\001 \001(\r" +
-      "\022\025\n\013OAJHCKBKFPP\030\242\234\001 \001(\r\022\037\n\025reliquary_cou" +
-      "nt_limit\030\243\234\001 \001(\r\022\025\n\013KADABCKKMGA\030\244\234\001 \001(\r\022" +
-      "\036\n\nstore_type\030\006 \001(\0162\n.StoreType\022+\n!_beyo" +
-      "nd_hall_facility_count_limit\030\245\234\001 \001(\r\022\024\n\014" +
-      "weight_limit\030\002 \001(\rB\033\n\031emu.grasscutter.ne" +
-      "t.protob\006proto3"
+      "e.proto\"\314\001\n\026StoreWeightLimitNotify\022\023\n\013PH" +
+      "DOBIIMHLB\030\001 \001(\r\022\023\n\013ADCHFHMCOJG\030\004 \001(\r\022\023\n\013" +
+      "NAEDDJBKCFC\030\005 \001(\r\022\023\n\013DECHDEGPBOE\030\007 \001(\r\022\023" +
+      "\n\013CKHIAGMBNCC\030\t \001(\r\022\023\n\013GGGJAGOKMCI\030\016 \001(\r" +
+      "\022\036\n\nstore_type\030\006 \001(\0162\n.StoreType\022\024\n\014weig" +
+      "ht_limit\030\002 \001(\rB\033\n\031emu.grasscutter.net.pr" +
+      "otob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1037,7 +1056,7 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
     internal_static_StoreWeightLimitNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_StoreWeightLimitNotify_descriptor,
-        new java.lang.String[] { "CDHAIJGOKFC", "DKIEKFJMMIH", "OAJHCKBKFPP", "ReliquaryCountLimit", "KADABCKKMGA", "StoreType", "BeyondHallFacilityCountLimit", "WeightLimit", });
+        new java.lang.String[] { "PHDOBIIMHLB", "ADCHFHMCOJG", "NAEDDJBKCFC", "DECHDEGPBOE", "CKHIAGMBNCC", "GGGJAGOKMCI", "StoreType", "WeightLimit", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.StoreTypeOuterClass.getDescriptor();
   }

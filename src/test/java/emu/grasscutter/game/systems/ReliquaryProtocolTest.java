@@ -5,7 +5,6 @@ import static org.junit.jupiter.api.Assertions.*;
 import com.google.gson.Gson;
 import com.google.protobuf.CodedInputStream;
 import com.google.protobuf.CodedOutputStream;
-
 import emu.grasscutter.net.packet.PacketOpcodes;
 import emu.grasscutter.net.proto.CombineReqOuterClass.CombineReq;
 import emu.grasscutter.net.proto.CombineRspOuterClass.CombineRsp;
@@ -18,11 +17,9 @@ import emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWear
 import emu.grasscutter.net.proto.SaveReliquaryWearCustomDataRspOuterClass.SaveReliquaryWearCustomDataRsp;
 import emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair;
 import emu.grasscutter.server.packet.send.*;
-
-import org.junit.jupiter.api.Test;
-
 import java.io.ByteArrayOutputStream;
 import java.util.*;
+import org.junit.jupiter.api.Test;
 
 final class ReliquaryProtocolTest {
     @Test

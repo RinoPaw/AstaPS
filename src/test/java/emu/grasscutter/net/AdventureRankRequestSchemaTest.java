@@ -4,10 +4,8 @@ import static org.junit.jupiter.api.Assertions.assertArrayEquals;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
 import com.google.protobuf.Descriptors.FieldDescriptor;
-
 import emu.grasscutter.net.packet.PacketOpcodes;
 import emu.grasscutter.net.proto.TakePlayerLevelRewardReqOuterClass.TakePlayerLevelRewardReq;
-
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.params.ParameterizedTest;
 import org.junit.jupiter.params.provider.ValueSource;
@@ -33,8 +31,7 @@ class AdventureRankRequestSchemaTest {
     void writesTheNativeWireLayout(int level) {
         byte[] wire = {(byte) 0x48, (byte) level};
         assertArrayEquals(
-                wire,
-                TakePlayerLevelRewardReq.newBuilder().setLevel(level).build().toByteArray());
+                wire, TakePlayerLevelRewardReq.newBuilder().setLevel(level).build().toByteArray());
     }
 
     @Test

@@ -3,7 +3,6 @@ package emu.grasscutter.game.avatar;
 import static emu.grasscutter.config.Configuration.GAME_OPTIONS;
 
 import dev.morphia.annotations.*;
-
 import emu.grasscutter.GameConstants;
 import emu.grasscutter.Grasscutter;
 import emu.grasscutter.data.GameData;
@@ -39,21 +38,16 @@ import emu.grasscutter.net.proto.TrialAvatarGrantRecordOuterClass.TrialAvatarGra
 import emu.grasscutter.net.proto.TrialAvatarInfoOuterClass.TrialAvatarInfo;
 import emu.grasscutter.server.packet.send.*;
 import emu.grasscutter.utils.helpers.ProtoHelper;
-
 import it.unimi.dsi.fastutil.ints.*;
-
-import lombok.*;
-
-import org.bson.types.ObjectId;
-
 import java.util.*;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.Executors;
 import java.util.concurrent.ScheduledExecutorService;
 import java.util.concurrent.TimeUnit;
 import java.util.stream.Stream;
-
 import javax.annotation.*;
+import lombok.*;
+import org.bson.types.ObjectId;
 
 @Entity(value = "avatars", useDiscriminator = false)
 public class Avatar {
@@ -98,6 +92,10 @@ public class Avatar {
 
     @Getter @Setter private int flyCloak;
     @Getter @Setter private int costume;
+
+    /** Saved Beyond outfit protobuf; kept separate from Teyvat's costume ID. */
+    @Getter @Setter private byte[] beyondCostumeSet;
+
     @Getter @Setter private int weaponSkinId;
     @Getter private int bornTime;
 
@@ -111,6 +109,7 @@ public class Avatar {
 
     // trial avatar property
     @Getter @Setter private int trialAvatarId = 0;
+
     // cannot store to db if grant reason is not integer
     @Getter @Setter
     private int grantReason = GrantReasonOuterClass.GrantReason.GRANT_REASON_INVALID.getNumber();
@@ -155,9 +154,10 @@ public class Avatar {
 
         this.setSkillDepotData(
                 switch (this.getAvatarId()) {
-                    case GameConstants.MAIN_CHARACTER_MALE -> GameData.getAvatarSkillDepotDataMap().get(501);
-                    case GameConstants.MAIN_CHARACTER_FEMALE -> GameData.getAvatarSkillDepotDataMap()
-                            .get(701);
+                    case GameConstants.MAIN_CHARACTER_MALE ->
+                            GameData.getAvatarSkillDepotDataMap().get(501);
+                    case GameConstants.MAIN_CHARACTER_FEMALE ->
+                            GameData.getAvatarSkillDepotDataMap().get(701);
                     default -> data.getSkillDepot();
                 });
 
@@ -301,7 +301,9 @@ public class Avatar {
                 .mapToInt(openData -> (openData.getProudSkillGroupId() * 100) + 1)
                 .filter(proudSkillId -> GameData.getProudSkillDataMap().containsKey(proudSkillId))
                 .forEach(proudSkillId -> this.proudSkillList.add(proudSkillId));
-        skillDepot.getQuestProudSkillGroupIds().intStream()
+        skillDepot
+                .getQuestProudSkillGroupIds()
+                .intStream()
                 .map(groupId -> (groupId * 100) + 1)
                 .filter(proudSkillId -> GameData.getProudSkillDataMap().containsKey(proudSkillId))
                 .forEach(proudSkillId -> this.proudSkillList.add(proudSkillId));
@@ -313,8 +315,8 @@ public class Avatar {
     }
 
     /**
-     * Changes the avatar's element to the target element. Only applies if the avatar has the element
-     * in its 'candSkillDepot's.
+     * Changes the avatar's element to the target element. Only applies if the avatar has the
+     * element in its 'candSkillDepot's.
      *
      * @param newElement The new element to change to.
      * @return True if the element was changed, false otherwise.
@@ -324,8 +326,8 @@ public class Avatar {
     }
 
     /**
-     * Changes the avatar's element to the target element. Only applies if the avatar has the element
-     * in its 'candSkillDepot's.
+     * Changes the avatar's element to the target element. Only applies if the avatar has the
+     * element in its 'candSkillDepot's.
      *
      * @param elementTypeToChange The new element to change to.
      * @param notify Whether to notify the player of the change.
@@ -379,7 +381,8 @@ public class Avatar {
             if (maxEnergy > 0 && currentEnergy > maxEnergy) currentEnergy = maxEnergy;
             this.setFightProperty(element.getMaxEnergyProp(), maxEnergy);
             this.setFightProperty(
-                    element.getCurEnergyProp(), GAME_OPTIONS.energyUsage ? currentEnergy : maxEnergy);
+                    element.getCurEnergyProp(),
+                    GAME_OPTIONS.energyUsage ? currentEnergy : maxEnergy);
         }
     }
 
@@ -390,7 +393,6 @@ public class Avatar {
             this.save();
         }
     }
-
 
     public void setFightProperty(FightProperty prop, float value) {
         this.getFightProperties().put(prop.getId(), value);
@@ -403,23 +405,24 @@ public class Avatar {
     public void addFightProperty(FightProperty prop, float value) {
         this.getFightProperties().put(prop.getId(), getFightProperty(prop) + value);
     }
-    public void addSpecialEnergy(float energy){
-       float curSpecialEnergy = getFightProperty(FightProperty.FIGHT_PROP_CUR_SPECIAL_ENERGY);
-       float maxSpecialEnergy = getFightProperty(FightProperty.FIGHT_PROP_MAX_SPECIAL_ENERGY);
-       curSpecialEnergy+=energy;
-        if (curSpecialEnergy >= maxSpecialEnergy){
+
+    public void addSpecialEnergy(float energy) {
+        float curSpecialEnergy = getFightProperty(FightProperty.FIGHT_PROP_CUR_SPECIAL_ENERGY);
+        float maxSpecialEnergy = getFightProperty(FightProperty.FIGHT_PROP_MAX_SPECIAL_ENERGY);
+        curSpecialEnergy += energy;
+        if (curSpecialEnergy >= maxSpecialEnergy) {
             curSpecialEnergy = maxSpecialEnergy;
         }
-       setFightProperty(FightProperty.FIGHT_PROP_CUR_SPECIAL_ENERGY, curSpecialEnergy);
-       getPlayer().sendPacket(new PacketAvatarFightPropNotify(this));
+        setFightProperty(FightProperty.FIGHT_PROP_CUR_SPECIAL_ENERGY, curSpecialEnergy);
+        getPlayer().sendPacket(new PacketAvatarFightPropNotify(this));
     }
 
-    public void clearSpecialEnergy(){
-       float curSpecialEnergy = getFightProperty(FightProperty.FIGHT_PROP_CUR_SPECIAL_ENERGY);
-       float maxSpecialEnergy = getFightProperty(FightProperty.FIGHT_PROP_MAX_SPECIAL_ENERGY);
-       curSpecialEnergy = 0;
-       setFightProperty(FightProperty.FIGHT_PROP_CUR_SPECIAL_ENERGY, curSpecialEnergy);
-       getPlayer().sendPacket(new PacketAvatarFightPropNotify(this));
+    public void clearSpecialEnergy() {
+        float curSpecialEnergy = getFightProperty(FightProperty.FIGHT_PROP_CUR_SPECIAL_ENERGY);
+        float maxSpecialEnergy = getFightProperty(FightProperty.FIGHT_PROP_MAX_SPECIAL_ENERGY);
+        curSpecialEnergy = 0;
+        setFightProperty(FightProperty.FIGHT_PROP_CUR_SPECIAL_ENERGY, curSpecialEnergy);
+        getPlayer().sendPacket(new PacketAvatarFightPropNotify(this));
     }
 
     public float getFightProperty(FightProperty prop) {
@@ -435,7 +438,12 @@ public class Avatar {
                         // putIfAbsent returns the old value, null for a skill the save has never
                         // seen, so every avatar saved before a depot gained a skill (the attack
                         // mode skill, for one) failed to load and its player could not log in.
-                        skillId -> map.put(skillId, this.skillLevelMap.computeIfAbsent(skillId, id -> 1).intValue()));
+                        skillId ->
+                                map.put(
+                                        skillId,
+                                        this.skillLevelMap
+                                                .computeIfAbsent(skillId, id -> 1)
+                                                .intValue()));
         return map;
     }
 
@@ -445,23 +453,23 @@ public class Avatar {
         var map = new Int2IntArrayMap();
         this.skillDepot
                 .getSkillsAndEnergySkill()
-                .forEach(
-                        skillId -> {
-                            val skillData = GameData.getAvatarSkillDataMap().get(skillId);
-                            if (skillData == null) return;
-                            int proudSkillGroupId = skillData.getProudSkillGroupId();
-                            int bonus = this.proudSkillBonusMap.getOrDefault(proudSkillGroupId, 0);
-                            int maxLevel = GameData.getProudSkillGroupMaxLevel(proudSkillGroupId);
-                            int curLevel = this.skillLevelMap.getOrDefault(skillId, 0);
-                            if (maxLevel > 0) {
-                                bonus = Math.min(bonus, maxLevel - curLevel);
-                            }
-                            map.put(proudSkillGroupId, bonus);
-                        });
+                .forEach(skillId -> {
+                    val skillData = GameData.getAvatarSkillDataMap().get(skillId);
+                    if (skillData == null) return;
+                    int proudSkillGroupId = skillData.getProudSkillGroupId();
+                    int bonus = this.proudSkillBonusMap.getOrDefault(proudSkillGroupId, 0);
+                    int maxLevel = GameData.getProudSkillGroupMaxLevel(proudSkillGroupId);
+                    int curLevel = this.skillLevelMap.getOrDefault(skillId, 0);
+                    if (maxLevel > 0) {
+                        bonus = Math.min(bonus, maxLevel - curLevel);
+                    }
+                    map.put(proudSkillGroupId, bonus);
+                });
         return map;
     }
 
-    public IntSet getTalentIdList() { // Returns a copy of the unlocked constellations for the current
+    public IntSet
+            getTalentIdList() { // Returns a copy of the unlocked constellations for the current
         if (this.getSkillDepot() != null) {
             // skillDepot.
             var talents = new IntOpenHashSet(this.getSkillDepot().getTalents());
@@ -489,9 +497,13 @@ public class Avatar {
     public boolean equipItem(GameItem item, boolean shouldRecalc) {
         // Sanity check equip type
         EquipType itemEquipType = item.getItemData().getEquipType();
-        if (itemEquipType == EquipType.EQUIP_NONE) {
+        if (itemEquipType == null || itemEquipType == EquipType.EQUIP_NONE) {
             return false;
         }
+        if (itemEquipType == EquipType.EQUIP_WEAPON && !acceptsWeaponType(item.getItemData())) {
+            return false;
+        }
+        if (getEquipBySlot(itemEquipType) == item) return true;
 
         // Check if other avatars have this item equipped
         Avatar otherAvatar = getPlayer().getAvatars().getAvatarById(item.getEquipCharacter());
@@ -500,12 +512,16 @@ public class Avatar {
             if (otherAvatar.unequipItem(item.getItemData().getEquipType())) {
                 getPlayer()
                         .sendPacket(
-                                new PacketAvatarEquipChangeNotify(otherAvatar, item.getItemData().getEquipType()));
+                                new PacketAvatarEquipChangeNotify(
+                                        otherAvatar, item.getItemData().getEquipType()));
             }
             // Swap with other avatar
             if (getEquips().containsKey(itemEquipType.getValue())) {
                 GameItem toSwap = this.getEquipBySlot(itemEquipType);
-                otherAvatar.equipItem(toSwap, false);
+                if (!otherAvatar.equipItem(toSwap, false)) {
+                    // Legacy equipment can hold a weapon the previous owner cannot equip.
+                    unequipItem(itemEquipType);
+                }
             }
             // Recalc
             otherAvatar.recalcStats();
@@ -521,7 +537,8 @@ public class Avatar {
             if (!(item.getWeaponEntity() != null
                     && item.getWeaponEntity().getScene() == getPlayer().getScene())) {
                 item.setWeaponEntity(
-                        new EntityWeapon(this.getPlayer().getScene(), item.getItemData().getGadgetId()));
+                        new EntityWeapon(
+                                this.getPlayer().getScene(), item.getItemData().getGadgetId()));
                 this.getPlayer()
                         .getScene()
                         .getWeaponEntities()
@@ -542,6 +559,16 @@ public class Avatar {
         }
 
         return true;
+    }
+
+    boolean acceptsWeaponType(ItemData item) {
+        WeaponType avatarWeaponType = avatarData == null ? null : avatarData.getWeaponType();
+        WeaponType itemWeaponType = item.getWeaponType();
+        return avatarWeaponType == null
+                || avatarWeaponType == WeaponType.WEAPON_NONE
+                || itemWeaponType == null
+                || itemWeaponType == WeaponType.WEAPON_NONE
+                || avatarWeaponType == itemWeaponType;
     }
 
     public boolean unequipItem(EquipType slot) {
@@ -568,12 +595,11 @@ public class Avatar {
     private static final ConcurrentHashMap<Long, Avatar> FIGHT_PROP_PENDING =
             new ConcurrentHashMap<>();
     private static final ScheduledExecutorService FIGHT_PROP_FLUSH =
-            Executors.newSingleThreadScheduledExecutor(
-                    runnable -> {
-                        Thread thread = new Thread(runnable, "avatar-fightprop-flush");
-                        thread.setDaemon(true);
-                        return thread;
-                    });
+            Executors.newSingleThreadScheduledExecutor(runnable -> {
+                Thread thread = new Thread(runnable, "avatar-fightprop-flush");
+                thread.setDaemon(true);
+                return thread;
+            });
 
     private void sendFightPropNotifyNow() {
         Player player = this.getPlayer();
@@ -661,7 +687,8 @@ public class Avatar {
         // Store current energy value for later
         float currentEnergy =
                 (this.getSkillDepot() != null)
-                        ? this.getFightProperty(this.getSkillDepot().getElementType().getCurEnergyProp())
+                        ? this.getFightProperty(
+                                this.getSkillDepot().getElementType().getCurEnergyProp())
                         : 0f;
 
         float hpDebt = this.getFightProperty(FightProperty.FIGHT_PROP_CUR_HP_DEBTS);
@@ -680,7 +707,8 @@ public class Avatar {
         this.setFightProperty(FightProperty.FIGHT_PROP_CRITICAL, data.getBaseCritical());
         this.setFightProperty(FightProperty.FIGHT_PROP_CRITICAL_HURT, data.getBaseCriticalHurt());
         this.setFightProperty(FightProperty.FIGHT_PROP_CHARGE_EFFICIENCY, 1f);
-        // Character-sheet base EM (AvatarExcelConfigData.elementMastery), e.g. Lauma 200 / Nefer 100.
+        // Character-sheet base EM (AvatarExcelConfigData.elementMastery), e.g. Lauma 200 / Nefer
+        // 100.
         // Ascension EM (if any) is added below via promoteData.
         this.setFightProperty(FightProperty.FIGHT_PROP_ELEMENT_MASTERY, data.getElementMastery());
         this.setFightProperty(FightProperty.FIGHT_PROP_CUR_SPECIAL_ENERGY, specialEnergy);
@@ -715,15 +743,18 @@ public class Avatar {
                     GameData.getReliquaryMainPropDataMap().get(equip.getMainPropId());
             if (mainPropData != null) {
                 ReliquaryLevelData levelData =
-                        GameData.getRelicLevelData(equip.getItemData().getRankLevel(), equip.getLevel());
+                        GameData.getRelicLevelData(
+                                equip.getItemData().getRankLevel(), equip.getLevel());
                 if (levelData != null) {
                     this.addFightProperty(
-                            mainPropData.getFightProp(), levelData.getPropValue(mainPropData.getFightProp()));
+                            mainPropData.getFightProp(),
+                            levelData.getPropValue(mainPropData.getFightProp()));
                 }
             }
             // Artifact sub stats
             for (int appendPropId : equip.getAppendPropIdList()) {
-                ReliquaryAffixData affixData = GameData.getReliquaryAffixDataMap().get(appendPropId);
+                ReliquaryAffixData affixData =
+                        GameData.getReliquaryAffixDataMap().get(appendPropId);
                 if (affixData != null) {
                     this.addFightProperty(affixData.getFightProp(), affixData.getPropValue());
                 }
@@ -735,32 +766,31 @@ public class Avatar {
         }
 
         // Set stuff
-        setMap.forEach(
-                (setId, amount) -> {
-                    ReliquarySetData setData = GameData.getReliquarySetDataMap().get((int) setId);
-                    if (setData == null) return;
+        setMap.forEach((setId, amount) -> {
+            ReliquarySetData setData = GameData.getReliquarySetDataMap().get((int) setId);
+            if (setData == null) return;
 
-                    // Calculate how many items are from the set
-                    // Add affix data from set bonus
-                    val setNeedNum = setData.getSetNeedNum();
-                    for (int setIndex = 0; setIndex < setNeedNum.length; setIndex++) {
-                        if (amount < setNeedNum[setIndex]) break;
+            // Calculate how many items are from the set
+            // Add affix data from set bonus
+            val setNeedNum = setData.getSetNeedNum();
+            for (int setIndex = 0; setIndex < setNeedNum.length; setIndex++) {
+                if (amount < setNeedNum[setIndex]) break;
 
-                        int affixId = (setData.getEquipAffixId() * 10) + setIndex;
-                        EquipAffixData affix = GameData.getEquipAffixDataMap().get(affixId);
-                        if (affix == null) {
-                            continue;
-                        }
+                int affixId = (setData.getEquipAffixId() * 10) + setIndex;
+                EquipAffixData affix = GameData.getEquipAffixDataMap().get(affixId);
+                if (affix == null) {
+                    continue;
+                }
 
-                        // Add properties from this affix to our avatar
-                        for (FightPropData prop : affix.getAddProps()) {
-                            this.addFightProperty(prop.getProp(), prop.getValue());
-                        }
+                // Add properties from this affix to our avatar
+                for (FightPropData prop : affix.getAddProps()) {
+                    this.addFightProperty(prop.getProp(), prop.getValue());
+                }
 
-                        // Add any skill strings from this affix
-                        this.addToExtraAbilityEmbryos(affix.getOpenConfig(), true);
-                    }
-                });
+                // Add any skill strings from this affix
+                this.addToExtraAbilityEmbryos(affix.getOpenConfig(), true);
+            }
+        });
 
         // Weapon
         GameItem weapon = this.getWeapon();
@@ -771,7 +801,8 @@ public class Avatar {
                 for (WeaponProperty weaponProperty : weapon.getItemData().getWeaponProperties()) {
                     this.addFightProperty(
                             weaponProperty.getPropType(),
-                            weaponProperty.getInitValue() * curveData.getMultByProp(weaponProperty.getType()));
+                            weaponProperty.getInitValue()
+                                    * curveData.getMultByProp(weaponProperty.getType()));
                 }
             }
             // Weapon promotion stats
@@ -864,21 +895,20 @@ public class Avatar {
             var skillLevelMap = this.getSkillLevelMap();
             skillDepot
                     .getSkillsAndEnergySkill()
-                    .forEach(
-                            skillId -> {
-                                var skillCfg = GameData.getAvatarSkillDataMap().get(skillId);
-                                if (skillCfg == null || skillCfg.getProudSkillGroupId() == 0) {
-                                    return;
-                                }
-                                int level = skillLevelMap.getOrDefault(skillId, 1);
-                                ProudSkillData skillProud =
-                                        GameData.getProudSkillDataMap()
-                                                .get(skillCfg.getProudSkillGroupId() * 100 + level);
-                                if (skillProud != null) {
-                                    this.addToExtraAbilityEmbryos(skillProud.getOpenConfig());
-                                    talentOwners.add(ExtraTalents.owner(skillProud.getOpenConfig()));
-                                }
-                            });
+                    .forEach(skillId -> {
+                        var skillCfg = GameData.getAvatarSkillDataMap().get(skillId);
+                        if (skillCfg == null || skillCfg.getProudSkillGroupId() == 0) {
+                            return;
+                        }
+                        int level = skillLevelMap.getOrDefault(skillId, 1);
+                        ProudSkillData skillProud =
+                                GameData.getProudSkillDataMap()
+                                        .get(skillCfg.getProudSkillGroupId() * 100 + level);
+                        if (skillProud != null) {
+                            this.addToExtraAbilityEmbryos(skillProud.getOpenConfig());
+                            talentOwners.add(ExtraTalents.owner(skillProud.getOpenConfig()));
+                        }
+                    });
         }
 
         // Constellations
@@ -888,24 +918,22 @@ public class Avatar {
                 .filter(Objects::nonNull)
                 .map(AvatarTalentData::getOpenConfig)
                 .filter(Objects::nonNull)
-                .forEach(
-                        openConfig -> {
-                            this.addToExtraAbilityEmbryos(openConfig);
-                            talentOwners.add(ExtraTalents.owner(openConfig));
-                        });
+                .forEach(openConfig -> {
+                    this.addToExtraAbilityEmbryos(openConfig);
+                    talentOwners.add(ExtraTalents.owner(openConfig));
+                });
 
         ExtraTalents.forOwners(talentOwners, this.getAvatarData().getName())
                 .forEach(this::addToExtraAbilityEmbryos);
         // Add any skill strings from this constellation
 
         // Set % stats
-        FightProperty.forEachCompoundProperty(
-                c ->
-                        this.setFightProperty(
-                                c.getResult(),
-                                this.getFightProperty(c.getFlat())
-                                        + (this.getFightProperty(c.getBase())
-                                                * (1f + this.getFightProperty(c.getPercent())))));
+        FightProperty.forEachCompoundProperty(c ->
+                this.setFightProperty(
+                        c.getResult(),
+                        this.getFightProperty(c.getFlat())
+                                + (this.getFightProperty(c.getBase())
+                                        * (1f + this.getFightProperty(c.getPercent())))));
 
         // Reapply all overrides
         this.fightProperties.putAll(this.fightPropOverrides);
@@ -914,18 +942,16 @@ public class Avatar {
         // Clamped to the freshly computed max: a max-HP-ratio modifier (Actor_MaxHPRatio, e.g.
         // Columbina C2 / Yelan C4 / Furina overflow) can leave CUR_HP above MAX_HP once it expires,
         // and an unclamped value survives every recalc - hpPercent then stays above 1 and is fed
-        // straight back in - and gets persisted. Such a character's HP bar reads full while the real
+        // straight back in - and gets persisted. Such a character's HP bar reads full while the
+        // real
         // value sits above the cap, so damage appears to do nothing until the surplus is eaten.
-        float restoredHp =
-                this.getFightProperty(FightProperty.FIGHT_PROP_MAX_HP) * hpPercent;
+        float restoredHp = this.getFightProperty(FightProperty.FIGHT_PROP_MAX_HP) * hpPercent;
         this.setFightProperty(
                 FightProperty.FIGHT_PROP_CUR_HP,
                 Math.min(restoredHp, this.getFightProperty(FightProperty.FIGHT_PROP_MAX_HP)));
 
         // Set HP Debts
-        this.setFightProperty(
-                FightProperty.FIGHT_PROP_CUR_HP_DEBTS,
-                hpDebt);
+        this.setFightProperty(FightProperty.FIGHT_PROP_CUR_HP_DEBTS, hpDebt);
 
         if (equipmentPreview) return;
 
@@ -1001,20 +1027,24 @@ public class Avatar {
         if (this.calcConstellationExtraLevels(entry) && notifyClient) {
             // Packet
             this.getPlayer()
-                    .sendPacket(new PacketProudSkillExtraLevelNotify(this, entry.getExtraTalentIndex()));
+                    .sendPacket(
+                            new PacketProudSkillExtraLevelNotify(
+                                    this, entry.getExtraTalentIndex()));
         }
         // Check if new constellation adds skill charges
         if (this.calcConstellationExtraCharges(entry) && notifyClient) {
             // Packet
             Stream.of(entry.getSkillPointModifiers())
                     .mapToInt(SkillPointModifier::getSkillId)
-                    .forEach(
-                            skillId -> {
-                                this.getPlayer()
-                                        .sendPacket(
-                                                new PacketAvatarSkillMaxChargeCountNotify(
-                                                        this, skillId, this.getSkillExtraChargeMap().getOrDefault(skillId, 0)));
-                            });
+                    .forEach(skillId -> {
+                        this.getPlayer()
+                                .sendPacket(
+                                        new PacketAvatarSkillMaxChargeCountNotify(
+                                                this,
+                                                skillId,
+                                                this.getSkillExtraChargeMap()
+                                                        .getOrDefault(skillId, 0)));
+                    });
         }
     }
 
@@ -1023,7 +1053,10 @@ public class Avatar {
         // Clearing without restore leaves Skirk/Tartaglia/Lohen bonuses missing until refresh.
         java.util.HashMap<Integer, Integer> teamBonusPreserve = new java.util.HashMap<>();
         for (var entry : this.proudSkillBonusMap.entrySet()) {
-            if (entry.getKey() != null && entry.getKey() < 0 && entry.getValue() != null && entry.getValue() > 0) {
+            if (entry.getKey() != null
+                    && entry.getKey() < 0
+                    && entry.getValue() != null
+                    && entry.getValue() > 0) {
                 teamBonusPreserve.put(entry.getKey(), entry.getValue());
             }
         }
@@ -1099,12 +1132,14 @@ public class Avatar {
         int skillId =
                 switch (entry.getExtraTalentIndex()) {
                     case 9 -> this.skillDepot.getEnergySkill(); // Ult skill
-                    case 2 -> (this.skillDepot.getSkills().size() >= 2)
-                            ? this.skillDepot.getSkills().get(1)
-                            : 0; // E skill
-                    case 1 -> (this.skillDepot.getSkills().size() >= 1)
-                            ? this.skillDepot.getSkills().get(0)
-                            : 0; // Normal Attack (Liney)
+                    case 2 ->
+                            (this.skillDepot.getSkills().size() >= 2)
+                                    ? this.skillDepot.getSkills().get(1)
+                                    : 0; // E skill
+                    case 1 ->
+                            (this.skillDepot.getSkills().size() >= 1)
+                                    ? this.skillDepot.getSkills().get(0)
+                                    : 0; // Normal Attack (Liney)
                     default -> 0;
                 };
         // Sanity check
@@ -1130,12 +1165,15 @@ public class Avatar {
     }
 
     public boolean upgradeSkill(int skillId) {
+        if (this.skillDepot == null
+                || this.skillDepot.getSkillsAndEnergySkill().noneMatch(id -> id == skillId)
+                || !this.skillLevelMap.containsKey(skillId)) return false;
         AvatarSkillData skillData = GameData.getAvatarSkillDataMap().get(skillId);
         if (skillData == null) return false;
 
         // Get data for next skill level
-        int newLevel = this.skillLevelMap.getOrDefault(skillId, 0) + 1;
-        if (newLevel > 10) return false;
+        int newLevel = this.skillLevelMap.get(skillId) + 1;
+        if (newLevel > 10 || !canSetSkillLevel(skillId, newLevel)) return false;
 
         // Proud skill data
         int proudSkillId = (skillData.getProudSkillGroupId() * 100) + newLevel;
@@ -1149,14 +1187,17 @@ public class Avatar {
         if (!this.getPlayer().getInventory().payItems(proudSkill.getTotalCostItems())) return false;
 
         // Upgrade skill
-        this.setSkillLevel(skillId, newLevel);
-        return true;
+        return this.setSkillLevel(skillId, newLevel);
+    }
+
+    private static boolean canSetSkillLevel(int skillId, int level) {
+        if (level < 0 || level > 15) return false;
+        var validLevels = GameData.getAvatarSkillLevels(skillId);
+        return validLevels == null || validLevels.contains(level);
     }
 
     public boolean setSkillLevel(int skillId, int level) {
-        if (level < 0 || level > 15) return false;
-        var validLevels = GameData.getAvatarSkillLevels(skillId);
-        if (validLevels != null && !validLevels.contains(level)) return false;
+        if (!canSetSkillLevel(skillId, level)) return false;
         int oldLevel =
                 this.skillLevelMap.getOrDefault(
                         skillId, 0); // just taking the return value of put would have null concerns
@@ -1178,7 +1219,9 @@ public class Avatar {
 
     public boolean unlockConstellation(boolean skipPayment) {
         int currentTalentLevel = this.getCoreProudSkillLevel();
-        if (currentTalentLevel < 0) return false;
+        if (this.skillDepot == null
+                || currentTalentLevel < 0
+                || currentTalentLevel >= this.skillDepot.getTalents().size()) return false;
         int talentId = this.skillDepot.getTalents().get(currentTalentLevel);
         return this.unlockConstellation(talentId, skipPayment);
     }
@@ -1192,6 +1235,13 @@ public class Avatar {
     }
 
     private boolean unlockConstellation(int talentId, boolean skipPayment, boolean finalizeChange) {
+        int currentTalentLevel = this.getCoreProudSkillLevel();
+        if (this.skillDepot == null
+                || currentTalentLevel < 0
+                || currentTalentLevel >= this.skillDepot.getTalents().size()
+                || this.skillDepot.getTalents().get(currentTalentLevel) != talentId
+                || this.talentIdList.contains(talentId)) return false;
+
         // Get talent
         AvatarTalentData talentData = GameData.getAvatarTalentDataMap().get(talentId);
         if (talentData == null) return false;
@@ -1214,7 +1264,8 @@ public class Avatar {
         }
 
         // Proud skill bonus map (Extra skills)
-        this.calcConstellation(GameData.getOpenConfigEntries().get(talentData.getOpenConfig()), true);
+        this.calcConstellation(
+                GameData.getOpenConfigEntries().get(talentData.getOpenConfig()), true);
 
         // Ordinary unlocks commit immediately; GM bulk changes finalize once.
         if (finalizeChange) {
@@ -1233,7 +1284,8 @@ public class Avatar {
             this.talentIdList.removeAll(this.getTalentIdList());
             for (int i = 0; i < level; i++) {
                 int nextLevel = this.getCoreProudSkillLevel();
-                if (this.skillDepot == null || nextLevel < 0
+                if (this.skillDepot == null
+                        || nextLevel < 0
                         || nextLevel >= this.skillDepot.getTalents().size()
                         || !this.unlockConstellation(
                                 this.skillDepot.getTalents().get(nextLevel), true, false)) break;
@@ -1252,7 +1304,8 @@ public class Avatar {
                         new PacketAvatarSkillInfoNotify(
                                 this.guid,
                                 new Int2IntArrayMap(
-                                        map))); // TODO: Remove this allocation when updating interfaces to FastUtils
+                                        map))); // TODO: Remove this allocation when updating
+        // interfaces to FastUtils
         // later
         return true;
     }
@@ -1282,6 +1335,11 @@ public class Avatar {
 
     public void save() {
         DatabaseHelper.saveAvatar(this);
+    }
+
+    public boolean isTrialAvatar() {
+        // The type exists only in memory. The retired trial rows already on disk still carry an ID.
+        return this.avatarType == Type.TRIAL.getNumber() || this.trialAvatarId > 0;
     }
 
     /**
@@ -1348,19 +1406,19 @@ public class Avatar {
 
     public AvatarInfo toProto() {
         int fetterLevel = this.getFetterLevel();
-        AvatarFetterInfo.Builder avatarFetter = AvatarFetterInfo.newBuilder().setExpLevel(fetterLevel);
+        AvatarFetterInfo.Builder avatarFetter =
+                AvatarFetterInfo.newBuilder().setExpLevel(fetterLevel);
 
         if (fetterLevel != 10) {
             avatarFetter.setExpNumber(this.getFetterExp());
         }
 
         if (this.fetters != null) {
-            this.fetters.forEach(
-                    fetterId ->
-                            avatarFetter.addFetterList(
-                                    FetterData.newBuilder()
-                                            .setFetterId(fetterId)
-                                            .setFetterState(FetterState.FINISH.getValue())));
+            this.fetters.forEach(fetterId ->
+                    avatarFetter.addFetterList(
+                            FetterData.newBuilder()
+                                    .setFetterId(fetterId)
+                                    .setFetterState(FetterState.FINISH.getValue())));
         }
 
         avatarFetter.addAllRewardedFetterLevelList(this.getRewardedFetterLevels());
@@ -1385,11 +1443,14 @@ public class Avatar {
                         .setTraceEffectId(this.getTraceEffect())
                         .setWeaponSkinId(this.getWeaponSkinId());
 
+        var beyondOutfit = emu.grasscutter.game.beyond.BeyondAvatarSystem.outfit(this);
+        if (beyondOutfit != null) avatarInfo.setAvatarCostumeSet(beyondOutfit);
+
         this.getSkillExtraChargeMap()
-                .forEach(
-                        (skillId, count) ->
-                                avatarInfo.putSkillMap(
-                                        skillId, AvatarSkillInfo.newBuilder().setMaxChargeCount(count).build()));
+                .forEach((skillId, count) ->
+                        avatarInfo.putSkillMap(
+                                skillId,
+                                AvatarSkillInfo.newBuilder().setMaxChargeCount(count).build()));
 
         this.getEquips().forEach((k, item) -> avatarInfo.addEquipGuidList(item.getGuid()));
         avatarInfo.addAllTpsWeaponList(TpsWeaponSystem.getSceneWeaponInfos(this));
@@ -1418,11 +1479,11 @@ public class Avatar {
 
         // 7.x extra level (90->95->100): send the effective max level / extra tier so the
         // character screen shows the breakthrough; without this the client never enables it.
-        emu.grasscutter.game.avatar.AvatarExtraLevelHelper.applyAvatarInfoExtraLevel(avatarInfo, this);
+        emu.grasscutter.game.avatar.AvatarExtraLevelHelper.applyAvatarInfoExtraLevel(
+                avatarInfo, this);
 
         return avatarInfo.build();
     }
-
 
     // used only in character showcase
     public ShowAvatarInfo toShowAvatarInfoProto() {
@@ -1472,7 +1533,9 @@ public class Avatar {
                                 .setReliquary(item.toReliquaryProto()));
             } else if (item.getItemType() == ItemType.ITEM_WEAPON) {
                 showAvatarInfo.addEquipList(
-                        ShowEquip.newBuilder().setItemId(item.getItemId()).setWeapon(item.toWeaponProto()));
+                        ShowEquip.newBuilder()
+                                .setItemId(item.getItemId())
+                                .setWeapon(item.toWeaponProto()));
             }
         }
 
@@ -1488,7 +1551,7 @@ public class Avatar {
      * @param questId The ID of the quest that granted the avatar.
      */
     public void setTrialAvatarInfo(
-        int level, int avatarId, GrantReasonOuterClass.GrantReason grantReason, int questId) {
+            int level, int avatarId, GrantReasonOuterClass.GrantReason grantReason, int questId) {
         this.setLevel(level);
         this.setPromoteLevel(getMinPromoteLevel(level));
         this.setTrialAvatarId(avatarId);
@@ -1508,7 +1571,8 @@ public class Avatar {
         return this.getLevel() <= 9
                 ? 1
                 : (int)
-                        (Math.floor(this.getLevel() / 10f) * 10); // round trial level to fit template levels
+                        (Math.floor(this.getLevel() / 10f)
+                                * 10); // round trial level to fit template levels
     }
 
     /**
@@ -1546,7 +1610,8 @@ public class Avatar {
             if (GameData.getTrialAvatarDataMap().get(this.getTrialAvatarId()) == null)
                 return this.getAvatarData().getInitialWeapon();
 
-            return GameData.getItemDataMap().get(this.getAvatarData().getInitialWeapon() + 100) == null
+            return GameData.getItemDataMap().get(this.getAvatarData().getInitialWeapon() + 100)
+                            == null
                     ? getAvatarData().getInitialWeapon()
                     : getAvatarData().getInitialWeapon() + 100; // enhanced version of weapon
         }
@@ -1579,7 +1644,9 @@ public class Avatar {
         if (trialData == null) return List.of();
 
         var trialCustomParams =
-                GameData.getTrialAvatarCustomData().get(getTrialAvatarId()).getTrialAvatarParamList();
+                GameData.getTrialAvatarCustomData()
+                        .get(getTrialAvatarId())
+                        .getTrialAvatarParamList();
         return trialCustomParams.size() < 3
                 ? List.of()
                 : Stream.of(trialCustomParams.get(2).split(";")).map(Integer::parseInt).toList();
@@ -1596,27 +1663,25 @@ public class Avatar {
 
         // Add artifacts for the trial avatar.
         this.getTrialReliquary()
-                .forEach(
-                        id -> {
-                            var reliquaryData = GameData.getTrialReliquaryDataMap().get((int) id);
-                            if (reliquaryData == null) return;
+                .forEach(id -> {
+                    var reliquaryData = GameData.getTrialReliquaryDataMap().get((int) id);
+                    if (reliquaryData == null) return;
 
-                            var relic = new GameItem(reliquaryData.getReliquaryId());
-                            relic.setLevel(reliquaryData.getLevel());
-                            relic.setMainPropId(reliquaryData.getMainPropId());
-                            relic.getAppendPropIdList().addAll(reliquaryData.getAppendPropList());
-                            this.getEquips().put(relic.getEquipSlot(), relic);
-                        });
+                    var relic = new GameItem(reliquaryData.getReliquaryId());
+                    relic.setLevel(reliquaryData.getLevel());
+                    relic.setMainPropId(reliquaryData.getMainPropId());
+                    relic.getAppendPropIdList().addAll(reliquaryData.getAppendPropList());
+                    this.getEquips().put(relic.getEquipSlot(), relic);
+                });
 
         // Add costume if avatar has a costume.
         if (GAME_OPTIONS.trialCostumes) {
             GameData.getAvatarCostumeDataItemIdMap()
                     .values()
-                    .forEach(
-                            costumeData -> {
-                                if (costumeData.getCharacterId() != this.getAvatarId()) return;
-                                this.setCostume(costumeData.getId());
-                            });
+                    .forEach(costumeData -> {
+                        if (costumeData.getCharacterId() != this.getAvatarId()) return;
+                        this.setCostume(costumeData.getId());
+                    });
         }
     }
 
@@ -1626,24 +1691,23 @@ public class Avatar {
 
         this.getEquips()
                 .values()
-                .forEach(
-                        item -> {
-                            item.setEquipCharacter(this.getAvatarId());
-                            item.setOwner(player);
-                            if (item.getItemData().getEquipType() == EquipType.EQUIP_WEAPON) {
-                                if (!(item.getWeaponEntity() != null
-                                        && item.getWeaponEntity().getScene() == player.getScene())) {
-                                    item.setWeaponEntity(
-                                            new EntityWeapon(player.getScene(), item.getItemData().getGadgetId()));
-                                    player
-                                            .getScene()
-                                            .getWeaponEntities()
-                                            .put(item.getWeaponEntity().getId(), item.getWeaponEntity());
-                                }
+                .forEach(item -> {
+                    item.setEquipCharacter(this.getAvatarId());
+                    item.setOwner(player);
+                    if (item.getItemData().getEquipType() == EquipType.EQUIP_WEAPON) {
+                        if (!(item.getWeaponEntity() != null
+                                && item.getWeaponEntity().getScene() == player.getScene())) {
+                            item.setWeaponEntity(
+                                    new EntityWeapon(
+                                            player.getScene(), item.getItemData().getGadgetId()));
+                            player.getScene()
+                                    .getWeaponEntities()
+                                    .put(item.getWeaponEntity().getId(), item.getWeaponEntity());
+                        }
 
-                                player.sendPacket(new PacketAvatarEquipChangeNotify(this, item));
-                            }
-                        });
+                        player.sendPacket(new PacketAvatarEquipChangeNotify(this, item));
+                    }
+                });
     }
 
     /**
@@ -1687,8 +1751,7 @@ public class Avatar {
     private void prePersist() {
         float miaoCurProp = this.getFightProperty(FightProperty.FIGHT_PROP_CUR_HP);
         float miaoMax = this.getFightProperty(FightProperty.FIGHT_PROP_MAX_HP);
-        if (Math.abs(miaoCurProp - this.currentHp) > 1.0f) {
-        }
+        if (Math.abs(miaoCurProp - this.currentHp) > 1.0f) {}
         // Never persist an above-max HP: a max-HP-ratio modifier (Actor_MaxHPRatio) raises the cap
         // while it is active, and persisting that inflated value makes it permanent once the
         // modifier is gone. MAX_HP is fully computed by the time we save, so clamping here is safe.
@@ -1700,7 +1763,8 @@ public class Avatar {
         try {
             AvatarSkillDepotData depot = this.getSkillDepot();
             if (depot != null && depot.getElementType() != null) {
-                this.currentEnergy = this.getFightProperty(depot.getElementType().getCurEnergyProp());
+                this.currentEnergy =
+                        this.getFightProperty(depot.getElementType().getCurEnergyProp());
             }
         } catch (Throwable ignored) {
             // Keep persistence of HP even when a partially loaded depot is present.

@@ -1,7 +1,6 @@
 package emu.grasscutter.game.props;
 
 import it.unimi.dsi.fastutil.ints.*;
-
 import java.util.stream.Stream;
 
 public enum ItemUseOp {
@@ -55,10 +54,9 @@ public enum ItemUseOp {
 
     static {
         Stream.of(values())
-                .forEach(
-                        e -> {
-                            map.put(e.getValue(), e);
-                        });
+                .forEach(e -> {
+                    map.put(e.getValue(), e);
+                });
     }
 
     private final int value;

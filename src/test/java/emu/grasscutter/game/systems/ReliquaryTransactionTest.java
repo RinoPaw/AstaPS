@@ -3,7 +3,6 @@ package emu.grasscutter.game.systems;
 import static org.junit.jupiter.api.Assertions.*;
 
 import com.google.gson.Gson;
-
 import emu.grasscutter.ServerResourceFixture;
 import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.common.ItemParamData;
@@ -19,15 +18,12 @@ import emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam;
 import emu.grasscutter.net.proto.ReliquaryFilterStateNotifyOuterClass.ReliquaryFilterStateNotify;
 import emu.grasscutter.net.proto.ReliquaryFilterStateSaveNotifyOuterClass.ReliquaryFilterStateSaveNotify;
 import emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair;
-
-import org.junit.jupiter.api.*;
-import org.junit.jupiter.api.extension.ExtendWith;
-
-import sun.misc.Unsafe;
-
 import java.lang.reflect.Field;
 import java.util.*;
 import java.util.function.BooleanSupplier;
+import org.junit.jupiter.api.*;
+import org.junit.jupiter.api.extension.ExtendWith;
+import sun.misc.Unsafe;
 
 @ExtendWith(ServerResourceFixture.class)
 final class ReliquaryTransactionTest {
@@ -288,13 +284,12 @@ final class ReliquaryTransactionTest {
             confirmed.run();
             return new InventoryAddResult(
                     items.stream()
-                            .map(
-                                    item ->
-                                            new InventoryAddResult.Entry(
-                                                    item.getItemId(),
-                                                    item.getCount(),
-                                                    item.getCount(),
-                                                    InventoryAddResult.Status.ADDED))
+                            .map(item ->
+                                    new InventoryAddResult.Entry(
+                                            item.getItemId(),
+                                            item.getCount(),
+                                            item.getCount(),
+                                            InventoryAddResult.Status.ADDED))
                             .toList());
         }
     }

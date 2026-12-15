@@ -32,7 +32,10 @@ final class DailyTaskLoginSyncTest {
     static void productionOrigin() {
         System.out.println(
                 "DailyTaskManager production origin: "
-                        + DailyTaskManager.class.getProtectionDomain().getCodeSource().getLocation());
+                        + DailyTaskManager.class
+                                .getProtectionDomain()
+                                .getCodeSource()
+                                .getLocation());
     }
 
     @BeforeEach
@@ -76,7 +79,8 @@ final class DailyTaskLoginSyncTest {
         assertEquals(0, manager.saves);
         assertEquals(today(), manager.getLastGenerationDate());
         assertTrue(manager.isScoreRewardTaken());
-        for (int i = 0; i < 4; i++) assertSame(originalTasks.get(i), manager.getDailyTasks().get(i));
+        for (int i = 0; i < 4; i++)
+            assertSame(originalTasks.get(i), manager.getDailyTasks().get(i));
         assertTrue(manager.getDailyTasks().get(3).isFinished());
         assertEquals(5, manager.getDailyTasks().get(3).getProgress());
     }
@@ -175,8 +179,9 @@ final class DailyTaskLoginSyncTest {
     }
 
     private static int today() {
-        var date = java.time.LocalDate.now(java.time.ZoneId.systemDefault());
-        return date.getYear() * 10000 + date.getMonthValue() * 100 + date.getDayOfMonth();
+        // Login must use the stored commission day, which changes at 04:00 rather than midnight.
+        return emu.grasscutter.utils.GameDay.dateKey(
+                emu.grasscutter.utils.Utils.getCurrentSeconds());
     }
 
     private static <T> T allocate(Class<T> type) throws Exception {
@@ -234,7 +239,8 @@ final class DailyTaskLoginSyncTest {
 
         @Override
         public void sendPacket(BasePacket packet) {
-            packet.shouldEncrypt = false; // Test transport only; production framing/send remains real.
+            packet.shouldEncrypt =
+                    false; // Test transport only; production framing/send remains real.
             super.sendPacket(packet);
         }
     }

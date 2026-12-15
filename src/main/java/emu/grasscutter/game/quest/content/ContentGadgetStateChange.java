@@ -10,7 +10,10 @@ import emu.grasscutter.game.quest.QuestValueContent;
 public final class ContentGadgetStateChange extends BaseContent {
     @Override
     public boolean execute(
-            GameQuest quest, QuestData.QuestContentCondition condition, String paramStr, int... params) {
+            GameQuest quest,
+            QuestData.QuestContentCondition condition,
+            String paramStr,
+            int... params) {
         int[] target = condition.getParam();
         return params.length >= 3
                 && target != null

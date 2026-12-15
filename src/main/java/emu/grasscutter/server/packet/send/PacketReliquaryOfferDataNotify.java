@@ -20,12 +20,11 @@ public class PacketReliquaryOfferDataNotify extends BasePacket {
                         .setEndTime(state.cycleEndUnix);
         state.definedSuites.entrySet().stream()
                 .sorted(java.util.Map.Entry.comparingByKey())
-                .forEach(
-                        e ->
-                                builder.addPurchaseRecordList(
-                                        ReliquaryPurchaseRecord.newBuilder()
-                                                .setReliquarySetId(e.getKey())
-                                                .setPurchaseCount(e.getValue())));
+                .forEach(e ->
+                        builder.addPurchaseRecordList(
+                                ReliquaryPurchaseRecord.newBuilder()
+                                        .setReliquarySetId(e.getKey())
+                                        .setPurchaseCount(e.getValue())));
         setData(builder);
     }
 

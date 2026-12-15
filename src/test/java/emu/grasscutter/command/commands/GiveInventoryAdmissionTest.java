@@ -30,23 +30,29 @@ final class GiveInventoryAdmissionTest {
         data.clear();
         try {
             for (int id : List.of(100011, 100012)) {
-                data.put(id, new Gson().fromJson(
-                        """
-                        {"id":%d,"itemType":"ITEM_MATERIAL","materialType":"MATERIAL_NONE","stackLimit":99}
-                        """.formatted(id),
-                        ItemData.class));
+                data.put(
+                        id,
+                        new Gson()
+                                .fromJson(
+                                        """
+                                        {"id":%d,"itemType":"ITEM_MATERIAL","materialType":"MATERIAL_NONE","stackLimit":99}
+                                        """
+                                                .formatted(id),
+                                        ItemData.class));
             }
-            var player = new Player() {
-                @Override
-                public Inventory getInventory() {
-                    return inventory;
-                }
+            var player =
+                    new Player() {
+                        @Override
+                        public Inventory getInventory() {
+                            return inventory;
+                        }
 
-                final RecordingInventory inventory = new RecordingInventory(this);
-            };
+                        final RecordingInventory inventory = new RecordingInventory(this);
+                    };
             var command = new GiveCommand().createCommandLine(null, player);
-            var feedback = CommandOutputCapture.capture(
-                    () -> assertEquals(0, command.execute("mats", "--amount", "3")));
+            var feedback =
+                    CommandOutputCapture.capture(
+                            () -> assertEquals(0, command.execute("mats", "--amount", "3")));
 
             assertEquals(List.of(100012), player.inventory.delivered);
             assertEquals(1, feedback.size());
@@ -72,12 +78,14 @@ final class GiveInventoryAdmissionTest {
             for (var item : items) {
                 assertEquals(3, item.getCount());
                 if (item.getItemId() == 100011) {
-                    entries.add(new InventoryAddResult.Entry(
-                            item.getItemId(), 3, 0, InventoryAddResult.Status.STACK_LIMIT));
+                    entries.add(
+                            new InventoryAddResult.Entry(
+                                    item.getItemId(), 3, 0, InventoryAddResult.Status.STACK_LIMIT));
                 } else {
                     delivered.add(item.getItemId());
-                    entries.add(new InventoryAddResult.Entry(
-                            item.getItemId(), 3, 3, InventoryAddResult.Status.ADDED));
+                    entries.add(
+                            new InventoryAddResult.Entry(
+                                    item.getItemId(), 3, 3, InventoryAddResult.Status.ADDED));
                 }
             }
             return new InventoryAddResult(entries);

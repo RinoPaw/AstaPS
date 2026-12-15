@@ -3,16 +3,13 @@ package emu.grasscutter.server.packet.send;
 import static org.junit.jupiter.api.Assertions.*;
 
 import com.google.protobuf.Descriptors.FieldDescriptor;
-
 import emu.grasscutter.net.packet.PacketOpcodes;
 import emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam;
 import emu.grasscutter.net.proto.RetcodeOuterClass.Retcode;
 import emu.grasscutter.net.proto.TakeAchievementGoalRewardRspOuterClass.TakeAchievementGoalRewardRsp;
-
-import org.junit.jupiter.api.Test;
-
 import java.util.HexFormat;
 import java.util.List;
+import org.junit.jupiter.api.Test;
 
 final class PacketTakeAchievementGoalRewardRspTest {
     @Test
@@ -40,10 +37,12 @@ final class PacketTakeAchievementGoalRewardRspTest {
         assertTrue(items.isRepeated());
         assertEquals(ItemParam.getDescriptor(), items.getMessageType());
         assertEquals(1, items.getMessageType().findFieldByName("item_id").getNumber());
-        assertEquals(FieldDescriptor.Type.UINT32,
+        assertEquals(
+                FieldDescriptor.Type.UINT32,
                 items.getMessageType().findFieldByName("item_id").getType());
         assertEquals(2, items.getMessageType().findFieldByName("count").getNumber());
-        assertEquals(FieldDescriptor.Type.UINT32,
+        assertEquals(
+                FieldDescriptor.Type.UINT32,
                 items.getMessageType().findFieldByName("count").getType());
     }
 

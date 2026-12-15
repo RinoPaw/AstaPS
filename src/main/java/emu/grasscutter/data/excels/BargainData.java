@@ -16,8 +16,8 @@ public final class BargainData extends GameResource {
     private List<Integer> dialogId;
 
     /**
-     * This is a list of 2 integers. The first integer is the minimum value of the bargain. The second
-     * integer is the maximum value of the bargain.
+     * This is a list of 2 integers. The first integer is the minimum value of the bargain. The
+     * second integer is the maximum value of the bargain.
      */
     @SerializedName(value = "expectedValue", alternate = "expected_value")
     private List<Integer> expectedValue;
